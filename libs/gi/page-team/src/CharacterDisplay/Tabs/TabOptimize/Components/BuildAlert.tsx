@@ -1,6 +1,11 @@
 import { timeStringMs } from '@genshin-optimizer/common/util'
 import { Alert, Grid, LinearProgress, Typography, styled } from '@mui/material'
-import { type ReactNode, useSyncExternalStore } from 'react'
+import {
+  type ReactNode,
+  useCallback,
+  useRef,
+  useSyncExternalStore,
+} from 'react'
 
 export const warningBuildNumber = 10000000
 export type BuildStatus = {
@@ -27,18 +32,27 @@ const BorderLinearProgress = styled(LinearProgress)(() => ({
 }))
 
 function useBuildStatus(buildStatus: BuildStatus): BuildStatus {
-  let last = { ...buildStatus }
+  let last = useRef<BuildStatus>({ ...buildStatus })
   return useSyncExternalStore(
-    (cb) => {
-      buildStatus.cb = cb
-      return () => {}
-    },
+    useCallback(
+      (cb) => {
+        if (buildStatus.cb)
+          throw new Error(
+            'Only one BuildAlert can be used for each BuildStatus'
+          )
+        buildStatus.cb = cb
+        return () => {
+          buildStatus.cb = undefined
+        }
+      },
+      [buildStatus]
+    ),
     () => {
       if (buildStatus.changed) {
         buildStatus.changed = false
-        last = { ...buildStatus }
+        last.current = { ...buildStatus }
       }
-      return last
+      return last.current
     }
   )
 }

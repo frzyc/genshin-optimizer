@@ -479,6 +479,7 @@ export default function TabBuild() {
       clearInterval(statusUpdateTimer)
       setBuildStatus({
         ...status,
+        cb: undefined,
         type: 'inactive',
         finishTime: performance.now(),
       })
