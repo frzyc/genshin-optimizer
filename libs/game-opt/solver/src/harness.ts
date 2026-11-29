@@ -1,4 +1,4 @@
-import { mulberry32 } from '@genshin-optimizer/pando/engine'
+import { mulberry32, random } from '@genshin-optimizer/pando/engine'
 import type { BuildResult } from './common.js'
 import type { Progress, SolverConfig, WorkerLike } from './solver.js'
 import { Solver } from './solver.js'
@@ -32,6 +32,7 @@ export function runHarness<ID extends string | number>(
   undeliveredWork: boolean // some work was held or in transit at finalize
 } {
   const rng = mulberry32(seed)
+  random.next = mulberry32(seed) // repeat the linear bounds of a seed
   const workers: InProcessWorker[] = []
   let maxDepth = 0
   let solverAt = 0 // virtual time of the message the Solver is handling

@@ -108,3 +108,9 @@ test('several filter groups', () =>
   }))
 
 test('splits deep', () => check(() => makeCfg(cands(5, 6), 2, 4), undefined, 8))
+
+test('repeatable run', () => {
+  const computed = () =>
+    runHarness(makeCfg(cands(4, 8), 1, 8), 1).progress.computed
+  expect(computed()).toEqual(computed())
+})

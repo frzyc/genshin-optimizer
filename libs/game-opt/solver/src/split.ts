@@ -1,8 +1,5 @@
-import type {
-  Monotonicity,
-  NumTagFree,
-  PruneResult,
-} from '@genshin-optimizer/pando/engine'
+import type { NumTagFree, PruneResult } from '@genshin-optimizer/pando/engine'
+import { traverse } from '@genshin-optimizer/pando/engine'
 import type { Candidate } from './common.js'
 import type { Subwork } from './worker.js'
 
@@ -10,23 +7,27 @@ type PR = PruneResult<NumTagFree['op'], string | number>
 
 /** split the pruned `subwork` into smaller subworks */
 export function splitSubwork(subwork: PR): Subwork[] {
-  const { nodes, minimum, candidates, cndRanges, monotonicities } = subwork
-  return splitCandidates(candidates, cndRanges, monotonicities).map(
-    (candidates) => ({ nodes, candidates, minimum })
-  )
+  const { nodes, minimum } = subwork
+  return splitCandidates(subwork).map((candidates) => {
+    return { nodes, candidates, minimum }
+  })
 }
 
-function splitCandidates(
-  candidates: Candidate[][],
-  cndRanges: PR['cndRanges'],
-  monotonicities: PR['monotonicities']
-): Candidate[][][] {
-  const incomp: string[] = []
-  for (const [k, m] of monotonicities) if (!m.inc && !m.dec) incomp.push(k)
-  if (incomp.length) {
+function splitCandidates(subwork: PR): Candidate[][][] {
+  const { nodes, candidates, cndRanges, monotonicities, lin } = subwork
+  // Keys to split by value: selectors of each `thres` left in `nodes`, which
+  // prune folds once a split decides it, then incomp keys
+  const keys: string[] = []
+  traverse(nodes, (n, visit) => {
+    n.x.forEach(visit)
+    n.br.forEach(visit)
+    if (n.op === 'thres' && n.br[0].op === 'read') keys.push(n.br[0].tag['q']!)
+  })
+  for (const [k, m] of monotonicities) if (!m.inc && !m.dec) keys.push(k)
+  if (keys.length) {
     for (let i = 0, len = cndRanges.length; i < len; i++) {
       const ranges = cndRanges[i]
-      const s = incomp.find((s) => ranges[s] && ranges[s].min !== ranges[s].max)
+      const s = keys.find((s) => ranges[s] && ranges[s].min !== ranges[s].max)
       if (s === undefined) continue
 
       const groups = new Map<any, Candidate[]>()
@@ -35,33 +36,27 @@ function splitCandidates(
         if (old) old.push(c)
         else groups.set(c[s], [c])
       }
-      // Split by the first axis by values of incomp `s`
+      // Split by the first axis by values of key `s`
       return [...groups.values()]
         .sort((a, b) => b.length - a.length) // smaller groups at the back
         .map((cnds) => withSlot(cnds, i, candidates))
     }
   }
-  return splitMonotone(candidates, monotonicities)
+  return splitMonotone(candidates, lin)
 }
 
 function splitMonotone(
   candidates: Candidate[][],
-  monotonicities: Map<string, Monotonicity>
+  lin: PR['lin']
 ): Candidate[][][] {
-  // TODO: this weight favors values with large magnitudes
-  const weights = new Map<string, number>()
-  for (const [k, { inc, dec }] of monotonicities)
-    if (inc) weights.set(k, Math.random())
-    else if (dec) weights.set(k, -Math.random())
+  const { w } = lin
   const slot = candidates.reduce(
     (best, cnds, i, arr) => (arr[best].length < cnds.length ? i : best),
     0
   )
   const vals = candidates[slot].map((c) => {
-    const val = Object.entries(c).reduce(
-      (s, [k, v]) => (typeof v === 'number' ? s + v * weights.get(k)! : s),
-      0
-    )
+    let val = 0
+    for (const k in w) val += w[k] * (c[k] ?? 0)
     return [c, val] as const
   })
   vals.sort((a, b) => a[1] - b[1]) // larger vals at the back
