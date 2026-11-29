@@ -4,7 +4,15 @@ import {
   allCharacterKeys,
   allWeaponKeys,
 } from '@genshin-optimizer/gi/consts'
-import { compileTagMapValues } from '@genshin-optimizer/pando/engine'
+import {
+  compile,
+  compileTagMapValues,
+  custom,
+  mulberry32,
+  prod,
+  prune,
+  read,
+} from '@genshin-optimizer/pando/engine'
 import { Calculator } from './calculator'
 import { entries, keys, values } from './data'
 import type { Member, Sheet, TagMapNodeEntries } from './data/util'
@@ -18,6 +26,7 @@ import {
   teamBuff,
 } from './data/util'
 import { teamData, withMember } from './util'
+import './index' // registers `res`
 
 describe('calculator', () => {
   describe('correctness', () => {
@@ -146,5 +155,44 @@ describe('sheet', () => {
           throw new Error(`Duplicated formula names ${s}:${name}`)
         namesBySheet[s].add(name)
       }
+  })
+})
+describe('res', () => {
+  test('linear bounds', () => {
+    const rng = mulberry32(3)
+    const res = custom('res', read({ q: 'x' }))
+    const f = compile([res], 'q', 1)
+    const minimum = [Number.NEGATIVE_INFINITY]
+
+    const fixed = [
+      [-0.5, 0.5],
+      [0.5, 1],
+      [-1, 2],
+      [-1, 1.75],
+      [0, 0.75],
+    ]
+    const random = [...Array(2000)].map(() => {
+      const a = rng() * 5 - 2
+      return [a, a + (rng() < 0.1 ? 0.01 : 3) * rng()]
+    })
+
+    for (const [a, b] of [...fixed, ...random]) {
+      const candidates = [[a, b].map((x, id) => ({ id, x }))]
+      const bound = (n: typeof res) =>
+        prune([n], candidates, 'q', minimum, 2).lin
+      const upper = bound(res)
+      const lower = bound(prod(-1, res)) // `-lower`
+
+      for (let i = 0; i <= 50; i++) {
+        const x = a + ((b - a) * i) / 50
+        const [v] = f([{ x }])
+        const tol = 1e-12 * (1 + Math.abs(v))
+        const u = upper.k + (upper.w['x'] ?? 0) * x
+        const l = -lower.k - (lower.w['x'] ?? 0) * x
+
+        expect(u).toBeGreaterThanOrEqual(v - tol)
+        expect(l).toBeLessThanOrEqual(v + tol)
+      }
+    }
   })
 })

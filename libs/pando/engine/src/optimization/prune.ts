@@ -10,7 +10,13 @@ import {
   traverse,
 } from '../node'
 import type { Monotonicity, Range } from '../util'
-import { ArrayMap, assertUnreachable, customOps, isDebug } from '../util'
+import {
+  ArrayMap,
+  assertUnreachable,
+  customOps,
+  isDebug,
+  random,
+} from '../util'
 import { simplify } from './simplify'
 
 const { arithmetic, branching } = calculation
@@ -23,6 +29,10 @@ export type Candidate<ID = number> = { id: ID } & Record<string, number>
 type CndRanges = Record<string, Range>[]
 type NodeRanges = Map<AnyNode<OP>, Range>
 type Monotonicities = Map<string, Monotonicity>
+// `k + sum(w[key] * key)` over candidate keys
+type Lin = { w: Record<string, number>; k: number }
+type LinRange = { upper: Lin; lower: Lin }
+type NodeLins = Map<AnyNode<OP>, LinRange>
 
 type PruneResult<I extends OP, ID> = {
   nodes: NumNode<I>[]
@@ -31,6 +41,8 @@ type PruneResult<I extends OP, ID> = {
 
   cndRanges: CndRanges
   monotonicities: Monotonicities
+  /** Linear upper bound of `nodes[0]` over the builds of `candidates` */
+  lin: Lin
 }
 
 /**
@@ -52,7 +64,7 @@ type PruneResult<I extends OP, ID> = {
  *    A new values for `nodes`, `candidates`, and `minimum`. The returned values are incompatible
  *    with the passed-in arguments (DO NOT mix them). Candidates may also change, so all related
  *    computation needs to pass in to `nodes` as well, else they'll become unusable. `minConstraints`
- *    in `nodes` may be removed, excepts for `minConstraints[0]` if the constraint is always satisfied.
+ *    in `nodes` may be removed, excepts for `minConstraints[0]`, if the constraint is always satisfied.
  */
 export function prune<I extends OP, ID>(
   nodes: NumNode<I>[],
@@ -68,6 +80,7 @@ export function prune<I extends OP, ID>(
     pruneRange(state, 1)
     reaffine(state)
     pruneBottom(state, topN)
+    pruneLinear(state)
   }
   state.nodes = simplify(state.nodes)
   return state
@@ -80,6 +93,7 @@ export class State<I extends OP, ID> implements PruneResult<I, ID> {
   cat: string
 
   progress = true
+  lin: Lin = { w: {}, k: Number.NaN }
   #cndRanges: CndRanges | undefined
   #nodeRanges: NodeRanges | undefined
   #monotonicities: Monotonicities | undefined
@@ -146,9 +160,9 @@ export function pruneBranches<ID>(state: State<OP, ID>) {
     if (r.min === r.max) return o.op === 'const' ? n : constant(r.min)
     switch (o.op) {
       case 'thres': {
-        const [value, threshold] = o.br.map((n) => nodeRanges.get(n)!)
-        if (value.min >= threshold.max) return n.x[0]
-        if (value.max < threshold.min) return n.x[1]
+        const [val, thres] = o.br.map((n) => nodeRanges.get(n)!)
+        if (val.min >= thres.max) return n.x[0]
+        if (val.max < thres.min) return n.x[1]
         break
       }
       case 'min': {
@@ -223,6 +237,48 @@ export function pruneRange<ID>(state: State<OP, ID>, numReq: number) {
   if (progress) {
     state.candidates = candidates
     state.cndRanges = cndRanges
+  }
+}
+
+/**
+ * Remove candidates whose builds fail some `minimum` under a linear upper
+ * bound, building a few bounds in sequence, and set `lin`
+ */
+export function pruneLinear<ID>(state: State<OP, ID>) {
+  // linear bounds built per round
+  for (let i = 0; i < 4; i++) {
+    const { nodes, minimum, candidates: oldCnds, cat, nodeRanges } = state
+    if (!nodes.length) return
+    const top = nodes.slice(0, Math.max(1, minimum.length))
+    const lins = computeNodeLins(top, cat, nodeRanges)
+    state.lin = lins.get(nodes[0])!.upper
+    if (oldCnds.some((cnds) => !cnds.length)) return
+
+    let candidates = oldCnds
+    minimum.forEach((m, j) => {
+      if (!Number.isFinite(m)) return
+      const { w, k } = lins.get(nodes[j])!.upper
+      const vals = candidates.map((cnds) =>
+        cnds.map((c) => {
+          let v = 0
+          for (const key in w) v += w[key] * (c[key] ?? 0)
+          return v
+        })
+      )
+      const best = vals.map((vals) => Math.max(...vals))
+      const total = best.reduce((acu, v) => acu + v, k)
+      // rounding can put the bound just under a build; a NaN bound keeps it
+      const slack = 1e-9 * (1 + Math.abs(m))
+      candidates = candidates.map((cnds, s) =>
+        cnds.filter((_, idx) => !(vals[s][idx] - best[s] + total + slack < m))
+      )
+    })
+
+    if (candidates.every((cnds, s) => cnds.length === oldCnds[s].length))
+      continue
+    if (candidates.some((cnds) => !cnds.length))
+      candidates = candidates.map(() => [])
+    state.candidates = candidates
   }
 }
 
@@ -516,6 +572,138 @@ function computeNodeRanges(
     result.set(n, r)
   })
   return result
+}
+
+/**
+ * Get linear upper and lower bounds of each node over `nodeRanges`, drawing
+ * the free choices from `random`
+ */
+export function computeNodeLins(
+  nodes: NumNode<OP>[],
+  cat: string,
+  nodeRanges: NodeRanges
+): NodeLins {
+  const result: NodeLins = new Map()
+  traverse(nodes, (n, visit) => {
+    n.x.forEach(visit)
+    n.br.forEach(visit)
+    const r = nodeRanges.get(n)!
+    const cst = { upper: { w: {}, k: r.max }, lower: { w: {}, k: r.min } }
+    const xrs = n.x.map((n) => nodeRanges.get(n)!)
+    const xs = n.x.map((n) => result.get(n)!)
+    result.set(n, cst)
+    if (r.min === r.max) return
+
+    switch (n.op) {
+      case 'read': {
+        const l = { w: { [n.tag[cat]!]: 1 }, k: 0 }
+        result.set(n, { upper: l, lower: l })
+        break
+      }
+      case 'sum': {
+        const w = xs.map(() => 1)
+        result.set(n, combine(0, w, xs))
+        break
+      }
+      case 'prod': {
+        let x0 = xs[0]
+        let { min: l0, max: u0 } = xrs[0]
+        for (let i = 1; i < xs.length; i++) {
+          const x = xs[i]
+          const { min: l, max: u } = xrs[i]
+          if (l0 === u0 || l === u)
+            x0 = l0 === u0 ? combine(0, [l0], [x]) : combine(0, [l], [x0])
+          else {
+            // mix `w` of the two McCormick planes of each side
+            const w = random.next()
+            const a = w * l + (1 - w) * u
+            const bU = w * u0 + (1 - w) * l0
+            const bL = w * l0 + (1 - w) * u0
+            const kU = -w * u0 * l - (1 - w) * l0 * u
+            const kL = -w * l0 * l - (1 - w) * u0 * u
+            const { upper } = combine(kU, [a, bU], [x0, x])
+            const { lower } = combine(kL, [a, bL], [x0, x])
+            x0 = { upper, lower }
+          }
+
+          const vals = [l0 * l, l0 * u, u0 * l, u0 * u]
+          l0 = Math.min(...vals)
+          u0 = Math.max(...vals)
+        }
+        result.set(n, x0)
+        break
+      }
+      case 'thres': {
+        const [val, thres] = n.br.map((n) => nodeRanges.get(n)!)
+        const [{ min: ge }, { min: lt }] = xrs
+        if (thres.min !== thres.max) break
+        if (val.min >= thres.min) result.set(n, xs[0])
+        else if (val.max < thres.min) result.set(n, xs[1])
+        else if (xrs.every((r) => r.min === r.max) && ge > lt) {
+          // `ge + s (val - thres)` with `s` in
+          // `[0, (ge - lt) / (thres - val.min)]`
+          const s = (random.next() * (ge - lt)) / (thres.min - val.min)
+          const br = result.get(n.br[0])!
+          const { upper } = combine(ge - s * thres.min, [s], [br])
+          result.set(n, { upper, lower: cst.lower })
+        }
+        break
+      }
+      case 'min': {
+        const w = xs.map(() => random.next())
+        const sumw = w.reduce((acu, v) => acu + v, 0)
+        w.forEach((v, i) => (w[i] = v / sumw))
+        const { upper } = combine(0, w, xs)
+        result.set(n, { upper, lower: cst.lower })
+        break
+      }
+      case 'max': {
+        const i = xrs.reduce((i, r, j) => (r.min > xrs[i].min ? j : i), 0)
+        result.set(n, { upper: cst.upper, lower: xs[i].lower })
+        break
+      }
+      case 'sumfrac': {
+        const [{ min: xl, max: xu }, c] = xrs
+        if (c.min !== c.max || c.min <= 0 || xl < 0) break
+        // increasing and concave in `x0`: a tangent at `p` above, the chord
+        // through `xl` and `xu` below
+        const f = (v: number) => v / (v + c.min)
+        const p = xl + random.next() * (xu - xl)
+        const s = c.min / (p + c.min) ** 2
+        const t = (f(xu) - f(xl)) / (xu - xl)
+        const { upper } = combine(f(p) - s * p, [s], [xs[0]])
+        const { lower } = combine(f(xl) - t * xl, [t], [xs[0]])
+        result.set(n, { upper, lower })
+        break
+      }
+      case 'custom': {
+        const lin = customOps[n.ex]!.linear?.(xrs)
+        if (!lin) break
+        const { upper: u, lower: l } = lin
+        const { upper } = combine(u.k, u.w, xs)
+        const { lower } = combine(l.k, l.w, xs)
+        result.set(n, { upper, lower })
+        break
+      }
+    }
+  })
+  return result
+}
+
+/** Get bounds of `k + sum(w[i] * x[i])` */
+function combine(k: number, w: number[], x: LinRange[]): LinRange {
+  const out: LinRange = { upper: { w: {}, k }, lower: { w: {}, k } }
+
+  const add = (out: Lin, s: number, { w, k }: Lin) => {
+    out.k += s * k
+    for (const key in w) out.w[key] = (out.w[key] ?? 0) + s * w[key]
+  }
+  w.forEach((s, i) => {
+    if (s === 0) return
+    add(out.upper, s, s >= 0 ? x[i].upper : x[i].lower)
+    add(out.lower, s, s >= 0 ? x[i].lower : x[i].upper)
+  })
+  return out
 }
 
 function getMonotonicities(

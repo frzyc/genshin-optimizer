@@ -23,6 +23,12 @@ export type CustomInfo = {
    * same declaration restriction as `calc`.
    */
   diff?: (x: number[], dx: number[]) => number
+  /**
+   * Given the arguments ranges, returns `upper` and `lower` lines in the
+   * arguments, `k + sum(w[i] * x[i])`, with `lower <= calc <= upper` over
+   * those ranges. When absent, the constant bounds from `range` are used.
+   */
+  linear?: (r: Range[]) => Record<'upper' | 'lower', { w: number[]; k: number }>
 }
 
 // This needs to be set only once at the beginning of the program.

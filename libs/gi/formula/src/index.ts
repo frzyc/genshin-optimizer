@@ -34,6 +34,26 @@ export * from './util'
     range: ([r]) => ({ min: res([r.max]), max: res([r.min]) }),
     monotonicity: (_) => [{ inc: false, dec: true }],
     calc: res,
+    // concave below 0.75, convex above
+    linear: ([{ min: a, max: b }]) => {
+      const at = (x: number, s: number) => ({ w: [s], k: res([x]) - s * x })
+      const chord = at(a, a === b ? 0 : (res([b]) - res([a])) / (b - a))
+      const m = (a + b) / 2
+      return {
+        upper:
+          b <= 0 || (a < 0 && b < 1.75)
+            ? at(0, -0.5)
+            : a >= 0 && b <= 0.75
+              ? at(0, -1)
+              : chord,
+        lower:
+          a >= 0.75
+            ? at(m, -4 / (1 + 4 * m) ** 2) // tangent
+            : b <= 0.75
+              ? chord
+              : at(b, 0),
+      }
+    },
   })
 }
 
