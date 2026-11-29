@@ -24,7 +24,7 @@ export interface SolverConfig<ID> {
    * Only groups in this list will be tested. Groups must allow disjoint sets
    * of builds (ids may overlap); builds are not deduplicated. */
   filter?: Set<ID>[]
-  /** Builds above which a worker splits a subwork, default to 2_000_000 */
+  /** Builds above which a worker splits a subwork, default to 125_000 */
   splitThreshold?: number
   /** Creates one worker, default to a Web Worker running `workerHandle.ts` */
   createWorker?: () => WorkerLike
@@ -63,7 +63,7 @@ export class Solver<ID extends string | number> {
   constructor(cfg: SolverConfig<ID>) {
     const { progress } = this
     const { topN, numWorkers, setProgress } = cfg
-    const splitThreshold = cfg.splitThreshold ?? 2_000_000
+    const splitThreshold = cfg.splitThreshold ?? 125_000
     if (!(splitThreshold >= 1))
       throw new Error('splitThreshold must be at least 1')
     if (numWorkers < 1) throw new Error('solver needs at least one worker')
