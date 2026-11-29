@@ -545,9 +545,14 @@ function getMonotonicities(
   while (toVisit.length) {
     const { node, inc } = toVisit.pop()!
     switch (node.op) {
-      case 'read':
-        result.set(node.tag[cat]!, mon.get(node)!)
+      case 'read': {
+        // merge every `read` of the key; each update of `m` comes back here
+        const key = node.tag[cat]!
+        const m = mon.get(node)!
+        const acu = result.get(key) ?? m
+        result.set(key, { inc: acu.inc && m.inc, dec: acu.dec && m.dec })
         break
+      }
       case 'const':
         break
       case 'sum':

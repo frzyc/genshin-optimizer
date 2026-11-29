@@ -14,7 +14,7 @@ import {
   sumfrac,
 } from '../node'
 import { addCustomOperation, type Monotonicity } from '../util'
-import { pruneBranches, pruneRange, reaffine, State } from './prune'
+import { prune, pruneBranches, pruneRange, reaffine, State } from './prune'
 
 const r0 = read({ q: 'c0' })
 const r1 = read({ q: 'c1' })
@@ -114,6 +114,26 @@ describe('pruning', () => {
     expect(state.candidates[0][0]).toBe(candidates[0][1])
     expect(state.candidates[0][1]).toBe(candidates[0][2])
   })
+  test('distinct reads of one key', () => {
+    const [a0, a1] = [read({ q: 'a' }), read({ q: 'a' })]
+    const [b, c] = [read({ q: 'b' }), read({ q: 'c' })]
+    const nodes = [prod(a0, b), prod(-1, prod(a1, c))]
+    const candidates = [
+      [
+        { id: 0, a: 1, b: 1 },
+        { id: 1, a: 3, b: 1 },
+      ],
+      [
+        { id: 2, a: 1, b: 1, c: 1 },
+        { id: 3, a: 0, b: 10, c: 2.5 },
+      ],
+    ]
+    const minimum = [Number.NEGATIVE_INFINITY, -6]
+    const state = prune(nodes, candidates, 'q', minimum, 1)
+    // top build is ids 0 and 3, `1 * 11 = 11`
+    expect(state.candidates[0].map((c) => c.id)).toContain(0)
+    expect(state.candidates[1].map((c) => c.id)).toContain(3)
+  })
 })
 describe('state', () => {
   const nodes = [
@@ -205,6 +225,11 @@ describe('state', () => {
         ).monotonicities
         expect(m).toEqual(new Map([['c0', { inc: false, dec: false }]]))
       }
+    })
+    test('distinct reads of one key', () => {
+      const [a, b] = [read({ q: 'c0' }), read({ q: 'c0' })]
+      for (const n of [sum(a, prod(-1, b)), sum(prod(-1, a), b)])
+        expect(getMonotonicity(n).get('c0')).toEqual({ inc: false, dec: false })
     })
     for (const op of [sum, min, max])
       describe(op.name, () => {
