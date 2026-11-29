@@ -21,7 +21,6 @@ import {
   prune,
   pruneBranches,
   pruneLinear,
-  pruneRange,
   reaffine,
   State,
 } from './prune'
@@ -114,23 +113,6 @@ describe('pruning', () => {
     expect(state.nodes[5]).toBe(r0)
     expect(state.nodes[6]).toEqual(constant(22))
   })
-  test('pruneRanges', () => {
-    const nodes = [sum(1, r2), r0, r1, prod(r1, r2)]
-    const minimum = [Number.NEGATIVE_INFINITY, 5, 0]
-    const state = new State(nodes, minimum, candidates, 'q')
-    state.progress = false
-    pruneRange(state, 1)
-    expect(state.progress).toBe(true)
-    // Keep `nodes[0]` because it's a "required" constraint
-    // Skip `nodes[2]` because the minimum is always met
-    expect(state.nodes).toEqual([nodes[0], nodes[1], nodes[3]])
-    expect(state.minimum).toEqual([minimum[0], minimum[1]])
-
-    expect(state.candidates.length).toEqual(1)
-    expect(state.candidates[0].length).toEqual(2)
-    expect(state.candidates[0][0]).toBe(candidates[0][1])
-    expect(state.candidates[0][1]).toBe(candidates[0][2])
-  })
   test('pruneLinear', () => {
     const candidates = [
       [
@@ -152,6 +134,9 @@ describe('pruning', () => {
       [0, 1],
       [2, 3],
     ])
+    // `2 * r0` is at least `2 * (1 + 1) = 4 >= 3`, `2 * r1` is 0 in build {0, 2}
+    expect(state.nodes).toEqual([nodes[0], nodes[2], nodes[3]])
+    expect(state.minimum).toEqual([8, 5])
   })
   test('distinct reads of one key', () => {
     const [a0, a1] = [read({ q: 'a' }), read({ q: 'a' })]

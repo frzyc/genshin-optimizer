@@ -77,7 +77,6 @@ export function prune<I extends OP, ID>(
   while (state.progress) {
     state.progress = false
     pruneBranches(state)
-    pruneRange(state, 1)
     reaffine(state)
     pruneBottom(state, topN)
     pruneLinear(state)
@@ -132,9 +131,6 @@ export class State<I extends OP, ID> implements PruneResult<I, ID> {
 
   get cndRanges(): CndRanges {
     return (this.#cndRanges ??= this.candidates.map(computeCndRanges))
-  }
-  set cndRanges(cndRanges: CndRanges) {
-    this.#cndRanges = cndRanges
   }
   get nodeRanges(): NodeRanges {
     return (this.#nodeRanges ??= computeNodeRanges(
@@ -194,55 +190,8 @@ export function pruneBranches<ID>(state: State<OP, ID>) {
 }
 
 /**
- * - Remove candidates that do not meet the `minimum` requirements in any builds
- * - Remove top-level nodes whose `minimum` requirements are met by every build
- */
-export function pruneRange<ID>(state: State<OP, ID>, numReq: number) {
-  const { nodeRanges, minimum: oldMin, cat } = state
-  const candidates = [...state.candidates]
-  const cndRanges = [...state.cndRanges]
-
-  const nodes: NumNode<OP>[] = []
-  const minimum: number[] = []
-  let hasNonTrivialConstraint = false
-  state.nodes.forEach((n, i) => {
-    if (i < oldMin.length) {
-      if (oldMin[i] > nodeRanges.get(n)!.min) hasNonTrivialConstraint = true
-      else if (i >= numReq) return
-      minimum.push(oldMin[i])
-    }
-    nodes.push(n)
-  })
-  if (minimum.length !== oldMin.length) {
-    state.nodes = nodes
-    state.minimum = minimum
-  }
-
-  if (!hasNonTrivialConstraint) return
-
-  let progress = false
-  candidates.forEach((cnds, i) => {
-    const oldCndRange = cndRanges[i]
-    const newCnds = cnds.filter((c) => {
-      cndRanges[i] = computeCndRanges([c])
-      const ranges = computeNodeRanges(nodes, cat, cndRanges)
-      return minimum.every((m, i) => ranges.get(nodes[i])!.max >= m)
-    })
-    if (newCnds.length !== cnds.length) {
-      candidates[i] = newCnds
-      cndRanges[i] = computeCndRanges(newCnds)
-      progress = true
-    } else cndRanges[i] = oldCndRange
-  })
-  if (progress) {
-    state.candidates = candidates
-    state.cndRanges = cndRanges
-  }
-}
-
-/**
- * Remove candidates whose builds fail some `minimum` under a linear upper
- * bound, building a few bounds in sequence, and set `lin`
+ * Under a few linear bounds built in sequence, remove candidates whose builds
+ * fail some `minimum` and constraints that every build meets, and set `lin`
  */
 export function pruneLinear<ID>(state: State<OP, ID>) {
   // linear bounds built per round
@@ -255,25 +204,38 @@ export function pruneLinear<ID>(state: State<OP, ID>) {
     if (oldCnds.some((cnds) => !cnds.length)) return
 
     let candidates = oldCnds
+    const met: number[] = []
+    const scores = ({ w }: Lin) => {
+      const ws = Object.entries(w)
+      return candidates.map((cnds) =>
+        cnds.map((c) => ws.reduce((acu, [k, v]) => acu + v * (c[k] ?? 0), 0))
+      )
+    }
     minimum.forEach((m, j) => {
       if (!Number.isFinite(m)) return
-      const { w, k } = lins.get(nodes[j])!.upper
-      const vals = candidates.map((cnds) =>
-        cnds.map((c) => {
-          let v = 0
-          for (const key in w) v += w[key] * (c[key] ?? 0)
-          return v
-        })
-      )
-      const best = vals.map((vals) => Math.max(...vals))
-      const total = best.reduce((acu, v) => acu + v, k)
+      const { upper, lower } = lins.get(nodes[j])!
       // rounding can put the bound just under a build; a NaN bound keeps it
       const slack = 1e-9 * (1 + Math.abs(m))
+      if (j) {
+        const worst = scores(lower).map((vals) => Math.min(...vals))
+        if (worst.reduce((acu, v) => acu + v, lower.k) - slack >= m) {
+          met.push(j) // every build meets `m`
+          return
+        }
+      }
+
+      const vals = scores(upper)
+      const best = vals.map((vals) => Math.max(...vals))
+      const total = best.reduce((acu, v) => acu + v, upper.k)
       candidates = candidates.map((cnds, s) =>
         cnds.filter((_, idx) => !(vals[s][idx] - best[s] + total + slack < m))
       )
     })
 
+    if (met.length) {
+      state.nodes = nodes.filter((_, j) => !met.includes(j))
+      state.minimum = minimum.filter((_, j) => !met.includes(j))
+    }
     if (candidates.every((cnds, s) => cnds.length === oldCnds[s].length))
       continue
     if (candidates.some((cnds) => !cnds.length))
