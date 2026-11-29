@@ -34,7 +34,7 @@ type Lin = { w: Record<string, number>; k: number }
 type LinRange = { upper: Lin; lower: Lin }
 type NodeLins = Map<AnyNode<OP>, LinRange>
 
-type PruneResult<I extends OP, ID> = {
+export type PruneResult<I extends OP, ID> = {
   nodes: NumNode<I>[]
   minimum: number[]
   candidates: Candidate<ID>[][]

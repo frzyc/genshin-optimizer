@@ -1,36 +1,25 @@
-import type { Monotonicity, Range } from '@genshin-optimizer/pando/engine'
-import { prune } from '@genshin-optimizer/pando/engine'
-import { buildCount, type Candidate, splitThreshold } from './common.js'
-import type { Subwork, Worker } from './worker.js'
+import type {
+  Monotonicity,
+  NumTagFree,
+  PruneResult,
+} from '@genshin-optimizer/pando/engine'
+import type { Candidate } from './common.js'
+import type { Subwork } from './worker.js'
 
-/** split `subwork` into smaller works, or only `prune` it if it is small enough */
-export function splitSubwork(
-  subwork: Subwork,
-  worker: Worker
-): Subwork | Subwork[] {
-  const { progress, topN } = worker
-  let { nodes, minimum, candidates } = subwork
-  const pruned = prune(nodes, candidates, 'q', minimum, topN)
-  ;({ nodes, minimum, candidates } = pruned)
-  const { cndRanges, monotonicities } = pruned
-  const count = buildCount(candidates)
-  progress.skipped += subwork.count - count
-  progress.remaining -= subwork.count - count
+type PR = PruneResult<NumTagFree['op'], string | number>
 
-  if (!count) return []
-  if (count <= splitThreshold) return { nodes, candidates, minimum, count }
+/** split the pruned `subwork` into smaller subworks */
+export function splitSubwork(subwork: PR): Subwork[] {
+  const { nodes, minimum, candidates, cndRanges, monotonicities } = subwork
   return splitCandidates(candidates, cndRanges, monotonicities).map(
-    (candidates) => {
-      const count = buildCount(candidates)
-      return { nodes, candidates, minimum, count }
-    }
+    (candidates) => ({ nodes, candidates, minimum })
   )
 }
 
 function splitCandidates(
   candidates: Candidate[][],
-  cndRanges: Record<string, Range>[],
-  monotonicities: Map<string, Monotonicity>
+  cndRanges: PR['cndRanges'],
+  monotonicities: PR['monotonicities']
 ): Candidate[][][] {
   const incomp: string[] = []
   for (const [k, m] of monotonicities) if (!m.inc && !m.dec) incomp.push(k)
