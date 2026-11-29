@@ -387,11 +387,21 @@ export function reaffine<ID>(state: State<OP, ID>) {
     const node = read({ [cat]: name })
     weightNodes.set(w, w[offset] !== 0 ? sum(w[offset], node) : node)
   }
+  // `JSON.parse` a template instead of adding fields to `{ id }` one by one:
+  // V8 then keeps every field in the object, where reads are fast
+  const fields: Record<string, number> = { id: 0 }
+  const named = new Map<string, Weight>()
+  readNames.forEach((name, w) => {
+    if (name in fields) return // same weight, different offsets
+    fields[name] = 0
+    named.set(name, w)
+  })
+  const template = JSON.stringify(fields)
   state.candidates = candidates.map((cnds) =>
     cnds.map((c) => {
-      const result = { id: c['id'] } as Candidate<ID>
-      readNames.forEach((name, w) => {
-        if (name in result) return // same weight, different offsets
+      const result = JSON.parse(template) as Candidate<ID>
+      result.id = c['id']
+      named.forEach((w, name) => {
         result[name] = Object.entries(w).reduce(
           (acu, [k, v]) => acu + (c[k] ?? 0) * v,
           0
