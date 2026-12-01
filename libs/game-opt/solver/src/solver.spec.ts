@@ -98,4 +98,18 @@ test('several filter groups', () =>
     return makeCfg(candidates, 3, 8, { filter })
   }))
 
+test('filter groups without the dominating candidates', () =>
+  check(() => {
+    const candidates = cands(3, 8)
+    const filter = [0, 1, 2, 3].map(
+      (g) =>
+        new Set(
+          candidates.flatMap((slot) =>
+            slot.filter((_, i) => i % 4 === g).map((c) => c.id)
+          )
+        )
+    )
+    return makeCfg(candidates, 3, 8, { filter })
+  }))
+
 test('splits deep', () => check(() => makeCfg(cands(5, 6), 2, 4)))

@@ -75,12 +75,14 @@ export class Solver<ID extends string | number> {
         }))
     const workers = [...Array(numWorkers)].map(() => createWorker())
 
+    // dominance holds only among builds of one group
+    const rootTopN = cfg.filter ? Number.POSITIVE_INFINITY : topN
     cfg.filter ??= [new Set(cfg.candidates.flatMap((c) => c.map((c) => c.id)))]
     const unprunedCounts = cfg.filter.map((allowed) =>
       buildCount(cfg.candidates.map((c) => c.filter((c) => allowed.has(c.id))))
     )
 
-    const pruned = prune(cfg.nodes, cfg.candidates, 'q', cfg.minimum, topN)
+    const pruned = prune(cfg.nodes, cfg.candidates, 'q', cfg.minimum, rootTopN)
     const { nodes, minimum, candidates } = pruned
     const allIds = candidates.map((slot) => slot.map((c) => c.id))
     const works = cfg.filter.map((allowed): Work => {
