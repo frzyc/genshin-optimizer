@@ -188,7 +188,7 @@ function solverConfigFromBase(
     topN: numOfBuilds,
     setProgress,
     createWorker: () =>
-      new Worker(new URL('./goWorker.ts', import.meta.url), { type: 'module' }),
+      new Worker(new URL('./worker.ts', import.meta.url), { type: 'module' }),
   }
 }
 
