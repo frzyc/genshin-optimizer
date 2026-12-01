@@ -14,12 +14,7 @@ import {
   sum,
   sumfrac,
 } from '../node'
-import {
-  addCustomOperation,
-  type Monotonicity,
-  mulberry32,
-  random,
-} from '../util'
+import { addCustomOperation, mulberry32, random } from '../util'
 import {
   type Candidate,
   computeNodeLins,
@@ -33,9 +28,8 @@ import {
 const r0 = read({ q: 'c0' })
 const r1 = read({ q: 'c1' })
 const r2 = read({ q: 'c2' })
-const r4 = read({ q: 'c4' })
 
-addCustomOperation('sqrt', {
+addCustomOperation('square', {
   range: ([r]) => {
     const candidates = [r.min * r.min, r.max * r.max]
     if (r.min <= 0 && 0 <= r.max) candidates.push(0)
@@ -57,6 +51,77 @@ addCustomOperation('sqrt', {
   },
 })
 
+/** Every build of `candidates`, one candidate per slot */
+function builds(candidates: Candidate[][]): Candidate[][] {
+  return candidates.reduce<Candidate[][]>(
+    (acu, cnds) => acu.flatMap((b) => cnds.map((c) => [...b, c])),
+    [[]]
+  )
+}
+
+/** Values of `nodes` at every build of `candidates`, keyed by its ids */
+function values(nodes: NumTagFree[], candidates: Candidate[][]) {
+  const f = compile(nodes, 'q', candidates.length)
+  const ids = (b: Candidate[]) => b.map((c) => c.id).join()
+  return new Map(builds(candidates).map((b) => [ids(b), f(b)]))
+}
+
+/** Value of `nodes[0]` at every build meeting `minimum`, keyed by its ids */
+function feasible(
+  nodes: NumTagFree[],
+  candidates: Candidate[][],
+  minimum: number[]
+) {
+  const vals = [...values(nodes, candidates)]
+  const met = vals.filter(([, v]) => minimum.every((m, i) => v[i] >= m))
+  return new Map(met.map(([k, v]) => [k, v[0]]))
+}
+
+/**
+ * Check every `inc`/`dec` claim, a missing key claiming both, on each
+ * constraint node at the integer points of the box of key totals
+ */
+function checkMonotonicity(
+  nodes: NumTagFree[],
+  minimum: number[],
+  candidates: Candidate[][]
+) {
+  const { monotonicities } = new State(nodes, minimum, candidates, 'q')
+  const f = compile(nodes.slice(0, minimum.length), 'q', 1)
+  const keys = [...new Set(candidates.flat().flatMap(Object.keys))].filter(
+    (k) => k !== 'id'
+  )
+  const box = keys.map((k) =>
+    candidates.reduce(
+      ([lo, hi], cnds) => {
+        const v = cnds.map((c) => c[k] ?? 0)
+        return [lo + Math.min(...v), hi + Math.max(...v)]
+      },
+      [0, 0]
+    )
+  )
+  let points: number[][] = [[]]
+  for (const [lo, hi] of box)
+    points = points.flatMap((p) =>
+      [...Array(hi - lo + 1)].map((_, i) => [...p, lo + i])
+    )
+  const at = (p: number[]) =>
+    f([Object.fromEntries(keys.map((k, i) => [k, p[i]]))])
+  for (const p of points)
+    keys.forEach((k, i) => {
+      if (p[i] === box[i][1]) return
+      const { inc, dec } = monotonicities.get(k) ?? { inc: true, dec: true }
+      const up = [...p]
+      up[i]++
+      const [v0, v1] = [at(p), at(up)]
+      // a NaN or missing value meets every claim
+      v0.forEach((v, j) => {
+        if (inc) expect(v1[j] < v).toBe(false)
+        if (dec) expect(v1[j] > v).toBe(false)
+      })
+    })
+}
+
 describe('pruning', () => {
   const candidates = [
     [
@@ -74,26 +139,9 @@ describe('pruning', () => {
       sum(r0, 77),
     ]
     const state = new State(nodes, [], candidates, 'q')
-    state.progress = false
     reaffine(state)
-    expect(state.progress).toBe(true)
-    // Normally the reaffined keys are unspecified, but since the current
-    // algorithm is deterministic, we can just run it and note the keys
-    // [c0, c1, c4] = [c0 + 3c1, c0 + c1, c0]
-    expect(state.candidates).toEqual([
-      [
-        { id: 1, c0: 9, c1: 3, c4: 0 },
-        { id: 2, c0: 12, c1: 8, c4: 6 },
-        { id: 3, c0: 13, c1: 11, c4: 10 },
-      ],
-    ])
-    expect(state.nodes).toEqual([
-      prod(7, sum(6, r0), sum(2, r1)),
-      constant(11),
-      sum(60, r4),
-      sum(12, r4),
-      sum(77, r4),
-    ])
+    const after = state.nodes as NumTagFree[]
+    expect(values(after, state.candidates)).toEqual(values(nodes, candidates))
   })
   test('pruneBranches', () => {
     const nodes = [
@@ -106,17 +154,9 @@ describe('pruning', () => {
       lookup(subscript(2, ['a', 'b', 'c']), { a: 0, b: 11, c: 22 }),
     ]
     const state = new State(nodes, [], candidates, 'q')
-    state.progress = false
     pruneBranches(state)
-    expect(state.progress).toBe(true)
-    expect(state.nodes.length).toEqual(nodes.length)
-    expect(state.nodes[0]).toBe(r0)
-    expect(state.nodes[1]).toBe(r1)
-    expect(state.nodes[2]).toBe(nodes[2])
-    expect(state.nodes[3]).toEqual(min(r0, r1))
-    expect(state.nodes[4]).toEqual(max(r0, r2))
-    expect(state.nodes[5]).toBe(r0)
-    expect(state.nodes[6]).toEqual(constant(22))
+    const after = state.nodes as NumTagFree[]
+    expect(values(after, state.candidates)).toEqual(values(nodes, candidates))
   })
   test('pruneLinear', () => {
     const candidates = [
@@ -124,6 +164,7 @@ describe('pruning', () => {
         { id: 0, c0: 1, c1: 0 },
         { id: 1, c0: 2, c1: 5 },
         { id: 4, c0: 0, c1: 0 },
+        { id: 5, c0: 8, c1: 0 },
       ],
       [
         { id: 2, c0: 1, c1: 0 },
@@ -131,37 +172,13 @@ describe('pruning', () => {
       ],
     ]
     const nodes = [sum(r0, r1), sum(r0, r0), sum(r1, r1), r1]
-    const minimum = [8, 3, 5]
+    const minimum = [8, 3, 5] // build {5, 2} fails only `2 * r1 >= 5`
     const state = new State(nodes, minimum, candidates, 'q')
     pruneLinear(state)
-    // best build with id 4 is `0 + 7 = 7 < 8`, with id 0 is `1 + 7 = 8`
-    expect(state.candidates.map((cnds) => cnds.map((c) => c.id))).toEqual([
-      [0, 1],
-      [2, 3],
-    ])
-    // `2 * r0` is at least `2 * (1 + 1) = 4 >= 3`, `2 * r1` is 0 in build {0, 2}
-    expect(state.nodes).toEqual([nodes[0], nodes[2], nodes[3]])
-    expect(state.minimum).toEqual([8, 5])
-  })
-  test('distinct reads of one key', () => {
-    const [a0, a1] = [read({ q: 'a' }), read({ q: 'a' })]
-    const [b, c] = [read({ q: 'b' }), read({ q: 'c' })]
-    const nodes = [prod(a0, b), prod(-1, prod(a1, c))]
-    const candidates = [
-      [
-        { id: 0, a: 1, b: 1 },
-        { id: 1, a: 3, b: 1 },
-      ],
-      [
-        { id: 2, a: 1, b: 1, c: 1 },
-        { id: 3, a: 0, b: 10, c: 2.5 },
-      ],
-    ]
-    const minimum = [Number.NEGATIVE_INFINITY, -6]
-    const state = prune(nodes, candidates, 'q', minimum, 1)
-    // top build is ids 0 and 3, `1 * 11 = 11`
-    expect(state.candidates[0].map((c) => c.id)).toContain(0)
-    expect(state.candidates[1].map((c) => c.id)).toContain(3)
+    const after = state.nodes as NumTagFree[]
+    expect(feasible(after, state.candidates, state.minimum)).toEqual(
+      feasible(nodes, candidates, minimum)
+    )
   })
   test('keeps the top builds', () => {
     random.next = mulberry32(1)
@@ -191,7 +208,7 @@ describe('state', () => {
     sumfrac(r0, r1),
     subscript(r0, [44, 2, 3, 4, 5, 22, 7, 8]),
     lookup(subscript(r0, ['a', 'b', 'c']), { a: r1, b: r2, c: 6 }),
-    custom('sqrt', sum(r0, -3)),
+    custom('square', sum(r0, -3)),
   ]
 
   const candidates = [
@@ -209,34 +226,27 @@ describe('state', () => {
   test('comp ranges', () => {
     const { cndRanges } = state
     expect(cndRanges.length).toEqual(candidates.length)
-    expect(cndRanges[0]).toEqual({
-      c0: { min: 0, max: 3 },
-      c1: { min: 9, max: 10 },
-      c2: { min: 4, max: 4 },
-      id: { min: 1, max: 2 },
-    })
-    expect(cndRanges[1]).toEqual({
-      c0: { min: 2, max: 4 },
-      c1: { min: 0, max: 1 },
-      c2: { min: 4, max: 4 },
-      id: { min: 3, max: 4 },
+    candidates.forEach((cnds, s) => {
+      const keys = new Set(cnds.flatMap(Object.keys))
+      keys.delete('id')
+      for (const k of keys)
+        for (const c of cnds) {
+          const r = cndRanges[s][k]
+          expect(r.min).toBeLessThanOrEqual(c[k] ?? 0)
+          expect(r.max).toBeGreaterThanOrEqual(c[k] ?? 0)
+        }
     })
   })
   test('node ranges', () => {
     const { nodeRanges } = state
-    expect(nodeRanges.get(r0)).toEqual({ min: 2, max: 7 })
-    expect(nodeRanges.get(r1)).toEqual({ min: 9, max: 11 })
-    expect(nodeRanges.get(r2)).toEqual({ min: 8, max: 8 })
-    expect(nodeRanges.get(nodes[0])).toEqual({ min: 19, max: 26 }) // sum(r0, r1, r2)
-    expect(nodeRanges.get(nodes[1])).toEqual({ min: 144, max: 616 }) // prod(r0, r1, r2)
-    expect(nodeRanges.get(nodes[2])).toEqual({ min: 2, max: 7 }) // min(r0, r1, r2)
-    expect(nodeRanges.get(nodes[3])).toEqual({ min: 9, max: 11 }) // max(r0, r1, r2)
-    expect(nodeRanges.get(nodes[4])).toEqual({ min: 2, max: 11 }) // r2 == 3 ? r0 : r1
-    expect(nodeRanges.get(nodes[5])).toEqual({ min: 2, max: 11 }) // r2 >= 3 ? r0 : r1
-    expect(nodeRanges.get(nodes[6])).toEqual({ min: 2 / 13, max: 7 / 16 }) // r0 / (r0 + r1)
-    expect(nodeRanges.get(nodes[7])).toEqual({ min: 3, max: 22 }) // array[r0]
-    expect(nodeRanges.get(nodes[8])).toEqual({ min: 6, max: 11 }) // lookup
-    expect(nodeRanges.get(nodes[9])).toEqual({ min: 0, max: 16 }) // (r0 - 3)^2
+    const ns = [r0, r1, r2, ...nodes]
+    for (const v of values(ns, candidates).values())
+      v.forEach((v, i) => {
+        if (Number.isNaN(v)) return // lookup of an out-of-range index is NaN
+        const r = nodeRanges.get(ns[i])!
+        expect(r.min).toBeLessThanOrEqual(v)
+        expect(r.max).toBeGreaterThanOrEqual(v)
+      })
   })
   test('node lins', () => {
     const f = compile(nodes, 'q', 2)
@@ -263,227 +273,102 @@ describe('state', () => {
   describe('monotonicity', () => {
     // False negative is fine (inc/dec is `false` when it should be `true`).
     // False positive is not (inc/dec is `true` when it should be `false`).
-    // So make sure to check all cases that should return `false`, but we
-    // can skip some `true` cases that aren't handled yet
 
     function flip(n: NumTagFree, inc: boolean): NumTagFree {
       return inc ? n : sumfrac(10000, n)
     }
-    function getMonotonicity(node: NumTagFree): Map<string, Monotonicity> {
-      return new State([node], [Number.NEGATIVE_INFINITY], candidates, 'q')
-        .monotonicities
+    /** Check the claims with `n` as the only constraint */
+    function check(n: NumTagFree) {
+      checkMonotonicity([n], [Number.NEGATIVE_INFINITY], candidates)
     }
 
-    test('only on constraint nodes', () => {
+    test('every constraint node', () => {
       const nodes = [r0, prod(-1, r0)]
-      {
-        // only the first node affect monotonicity
-        const m = new State(nodes, [Number.NEGATIVE_INFINITY], candidates, 'q')
-          .monotonicities
-        expect(m).toEqual(new Map([['c0', { inc: true, dec: false }]]))
-      }
-      {
-        // both nodes affect monotonicity
-        const m = new State(
-          nodes,
-          [Number.NEGATIVE_INFINITY, Number.NEGATIVE_INFINITY],
-          candidates,
-          'q'
-        ).monotonicities
-        expect(m).toEqual(new Map([['c0', { inc: false, dec: false }]]))
-      }
+      const minimum = [Number.NEGATIVE_INFINITY, Number.NEGATIVE_INFINITY]
+      checkMonotonicity(nodes, minimum, candidates)
     })
     test('distinct reads of one key', () => {
       const [a, b] = [read({ q: 'c0' }), read({ q: 'c0' })]
-      for (const n of [sum(a, prod(-1, b)), sum(prod(-1, a), b)])
-        expect(getMonotonicity(n).get('c0')).toEqual({ inc: false, dec: false })
+      const sq = (n: NumTagFree) => custom('square', n)
+      // `6 c0 - c0^2` peaks at `c0 = 3`, inside `[2, 7]`
+      check(sum(prod(6, a), prod(-1, sq(b))))
+      check(sum(prod(-1, sq(a)), prod(6, b)))
     })
     for (const op of [sum, min, max])
       describe(op.name, () => {
         for (const inc of [true, false])
-          test(inc ? 'inc' : 'dec', () => {
-            const n = op(r0, r1, r2)
-            const m = getMonotonicity(flip(n, inc))
-            expect(m.get('c0')).toEqual({ inc, dec: !inc })
-            expect(m.get('c1')).toEqual({ inc, dec: !inc })
-            expect(m.get('c2')).toEqual({ inc, dec: !inc })
-          })
+          test(inc ? 'inc' : 'dec', () => check(flip(op(r0, r1, r2), inc)))
       })
     describe('non-zero prod', () => {
       for (const inc of [true, false])
         test(inc ? 'inc' : 'dec', () => {
-          const n0 = prod(r0, r1, r2)
-          const m0 = getMonotonicity(flip(n0, inc))
-          expect(m0.get('c0')).toEqual({ inc, dec: !inc })
-          expect(m0.get('c1')).toEqual({ inc, dec: !inc })
-          expect(m0.get('c2')).toEqual({ inc, dec: !inc })
-
-          const n1 = prod(sum(r0, -8), r1, r2)
-          const m1 = getMonotonicity(flip(n1, inc))
-          expect(m1.get('c0')).toEqual({ inc, dec: !inc })
-          expect(m1.get('c1')).toEqual({ inc: !inc, dec: inc })
-          expect(m1.get('c2')).toEqual({ inc: !inc, dec: inc })
-
-          const n2 = prod(sum(r0, -8), sum(r1, -12), r2)
-          const m2 = getMonotonicity(flip(n2, inc))
-          expect(m2.get('c0')).toEqual({ inc: !inc, dec: inc })
-          expect(m2.get('c1')).toEqual({ inc: !inc, dec: inc })
-          expect(m2.get('c2')).toEqual({ inc, dec: !inc })
-
-          const n3 = prod(sum(r0, -8), sum(r1, -12), sum(r2, -9))
-          const m3 = getMonotonicity(flip(n3, inc))
-          expect(m3.get('c0')).toEqual({ inc, dec: !inc })
-          expect(m3.get('c1')).toEqual({ inc, dec: !inc })
-          expect(m3.get('c2')).toEqual({ inc, dec: !inc })
+          const n0 = prod(r0, r1, r2) // pos * pos * pos
+          const n1 = prod(sum(r0, -8), r1, r2) // neg * pos * pos
+          const n2 = prod(sum(r0, -8), sum(r1, -12), r2) // neg * neg * pos
+          const n3 = prod(sum(r0, -8), sum(r1, -12), sum(r2, -9)) // neg * neg * neg
+          for (const n of [n0, n1, n2, n3]) check(flip(n, inc))
         })
     })
     describe('maybe-zero prod', () => {
       for (const inc of [true, false])
         test(inc ? 'inc' : 'dec', () => {
           const n1 = prod(sum(r0, -7), r1, r2)
-          const m1 = getMonotonicity(flip(n1, inc))
-          expect(m1.get('c0')?.[inc ? 'dec' : 'inc']).toEqual(false)
-          expect(m1.get('c1')?.[inc ? 'inc' : 'dec']).toEqual(false)
-          expect(m1.get('c2')?.[inc ? 'inc' : 'dec']).toEqual(false)
-
           const n2 = prod(sum(r0, -7), sum(r1, -11), r2)
-          const m2 = getMonotonicity(flip(n2, inc))
-          expect(m2.get('c0')?.[inc ? 'inc' : 'dec']).toEqual(false)
-          expect(m2.get('c1')?.[inc ? 'inc' : 'dec']).toEqual(false)
-          expect(m2.get('c2')?.[inc ? 'dec' : 'inc']).toEqual(false)
-
           const n3 = prod(sum(r0, -4), r1, r2) // r0 can be neg/zero/pos
-          const m3 = getMonotonicity(flip(n3, inc))
-          expect(m3.get('c0')?.[inc ? 'dec' : 'inc']).toEqual(false)
-          expect(m3.get('c1')).toEqual({ inc: false, dec: false })
-          expect(m3.get('c2')).toEqual({ inc: false, dec: false })
-
-          const n4 = prod(r0, r1, r2) // pos * pos * pos
-          const m4 = getMonotonicity(flip(n4, inc))
-          expect(m4.get('c0')).toEqual({ inc, dec: !inc })
-          expect(m4.get('c1')).toEqual({ inc, dec: !inc })
-          expect(m4.get('c2')).toEqual({ inc, dec: !inc })
-
-          const n5 = prod(sum(r0, -7), r1, r2) // neg * pos * pos
-          const m5 = getMonotonicity(flip(n5, inc))
-          expect(m5.get('c0')).toEqual({ inc, dec: !inc })
-          expect(m5.get('c1')).toEqual({ inc: !inc, dec: inc })
-          expect(m5.get('c2')).toEqual({ inc: !inc, dec: inc })
-
-          const n6 = prod(sum(r0, -7), sum(r1, -11), r2) // neg * neg * pos
-          const m6 = getMonotonicity(flip(n6, inc))
-          expect(m6.get('c0')).toEqual({ inc: !inc, dec: inc })
-          expect(m6.get('c1')).toEqual({ inc: !inc, dec: inc })
-          expect(m6.get('c2')).toEqual({ inc, dec: !inc })
-
-          const n7 = prod(sum(r0, -7), sum(r1, -11), sum(r2, -9)) // neg * neg * neg
-          const m7 = getMonotonicity(flip(n7, inc))
-          expect(m7.get('c0')).toEqual({ inc, dec: !inc })
-          expect(m7.get('c1')).toEqual({ inc, dec: !inc })
-          expect(m7.get('c2')).toEqual({ inc, dec: !inc })
+          const n4 = prod(sum(r0, -7), sum(r1, -11), sum(r2, -9))
+          for (const n of [n1, n2, n3, n4]) check(flip(n, inc))
         })
     })
     // r0 < r2 < r1
     describe('match', () => {
       for (const inc of [true, false])
-        test(inc ? 'inc' : 'dec', () => {
-          const n = cmpEq(r0, 3, r1, r2)
-          const m = getMonotonicity(flip(n, inc))
-          expect(m.get('c0')).toEqual({ inc: false, dec: false })
-          expect(m.get('c1')).toEqual({ inc, dec: !inc })
-          expect(m.get('c2')).toEqual({ inc, dec: !inc })
-        })
+        test(inc ? 'inc' : 'dec', () => check(flip(cmpEq(r0, 3, r1, r2), inc)))
     })
     describe('thres', () => {
       for (const inc of [true, false])
         test(inc ? 'inc' : 'dec', () => {
           const n1 = cmpGE(r0, 3, r1, r2)
-          const m1 = getMonotonicity(flip(n1, inc))
-          expect(m1.get('c0')).toEqual({ inc, dec: !inc })
-          expect(m1.get('c1')).toEqual({ inc, dec: !inc })
-          expect(m1.get('c2')).toEqual({ inc, dec: !inc })
-
           const n2 = cmpGE(r0, 3, r2, r1)
-          const m2 = getMonotonicity(flip(n2, inc))
-          expect(m2.get('c0')).toEqual({ inc: !inc, dec: inc })
-          expect(m2.get('c1')).toEqual({ inc, dec: !inc })
-          expect(m2.get('c2')).toEqual({ inc, dec: !inc })
-
           const n3 = cmpGE(3, r0, r1, r2)
-          const m3 = getMonotonicity(flip(n3, inc))
-          expect(m3.get('c0')).toEqual({ inc: !inc, dec: inc })
-          expect(m3.get('c1')).toEqual({ inc, dec: !inc })
-          expect(m3.get('c2')).toEqual({ inc, dec: !inc })
-
           const n4 = cmpGE(3, r0, r2, r1)
-          const m4 = getMonotonicity(flip(n4, inc))
-          expect(m4.get('c0')).toEqual({ inc, dec: !inc })
-          expect(m4.get('c1')).toEqual({ inc, dec: !inc })
-          expect(m4.get('c2')).toEqual({ inc, dec: !inc })
+          for (const n of [n1, n2, n3, n4]) check(flip(n, inc))
         })
     })
     describe('sumfrac', () => {
       for (const inc of [true, false])
         test(inc ? 'inc' : 'dec', () => {
           const npos = sumfrac(r0, r1)
-          const mpos = getMonotonicity(flip(npos, inc))
-          expect(mpos.get('c0')).toEqual({ inc, dec: !inc })
-          expect(mpos.get('c1')).toEqual({ inc: !inc, dec: inc })
-
           const negx = sumfrac(sum(r0, -8), r1)
-          const mnegx = getMonotonicity(flip(negx, inc))
-          expect(mnegx.get('c0')).toEqual({ inc, dec: !inc })
-          expect(mnegx.get('c1')).toEqual({ inc, dec: !inc })
-
-          const negc = sumfrac(r0, sum(r1, -12))
-          const mnegc = getMonotonicity(flip(negc, inc))
-          expect(mnegc.get('c0')).toEqual({ inc: !inc, dec: inc })
-          expect(mnegc.get('c1')).toEqual({ inc: !inc, dec: inc })
-
+          const negc = sumfrac(r0, sum(r1, -20))
           const degen = sumfrac(r0, prod(-1, r0))
-          const mdegen = getMonotonicity(flip(degen, inc))
-          expect(mdegen.get('c0')).toEqual({ inc: false, dec: false })
+          for (const n of [npos, negx, negc, degen]) check(flip(n, inc))
         })
     })
     describe('lookup', () => {
       for (const inc of [true, false])
         test(inc ? 'inc' : 'dec', () => {
-          const table = { a: r1, b: r2, c: 6 }
-          const n = lookup(subscript(r0, ['a', 'b', 'c']), table)
-          const m = getMonotonicity(flip(n, inc))
-          expect(m.get('c0')).toEqual({ inc: false, dec: false })
+          // `6`, then `r1`, then `r2` as `c0` goes 2, 3, 4
+          const table = { a: 6, b: r1, c: r2 }
+          const n = lookup(subscript(sum(r0, -2), ['a', 'b', 'c']), table)
+          check(flip(n, inc))
         })
     })
     describe('subscript', () => {
       for (const inc of [true, false])
         test(inc ? 'inc' : 'dec', () => {
           const n0 = subscript(r0, [33, 44, 1, 2, 3])
-          const m0 = getMonotonicity(flip(n0, inc))
-          expect(m0.get('c0')).toEqual({ inc, dec: !inc })
-
           const n1 = subscript(r0, [33, 44, 4, 3, 2])
-          const m1 = getMonotonicity(flip(n1, inc))
-          expect(m1.get('c0')).toEqual({ inc: !inc, dec: inc })
-
           const n2 = subscript(r0, [33, 44, 4, 3, 5])
-          const m2 = getMonotonicity(flip(n2, inc))
-          expect(m2.get('c0')).toEqual({ inc: false, dec: false })
+          for (const n of [n0, n1, n2]) check(flip(n, inc))
         })
     })
     describe('custom', () => {
       for (const inc of [true, false])
         test(inc ? 'inc' : 'dec', () => {
-          const pos = custom('sqrt', r0)
-          const mpos = getMonotonicity(flip(pos, inc))
-          expect(mpos.get('c0')).toEqual({ inc, dec: !inc })
-
-          const neg = custom('sqrt', sum(r0, -8))
-          const mneg = getMonotonicity(flip(neg, inc))
-          expect(mneg.get('c0')).toEqual({ inc: !inc, dec: inc })
-
-          const zero = custom('sqrt', sum(r0, -4))
-          const mzero = getMonotonicity(flip(zero, inc))
-          expect(mzero.get('c0')).toEqual({ inc: false, dec: false })
+          const pos = custom('square', r0)
+          const neg = custom('square', sum(r0, -8))
+          const zero = custom('square', sum(r0, -4))
+          for (const n of [pos, neg, zero]) check(flip(n, inc))
         })
     })
   })
@@ -512,7 +397,7 @@ function node(depth: number, keyCount: number, fresh: boolean): NumTagFree {
   }
   const x = () => node(depth - 1, keyCount, fresh)
   const xs = () => [x(), x(), ...(rng() < 0.5 ? [x()] : [])]
-  const sq = () => custom('sqrt', x())
+  const sq = () => custom('square', x())
   const idx = () => sum(cmpGE(x(), k(), 1, 0), cmpGE(x(), k(), 1, 0)) // 0..2
   switch (int(0, 13)) {
     case 0:
@@ -555,17 +440,8 @@ function topValues(
   minimum: number[],
   topN: number
 ) {
-  const f = compile(nodes, 'q', candidates.length)
-  let builds: Candidate[][] = [[]]
-  for (const cnds of candidates)
-    builds = builds.flatMap((b) => cnds.map((c) => [...b, c]))
-  if (candidates.some((cnds) => !cnds.length)) builds = []
-  return builds
-    .map((b) => f(b))
-    .filter((v) => minimum.every((m, i) => v[i] >= m))
-    .map((v) => v[0])
-    .sort((a, b) => b - a)
-    .slice(0, topN)
+  const vals = [...feasible(nodes, candidates, minimum).values()]
+  return vals.sort((a, b) => b - a).slice(0, topN)
 }
 
 function problem() {

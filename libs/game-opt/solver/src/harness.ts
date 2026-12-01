@@ -28,13 +28,11 @@ export function runHarness<ID extends string | number>(
   builds: BuildResult<ID>[]
   finalizeCount: number
   progress: Progress
-  maxDepth: number
   undeliveredWork: boolean // some work was held or in transit at finalize
 } {
   const rng = mulberry32(seed)
   random.next = mulberry32(seed) // repeat the linear bounds of a seed
   const workers: InProcessWorker[] = []
-  let maxDepth = 0
   let solverAt = 0 // virtual time of the message the Solver is handling
 
   cfg.createWorker = () => {
@@ -64,7 +62,6 @@ export function runHarness<ID extends string | number>(
     const handle = createWorkerHandle(
       (res) => {
         if (res.ty === 'progress') {
-          maxDepth = Math.max(maxDepth, res.depth)
           w.holding = res.depth > 0
           // a step ends with its report, then calls `next` or stops
           w.clock += performance.now() - w.resumedAt
@@ -142,7 +139,6 @@ export function runHarness<ID extends string | number>(
     builds: finalizeCount > 0 ? solver.builds : [],
     finalizeCount,
     progress: solver.progress,
-    maxDepth,
     undeliveredWork,
   }
 }

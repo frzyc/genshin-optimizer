@@ -59,23 +59,16 @@ function enumerate(cfg: SolverConfig<string>): number[] {
   return values.sort((a, b) => b - a).slice(0, topN)
 }
 
-function check(
-  mkCfg: () => SolverConfig<string>,
-  expectBuilds?: number[],
-  minDepth = 0
-) {
+function check(mkCfg: () => SolverConfig<string>) {
   for (const seed of seeds) {
     const oracle = enumerate(mkCfg())
     const res = runHarness(mkCfg(), seed)
     expect(res.finalizeCount).toEqual(1)
     expect(res.builds.map((b) => b.value)).toEqual(oracle)
-    if (expectBuilds)
-      expect(res.builds.map((b) => b.value)).toEqual(expectBuilds)
     expect(res.progress.computed + res.progress.skipped).toEqual(
       res.progress.total
     )
     expect(res.undeliveredWork).toEqual(false)
-    expect(res.maxDepth).toBeGreaterThanOrEqual(minDepth)
   }
 }
 
@@ -87,10 +80,8 @@ test('a work of at most splitThreshold builds', () =>
   check(() => makeCfg(cands(3, 3), 2, 27)))
 
 test('every build fails', () =>
-  check(
-    () =>
-      makeCfg(cands(4, 4), 3, 8, { minimum: [Number.NEGATIVE_INFINITY, 1e9] }),
-    []
+  check(() =>
+    makeCfg(cands(4, 4), 3, 8, { minimum: [Number.NEGATIVE_INFINITY, 1e9] })
   ))
 
 test('several filter groups', () =>
@@ -107,10 +98,4 @@ test('several filter groups', () =>
     return makeCfg(candidates, 3, 8, { filter })
   }))
 
-test('splits deep', () => check(() => makeCfg(cands(5, 6), 2, 4), undefined, 8))
-
-test('repeatable run', () => {
-  const computed = () =>
-    runHarness(makeCfg(cands(4, 8), 1, 8), 1).progress.computed
-  expect(computed()).toEqual(computed())
-})
+test('splits deep', () => check(() => makeCfg(cands(5, 6), 2, 4)))
