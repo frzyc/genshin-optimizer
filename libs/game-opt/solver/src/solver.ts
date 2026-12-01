@@ -97,7 +97,7 @@ export class Solver<ID extends string | number> {
     this.state = { ty: 'work', works }
     this.report = () => setProgress({ ...progress })
     this.results = new Promise((res, rej) => {
-      this.resolve = res
+      this.resolve = (result) => (this.report(), res(result))
       this.terminate = rej
     })
     const stop = () => workers.forEach((w) => w.terminate())
@@ -121,7 +121,6 @@ export class Solver<ID extends string | number> {
       })
     }
     for (const worker of workers) this.idle(worker)
-    this.report()
   }
 
   /** A worker sent works */
@@ -164,7 +163,7 @@ export class Solver<ID extends string | number> {
         if (msg.depth === 0) this.idle(worker)
 
         const now = Date.now()
-        if (this.nextReport <= now || !msg.depth) {
+        if (this.nextReport <= now) {
           this.nextReport = now + reportInterval
           this.report()
         }
