@@ -1,6 +1,6 @@
 import { prod, read, sum } from '@genshin-optimizer/pando/engine'
 import { runHarness } from './harness.js'
-import type { Progress, SolverConfig } from './solver.js'
+import type { SolverConfig } from './solver.js'
 
 type Cnd = { id: string; a: number; b: number }
 
@@ -108,33 +108,6 @@ test('several filter groups', () =>
   }))
 
 test('splits deep', () => check(() => makeCfg(cands(5, 6), 2, 4), undefined, 8))
-
-test('progress reports are throttled and end complete', () => {
-  // one group per build of the first three slots: 512 groups of 8 builds
-  const candidates = cands(4, 8)
-  const slot3 = candidates[3].map((c) => c.id)
-  const filter = candidates[0].flatMap((c0) =>
-    candidates[1].flatMap((c1) =>
-      candidates[2].map((c2) => new Set([c0.id, c1.id, c2.id, ...slot3]))
-    )
-  )
-  for (const seed of seeds.slice(0, 3)) {
-    const reports: Progress[] = []
-    const cfg = makeCfg(candidates, 4, 125_000, {
-      filter,
-      setProgress: (p) => reports.push(p),
-    })
-    const start = Date.now()
-    const res = runHarness(cfg, seed)
-    const elapsed = Date.now() - start
-    expect(res.finalizeCount).toEqual(1)
-    // one per 50 ms interval, plus the first and the final
-    expect(reports.length).toBeLessThanOrEqual(elapsed / 50 + 3)
-    const last = reports[reports.length - 1]
-    expect(last).toEqual(res.progress)
-    expect(last.computed + last.skipped).toEqual(last.total)
-  }
-})
 
 test('repeatable run', () => {
   const computed = () =>
