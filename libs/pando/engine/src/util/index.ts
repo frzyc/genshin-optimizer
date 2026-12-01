@@ -27,6 +27,10 @@ export const tagString = (record: Tag): string =>
 export const extract = <V, K extends keyof V>(arr: V[], key: K): V[K][] =>
   arr.map((v) => v[key])
 
+/**
+ * Register a custom op once per JS realm, so a worker that prunes or compiles
+ * nodes with the op registers it too. Throw on a duplicate `name`.
+ */
 export function addCustomOperation(name: string, info: CustomInfo) {
   if (name in customOps) throw new Error(`Already set custom formula: ${name}`)
   customOps[name] = info
