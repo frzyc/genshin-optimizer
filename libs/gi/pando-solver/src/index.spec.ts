@@ -19,13 +19,13 @@ import {
   withMember,
 } from '@genshin-optimizer/gi/formula'
 import { compile } from '@genshin-optimizer/pando/engine'
-import type { CreateSolverConfigArgs } from './index'
+import type { CreateSolverConfigArgs } from './index.js'
 import {
   createOptimizeConfig,
   createSolverConfig,
   rainbowFilter,
   StatFilterTagToTag,
-} from './index'
+} from './index.js'
 
 const SET_A = 'GladiatorsFinale' as ArtifactSetKey
 const SET_B = 'WanderersTroupe' as ArtifactSetKey

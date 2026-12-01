@@ -116,6 +116,8 @@ export function optimize(
     numWorkers,
     topN,
     setProgress,
+    createWorker: () =>
+      new Worker(new URL('./srWorker.ts', import.meta.url), { type: 'module' }),
   })
 }
 
