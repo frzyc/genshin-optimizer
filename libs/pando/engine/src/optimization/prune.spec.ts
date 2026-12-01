@@ -14,7 +14,12 @@ import {
   sum,
   sumfrac,
 } from '../node'
-import { addCustomOperation, type Monotonicity, mulberry32 } from '../util'
+import {
+  addCustomOperation,
+  type Monotonicity,
+  mulberry32,
+  random,
+} from '../util'
 import {
   type Candidate,
   computeNodeLins,
@@ -159,6 +164,7 @@ describe('pruning', () => {
     expect(state.candidates[1].map((c) => c.id)).toContain(3)
   })
   test('keeps the top builds', () => {
+    random.next = mulberry32(1)
     for (let t = 0; t < 300; t++) {
       const { nodes, candidates, minimum, topN } = problem()
       const expected = topValues(nodes, candidates, minimum, topN)
