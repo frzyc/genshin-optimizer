@@ -37,21 +37,12 @@ export * from './util'
     // concave below 0.75, convex above
     linear: ([{ min: a, max: b }]) => {
       const at = (x: number, s: number) => ({ w: [s], k: res([x]) - s * x })
-      const chord = at(a, a === b ? 0 : (res([b]) - res([a])) / (b - a))
-      const m = (a + b) / 2
+      const s = a === b ? 0 : (res([b]) - res([a])) / (b - a)
+      const p = (Math.max(a, 0.75) + b) / 2
       return {
-        upper:
-          b <= 0 || (a < 0 && b < 1.75)
-            ? at(0, -0.5)
-            : a >= 0 && b <= 0.75
-              ? at(0, -1)
-              : chord,
-        lower:
-          a >= 0.75
-            ? at(m, -4 / (1 + 4 * m) ** 2) // tangent
-            : b <= 0.75
-              ? chord
-              : at(b, 0),
+        // chord, lifted to `(0, 1)` when it passes below
+        upper: a < 0 && s < -0.5 ? at(0, s) : at(a, s),
+        lower: b <= 0.75 ? at(a, s) : at(p, -4 / (1 + 4 * p) ** 2), // tangent
       }
     },
   })
