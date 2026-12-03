@@ -66,6 +66,9 @@
       "@genshin-optimizer/game-opt/solver": [
         "./libs/game-opt/solver/src/index.ts"
       ],
+      "@genshin-optimizer/game-opt/solver/workerHandle": [
+        "./libs/game-opt/solver/src/workerHandle.ts"
+      ],
       "@genshin-optimizer/gi/art-scanner": [
         "./libs/gi/art-scanner/src/index.ts"
       ],
@@ -83,6 +86,7 @@
       ],
       "@genshin-optimizer/gi/formula": ["./libs/gi/formula/src/index.ts"],
       "@genshin-optimizer/gi/formula-ui": ["./libs/gi/formula-ui/src/index.ts"],
+      "@genshin-optimizer/gi/formula/res": ["./libs/gi/formula/src/res.ts"],
       "@genshin-optimizer/gi/good": ["./libs/gi/good/src/index.ts"],
       "@genshin-optimizer/gi/i18n": ["./libs/gi/i18n/src/index.ts"],
       "@genshin-optimizer/gi/i18n-node": ["./libs/gi/i18n-node/src/index.ts"],
@@ -166,6 +170,7 @@
       ],
       "@genshin-optimizer/sr/formula": ["./libs/sr/formula/src/index.ts"],
       "@genshin-optimizer/sr/formula-ui": ["./libs/sr/formula-ui/src/index.ts"],
+      "@genshin-optimizer/sr/formula/floor": ["./libs/sr/formula/src/floor.ts"],
       "@genshin-optimizer/sr/i18n": ["./libs/sr/i18n/src/index.ts"],
       "@genshin-optimizer/sr/i18n-node": ["./libs/sr/i18n-node/src/index.ts"],
       "@genshin-optimizer/sr/page-characters": [

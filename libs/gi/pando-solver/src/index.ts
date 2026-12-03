@@ -34,7 +34,7 @@ import {
   read,
   sum,
 } from '@genshin-optimizer/pando/engine'
-import { rainbowFilter } from './filters'
+import { rainbowFilter } from './filters.js'
 
 const EPSILON = 1e-7
 const artSetKeys = new Set<string>(allArtifactSetKeys)
@@ -187,6 +187,8 @@ function solverConfigFromBase(
     numWorkers,
     topN: numOfBuilds,
     setProgress,
+    createWorker: () =>
+      new Worker(new URL('./worker.ts', import.meta.url), { type: 'module' }),
   }
 }
 
@@ -245,4 +247,4 @@ function weaponCandidate(weapon: ICachedWeapon): Candidate<string> {
   } as Candidate<string>
 }
 
-export { rainbowFilter } from './filters'
+export { rainbowFilter } from './filters.js'

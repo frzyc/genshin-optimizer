@@ -1,8 +1,13 @@
 import { fail } from 'node:assert'
 import {
   cmpEq,
+  compile,
   compileTagMapValues,
+  custom,
+  mulberry32,
   prod,
+  prune,
+  read,
   setDebugMode,
   sum,
 } from '@genshin-optimizer/pando/engine'
@@ -419,6 +424,46 @@ describe('sheet', () => {
             fail(`Illform entry (${tagStr(tag)}) for sheet ${sheet}`)
           }
         }
+      }
+    }
+  })
+})
+
+describe('floor', () => {
+  test('linear bounds', () => {
+    const rng = mulberry32(3)
+    const floor = custom('floor', read({ q: 'x' }))
+    const f = compile([floor], 'q', 1)
+    const minimum = [Number.NEGATIVE_INFINITY]
+
+    const fixed = [
+      [0.5, 2.5],
+      [-1.5, 1.5],
+      [-3, -2.5],
+      [2, 3],
+      [1, 1],
+    ]
+    const random = [...Array(2000)].map(() => {
+      const a = rng() * 20 - 10
+      return [a, a + (rng() < 0.1 ? 0.01 : 5) * rng()]
+    })
+
+    for (const [a, b] of [...fixed, ...random]) {
+      const candidates = [[a, b].map((x, id) => ({ id, x }))]
+      const bound = (n: typeof floor) =>
+        prune([n], candidates, 'q', minimum, 2).lin
+      const upper = bound(floor)
+      const lower = bound(prod(-1, floor)) // `-lower`
+
+      for (let i = 0; i <= 50; i++) {
+        const x = a + ((b - a) * i) / 50
+        const [v] = f([{ x }])
+        const tol = 1e-12 * (1 + Math.abs(v))
+        const u = upper.k + (upper.w['x'] ?? 0) * x
+        const l = -lower.k - (lower.w['x'] ?? 0) * x
+
+        expect(u).toBeGreaterThanOrEqual(v - tol)
+        expect(l).toBeLessThanOrEqual(v + tol)
       }
     }
   })
