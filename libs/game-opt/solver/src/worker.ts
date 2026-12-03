@@ -184,10 +184,17 @@ function compile(
   const cnds = slotIds.map((i) => `cnds${i}`) // cnds0, cnds1, ..
   const cs = slotIds.map((i) => `c${i}`) // c0, c1, ..
 
+  const keys = new Map<string, number>()
   const { str, names } = executionStr(nodes, 'x', ({ tag }) => {
-    const vals = cs.map((c) => `(${c}['${tag[dynTagCat]}']??0)`)
-    return `+(${vals.join('+')}+0)`
+    const key = `${tag[dynTagCat]}`
+    if (!keys.has(key)) keys.set(key, keys.size)
+    return `p${slotCount}_${keys.get(key)}`
   })
+  const psums = cs.map((c, i) =>
+    [...keys].map(
+      ([key, j]) => `const p${i + 1}_${j}=p${i}_${j}+(${c}['${key}']??0);`
+    )
+  )
   const nodeNames = nodes.map((n) => names.get(n)!)
   const constraints = minimum.map((m, i) => !!i && `${m}>${nodeNames[i]}`) // exclude opt threshold
   const ids = cs.map((c) => `${c}['id']`)
@@ -196,10 +203,14 @@ function compile(
   out.sort((a,b)=>b.value-a.value).splice(${topN})
   m=out[${topN - 1}].value
 }`
-  const forEachO = slotIds.map((i) => `for(const ${cs[i]} of ${cnds[i]}){`)
+  const zeros = [...keys.values()].map((j) => `const p0_${j}=0;`)
+  const forEachO = slotIds.map(
+    (i) => `for(const ${cs[i]} of ${cnds[i]}){${psums[i].join('')}`
+  )
   const forEachC = slotIds.map((i) => (i === 1 ? `}${lenCheck}` : '}'))
   const body = `'use strict';
 const[${cnds}]=candidates,out=[]
+${zeros.join('')}
 ${forEachO.join('')}
   const ${str}
   if(${constraints.join('||')})continue
