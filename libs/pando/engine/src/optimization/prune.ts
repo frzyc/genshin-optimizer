@@ -78,9 +78,9 @@ export function prune<I extends OP, ID>(
     state.progress = false
     pruneBranches(state)
     reaffine(state)
-    pruneBottom(state, topN)
     pruneLinear(state)
   }
+  pruneBottom(state, topN)
   state.nodes = simplify(state.nodes)
   return state
 }
