@@ -21,6 +21,7 @@ import Harumasa from './sheets/Harumasa'
 import Hugo from './sheets/Hugo'
 import Jane from './sheets/Jane'
 import JuFufu from './sheets/JuFufu'
+import Kafka from './sheets/Kafka'
 import Koleda from './sheets/Koleda'
 import Lighter from './sheets/Lighter'
 import Lucia from './sheets/Lucia'
@@ -42,6 +43,7 @@ import Pyrois from './sheets/Pyrois'
 import Qingyi from './sheets/Qingyi'
 import Remielle from './sheets/Remielle'
 import Rina from './sheets/Rina'
+import Robin from './sheets/Robin'
 import Roxy from './sheets/Roxy'
 import Seed from './sheets/Seed'
 import Seth from './sheets/Seth'
@@ -51,6 +53,7 @@ import Soldier0Anby from './sheets/Soldier0Anby'
 import Soldier11 from './sheets/Soldier11'
 import Soukaku from './sheets/Soukaku'
 import StarlightBilly from './sheets/StarlightBilly'
+import Sunbringer from './sheets/Sunbringer'
 import Sunna from './sheets/Sunna'
 import Trigger from './sheets/Trigger'
 import Velina from './sheets/Velina'
@@ -85,6 +88,7 @@ const data: TagMapNodeEntries[] = [
   Hugo,
   Jane,
   JuFufu,
+  Kafka,
   Koleda,
   Lighter,
   Lucia,
@@ -106,6 +110,7 @@ const data: TagMapNodeEntries[] = [
   Qingyi,
   Remielle,
   Rina,
+  Robin,
   Roxy,
   Seed,
   Seth,
@@ -115,6 +120,7 @@ const data: TagMapNodeEntries[] = [
   Soldier11,
   Soukaku,
   StarlightBilly,
+  Sunbringer,
   Sunna,
   Trigger,
   Velina,

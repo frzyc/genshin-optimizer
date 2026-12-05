@@ -1,0 +1,15 @@
+{
+  "rarity": "S",
+  "type": "armorer",
+  "base_statkey": "def",
+  "base_statvalue": 30,
+  "second_statkey": "def_",
+  "second_statvalue": 0.192,
+  "phase": [
+    { "params": [0.2, 0.2, 0.1, 25] },
+    { "params": [0.22, 0.23, 0.115, 25] },
+    { "params": [0.24, 0.26, 0.13, 25] },
+    { "params": [0.26, 0.29, 0.145, 25] },
+    { "params": [0.28, 0.32, 0.16, 25] }
+  ]
+}

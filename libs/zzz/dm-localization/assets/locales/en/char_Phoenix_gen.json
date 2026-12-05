@@ -365,9 +365,9 @@
     "6": {
       "name": "Notes From Confinement",
       "desc": {
-        "0": "Phoenix ignores 15% of the targets' All-Attribute RES.",
+        "0": "Phoenix ignores 15% of the targets' All-Attribute DMG RES.",
         "1": "When Phoenix uses <ct color=#FFFFFF>EX Special Attack: Dazzling Flare</ct>, she gains 1 point of <ct color=#FFFFFF>Ascension</ct>.",
-        "2": "<ct color=#FFFFFF>Abloom</ct> effects triggered by Phoenix ignore 40% of enemy DEF."
+        "2": "<ct color=#FFFFFF>Abloom</ct> effects triggered by Phoenix ignores 40% of enemy DEF."
       },
       "flavor": {
         "0": "She still asks the dead of night for one grand fall, still loves the sound of the wind tearing past her ears.",

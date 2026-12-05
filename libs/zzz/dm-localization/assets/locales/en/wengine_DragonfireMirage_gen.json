@@ -1,0 +1,18 @@
+{
+  "name": "Dragonfire Mirage",
+  "desc": {
+    "0": "Developed by Flint Workshop, this specialized multi-frequency W-Engine was custom-built for the three Sunbringers. Through independent spectral adaptation modules and a coordinated resonance system, the W-Engine precisely matches each Sunbringer's combat characteristics, significantly enhancing combat performance and attack accuracy while improving energy output efficiency.",
+    "1": "Despite using Porcelloy as its primary structural material, the special Etheric Matter derived from the Karma Core within its central unit remains highly corruptive, and conventional protective structures cannot fully isolate its effects. As such, unauthorized personnel are strictly prohibited from activating this W-Engine.",
+    "2": "Pitch-black flames rise, and the azure scale undergoes a metamorphosis within a blazing dream... This is no mere Hollow myth, but a promise etched into the soul."
+  },
+  "desc2": "Equip to increase Armorer Agents' combat capabilities",
+  "desc3": "What that flame ignited was no flickering candlelight, but a glorious dawn.",
+  "phase": "Scorching Breath",
+  "phaseDescs": [
+    "CRIT Rate increases by <ct color=#2BAD00>20%</ct>. When the equipper activates an <ct color=#FFFFFF>EX Special Attack</ct> or enters combat, their <ct color=#FF5521>Fire DMG</ct> increases by <ct color=#2BAD00>20%</ct> and their <ct color=#FF5521>Fire Sharp DMG</ct> increases by <ct color=#2BAD00>10%</ct> for 25s. Repeated triggers reset the duration.",
+    "CRIT Rate increases by <ct color=#2BAD00>22%</ct>. When the equipper activates an <ct color=#FFFFFF>EX Special Attack</ct> or enters combat, their <ct color=#FF5521>Fire DMG</ct> increases by <ct color=#2BAD00>23%</ct> and their <ct color=#FF5521>Fire Sharp DMG</ct> increases by <ct color=#2BAD00>11.5%</ct> for 25s. Repeated triggers reset the duration.",
+    "CRIT Rate increases by <ct color=#2BAD00>24%</ct>. When the equipper activates an <ct color=#FFFFFF>EX Special Attack</ct> or enters combat, their <ct color=#FF5521>Fire DMG</ct> increases by <ct color=#2BAD00>26%</ct> and their <ct color=#FF5521>Fire Sharp DMG</ct> increases by <ct color=#2BAD00>13%</ct> for 25s. Repeated triggers reset the duration.",
+    "CRIT Rate increases by <ct color=#2BAD00>26%</ct>. When the equipper activates an <ct color=#FFFFFF>EX Special Attack</ct> or enters combat, their <ct color=#FF5521>Fire DMG</ct> increases by <ct color=#2BAD00>29%</ct> and their <ct color=#FF5521>Fire Sharp DMG</ct> increases by <ct color=#2BAD00>14.5%</ct> for 25s. Repeated triggers reset the duration.",
+    "CRIT Rate increases by <ct color=#2BAD00>28%</ct>. When the equipper activates an <ct color=#FFFFFF>EX Special Attack</ct> or enters combat, their <ct color=#FF5521>Fire DMG</ct> increases by <ct color=#2BAD00>32%</ct> and their <ct color=#FF5521>Fire Sharp DMG</ct> increases by <ct color=#2BAD00>16%</ct> for 25s. Repeated triggers reset the duration."
+  ]
+}

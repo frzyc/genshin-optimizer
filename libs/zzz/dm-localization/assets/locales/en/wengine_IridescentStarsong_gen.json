@@ -1,0 +1,17 @@
+{
+  "name": "Iridescent Starsong",
+  "desc": {
+    "0": "The bird, freed from its cage, weaves a warm, sweet dream with its song. The notes flow gently, drifting ever higher until they finally... melt into the beautiful, starlit night.",
+    "1": "\"May my songs gift you with pleasant dreams.\""
+  },
+  "desc2": "Equip to increase Defense Agents' combat capabilities",
+  "desc3": "The night shimmers with dazzling colors, as countless stars weave dreams into song.",
+  "phase": "Grand Nocturne",
+  "phaseDescs": [
+    "Shield granted by the equipper is increased by <ct color=#2BAD00>15%</ct>. When the equipper grants Shield, the whole squad's Laceration DMG increases by <ct color=#2BAD00>15%</ct> for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad. When the equipper launches an Aftershock, all squad members' DMG increases by <ct color=#2BAD00>8.5%</ct> for 20s, stacking up to 2 times. Repeated triggers refresh the duration. Only one instance of this effect can exist in the same squad.",
+    "Shield granted by the equipper is increased by <ct color=#2BAD00>17.3%</ct>. When the equipper grants Shield, the whole squad's Laceration DMG increases by <ct color=#2BAD00>17.3%</ct> for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad. When the equipper launches an Aftershock, all squad members' DMG increases by <ct color=#2BAD00>9.8%</ct> for 20s, stacking up to 2 times. Repeated triggers refresh the duration. Only one instance of this effect can exist in the same squad.",
+    "Shield granted by the equipper is increased by <ct color=#2BAD00>19.5%</ct>. When the equipper grants Shield, the whole squad's Laceration DMG increases by <ct color=#2BAD00>19.5%</ct> for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad. When the equipper launches an Aftershock, all squad members' DMG increases by <ct color=#2BAD00>11%</ct> for 20s, stacking up to 2 times. Repeated triggers refresh the duration. Only one instance of this effect can exist in the same squad.",
+    "Shield granted by the equipper is increased by <ct color=#2BAD00>21.8%</ct>. When the equipper grants Shield, the whole squad's Laceration DMG increases by <ct color=#2BAD00>21.8%</ct> for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad. When the equipper launches an Aftershock, all squad members' DMG increases by <ct color=#2BAD00>12.3%</ct> for 20s, stacking up to 2 times. Repeated triggers refresh the duration. Only one instance of this effect can exist in the same squad.",
+    "Shield granted by the equipper is increased by <ct color=#2BAD00>24%</ct>. When the equipper grants Shield, the whole squad's Laceration DMG increases by <ct color=#2BAD00>24%</ct> for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad. When the equipper launches an Aftershock, all squad members' DMG increases by <ct color=#2BAD00>13.6%</ct> for 20s, stacking up to 2 times. Repeated triggers refresh the duration. Only one instance of this effect can exist in the same squad."
+  ]
+}

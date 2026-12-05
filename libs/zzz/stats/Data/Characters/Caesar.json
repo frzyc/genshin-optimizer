@@ -344,6 +344,19 @@
           "FeverRecoveryGrowth": 0,
           "AttributeInfliction": 346.97
         }
+      ],
+      "CounterAssistBastionSuppression": [
+        {
+          "DamagePercentage": 9.262,
+          "DamagePercentageGrowth": 0.842,
+          "StunRatio": 7.244,
+          "StunRatioGrowth": 0.33,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 23248.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 705.23
+        }
       ]
     }
   },
@@ -368,7 +381,8 @@
     "assist": {
       "QuickAssistLaneChange": [],
       "DefensiveAssistAegisShield": [],
-      "AssistFollowUpAidingBlade": []
+      "AssistFollowUpAidingBlade": [],
+      "CounterAssistBastionSuppression": []
     }
   },
   "coreParams": [

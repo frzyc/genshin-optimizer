@@ -253,7 +253,7 @@
     },
     "2": {
       "name": "Day & Night, Kitchen & Love",
-      "desc": "While in the <ct color=#FFFFFF>Molten Edge</ct> state, Manato ignores 8% of a target's <ct color=#FF5521>Fire RES</ct>. After being hit by an enemy while using <ct color=#FFFFFF>Special Attack: Return to Ashes</ct> or <ct color=#FFFFFF>Special Attack: Return to Ashes - Sacrifice</ct>, press <IconNormal /> to trigger an <ct color=#FFFFFF>Assist Follow-Up</ct>.",
+      "desc": "While in the <ct color=#FFFFFF>Molten Edge</ct> state, Manato ignores 8% of a target's <ct color=#FF5521>Fire DMG RES</ct>. After being hit by an enemy while using <ct color=#FFFFFF>Special Attack: Return to Ashes</ct> or <ct color=#FFFFFF>Special Attack: Return to Ashes - Sacrifice</ct>, press <IconNormal /> to trigger an <ct color=#FFFFFF>Assist Follow-Up</ct>.",
       "flavor": {
         "0": "Perhaps this is what a peaceful family is — Manato, A-Cing, and A-Yuet all think of themselves as the fortunate \"child picked up and brought home.\"",
         "1": "If there's anything left worth arguing about, it's probably just \"who should eat the last bit of vegetables.\"",

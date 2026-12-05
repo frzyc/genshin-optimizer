@@ -262,6 +262,19 @@
           "FeverRecoveryGrowth": 0,
           "AttributeInfliction": 403.22
         }
+      ],
+      "CounterAssistThunderclapSuppressor": [
+        {
+          "DamagePercentage": 8.42,
+          "DamagePercentageGrowth": 0.766,
+          "StunRatio": 6.586,
+          "StunRatioGrowth": 0.3,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 23248.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 705.23
+        }
       ]
     }
   },
@@ -283,7 +296,8 @@
     "assist": {
       "QuickAssistArmedSupport": [],
       "DefensiveAssistThundershield": [],
-      "AssistFollowUpPublicSecurityRuling": []
+      "AssistFollowUpPublicSecurityRuling": [],
+      "CounterAssistThunderclapSuppressor": []
     }
   },
   "coreParams": [

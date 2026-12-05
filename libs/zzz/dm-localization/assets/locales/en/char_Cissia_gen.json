@@ -246,7 +246,7 @@
   "mindscapes": {
     "1": {
       "name": "Traveler and Prey",
-      "desc": "The <ct color=#FFFFFF>Venom</ct> gained upon entering the battlefield increases to 6. The DEF ignore from the <ct color=#FFFFFF>Core Passive</ct> increases to 140% of its original value, and all squad members ignore 5% of the target's <ct color=#2EB6FF>Electric RES</ct>. <ct color=#FFFFFF>Corrode Bone</ct> DMG ignores 10% of the target's <ct color=#2EB6FF>Electric RES</ct>.",
+      "desc": "The <ct color=#FFFFFF>Venom</ct> gained upon entering the battlefield increases to 6. The DEF ignore from the <ct color=#FFFFFF>Core Passive</ct> increases to 140% of its original value, and all squad members ignore 5% of the target's <ct color=#2EB6FF>Electric DMG RES</ct>. <ct color=#FFFFFF>Corrode Bone</ct> DMG ignores 10% of the target's <ct color=#2EB6FF>Electric DMG RES</ct>.",
       "flavor": {
         "0": "Scents, footsteps, the way someone's eyes shift... those are the \"clues\" that let me sort hunters from prey. I vanish before I'm hunted. I lower my head before I hunt. That's how I stay alive.",
         "1": "\"Home\"? That's just something out of a storybook. The endless wild is my hunting cabin."

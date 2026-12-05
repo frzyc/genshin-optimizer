@@ -263,7 +263,7 @@
     "desc": {
       "0": "When another <ct color=#FFFFFF>Attack</ct> Character is in your squad:",
       "1": "When Seed deals DMG as the active character, restore 2 Energy to the <ct color=#FFFFFF>Vanguard</ct>. This effect can trigger once every 1s.",
-      "2": "Seed's <ct color=#FFFFFF>Basic Attack: Falling Petals - Slaughter</ct>, <ct color=#FFFFFF>Basic Attack: Falling Petals - Downfall</ct>, and <ct color=#FFFFFF>Ultimate: Clockwork Garden - Bloom!</ct> deal 30% increased DMG and ignore 25% of enemy <ct color=#2EB6FF>Electric RES</ct>."
+      "2": "Seed's <ct color=#FFFFFF>Basic Attack: Falling Petals - Slaughter</ct>, <ct color=#FFFFFF>Basic Attack: Falling Petals - Downfall</ct>, and <ct color=#FFFFFF>Ultimate: Clockwork Garden - Bloom!</ct> deal 30% increased DMG and ignore 25% of enemy <ct color=#2EB6FF>Electric DMG RES</ct>."
     }
   },
   "mindscapes": {
