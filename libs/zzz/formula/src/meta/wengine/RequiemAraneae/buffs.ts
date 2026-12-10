@@ -1,36 +1,37 @@
 // WARNING: Generated file, do not modify
 export const buffs = {
-  cond_dmg_: {
+  cond_anomProf: {
     sheet: 'RequiemAraneae',
-    name: 'cond_dmg_',
+    name: 'cond_anomProf',
+    tag: {
+      et: 'display',
+      qt: 'combat',
+      q: 'anomProf',
+      sheet: 'RequiemAraneae',
+      name: 'cond_anomProf',
+    },
+  },
+  cond_common_dmg_: {
+    sheet: 'RequiemAraneae',
+    name: 'cond_common_dmg_',
     tag: {
       et: 'display',
       qt: 'combat',
       q: 'common_dmg_',
       sheet: 'RequiemAraneae',
-      name: 'cond_dmg_',
+      name: 'cond_common_dmg_',
     },
   },
-  team_dmg_: {
+  cond_disorder_buff_: {
     sheet: 'RequiemAraneae',
-    name: 'team_dmg_',
+    name: 'cond_disorder_buff_',
     tag: {
       et: 'display',
       qt: 'combat',
-      q: 'common_dmg_',
+      q: 'buff_',
       sheet: 'RequiemAraneae',
-      name: 'team_dmg_',
-    },
-  },
-  enemy_defIgn_: {
-    sheet: 'RequiemAraneae',
-    name: 'enemy_defIgn_',
-    tag: {
-      et: 'display',
-      qt: 'common',
-      q: 'dmgRed_',
-      sheet: 'RequiemAraneae',
-      name: 'enemy_defIgn_',
+      damageType1: 'disorder',
+      name: 'cond_disorder_buff_',
     },
   },
 } as const

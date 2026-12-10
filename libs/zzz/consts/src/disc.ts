@@ -186,7 +186,7 @@ export const disc2pEffect: Record<
   Partial<Record<PandoStatKey, number>>
 > = {
   AstralVoice: { atk_: 0.1 },
-  BloodwingNocturne: {},
+  BloodwingNocturne: { enerRegen_: 0.2 },
   BranchBladeSong: { crit_dmg_: 0.16 },
   BunnyInWonderland: { hp_: 0.1 },
   ChaosJazz: { anomProf: 30 },
@@ -197,7 +197,7 @@ export const disc2pEffect: Record<
   HormonePunk: { atk_: 0.1 },
   InfernoMetal: { fire_dmg_: 0.1 },
   KingOfTheSummit: { dazeInc_: 0.06 },
-  MonumentOfTheStar: {},
+  MonumentOfTheStar: { def_: 0.16 },
   MoonlightLullaby: { enerRegen_: 0.2 },
   NotesFromTheChained: { ice_dmg_: 0.1 },
   PhaethonsMelody: { anomMas_: 0.08 },

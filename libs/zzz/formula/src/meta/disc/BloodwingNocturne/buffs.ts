@@ -1,36 +1,47 @@
 // WARNING: Generated file, do not modify
 export const buffs = {
-  set4_dmg_: {
+  set2: {
     sheet: 'BloodwingNocturne',
-    name: 'set4_dmg_',
+    name: 'set2',
+    tag: {
+      et: 'display',
+      qt: 'initial',
+      q: 'enerRegen_',
+      sheet: 'BloodwingNocturne',
+      name: 'set2',
+    },
+  },
+  set4_crit_dmg_: {
+    sheet: 'BloodwingNocturne',
+    name: 'set4_crit_dmg_',
     tag: {
       et: 'display',
       qt: 'combat',
-      q: 'common_dmg_',
+      q: 'crit_dmg_',
       sheet: 'BloodwingNocturne',
-      name: 'set4_dmg_',
+      name: 'set4_crit_dmg_',
     },
   },
-  team_dmg_: {
+  set4_dazeInc_: {
     sheet: 'BloodwingNocturne',
-    name: 'team_dmg_',
+    name: 'set4_dazeInc_',
     tag: {
       et: 'display',
       qt: 'combat',
-      q: 'common_dmg_',
+      q: 'dazeInc_',
       sheet: 'BloodwingNocturne',
-      name: 'team_dmg_',
+      name: 'set4_dazeInc_',
     },
   },
-  enemy_defIgn_: {
+  set4_sharp_dmg_: {
     sheet: 'BloodwingNocturne',
-    name: 'enemy_defIgn_',
+    name: 'set4_sharp_dmg_',
     tag: {
       et: 'display',
-      qt: 'common',
-      q: 'dmgRed_',
+      qt: 'combat',
+      q: 'sharp_dmg_',
       sheet: 'BloodwingNocturne',
-      name: 'enemy_defIgn_',
+      name: 'set4_sharp_dmg_',
     },
   },
 } as const

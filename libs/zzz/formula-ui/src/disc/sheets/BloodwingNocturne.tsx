@@ -2,22 +2,14 @@ import type { UISheet } from '@genshin-optimizer/game-opt/sheet-ui'
 import { discDefIcon } from '@genshin-optimizer/zzz/assets'
 import type { DiscSetKey } from '@genshin-optimizer/zzz/consts'
 import { BloodwingNocturne } from '@genshin-optimizer/zzz/formula'
-import { trans } from '../../util'
+import { fieldForBuff } from '../../char/sheetUtil'
+import { st, trans } from '../../util'
 import { Set2Display, Set4Display } from '../components'
 
 const key: DiscSetKey = 'BloodwingNocturne'
 const [chg, _ch] = trans('disc', key)
-// TODO: Cleanup
 const icon = discDefIcon(key)
-// TODO: Cleanup
-// biome-ignore lint/suspicious/noTsIgnore: temp
-//@ts-ignore
-// biome-ignore lint/correctness/noUnusedVariables: temp
 const cond = BloodwingNocturne.conditionals
-// TODO: Cleanup
-// biome-ignore lint/suspicious/noTsIgnore: temp
-//@ts-ignore
-// biome-ignore lint/correctness/noUnusedVariables: temp
 const buff = BloodwingNocturne.buffs
 
 const sheet: UISheet<'2' | '4'> = {
@@ -38,6 +30,24 @@ const sheet: UISheet<'2' | '4'> = {
       {
         type: 'text',
         text: chg('desc4'),
+      },
+      {
+        type: 'fields',
+        fields: [
+          fieldForBuff(buff.set4_crit_dmg_),
+          fieldForBuff(buff.set4_dazeInc_),
+        ],
+      },
+      {
+        type: 'conditional',
+        conditional: {
+          label: st('uponUse.2', {
+            val1: '$t(skills.exSpecial)',
+            val2: '$t(skills.chain)',
+          }),
+          metadata: cond.exSpecialChainUsed,
+          fields: [fieldForBuff(buff.set4_sharp_dmg_)],
+        },
       },
     ],
   },

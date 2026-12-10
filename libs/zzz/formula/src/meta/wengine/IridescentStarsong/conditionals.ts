@@ -1,22 +1,16 @@
 // WARNING: Generated file, do not modify
 export const conditionals = {
-  boolConditional: {
+  aftershocks: {
     sheet: 'IridescentStarsong',
-    name: 'boolConditional',
-    type: 'bool',
-  },
-  listConditional: {
-    sheet: 'IridescentStarsong',
-    name: 'listConditional',
-    type: 'list',
-    list: ['val1', 'val2'],
-  },
-  numConditional: {
-    sheet: 'IridescentStarsong',
-    name: 'numConditional',
+    name: 'aftershocks',
     type: 'num',
     int_only: true,
     min: 0,
     max: 2,
+  },
+  grantsShield: {
+    sheet: 'IridescentStarsong',
+    name: 'grantsShield',
+    type: 'bool',
   },
 } as const

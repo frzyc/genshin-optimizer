@@ -2,27 +2,14 @@ import type { UISheetElement } from '@genshin-optimizer/game-opt/sheet-ui'
 import { wengineAsset } from '@genshin-optimizer/zzz/assets'
 import type { WengineKey } from '@genshin-optimizer/zzz/consts'
 import { RequiemAraneae } from '@genshin-optimizer/zzz/formula'
-import { mappedStats } from '@genshin-optimizer/zzz/stats'
+import { fieldForBuff } from '../../char/sheetUtil'
 import { trans } from '../../util'
 import { PhaseWrapper } from '../components'
 
 const key: WengineKey = 'RequiemAraneae'
-const [chg, _ch] = trans('wengine', key)
-// TODO: Cleanup
-// biome-ignore lint/suspicious/noTsIgnore: temp
-//@ts-ignore
-// biome-ignore lint/correctness/noUnusedVariables: temp
-const dm = mappedStats.wengine[key]
+const [chg, ch] = trans('wengine', key)
 const icon = wengineAsset(key, 'icon')
-// TODO: Cleanup
-// biome-ignore lint/suspicious/noTsIgnore: temp
-//@ts-ignore
-// biome-ignore lint/correctness/noUnusedVariables: temp
 const cond = RequiemAraneae.conditionals
-// TODO: Cleanup
-// biome-ignore lint/suspicious/noTsIgnore: temp
-//@ts-ignore
-// biome-ignore lint/correctness/noUnusedVariables: temp
 const buff = RequiemAraneae.buffs
 
 const sheet: UISheetElement = {
@@ -36,6 +23,18 @@ const sheet: UISheetElement = {
           {(phase) => chg(`phaseDescs.${phase - 1}`)}
         </PhaseWrapper>
       ),
+    },
+    {
+      type: 'conditional',
+      conditional: {
+        label: ch('exSpecialElectric'),
+        metadata: cond.exSpecialElectric,
+        fields: [
+          fieldForBuff(buff.cond_anomProf),
+          fieldForBuff(buff.cond_common_dmg_),
+          fieldForBuff(buff.cond_disorder_buff_),
+        ],
+      },
     },
   ],
 }

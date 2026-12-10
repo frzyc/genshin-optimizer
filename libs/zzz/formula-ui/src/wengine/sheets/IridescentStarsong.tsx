@@ -2,27 +2,14 @@ import type { UISheetElement } from '@genshin-optimizer/game-opt/sheet-ui'
 import { wengineAsset } from '@genshin-optimizer/zzz/assets'
 import type { WengineKey } from '@genshin-optimizer/zzz/consts'
 import { IridescentStarsong } from '@genshin-optimizer/zzz/formula'
-import { mappedStats } from '@genshin-optimizer/zzz/stats'
+import { fieldForBuff } from '../../char/sheetUtil'
 import { trans } from '../../util'
 import { PhaseWrapper } from '../components'
 
 const key: WengineKey = 'IridescentStarsong'
-const [chg, _ch] = trans('wengine', key)
-// TODO: Cleanup
-// biome-ignore lint/suspicious/noTsIgnore: temp
-//@ts-ignore
-// biome-ignore lint/correctness/noUnusedVariables: temp
-const dm = mappedStats.wengine[key]
+const [chg, ch] = trans('wengine', key)
 const icon = wengineAsset(key, 'icon')
-// TODO: Cleanup
-// biome-ignore lint/suspicious/noTsIgnore: temp
-//@ts-ignore
-// biome-ignore lint/correctness/noUnusedVariables: temp
 const cond = IridescentStarsong.conditionals
-// TODO: Cleanup
-// biome-ignore lint/suspicious/noTsIgnore: temp
-//@ts-ignore
-// biome-ignore lint/correctness/noUnusedVariables: temp
 const buff = IridescentStarsong.buffs
 
 const sheet: UISheetElement = {
@@ -36,6 +23,26 @@ const sheet: UISheetElement = {
           {(phase) => chg(`phaseDescs.${phase - 1}`)}
         </PhaseWrapper>
       ),
+    },
+    {
+      type: 'fields',
+      fields: [fieldForBuff(buff.passive_shield_)],
+    },
+    {
+      type: 'conditional',
+      conditional: {
+        label: ch('grantsShield'),
+        metadata: cond.grantsShield,
+        fields: [fieldForBuff(buff.cond_laceration_dmg_)],
+      },
+    },
+    {
+      type: 'conditional',
+      conditional: {
+        label: ch('aftershocks'),
+        metadata: cond.aftershocks,
+        fields: [fieldForBuff(buff.cond_common_dmg_)],
+      },
     },
   ],
 }

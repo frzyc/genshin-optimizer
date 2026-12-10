@@ -1,36 +1,38 @@
 // WARNING: Generated file, do not modify
 export const buffs = {
-  cond_dmg_: {
+  passive_crit_: {
     sheet: 'DragonfireMirage',
-    name: 'cond_dmg_',
+    name: 'passive_crit_',
     tag: {
       et: 'display',
       qt: 'combat',
-      q: 'common_dmg_',
+      q: 'crit_',
       sheet: 'DragonfireMirage',
-      name: 'cond_dmg_',
+      name: 'passive_crit_',
     },
   },
-  team_dmg_: {
+  cond_fire_dmg_: {
     sheet: 'DragonfireMirage',
-    name: 'team_dmg_',
+    name: 'cond_fire_dmg_',
     tag: {
       et: 'display',
       qt: 'combat',
-      q: 'common_dmg_',
+      q: 'dmg_',
       sheet: 'DragonfireMirage',
-      name: 'team_dmg_',
+      attribute: 'fire',
+      name: 'cond_fire_dmg_',
     },
   },
-  enemy_defIgn_: {
+  cond_fire_sharp_dmg_: {
     sheet: 'DragonfireMirage',
-    name: 'enemy_defIgn_',
+    name: 'cond_fire_sharp_dmg_',
     tag: {
       et: 'display',
-      qt: 'common',
-      q: 'dmgRed_',
+      qt: 'combat',
+      q: 'sharp_dmg_',
       sheet: 'DragonfireMirage',
-      name: 'enemy_defIgn_',
+      attribute: 'fire',
+      name: 'cond_fire_sharp_dmg_',
     },
   },
 } as const

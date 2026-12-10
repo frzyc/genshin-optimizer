@@ -3,14 +3,10 @@ import type { WengineKey } from '@genshin-optimizer/zzz/consts'
 import { mappedStats } from '@genshin-optimizer/zzz/stats'
 import {
   allBoolConditionals,
-  allListConditionals,
-  allNumConditionals,
-  enemyDebuff,
   own,
   ownBuff,
   percent,
   registerBuff,
-  teamBuff,
 } from '../../util'
 import {
   cmpSpecialtyAndEquipped,
@@ -23,39 +19,41 @@ const key: WengineKey = 'DragonfireMirage'
 const dm = mappedStats.wengine[key]
 const { phase } = own.wengine
 
-// TODO: Add conditionals
-const { boolConditional } = allBoolConditionals(key)
-const { listConditional } = allListConditionals(key, ['val1', 'val2'])
-const { numConditional } = allNumConditionals(key, true, 0, 2)
+const { exSpecialOrEnterCombat } = allBoolConditionals(key)
 
 const sheet = registerWengine(
   key,
   // Handles base stats and passive buffs
   entriesForWengine(key),
 
-  // TODO: Add formulas/buffs
+  // Passive buffs
+  registerBuff(
+    'passive_crit_',
+    ownBuff.combat.crit_.add(
+      cmpSpecialtyAndEquipped(key, percent(subscript(phase, dm.crit_)))
+    ),
+    showSpecialtyAndEquipped(key)
+  ),
   // Conditional buffs
   registerBuff(
-    'cond_dmg_',
-    ownBuff.combat.common_dmg_.add(
+    'cond_fire_dmg_',
+    ownBuff.combat.dmg_.fire.add(
       cmpSpecialtyAndEquipped(
         key,
-        boolConditional.ifOn(percent(subscript(phase, dm.cond_dmg_)))
+        exSpecialOrEnterCombat.ifOn(percent(subscript(phase, dm.fire_dmg_)))
       )
     ),
     showSpecialtyAndEquipped(key)
   ),
   registerBuff(
-    'team_dmg_',
-    teamBuff.combat.common_dmg_.add(
-      cmpSpecialtyAndEquipped(key, listConditional.map({ val1: 1, val2: 2 }))
-    ),
-    showSpecialtyAndEquipped(key)
-  ),
-  registerBuff(
-    'enemy_defIgn_',
-    enemyDebuff.common.dmgRed_.add(
-      cmpSpecialtyAndEquipped(key, numConditional)
+    'cond_fire_sharp_dmg_',
+    ownBuff.combat.sharp_dmg_.fire.add(
+      cmpSpecialtyAndEquipped(
+        key,
+        exSpecialOrEnterCombat.ifOn(
+          percent(subscript(phase, dm.fire_sharp_dmg_))
+        )
+      )
     ),
     showSpecialtyAndEquipped(key)
   )
