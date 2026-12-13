@@ -218,6 +218,34 @@ export class TeamCharacterDataManager extends DataManager<
     teamChar.name = `${teamChar.name} (duplicated)`
     return this.new(teamChar.key, teamChar)
   }
+  /**
+   * The optimization config refers to the custom targets by index, so it is
+   * updated to keep pointing to the same target, or to none if it was removed.
+   */
+  removeCustomMultiTarget(teamCharId: string, targetId: string) {
+    const teamChar = this.get(teamCharId)
+    if (!teamChar) return
+    const { customMultiTargets, optConfigId } = teamChar
+    const removed = customMultiTargets.findIndex(({ id }) => id === targetId)
+    if (removed === -1) return
+
+    const updatePath = (path: string[] | undefined) => {
+      if (path?.[0] !== 'custom') return path
+      const index = Number.parseInt(path[1])
+      if (index === removed) return undefined
+      return index > removed ? ['custom', `${index - 1}`] : path
+    }
+    this.database.optConfigs.set(
+      optConfigId,
+      ({ optimizationTarget, plotBase }) => ({
+        optimizationTarget: updatePath(optimizationTarget),
+        plotBase: updatePath(plotBase),
+      })
+    )
+    this.set(teamCharId, {
+      customMultiTargets: customMultiTargets.filter((_, i) => i !== removed),
+    })
+  }
   export(teamCharId: string, settings: LoadoutExportSetting): object {
     const teamChar = this.database.teamChars.get(teamCharId)
     if (!teamChar) return {}

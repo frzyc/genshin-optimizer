@@ -518,7 +518,7 @@ export default function CustomMultiTargetCard({
             {t('multiTarget.unsavedPrompt', { name })}
           </DialogContentText>
         </DialogContent>
-        <DialogActions>
+        <DialogActions disableSpacing sx={{ flexWrap: 'wrap', gap: 1 }}>
           <Button color="info" onClick={onHideUnsaved}>
             {t('multiTarget.cancel')}
           </Button>
@@ -529,7 +529,10 @@ export default function CustomMultiTargetCard({
               close()
             }}
           >
-            {t('multiTarget.exitWithoutSaving')}
+            {t('multiTarget.deleteDraft')}
+          </Button>
+          <Button color="warning" onClick={close}>
+            {t('multiTarget.keepDraft')}
           </Button>
           <Button
             color="success"

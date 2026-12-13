@@ -62,7 +62,8 @@
     "confirmDiscard": "Discard all unsaved changes?",
     "unsaved": "Unsaved changes",
     "unsavedPrompt": "Save the changes to \"{{name}}\" before closing?",
-    "exitWithoutSaving": "Exit Without Saving",
+    "deleteDraft": "Delete Draft",
+    "keepDraft": "Keep Draft",
     "invalid": "This target is invalid and cannot be saved.",
     "confirmLosesNames": "Some functions or arguments have an empty or repeated name. They will be removed when saved. Save anyway?"
   },

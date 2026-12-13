@@ -80,10 +80,8 @@ export function CustomMultiTargetModal({
   )
   const deleteCustomMultiTarget = useCallback(
     (targetId: string) =>
-      setCustomMultiTargets((targets) =>
-        targets.filter(({ id }) => id !== targetId)
-      ),
-    [setCustomMultiTargets]
+      database.teamChars.removeCustomMultiTarget(teamCharId, targetId),
+    [database, teamCharId]
   )
 
   const { data: origUIData, teamData } = useContext(DataContext)
