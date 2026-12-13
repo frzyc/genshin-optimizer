@@ -65,7 +65,7 @@
     "deleteDraft": "Delete Draft",
     "keepDraft": "Keep Draft",
     "invalid": "This target is invalid and cannot be saved.",
-    "confirmLosesNames": "Some functions or arguments have an empty or repeated name. They will be removed when saved. Save anyway?"
+    "confirmLosesNames": "Functions and arguments with an empty or repeated name, and references to ones that are not available there, will be removed when saved. Save anyway?"
   },
   "addStats": {
     "title": "Bonus Stats",

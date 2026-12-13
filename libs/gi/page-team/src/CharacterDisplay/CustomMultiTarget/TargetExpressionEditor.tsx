@@ -172,6 +172,8 @@ export default function TargetExpressionEditor({
           from
         )
         if (!item) return
+        // Only functions have arguments, the main expression does not
+        if (to.type === 'argument' && !content.functions[to.layer]) return
         removeItem(content, from)
         addItem(content, to, item)
       })

@@ -60,12 +60,21 @@ function hasContent({ targets, expression, functions }: CustomMultiTarget) {
   )
 }
 
-/** Validation drops functions and arguments without a unique name */
+/**
+ * Validation drops functions and arguments without a unique name, as well as
+ * references to the ones that are not available in that expression
+ */
 function losesNames(
-  { functions: before = [] }: CustomMultiTargetContent,
-  { functions: after = [] }: CustomMultiTargetContent
+  before: CustomMultiTargetContent,
+  after: CustomMultiTargetContent
 ) {
-  const count = (functions: typeof before) =>
+  const count = ({
+    functions = [],
+    expression = [],
+  }: CustomMultiTargetContent) =>
+    [expression, ...functions.map(({ expression }) => expression)]
+      .flat()
+      .filter(({ type }) => type === 'function').length +
     functions.reduce((total, { args }) => total + 1 + args.length, 0)
   return count(after) < count(before)
 }

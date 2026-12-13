@@ -173,11 +173,10 @@ export default function ItemConfigPanel({
         to.layer = clamp(to.layer, 0, functions.length)
       } else {
         to.layer = clamp(to.layer, 0, functions.length + 1)
-        const e =
-          to.layer < functions.length
-            ? functions[to.layer].expression
-            : expression
-        to.index = clamp(to.index, 0, e.length)
+        const func = functions[to.layer]
+        const items =
+          to.type === 'argument' ? func?.args : (func?.expression ?? expression)
+        to.index = clamp(to.index, 0, items?.length ?? 0)
       }
       moveItem(from, to)
       setSIA(to)
@@ -249,11 +248,13 @@ export default function ItemConfigPanel({
         <KeyboardArrowUpIcon />
       </IconButton>
     )
+    // Only units can be moved to the main expression, after all functions
+    const maxLayer = functions.length - (sia.type === 'unit' ? 0 : 1)
     result.push(
       <IconButton
         key="down"
         onClick={() => onMove(sia, { ...sia, layer: sia.layer + 1 })}
-        disabled={sia.layer === functions.length}
+        disabled={sia.layer >= maxLayer}
       >
         <KeyboardArrowDownIcon />
       </IconButton>
