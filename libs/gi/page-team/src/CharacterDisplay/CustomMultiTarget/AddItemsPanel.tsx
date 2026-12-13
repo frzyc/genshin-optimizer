@@ -57,19 +57,13 @@ export default function AddItemsPanel({
   const [newNumber, setNewNumber] = useState<number | undefined>()
 
   const addFunction = useCallback(
-    (func: Partial<CustomFunction>, isImport = false) => {
-      let _sia = sia
-      if (!_sia) {
-        _sia = { type: 'function', layer: 0 }
-        if (isImport) _sia.layer = functions.length
-      } else if (_sia.type !== 'function') {
-        _sia = {
-          type: 'function',
-          layer: clamp(_sia.layer + 1, 0, functions.length),
-        }
-      } else {
-        _sia.layer++
-      }
+    (func: Partial<CustomFunction>, importIndex?: number) => {
+      let layer = 0
+      if (sia) layer = clamp(sia.layer + 1, 0, functions.length)
+      else if (importIndex !== undefined) layer = functions.length
+      // Functions can only use the ones before them, so keep the imported order
+      layer += importIndex ?? 0
+      const _sia: ItemAddress = { type: 'function', layer }
       addItem(_sia, initCustomFunction(func, functions))
       setSIA(_sia)
     },
@@ -248,9 +242,7 @@ export default function AddItemsPanel({
             >{t`multiTarget.addNewTarget`}</Button>
             {addFunctionUnitButton}
             {noFunctions ? null : (
-              <ImportCustomFunctionBtn
-                addFunction={(func) => addFunction(func, true)}
-              />
+              <ImportCustomFunctionBtn addFunction={addFunction} />
             )}
             <ButtonGroup>
               <Button key={'addConstant'} onClick={addConstant}>
@@ -297,7 +289,7 @@ function ImportCustomFunctionBtn({
   addFunction,
   btnProps = {},
 }: {
-  addFunction: (func: Partial<CustomFunction>) => void
+  addFunction: (func: Partial<CustomFunction>, importIndex: number) => void
   btnProps?: ButtonProps
 }) {
   const { t } = useTranslation('page_character')
@@ -310,9 +302,7 @@ function ImportCustomFunctionBtn({
       const validated = validateCustomMultiTarget(dataObj)
       if (!validated) window.alert('Invalid Multi-Optimization Config')
       else {
-        for (const func of validated.functions ?? []) {
-          addFunction(func)
-        }
+        validated.functions?.forEach(addFunction)
         onClose()
       }
     } catch (e) {

@@ -24,7 +24,10 @@ import { DataManager } from '../DataManager'
 import type { IGO, ImportResult } from '../exim'
 import { initCharTC, toBuildTc } from './BuildTcDataManager'
 import type { CustomMultiTarget } from './CustomMultiTarget'
-import { validateCustomMultiTarget } from './CustomMultiTarget'
+import {
+  newCustomMultiTargetId,
+  validateCustomMultiTarget,
+} from './CustomMultiTarget'
 import type { LoadoutExportSetting } from './TeamDataManager'
 import { defaultInitialWeaponKey } from './WeaponDataManager'
 
@@ -117,6 +120,12 @@ export class TeamCharacterDataManager extends DataManager<
     customMultiTargets = customMultiTargets
       .map((cmt) => validateCustomMultiTarget(cmt))
       .filter((t) => t) as CustomMultiTarget[]
+    const targetIds = new Set<string>()
+    customMultiTargets = customMultiTargets.map(({ id, ...rest }) => {
+      if (!id || targetIds.has(id)) id = newCustomMultiTargetId()
+      targetIds.add(id)
+      return { id, ...rest }
+    })
 
     if (!conditional) conditional = {}
 

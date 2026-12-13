@@ -308,6 +308,8 @@ const customMultiTargetSchema = z.object({
 
 type CustomMultiTargetBase = z.infer<typeof customMultiTargetSchema>
 export type CustomMultiTarget = CustomMultiTargetBase & {
+  /** Unique within a loadout, always present once stored in the database. */
+  id?: string
   functions?: CustomFunction[]
   expression?: ExpressionUnit[]
 }
@@ -318,6 +320,10 @@ export function initCustomMultiTarget(index: number): CustomMultiTarget {
     description: undefined,
     targets: [],
   }
+}
+
+export function newCustomMultiTargetId(): string {
+  return Math.random().toString(36).slice(2)
 }
 
 export function initCustomTarget(path: string[], multi = 1): CustomTarget {
@@ -826,7 +832,15 @@ export function validateCustomMultiTarget(
     expression = validateCustomExpression(expression, functions)
     if (!expression) return undefined
   }
-  return { name, description, targets, functions, expression }
+  const { id } = cmtObj as CustomMultiTarget
+  return {
+    ...(typeof id === 'string' && id && { id }),
+    name,
+    description,
+    targets,
+    functions,
+    expression,
+  }
 }
 
 export function targetListToExpression(
@@ -846,10 +860,9 @@ export function targetListToExpression(
     expression.push(
       initExpressionUnit({
         type: 'target',
-        target: t,
+        target: { ...t, weight: 1 },
       })
     )
-    t.weight = 1
   })
   if (!expression.length)
     expression.push(initExpressionUnit({ type: 'null', kind: 'operand' }))
@@ -876,7 +889,7 @@ export function itemAddressValue<
   } else if (type === 'function') {
     return functions[layer]
   } else if (type === 'argument') {
-    return functions[layer].args[index]
+    return functions[layer]?.args[index]
   }
   return undefined
 }

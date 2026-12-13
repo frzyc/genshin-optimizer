@@ -15,6 +15,7 @@ import { BuildDataManager } from './DataManagers/BuildDataManager'
 import { BuildTcDataManager } from './DataManagers/BuildTcDataManager'
 import { CharacterDataManager } from './DataManagers/CharacterDataManager'
 import { CharMetaDataManager } from './DataManagers/CharMetaDataManager'
+import { CustomTargetDraftDataManager } from './DataManagers/CustomTargetDraftDataManager'
 import { GeneratedBuildListDataManager } from './DataManagers/GeneratedBuildListDataManager'
 import { OptConfigDataManager } from './DataManagers/OptConfigDataManager'
 import { PandoGeneratedBuildListDataManager } from './DataManagers/PandoGeneratedBuildListDataManager'
@@ -36,6 +37,7 @@ export class ArtCharDatabase extends Database {
   charMeta: CharMetaDataManager
   builds: BuildDataManager
   teamChars: TeamCharacterDataManager
+  customTargetDrafts: CustomTargetDraftDataManager
   teams: TeamDataManager
   pandoGeneratedBuildList: PandoGeneratedBuildListDataManager
   pandoOptConfigs: PandoOptConfigDataManager
@@ -83,6 +85,9 @@ export class ArtCharDatabase extends Database {
 
     // Depends on builds, buildTcs, and optConfigs
     this.teamChars = new TeamCharacterDataManager(this)
+
+    // Depends on TeamChar
+    this.customTargetDrafts = new CustomTargetDraftDataManager(this)
 
     // Depends on TeamChar
     this.teams = new TeamDataManager(this)
@@ -136,6 +141,7 @@ export class ArtCharDatabase extends Database {
       this.charMeta,
       this.builds,
       this.teamChars,
+      this.customTargetDrafts,
       this.teams,
       this.pandoGeneratedBuildList,
       this.pandoOptConfigs,

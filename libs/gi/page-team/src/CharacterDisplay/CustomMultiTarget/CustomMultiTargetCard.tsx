@@ -1,22 +1,31 @@
+import { useDataManagerBase } from '@genshin-optimizer/common/database-ui'
 import { useBoolState } from '@genshin-optimizer/common/react-util'
 import {
   CardThemed,
   InfoTooltip,
   ModalWrapper,
   TextFieldLazy,
-  usePrev,
 } from '@genshin-optimizer/common/ui'
 import { arrayMove, clamp, deepClone } from '@genshin-optimizer/common/util'
+import type {
+  CustomMultiTarget,
+  CustomMultiTargetContent,
+  CustomTarget,
+} from '@genshin-optimizer/gi/db'
 import {
+  customMultiTargetContent,
   initCustomTarget,
   targetListToExpression,
+  validateCustomMultiTarget,
 } from '@genshin-optimizer/gi/db'
-import type { CustomMultiTarget, CustomTarget } from '@genshin-optimizer/gi/db'
+import { TeamCharacterContext, useDatabase } from '@genshin-optimizer/gi/db-ui'
 import AddIcon from '@mui/icons-material/Add'
 import CloseIcon from '@mui/icons-material/Close'
 import ContentCopyIcon from '@mui/icons-material/ContentCopy'
 import ContentPasteIcon from '@mui/icons-material/ContentPaste'
 import DeleteForeverIcon from '@mui/icons-material/DeleteForever'
+import SaveIcon from '@mui/icons-material/Save'
+import UndoIcon from '@mui/icons-material/Undo'
 import {
   Box,
   Button,
@@ -24,57 +33,177 @@ import {
   CardContent,
   CardHeader,
   Chip,
+  Dialog,
+  DialogActions,
+  DialogContent,
+  DialogContentText,
+  DialogTitle,
   Divider,
   IconButton,
+  TextField,
   Typography,
 } from '@mui/material'
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useContext, useMemo, useState } from 'react'
 import { Trans, useTranslation } from 'react-i18next'
 import { TargetSelectorModal } from '../Tabs/TabOptimize/Components/TargetSelectorModal'
 import CustomTargetDisplay from './CustomTargetDisplay'
 import JsonDescWarning from './JsonDescWarning'
 import MTargetEditor from './MTargetEditor'
+import type { ExpressionContent } from './TargetExpressionEditor'
 import TargetExpressionEditor from './TargetExpressionEditor'
 
+function hasContent({ targets, expression, functions }: CustomMultiTarget) {
+  return (
+    !!targets.length ||
+    !!functions?.length ||
+    !!expression?.some(({ type }) => type !== 'null')
+  )
+}
+
+/** Validation drops functions and arguments without a unique name */
+function losesNames(
+  { functions: before = [] }: CustomMultiTargetContent,
+  { functions: after = [] }: CustomMultiTargetContent
+) {
+  const count = (functions: typeof before) =>
+    functions.reduce((total, { args }) => total + 1 + args.length, 0)
+  return count(after) < count(before)
+}
+
+/** Lazy text fields only apply their text when they lose focus */
+function applyFocusedField() {
+  if (document.activeElement instanceof HTMLElement)
+    document.activeElement.blur()
+}
+
+/**
+ * The content is edited like a document: edits go to a draft, which survives
+ * a page reload, and reach the target only when saved. Renaming is immediate.
+ */
 export default function CustomMultiTargetCard({
-  customMultiTarget: targetProp,
-  setTarget: setTargetProp,
+  customMultiTarget: saved,
+  targetId,
+  open,
+  onOpen,
+  onClose,
+  onRename,
+  onSave,
+  onSaveAsNew,
   onDelete,
-  onDup: onDupProp,
 }: {
   customMultiTarget: CustomMultiTarget
-  setTarget: (t: CustomMultiTarget) => void
+  targetId: string
+  open: boolean
+  onOpen: () => void
+  onClose: () => void
+  onRename: (name: string) => void
+  onSave: (content: CustomMultiTargetContent) => void
+  onSaveAsNew: (name: string, content: CustomMultiTargetContent) => void
   onDelete: () => void
-  onDup: () => void
 }) {
   const { t } = useTranslation('page_character')
-  const [target, setTarget] = useState(structuredClone(targetProp))
-  if (
-    usePrev(targetProp) !== targetProp &&
-    JSON.stringify(targetProp) !== JSON.stringify(target)
+  const { customTargetDrafts } = useDatabase()
+  const { teamCharId } = useContext(TeamCharacterContext)
+  const draftKey = customTargetDrafts.draftKey(teamCharId, targetId)
+  const draft = useDataManagerBase(customTargetDrafts, draftKey)
+  const target: CustomMultiTarget = useMemo(
+    () => ({ name: saved.name, ...customMultiTargetContent(draft ?? saved) }),
+    [draft, saved]
   )
-    setTarget(structuredClone(targetProp))
-
   const { name, description } = target
-  const [show, onShow, onHide] = useBoolState()
   const [descIsJson, setDescIsJson] = useState(false)
+  const [showUnsaved, onShowUnsaved, onHideUnsaved] = useBoolState()
+  const [newName, setNewName] = useState<string | undefined>()
 
-  const onDup = () => {
-    onDupProp()
-    onHide()
+  const editContent = useCallback(
+    (
+      edit: (
+        content: CustomMultiTargetContent
+      ) => Partial<CustomMultiTargetContent>
+    ) =>
+      customTargetDrafts.edit(teamCharId, targetId, (content) => ({
+        ...content,
+        ...edit(content),
+      })),
+    [customTargetDrafts, targetId, teamCharId]
+  )
+  const setTargets = useCallback(
+    (targets: CustomTarget[]) => editContent(() => ({ targets })),
+    [editContent]
+  )
+  const editExpression = useCallback(
+    (edit: (content: ExpressionContent) => void) =>
+      editContent(({ expression = [], functions = [] }) => {
+        const content = structuredClone({ expression, functions })
+        edit(content)
+        return content
+      }),
+    [editContent]
+  )
+
+  const discardDraft = () => customTargetDrafts.remove(draftKey)
+
+  /** Validated latest content, undefined if it should not be saved */
+  const getValidContent = () => {
+    const content = customTargetDrafts.getContent(teamCharId, targetId)
+    if (!content) return undefined
+    const valid = validateCustomMultiTarget({ name, ...content })
+    if (!valid) {
+      window.alert(t('multiTarget.invalid'))
+      return undefined
+    }
+    if (
+      losesNames(content, valid) &&
+      !window.confirm(t('multiTarget.confirmLosesNames'))
+    )
+      return undefined
+    return customMultiTargetContent(valid)
   }
 
-  const [expression, setExpression] = useState(target.expression)
-  const [functions, setFunctions] = useState(target.functions)
-  useEffect(() => {
-    setExpression(target.expression)
-    setFunctions(target.functions)
-  }, [target])
+  const save = () => {
+    applyFocusedField()
+    if (!customTargetDrafts.get(draftKey)) return true
+    const content = getValidContent()
+    if (!content) return false
+    onSave(content)
+    discardDraft()
+    return true
+  }
 
-  const onSave = useCallback(() => {
-    onHide()
-    setTargetProp({ ...target, expression, functions })
-  }, [expression, functions, onHide, setTargetProp, target])
+  const saveAsNew = () => {
+    if (!newName?.trim()) return
+    const content = getValidContent()
+    if (!content) return
+    setNewName(undefined)
+    onSaveAsNew(newName, content)
+    // Same as in documents: the edits went to the new one
+    discardDraft()
+  }
+
+  const close = () => {
+    onHideUnsaved()
+    setNewName(undefined)
+    onClose()
+  }
+  const requestClose = () => {
+    applyFocusedField()
+    // Read from the database, the applied field is not rendered yet
+    if (customTargetDrafts.get(draftKey)) onShowUnsaved()
+    else close()
+  }
+
+  const onDiscard = () => {
+    if (window.confirm(t('multiTarget.confirmDiscard'))) discardDraft()
+  }
+
+  const onDeleteConfirm = () => {
+    if (
+      (draft || hasContent(saved)) &&
+      !window.confirm(`Are you sure you want to delete "${name}"?`)
+    )
+      return
+    onDelete()
+  }
 
   /**
    * Appends a new custom target (optionally with `multi` variants) and
@@ -82,21 +211,20 @@ export default function CustomMultiTargetCard({
    */
   const addTarget = useCallback(
     (t: string[], multi?: number) => {
-      const target_ = { ...target }
-      target_.targets = [...target_.targets, initCustomTarget(t, multi)]
-      setTarget(target_)
-      setSelectedTarget(target_.targets.length - 1)
+      const targets = [...target.targets, initCustomTarget(t, multi)]
+      setTargets(targets)
+      setSelectedTarget(targets.length - 1)
     },
-    [target, setTarget]
+    [target.targets, setTargets]
   )
 
   const setCustomTarget = useCallback(
     (index: number) => (ctarget: CustomTarget) => {
       const targets = [...target.targets]
       targets[index] = ctarget
-      setTarget({ ...target, targets })
+      setTargets(targets)
     },
-    [target, setTarget]
+    [target.targets, setTargets]
   )
 
   const deleteCustomTarget = useCallback(
@@ -108,9 +236,9 @@ export default function CustomMultiTargetCard({
         return
       const targets = [...target.targets]
       targets.splice(index, 1)
-      setTarget({ ...target, targets })
+      setTargets(targets)
     },
-    [target, setTarget, t]
+    [target.targets, setTargets, t]
   )
 
   const [selectedTarget, setSelectedTarget] = useState(-1)
@@ -121,19 +249,19 @@ export default function CustomMultiTargetCard({
       const newInd = newRank - 1
       const targets = [...target.targets]
       arrayMove(targets, oldInd, newInd)
-      setTarget({ ...target, targets })
+      setTargets(targets)
       setSelectedTarget(newRank - 1)
     },
-    [target, setTarget]
+    [target.targets, setTargets]
   )
 
   const dupCustomTarget = useCallback(
     (index: number) => () => {
       const targets = [...target.targets]
       targets.splice(index, 0, deepClone(targets[index]))
-      setTarget({ ...target, targets })
+      setTargets(targets)
     },
-    [target, setTarget]
+    [target.targets, setTargets]
   )
 
   const copyToClipboard = () =>
@@ -166,11 +294,11 @@ export default function CustomMultiTargetCard({
   return (
     <>
       <CardThemed bgt="light">
-        <CardActionArea onClick={onShow}>
+        <CardActionArea onClick={onOpen}>
           <CardHeader
             title={
               <Box display="flex" gap={1} alignItems="center">
-                {target.expression ? (
+                {saved.expression ? (
                   <Chip
                     sx={{ minWidth: '8em' }}
                     color="electro"
@@ -183,33 +311,45 @@ export default function CustomMultiTargetCard({
                 ) : (
                   <Chip
                     sx={{ minWidth: '8em' }}
-                    color={target.targets.length ? 'success' : undefined}
+                    color={saved.targets.length ? 'success' : undefined}
                     label={
                       <Trans
                         t={t}
                         i18nKey="multiTarget.target"
-                        count={target.targets.length}
+                        count={saved.targets.length}
                       >
-                        {{ count: target.targets.length }} Targets
+                        {{ count: saved.targets.length }} Targets
                       </Trans>
                     }
                   />
                 )}
                 <Typography>{name}</Typography>
-                {target.description && (
-                  <InfoTooltip title={<Typography>{description}</Typography>} />
+                {saved.description && (
+                  <InfoTooltip
+                    title={<Typography>{saved.description}</Typography>}
+                  />
+                )}
+                {draft && (
+                  <Chip color="warning" label={t('multiTarget.unsaved')} />
                 )}
               </Box>
             }
           />
         </CardActionArea>
       </CardThemed>
-      <ModalWrapper open={show} onClose={onSave}>
+      <ModalWrapper open={open} onClose={requestClose}>
         <CardThemed sx={{ overflow: 'visible' }}>
           <CardHeader
-            title={name}
+            title={
+              <Box display="flex" gap={1} alignItems="center">
+                <span>{name}</span>
+                {draft && (
+                  <Chip color="warning" label={t('multiTarget.unsaved')} />
+                )}
+              </Box>
+            }
             action={
-              <IconButton onClick={onSave}>
+              <IconButton onClick={requestClose}>
                 <CloseIcon />
               </IconButton>
             }
@@ -222,12 +362,7 @@ export default function CustomMultiTargetCard({
               fullWidth
               label={t('multiTarget.label')}
               value={name}
-              onChange={(name) =>
-                setTarget((target) => ({
-                  ...target,
-                  name,
-                }))
-              }
+              onChange={(newName) => newName !== name && onRename(newName)}
             />
             {description && descIsJson && <JsonDescWarning />}
             <TextFieldLazy
@@ -247,24 +382,43 @@ export default function CustomMultiTargetCard({
                       })()
                     : false
                 )
-                setTarget((target) => ({
-                  ...target,
-                  description,
-                }))
+                editContent(() => ({ description }))
               }}
               multiline
               minRows={2}
             />
 
-            <Box display="flex" gap={2}>
+            <Box display="flex" gap={2} flexWrap="wrap">
               <Button
-                onClick={onDup}
+                onClick={save}
+                color={draft ? 'success' : 'info'}
+                sx={{ flexGrow: 1 }}
+                startIcon={<SaveIcon />}
+              >
+                {t('multiTarget.save')}
+              </Button>
+              <Button
+                onClick={() =>
+                  setNewName(
+                    newName === undefined ? `${name} (Copy)` : undefined
+                  )
+                }
                 color="info"
                 sx={{ flexGrow: 1 }}
                 startIcon={<ContentCopyIcon />}
               >
-                {t('multiTarget.duplicate')}
+                {t('multiTarget.saveAsNew')}
               </Button>
+              {draft && (
+                <Button
+                  onClick={onDiscard}
+                  color="warning"
+                  sx={{ flexGrow: 1 }}
+                  startIcon={<UndoIcon />}
+                >
+                  {t('multiTarget.discard')}
+                </Button>
+              )}
               <Button
                 color="info"
                 onClick={copyToClipboard}
@@ -276,15 +430,51 @@ export default function CustomMultiTargetCard({
               {!target.expression && (
                 <Button
                   color="warning"
-                  onClick={() => setTarget(targetListToExpression(target))}
+                  onClick={() =>
+                    editContent((content) =>
+                      customMultiTargetContent(
+                        targetListToExpression({ name, ...content })
+                      )
+                    )
+                  }
                 >
                   {t`multiTarget.convertToExpression`}
                 </Button>
               )}
-              <Button color="error" onClick={onDelete}>
+              <Button color="error" onClick={onDeleteConfirm}>
                 <DeleteForeverIcon />
               </Button>
             </Box>
+            {newName !== undefined && (
+              <Box display="flex" gap={2}>
+                <TextField
+                  autoFocus
+                  fullWidth
+                  size="small"
+                  label={t('multiTarget.newName')}
+                  value={newName}
+                  onFocus={(e) => e.target.select()}
+                  onChange={(e) => setNewName(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') saveAsNew()
+                    if (e.key !== 'Escape') return
+                    // Only close the field, not the whole editor
+                    e.stopPropagation()
+                    setNewName(undefined)
+                  }}
+                />
+                <Button
+                  color="success"
+                  disabled={!newName.trim()}
+                  onClick={saveAsNew}
+                >
+                  {t('multiTarget.create')}
+                </Button>
+                <Button color="info" onClick={() => setNewName(undefined)}>
+                  {t('multiTarget.cancel')}
+                </Button>
+              </Box>
+            )}
           </CardContent>
           <Divider />
           <CardContent
@@ -297,10 +487,9 @@ export default function CustomMultiTargetCard({
           >
             {target.expression ? (
               <TargetExpressionEditor
-                expression={expression}
-                setExpression={setExpression}
-                functions={functions}
-                setFunctions={setFunctions}
+                expression={target.expression}
+                functions={target.functions}
+                editContent={editExpression}
               />
             ) : (
               <>
@@ -322,6 +511,34 @@ export default function CustomMultiTargetCard({
           </CardContent>
         </CardThemed>
       </ModalWrapper>
+      <Dialog open={showUnsaved} onClose={onHideUnsaved}>
+        <DialogTitle>{t('multiTarget.unsaved')}</DialogTitle>
+        <DialogContent>
+          <DialogContentText>
+            {t('multiTarget.unsavedPrompt', { name })}
+          </DialogContentText>
+        </DialogContent>
+        <DialogActions>
+          <Button color="info" onClick={onHideUnsaved}>
+            {t('multiTarget.keepEditing')}
+          </Button>
+          <Button
+            color="error"
+            onClick={() => {
+              discardDraft()
+              close()
+            }}
+          >
+            {t('multiTarget.dontSave')}
+          </Button>
+          <Button
+            color="success"
+            onClick={() => (save() ? close() : onHideUnsaved())}
+          >
+            {t('multiTarget.save')}
+          </Button>
+        </DialogActions>
+      </Dialog>
     </>
   )
 }

@@ -32,10 +32,16 @@ import {
   isEnclosing,
   itemAddressValue,
   itemPartFinder,
+  newCustomMultiTargetId,
   targetListToExpression,
   unitPartFinder,
   validateCustomMultiTarget,
 } from './CustomMultiTarget'
+import type {
+  CustomMultiTargetContent,
+  CustomTargetDraft,
+} from './CustomTargetDraftDataManager'
+import { customMultiTargetContent } from './CustomTargetDraftDataManager'
 import type { GeneratedBuild } from './GeneratedBuildListDataManager'
 import type {
   ArtSetExclusion,
@@ -110,7 +116,9 @@ export type {
   BuildTc,
   BuildTcArtifactSlot,
   CustomMultiTarget,
+  CustomMultiTargetContent,
   CustomTarget,
+  CustomTargetDraft,
   CustomFunction,
   CustomFunctionArgument,
   EnclosingOperation,
@@ -151,6 +159,8 @@ export type {
   UnitAddress,
 }
 export {
+  customMultiTargetContent,
+  newCustomMultiTargetId,
   allArtifactSetExclusionKeys,
   cachedArtifact,
   defaultInitialWeapon,

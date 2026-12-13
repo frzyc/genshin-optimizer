@@ -2,11 +2,12 @@ import {
   CardThemed,
   InfoTooltip,
   ModalWrapper,
-  usePrev,
 } from '@genshin-optimizer/common/ui'
-import { deepClone } from '@genshin-optimizer/common/util'
 import type { CustomMultiTarget } from '@genshin-optimizer/gi/db'
-import { initCustomMultiTarget } from '@genshin-optimizer/gi/db'
+import {
+  initCustomMultiTarget,
+  newCustomMultiTargetId,
+} from '@genshin-optimizer/gi/db'
 import { TeamCharacterContext, useDatabase } from '@genshin-optimizer/gi/db-ui'
 import { DataContext } from '@genshin-optimizer/gi/ui'
 import { UIData } from '@genshin-optimizer/gi/uidata'
@@ -29,9 +30,12 @@ import { Trans, useTranslation } from 'react-i18next'
 import CustomMultiTargetCard from './CustomMultiTargetCard'
 import CustomMultiTargetImportBtn from './CustomMultiTargetImportBtn'
 
+// The database makes sure that every stored target has an id
+type StoredTarget = CustomMultiTarget & { id: string }
+
 export function CustomMultiTargetModal({
   open,
-  onClose: onCloseModal,
+  onClose,
 }: {
   open: boolean
   onClose: () => void
@@ -39,58 +43,48 @@ export function CustomMultiTargetModal({
   const database = useDatabase()
   const { t } = useTranslation('page_character')
   const { teamChar, teamCharId } = useContext(TeamCharacterContext)
-  const [customMultiTargets, setCustomTargets] = useState(
-    () => teamChar.customMultiTargets
+  const customMultiTargets = teamChar.customMultiTargets as StoredTarget[]
+  const [openId, setOpenId] = useState<string | undefined>()
+
+  // Changes are applied to the database right away. Unsaved edits of a target
+  // are kept separately, see `CustomMultiTargetCard`.
+  const setCustomMultiTargets = useCallback(
+    (update: (targets: CustomMultiTarget[]) => CustomMultiTarget[]) =>
+      database.teamChars.set(teamCharId, ({ customMultiTargets }) => ({
+        customMultiTargets: update(customMultiTargets),
+      })),
+    [database, teamCharId]
   )
-
-  if (usePrev(teamChar.customMultiTargets) !== teamChar.customMultiTargets)
-    setCustomTargets(teamChar.customMultiTargets)
-
-  const addNewCustomMultiTarget = useCallback(() => {
-    setCustomTargets([
-      initCustomMultiTarget(customMultiTargets.length + 1),
-      ...customMultiTargets,
-    ])
-  }, [customMultiTargets, setCustomTargets])
-  const setCustomMultiTarget = useCallback(
-    (ind: number) => (newTarget: CustomMultiTarget) => {
-      const customTargets_ = [...customMultiTargets]
-      customTargets_[ind] = newTarget
-      setCustomTargets(customTargets_)
+  /** Appends, as the optimization target refers to the targets by index */
+  const addCustomMultiTarget = useCallback(
+    (target: CustomMultiTarget) => {
+      const id = newCustomMultiTargetId()
+      setCustomMultiTargets((targets) => [...targets, { ...target, id }])
+      return id
     },
-    [customMultiTargets, setCustomTargets]
+    [setCustomMultiTargets]
+  )
+  const addNewCustomMultiTarget = useCallback(() => {
+    setOpenId(
+      addCustomMultiTarget(initCustomMultiTarget(customMultiTargets.length + 1))
+    )
+  }, [addCustomMultiTarget, customMultiTargets.length])
+  const updateCustomMultiTarget = useCallback(
+    (targetId: string, update: Partial<CustomMultiTarget>) =>
+      setCustomMultiTargets((targets) =>
+        targets.map((target) =>
+          target.id === targetId ? { ...target, ...update } : target
+        )
+      ),
+    [setCustomMultiTargets]
   )
   const deleteCustomMultiTarget = useCallback(
-    (ind: number) => () => {
-      if (
-        customMultiTargets[ind].targets.length &&
-        !window.confirm(
-          `Are you sure you want to delete "${customMultiTargets[ind].name}"?`
-        )
-      )
-        return
-      const customTargets_ = [...customMultiTargets]
-      customTargets_.splice(ind, 1)
-      setCustomTargets(customTargets_)
-    },
-    [customMultiTargets, setCustomTargets]
+    (targetId: string) =>
+      setCustomMultiTargets((targets) =>
+        targets.filter(({ id }) => id !== targetId)
+      ),
+    [setCustomMultiTargets]
   )
-  const dupCustomMultiTarget = useCallback(
-    (ind: number) => () => {
-      const customTargets_ = [...customMultiTargets]
-      const newTarget = deepClone(customMultiTargets[ind])
-      newTarget.name = `${newTarget.name} (Duplicate)`
-      customTargets_.splice(ind, 0, newTarget)
-      setCustomTargets(customTargets_)
-    },
-    [customMultiTargets, setCustomTargets]
-  )
-  const onClose = useCallback(() => {
-    onCloseModal()
-    database.teamChars.set(teamCharId, {
-      customMultiTargets,
-    })
-  }, [database, teamCharId, customMultiTargets, onCloseModal])
 
   const { data: origUIData, teamData } = useContext(DataContext)
   const dataContextObj = useMemo(() => {
@@ -113,26 +107,29 @@ export function CustomMultiTargetModal({
 
   const customMultiTargetDisplays = useMemo(
     () =>
-      customMultiTargets.map((ctar, i) => (
-        <Grid
-          item
-          // Use a unique key, because indices dont allow for swapping very well.
-          key={`${i}${ctar.name}`}
-          xs={1}
-        >
+      customMultiTargets.map((ctar) => (
+        <Grid item key={ctar.id} xs={1}>
           <CustomMultiTargetCard
             customMultiTarget={ctar}
-            setTarget={setCustomMultiTarget(i)}
-            onDup={dupCustomMultiTarget(i)}
-            onDelete={deleteCustomMultiTarget(i)}
+            targetId={ctar.id}
+            open={openId === ctar.id}
+            onOpen={() => setOpenId(ctar.id)}
+            onClose={() => setOpenId(undefined)}
+            onRename={(name) => updateCustomMultiTarget(ctar.id, { name })}
+            onSave={(content) => updateCustomMultiTarget(ctar.id, content)}
+            onSaveAsNew={(name, content) =>
+              setOpenId(addCustomMultiTarget({ ...content, name }))
+            }
+            onDelete={() => deleteCustomMultiTarget(ctar.id)}
           />
         </Grid>
       )),
     [
+      addCustomMultiTarget,
       customMultiTargets,
       deleteCustomMultiTarget,
-      dupCustomMultiTarget,
-      setCustomMultiTarget,
+      openId,
+      updateCustomMultiTarget,
     ]
   )
 
@@ -209,9 +206,7 @@ export function CustomMultiTargetModal({
                   </Grid>
                   <Grid item xs={1}>
                     <CustomMultiTargetImportBtn
-                      setCustomMultiTarget={setCustomMultiTarget(
-                        customMultiTargets.length
-                      )}
+                      setCustomMultiTarget={addCustomMultiTarget}
                       btnProps={{ fullWidth: true }}
                     />
                   </Grid>
