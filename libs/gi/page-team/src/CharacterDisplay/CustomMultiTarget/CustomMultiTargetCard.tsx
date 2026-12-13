@@ -199,7 +199,7 @@ export default function CustomMultiTargetCard({
   const onDeleteConfirm = () => {
     if (
       (draft || hasContent(saved)) &&
-      !window.confirm(`Are you sure you want to delete "${name}"?`)
+      !window.confirm(t('multiTarget.confirmDelete', { name }))
     )
       return
     onDelete()
@@ -520,7 +520,7 @@ export default function CustomMultiTargetCard({
         </DialogContent>
         <DialogActions>
           <Button color="info" onClick={onHideUnsaved}>
-            {t('multiTarget.keepEditing')}
+            {t('multiTarget.cancel')}
           </Button>
           <Button
             color="error"
@@ -529,7 +529,7 @@ export default function CustomMultiTargetCard({
               close()
             }}
           >
-            {t('multiTarget.dontSave')}
+            {t('multiTarget.exitWithoutSaving')}
           </Button>
           <Button
             color="success"

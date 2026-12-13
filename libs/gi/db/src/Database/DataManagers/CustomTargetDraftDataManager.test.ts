@@ -43,6 +43,27 @@ describe('CustomTargetDraftDataManager', () => {
     expect(targets()[0].id).toEqual(ids[0])
   })
 
+  it('keeps notifying the open editor after a draft is gone', () => {
+    const id = targets()[0].id!
+    const key = db.customTargetDrafts.draftKey(teamCharId, id)
+    const callback = vi.fn()
+    const unfollow = db.customTargetDrafts.follow(key, callback)
+
+    setValue(id, 5)
+    // Same as the saved target, which removes the draft
+    setValue(id, 1)
+    expect(db.customTargetDrafts.get(key)).toBeUndefined()
+    callback.mockClear()
+
+    setValue(id, 6)
+    expect(callback).toHaveBeenCalled()
+
+    unfollow()
+    callback.mockClear()
+    setValue(id, 7)
+    expect(callback).not.toHaveBeenCalled()
+  })
+
   it('keeps a draft across a reload without touching the saved target', () => {
     const id = targets()[0].id!
     // Not a valid expression, has to be kept as is

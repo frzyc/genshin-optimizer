@@ -144,7 +144,6 @@ export class DataManagerBase<
     this.removeStorageEntry(key)
 
     if (notify) this.trigger(key, 'remove', rem)
-    delete this.listeners[key]
     return rem
   }
   /**
