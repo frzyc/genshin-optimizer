@@ -1,18 +1,7 @@
 // WARNING: Generated file, do not modify
 export const conditionals = {
-  boolConditional: { sheet: 'Robin', name: 'boolConditional', type: 'bool' },
-  listConditional: {
-    sheet: 'Robin',
-    name: 'listConditional',
-    type: 'list',
-    list: ['val1', 'val2'],
-  },
-  numConditional: {
-    sheet: 'Robin',
-    name: 'numConditional',
-    type: 'num',
-    int_only: true,
-    min: 0,
-    max: 2,
-  },
+  accentBeat: { sheet: 'Robin', name: 'accentBeat', type: 'bool' },
+  aftershock: { sheet: 'Robin', name: 'aftershock', type: 'bool' },
+  guardianAria: { sheet: 'Robin', name: 'guardianAria', type: 'bool' },
+  rousingAria: { sheet: 'Robin', name: 'rousingAria', type: 'bool' },
 } as const
