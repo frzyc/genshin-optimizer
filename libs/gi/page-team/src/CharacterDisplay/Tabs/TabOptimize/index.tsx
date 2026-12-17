@@ -428,10 +428,23 @@ export default function TabBuild() {
       }
     }
 
-    // Validate the first problem before doing anything else, so that an
-    // invalid target does not start an empty optimization.
-    const firstProblem = getWeaponProblem(weaponCandidates[0])
-    if (!firstProblem) return
+    // Build the problems of all weapons before starting, so that they all use
+    // the same team state (e.g. bonus stats edited during the run do not
+    // affect later weapons). If any of them is invalid, nothing is started and
+    // the previous build list is kept.
+    const weaponProblems: WeaponProblem[] = []
+    for (const weapon of weaponCandidates) {
+      const weaponProblem = getWeaponProblem(weapon)
+      if (!weaponProblem) {
+        if (weaponCandidates.length > 1)
+          console.warn(
+            `Weapon optimization aborted: no problem for ${weapon?.key}`
+          )
+        return
+      }
+      weaponProblems.push(weaponProblem)
+    }
+    const [firstProblem] = weaponProblems
 
     setChartData(undefined)
 
@@ -479,14 +492,29 @@ export default function TabBuild() {
               (currentStatus.tested + currentStatus.skipped) / curTotal
             )
           : 0
+      const tested = status.tested + currentStatus.tested
+      const skipped = status.skipped + currentStatus.skipped
+      // With several weapons each solver runs briefly and its per-second rate
+      // starts at 0 every time, so show the average since the start instead
+      const elapsed =
+        (performance.now() - (status.startTime ?? performance.now())) / 1000
+      const multiWeapon = weaponCandidates.length > 1
       return {
         ...status,
-        tested: status.tested + currentStatus.tested,
+        tested,
         failed: status.failed + currentStatus.failed,
-        skipped: status.skipped + currentStatus.skipped,
+        skipped,
         total: hasTotal ? status.total + curTotal : Number.NaN,
-        testedPerSecond: currentStatus.testedPerSecond,
-        skippedPerSecond: currentStatus.skippedPerSecond,
+        testedPerSecond: multiWeapon
+          ? elapsed > 0
+            ? tested / elapsed
+            : 0
+          : currentStatus.testedPerSecond,
+        skippedPerSecond: multiWeapon
+          ? elapsed > 0
+            ? skipped / elapsed
+            : 0
+          : currentStatus.skippedPerSecond,
         currentWeaponKey,
         weaponProgress:
           ((status.weaponsDone ?? 0) + curProgress) /
@@ -513,16 +541,7 @@ export default function TabBuild() {
         await new Promise((r) => setTimeout(r))
         if (isCancelled) throw cancellationError
 
-        const weaponProblem = i === 0 ? firstProblem : getWeaponProblem(weapon)
-        // Abort instead of skipping, so that a partial comparison is never
-        // saved as a complete one (the previous build list is kept)
-        if (!weaponProblem) {
-          console.warn(
-            `Weapon optimization aborted: no problem for ${weapon?.key}`
-          )
-          throw cancellationError
-        }
-        const { problem, weaponId } = weaponProblem
+        const { problem, weaponId } = weaponProblems[i]
 
         // Anything below the current N-th best build (over all the weapons
         // tested so far) can never make it to the final list.
