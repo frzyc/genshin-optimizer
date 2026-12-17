@@ -372,6 +372,10 @@
       "icon": "UI_EquipIcon_Claymore_GlintstoneClaymore",
       "awakenIcon": "UI_EquipIcon_Claymore_GlintstoneClaymore_Awaken"
     },
+    "BlazingLionfang": {
+      "icon": "UI_EquipIcon_Claymore_NatlanEventVennessa",
+      "awakenIcon": "UI_EquipIcon_Claymore_NatlanEventVennessa_Awaken"
+    },
     "SkywardPride": {
       "icon": "UI_EquipIcon_Claymore_Dvalin",
       "awakenIcon": "UI_EquipIcon_Claymore_Dvalin_Awaken"
@@ -415,6 +419,10 @@
     "ATeaspoonOfTranscendence": {
       "icon": "UI_EquipIcon_Claymore_CrystallineSword",
       "awakenIcon": "UI_EquipIcon_Claymore_CrystallineSword_Awaken"
+    },
+    "TorrentsOfSpring": {
+      "icon": "UI_EquipIcon_Claymore_Anchor",
+      "awakenIcon": "UI_EquipIcon_Claymore_Anchor_Awaken"
     },
     "BeginnersProtector": {
       "icon": "UI_EquipIcon_Pole_Gewalt",
@@ -1011,6 +1019,10 @@
     "GoldenFrostboundOath": {
       "icon": "UI_EquipIcon_Bow_Alkonost",
       "awakenIcon": "UI_EquipIcon_Bow_Alkonost_Awaken"
+    },
+    "Silverdawn": {
+      "icon": "UI_EquipIcon_Bow_Ullr",
+      "awakenIcon": "UI_EquipIcon_Bow_Ullr_Awaken"
     },
     "QuantumCatalyst": {}
   },
@@ -3538,6 +3550,24 @@
       "constellation5": "UI_Talent_U_Vesna_02",
       "constellation6": "UI_Talent_S_Vesna_04"
     },
+    "Danica": {
+      "icon": "UI_AvatarIcon_Danica",
+      "iconSide": "UI_AvatarIcon_Side_Danica",
+      "banner": "UI_NameCardPic_Danica_P",
+      "bar": "UI_NameCardPic_Danica_Alpha",
+      "skill": "Skill_S_Danica_01",
+      "burst": "Skill_E_Danica_01_HD",
+      "passive1": "UI_Talent_S_Danica_05",
+      "passive2": "UI_Talent_S_Danica_06",
+      "passive3": "UI_Talent_S_Danica_07",
+      "passive": "UI_Talent_S_Danica_08",
+      "constellation1": "UI_Talent_S_Danica_01",
+      "constellation2": "UI_Talent_S_Danica_02",
+      "constellation3": "UI_Talent_U_Danica_02",
+      "constellation4": "UI_Talent_S_Danica_03",
+      "constellation5": "UI_Talent_U_Danica_01",
+      "constellation6": "UI_Talent_S_Danica_04"
+    },
     "Alyosha": {
       "icon": "UI_AvatarIcon_Alyosha",
       "iconSide": "UI_AvatarIcon_Side_Alyosha",
@@ -3555,6 +3585,24 @@
       "constellation4": "UI_Talent_S_Alyosha_03",
       "constellation5": "UI_Talent_U_Alyosha_02",
       "constellation6": "UI_Talent_S_Alyosha_04"
+    },
+    "Anastasya": {
+      "icon": "UI_AvatarIcon_Anastasya",
+      "iconSide": "UI_AvatarIcon_Side_Anastasya",
+      "banner": "UI_NameCardPic_Anastasya_P",
+      "bar": "UI_NameCardPic_Anastasya_Alpha",
+      "skill": "Skill_S_Anastasya_01",
+      "burst": "Skill_E_Anastasya_01_HD",
+      "passive1": "UI_Talent_S_Anastasya_05",
+      "passive2": "UI_Talent_S_Anastasya_06",
+      "passive3": "UI_Talent_S_Anastasya_07",
+      "passive": "UI_Talent_S_Anastasya_08",
+      "constellation1": "UI_Talent_S_Anastasya_01",
+      "constellation2": "UI_Talent_S_Anastasya_02",
+      "constellation3": "UI_Talent_U_Anastasya_01",
+      "constellation4": "UI_Talent_S_Anastasya_03",
+      "constellation5": "UI_Talent_U_Anastasya_02",
+      "constellation6": "UI_Talent_S_Anastasya_04"
     },
     "Odette": {
       "icon": "UI_AvatarIcon_Odette",

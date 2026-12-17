@@ -341,6 +341,9 @@
   "CelebrationChronalNexus": {
     "name": "시공의 결정·향연"
   },
+  "OdeOfAspiration": {
+    "name": "축원 관측기"
+  },
   "PyroSigil": {
     "name": "불의 인장"
   },
@@ -1220,8 +1223,14 @@
   "Vesna": {
     "name": "베스나"
   },
+  "Danica": {
+    "name": "다니카"
+  },
   "Alyosha": {
     "name": "알료샤"
+  },
+  "Anastasya": {
+    "name": "아나스타샤"
   },
   "Odette": {
     "name": "오데트"
@@ -1334,8 +1343,14 @@
   "VesnasStellaFortuna": {
     "name": "베스나의 운명의 별"
   },
+  "DanicasStellaFortuna": {
+    "name": "다니카의 운명의 별"
+  },
   "AlyoshasStellaFortuna": {
     "name": "알료샤의 운명의 별"
+  },
+  "AnastasyasStellaFortuna": {
+    "name": "아나스타샤의 운명의 별"
   },
   "OdettesStellaFortuna": {
     "name": "오데트의 운명의 별"
@@ -9485,6 +9500,12 @@
   "RecipeSnowyNocturne": {
     "name": "레시피: 눈의 야상곡"
   },
+  "RecipeBerryCrumbleRoll": {
+    "name": "레시피: 베리슈트루델"
+  },
+  "RecipeTeaPartyPreludeLuckyLatte": {
+    "name": "레시피: 티타임 서곡·행운의 라떼"
+  },
   "CraftedItems": {
     "name": "합성 산물"
   },
@@ -10390,6 +10411,18 @@
   },
   "ShatteredStabilityAnchor": {
     "name": "부서진 닻"
+  },
+  "EffulgentIllusionsArmor": {
+    "name": "빛나는 환상의 갑주"
+  },
+  "EffulgentIllusionsCrown": {
+    "name": "빛나는 환상의 왕관"
+  },
+  "EffulgentIllusionsEssence": {
+    "name": "빛나는 환상의 근원"
+  },
+  "DamagedFlint": {
+    "name": "부서진 부싯돌"
   },
   "TileOfDecarabiansTower": {
     "name": "고탑 왕의 잔해"
@@ -14658,7 +14691,7 @@
     "name": "신 키테시성 향로"
   },
   "DanicasSpecialTeaAndTreats": {
-    "name": "다니카 특제 다과"
+    "name": "다니카 특제 디저트"
   },
   "ClueImageMinecart": {
     "name": "단서 사진·광차"
@@ -14668,6 +14701,18 @@
   },
   "SplendidGiftBox": {
     "name": "멋진 선물함"
+  },
+  "PortablePalaceMaidSpecialTrainingProgramCalendar": {
+    "name": "휴대용 《궁정 하녀 특훈 계획》 일정표"
+  },
+  "PalaceMaidSpecialTrainingProgram": {
+    "name": "《궁정 하녀 특훈 계획》"
+  },
+  "MorozovasNotes": {
+    "name": "모로조바의 노트"
+  },
+  "PostelnitskayaCourtHousekeepingManual": {
+    "name": "포스텔니츠카야 궁정 가사 관리 매뉴얼"
   },
   "LetterCopy": {
     "name": "편지 사본"
@@ -14705,6 +14750,9 @@
   "CaseRecordIV": {
     "name": "사건 파일·네 번째"
   },
+  "ALetterFromTheFatui": {
+    "name": "우인단의 편지"
+  },
   "TearsAmongTheStars": {
     "name": "뭇별 사이의 눈물"
   },
@@ -14713,6 +14761,12 @@
   },
   "MoonPrayerBlossomFromColumbina": {
     "name": "콜롬비나가 선물한 기도의 꽃"
+  },
+  "MemoriesBeforeDawn": {
+    "name": "「여명」 이전의 기억"
+  },
+  "OrbOfFulfilledWishes": {
+    "name": "염원의 보주"
   },
   "SilkFlowerSeed": {
     "name": "「예상꽃」 씨앗"
@@ -15223,6 +15277,36 @@
   },
   "RoyalCaviarBlini": {
     "name": "왕실 특제 캐비어 블리니"
+  },
+  "GraceOfEverwinter": {
+    "name": "「영원한 겨울의 은혜」"
+  },
+  "OrderOfTheMorning": {
+    "name": "「아침의 질서」"
+  },
+  "SuspiciousBerryCrumbleRoll": {
+    "name": "이상한 베리슈트루델"
+  },
+  "BerryCrumbleRoll": {
+    "name": "베리슈트루델"
+  },
+  "DeliciousBerryCrumbleRoll": {
+    "name": "맛있는 베리슈트루델"
+  },
+  "AnastasyaThemedIceCream": {
+    "name": "아이스크림・아나스타샤"
+  },
+  "DanicaThemedIceCream": {
+    "name": "아이스크림・다니카"
+  },
+  "SuspiciousTeaPartyPreludeLuckyLatte": {
+    "name": "이상한 티타임 서곡·행운의 라떼"
+  },
+  "TeaPartyPreludeLuckyLatte": {
+    "name": "티타임 서곡·행운의 라떼"
+  },
+  "DeliciousTeaPartyPreludeLuckyLatte": {
+    "name": "맛있는 티타임 서곡·행운의 라떼"
   },
   "WingsOfFirstFlight": {
     "name": "최초의 날개"
@@ -16081,6 +16165,9 @@
   },
   "TeaScentedTassel": {
     "name": "푸른 차향"
+  },
+  "CondensedCrystallum": {
+    "name": "응축된 부싯돌"
   },
   "FalconsDance": {
     "name": "송골매의 춤"
@@ -17132,6 +17219,15 @@
   "TravelNotesSacredSpirit": {
     "name": "기행·신성"
   },
+  "AnastasyaMiracle": {
+    "name": "아나스타샤·기적"
+  },
+  "DanicaHaven": {
+    "name": "다니카·정박"
+  },
+  "TravelNotesBequeathedBounty": {
+    "name": "기행·유물"
+  },
   "EchoDandelionKnight": {
     "name": "궤적·민들레 기사"
   },
@@ -17603,6 +17699,9 @@
   "MityasAccessoryBox": {
     "name": "미탸의 장식함"
   },
+  "ASmallGiftForDanica": {
+    "name": "다니카가 받은 작은 선물"
+  },
   "InstructionsAnemoculusResonanceStone": {
     "name": "설명서: 바람 신의 눈동자 공명석"
   },
@@ -17809,6 +17908,9 @@
   },
   "SphereOfFleetingShadow": {
     "name": "「신비한 달의 힘 장치」"
+  },
+  "WinterlightFrostpane": {
+    "name": "「극지의 얼음 창문」"
   },
   "TheMountainCloudsLetDownGoldenRain": {
     "name": "꽃비에 겹치는 구름 산"
@@ -18385,6 +18487,18 @@
   },
   "ComfortingTheClerk": {
     "name": "점원 달래기"
+  },
+  "DignifiedPoise": {
+    "name": "단정한 자태"
+  },
+  "CasualStretches": {
+    "name": "가벼운 단련"
+  },
+  "FeathermoonRingDance": {
+    "name": "달빛 제비 고리 춤"
+  },
+  "AdeptalCountenance": {
+    "name": "선인의 자태"
   },
   "FantasticalMarvel": {
     "name": "절묘한 트릭"
@@ -19058,6 +19172,9 @@
   "DawnsReturn": {
     "name": "돌아온 여명"
   },
+  "MasterAdventurer": {
+    "name": "모험 마스터"
+  },
   "MagicGuide": {
     "name": "마도 서론"
   },
@@ -19661,6 +19778,12 @@
   "ElementalTransfigurationBurningBlessing": {
     "name": "원소 변환: 연소 축복"
   },
+  "TheEyeOfIbniBelum": {
+    "name": "이브니벨용의 눈"
+  },
+  "ElementalTransfigurationFrozenBlessing": {
+    "name": "원소 변환: 빙결 축복"
+  },
   "ElementalResonanceWovenIce": {
     "name": "원소 공명: 뒤엉킨 얼음"
   },
@@ -19937,6 +20060,9 @@
   "StreamingSong": {
     "name": "푸시의 시가"
   },
+  "ToTheMoon": {
+    "name": "달 탐사"
+  },
   "Origin": {
     "name": "원초"
   },
@@ -20201,8 +20327,11 @@
   "UnbreakableDurandarte": {
     "name": "불멸·듀란달"
   },
-  "ExaiphanesBlade": {
-    "name": "별빛검"
+  "ExaiphanesBladeFirstLight": {
+    "name": "별빛검·광원"
+  },
+  "ExaiphanesBladeBrilliance": {
+    "name": "별빛검·광휘"
   },
   "AdventurerCamp": {
     "name": "모험가 임시 캠프"
@@ -20531,6 +20660,33 @@
   "CrescentMoonSerenity": {
     "name": "새로운 달의 정원"
   },
+  "AStayBeforeTheCurtainsRise": {
+    "name": "개막 전의 휴식"
+  },
+  "HospitalityInEveryDetail": {
+    "name": "격식 있는 환대"
+  },
+  "AMomentOfQuietContemplation": {
+    "name": "머무른 사색"
+  },
+  "CozyHomeByTheHearth": {
+    "name": "화롯불의 안식처"
+  },
+  "ACornerOfTheFrostboundCity": {
+    "name": "서리 도시의 일각"
+  },
+  "SnowCoveredPond": {
+    "name": "눈 덮인 연못"
+  },
+  "AFineVintageBrewedFromMemories": {
+    "name": "추억이 빚어낸 음료"
+  },
+  "StrongholdOfIronDiscipline": {
+    "name": "철통 요새"
+  },
+  "HomeInTheGlowOfLanterns": {
+    "name": "등불의 안식처"
+  },
   "TimberWallWithJadeEaves": {
     "name": "깔끔한 목제 처마 벽"
   },
@@ -20551,6 +20707,9 @@
   },
   "BasesCoolingSecret": {
     "name": "「기지의 냉방 비법」"
+  },
+  "FrostPatternedWallOfTheGrandHall": {
+    "name": "「성채의 서리 무늬 벽」"
   },
   "TraditionalCedarFlooring": {
     "name": "수향나무 전통 바닥"
@@ -20573,6 +20732,9 @@
   "BaseAlloyFlooring": {
     "name": "「기지의 합금 바닥」"
   },
+  "GrandHallsUnadornedStone": {
+    "name": "「성채의 가지런한 돌」"
+  },
   "CheckeredCedarCeiling": {
     "name": "수향나무 격자천장"
   },
@@ -20593,6 +20755,9 @@
   },
   "BasePaneledCeiling": {
     "name": "「기지의 견고한 천장」"
+  },
+  "GrandHallsOrderlyDome": {
+    "name": "「성채의 반듯한 돔」"
   },
   "TwoTierCandleChandelier": {
     "name": "2단 촛대 샹들리에"
@@ -20836,6 +21001,9 @@
   },
   "BasesSoftTranquility": {
     "name": "「기지의 고요한 빛결」"
+  },
+  "CrystallineSplendorOfTheGrandHall": {
+    "name": "「성채의 화려한 광채」"
   },
   "NorthernBirchFoldingCounter": {
     "name": "북대륙 자작나무 코너 카운터"
@@ -21116,6 +21284,18 @@
   "CandlePerchTallSquareTable": {
     "name": "긴 다리 「촛대」 사각 탁자"
   },
+  "TheaterMirrorGleamOfPassingShadows": {
+    "name": "극장 거울-「마름모빛 잔영」"
+  },
+  "DiningRoundTableMirthfulFeast": {
+    "name": "식당 원탁-「환담과 연회」"
+  },
+  "CourtLongTableQuietudeOfTheLongNight": {
+    "name": "궁정 긴 탁자-「긴 밤의 고요」"
+  },
+  "CourtRoundTableMomentOfRepose": {
+    "name": "궁정 원탁-「고요한 여유」"
+  },
   "BreezeBlessedBed": {
     "name": "바람의 가호를 받는 침대"
   },
@@ -21295,6 +21475,9 @@
   },
   "IndoorSeatClashingColors": {
     "name": "실내 의자-「충돌색」"
+  },
+  "CourtChairDignifiedBearing": {
+    "name": "궁정 의자-「반듯한 안정감」"
   },
   "NorthernStoneHearth": {
     "name": "북대륙 돌 벽난로"
@@ -21577,6 +21760,9 @@
   },
   "TracesAlongTheEdges": {
     "name": "「모서리의 흔적」"
+  },
+  "CourtCarpetWreathOfWhitePlumes": {
+    "name": "궁정 카펫-「흰 깃털」"
   },
   "VibrantPotBornInFlames": {
     "name": "색채 도자기-「화염의 산물」"
@@ -21890,6 +22076,21 @@
   "SteadyCompanionThroughDreams": {
     "name": "「꿈의 동반자」"
   },
+  "TheaterOrnamentPrismaticFrostlight": {
+    "name": "극장 장식-「서릿빛」"
+  },
+  "DiningBeverageDispenserBrimmingFragrance": {
+    "name": "식당 음료통-「넘치는 향기」"
+  },
+  "DiningBeverageDispenserBouquetAwaitingTheTap": {
+    "name": "식당 음료통-「향기의 초대」"
+  },
+  "DiningTeapotFlavorSealedInCeladon": {
+    "name": "식당 찻주전자-「향을 머금은 청자」"
+  },
+  "DiningDrinkwareLinesTracedInGold": {
+    "name": "식당 컵-「투박한 도금」"
+  },
   "RealizationsFromTheLandOfWisdom": {
     "name": "「탁견의 땅의 불변」"
   },
@@ -22057,6 +22258,15 @@
   },
   "PureIntention": {
     "name": "「순수한 꿈」"
+  },
+  "TheaterPaintingSwirlingFrostFeathers": {
+    "name": "극장 브로마이드-「춤추는 백조」"
+  },
+  "TheaterFireplaceSnowmeltWarmth": {
+    "name": "극장 벽난로-「눈을 녹이는 온기」"
+  },
+  "CourtPaintingBranchedLightning": {
+    "name": "궁정 브로마이드-「응결된 번개」"
   },
   "StrawHut": {
     "name": "건초 오두막"
@@ -22882,6 +23092,12 @@
   },
   "BasePillarUniversalBeacon": {
     "name": "기지 기둥-「만능 비콘」"
+  },
+  "TownFlooringSupport": {
+    "name": "마을 바닥-「버팀목」"
+  },
+  "MetalFloorIronRailsInFormation": {
+    "name": "금속 바닥-「철의 길」"
   },
   "LargeWinchandAxleCrane": {
     "name": "대형 도르래 기중 장치"
@@ -24020,6 +24236,9 @@
   "TavernCabinetTheArtOfDisplay": {
     "name": "주점 장식장-「진열의 철학」"
   },
+  "MetalBookshelfVolumesInOrder": {
+    "name": "금속 책장-「파일 정리」"
+  },
   "PoolOfSapphireGrace": {
     "name": "「신비한 구름 연못」"
   },
@@ -24254,6 +24473,9 @@
   "FactoryRailingClearDemarcation": {
     "name": "공장 안전 난간-「명확한 경계」"
   },
+  "TownRailingProtectiveBorder": {
+    "name": "마을 난간-「보호」"
+  },
   "SmoothWoodenBench": {
     "name": "평평한 나무 벤치"
   },
@@ -24331,6 +24553,9 @@
   },
   "StableSupport": {
     "name": "「든든한 지탱」"
+  },
+  "MetalSquareStoolOrderlyCaseFiles": {
+    "name": "금속 사각 의자-「사건 정리」"
   },
   "TwoStoryHilichurlSentryTower": {
     "name": "츄츄족 이층 경계탑"
@@ -24430,6 +24655,9 @@
   },
   "DrapedSatin": {
     "name": "「드리운 비단결」"
+  },
+  "MetalLongTableASteadfastSurface": {
+    "name": "금속 탁자-「사건 해결」"
   },
   "WineShopDisplayCounterToYourHeartsContent": {
     "name": "술 진열대-「백 잔의 술」"
@@ -24685,5 +24913,8 @@
   },
   "WhereFishSwimAndWatersSing": {
     "name": "「물고기의 노래」"
+  },
+  "AGiftForLiftingTheVeil": {
+    "name": "「편견을 걷어낸 선물」"
   }
 }

@@ -1,0 +1,24 @@
+{
+  "name": "Blazing Lionfang",
+  "description": {
+    "0": "A greatsword forged a thousand years ago, inscribed with a tale of struggle. Its blade sweeps as swift as the gale, and as fierce as flame."
+  },
+  "passiveName": "Song of Our Covenant",
+  "passiveDescription": {
+    "0": {
+      "0": "After the equipping character has been off-field for at least 5s, they gain the Revitalizing Spark effect: ATK is increased by <cryo>20%</cryo>. Switching them on-field while in combat will deal AoE DMG to nearby opponents equal to <cryo>280%</cryo> of the equipping character's ATK, and this can be triggered once every 14s. The Revitalizing Spark effect will be canceled after the character has been on-field for more than 10s."
+    },
+    "1": {
+      "0": "After the equipping character has been off-field for at least 5s, they gain the Revitalizing Spark effect: ATK is increased by <cryo>25%</cryo>. Switching them on-field while in combat will deal AoE DMG to nearby opponents equal to <cryo>350%</cryo> of the equipping character's ATK, and this can be triggered once every 14s. The Revitalizing Spark effect will be canceled after the character has been on-field for more than 10s."
+    },
+    "2": {
+      "0": "After the equipping character has been off-field for at least 5s, they gain the Revitalizing Spark effect: ATK is increased by <cryo>30%</cryo>. Switching them on-field while in combat will deal AoE DMG to nearby opponents equal to <cryo>420%</cryo> of the equipping character's ATK, and this can be triggered once every 14s. The Revitalizing Spark effect will be canceled after the character has been on-field for more than 10s."
+    },
+    "3": {
+      "0": "After the equipping character has been off-field for at least 5s, they gain the Revitalizing Spark effect: ATK is increased by <cryo>35%</cryo>. Switching them on-field while in combat will deal AoE DMG to nearby opponents equal to <cryo>490%</cryo> of the equipping character's ATK, and this can be triggered once every 14s. The Revitalizing Spark effect will be canceled after the character has been on-field for more than 10s."
+    },
+    "4": {
+      "0": "After the equipping character has been off-field for at least 5s, they gain the Revitalizing Spark effect: ATK is increased by <cryo>40%</cryo>. Switching them on-field while in combat will deal AoE DMG to nearby opponents equal to <cryo>560%</cryo> of the equipping character's ATK, and this can be triggered once every 14s. The Revitalizing Spark effect will be canceled after the character has been on-field for more than 10s."
+    }
+  }
+}

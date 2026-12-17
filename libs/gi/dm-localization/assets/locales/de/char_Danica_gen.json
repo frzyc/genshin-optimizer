@@ -1,0 +1,204 @@
+{
+  "name": "Danica",
+  "title": "Schattendienerin des Winterpalastes",
+  "description": "Die Haushofmeisterin des Zapolyarny-Palasts geht stets äußerst gewissenhaft vor und verfügt über eine beeindruckende Kampfkraft.",
+  "constellationName": "Orcinus Orca",
+  "auto": {
+    "name": "Gesetz der Makellosigkeit",
+    "fields": {
+      "normal": {
+        "0": "<strong>Standardangriff</strong>",
+        "1": "Führt bis zu 4 Schwünge mit dem Schwert hintereinander aus."
+      },
+      "charged": {
+        "0": "<strong>Heftiger Schlag</strong>",
+        "1": "Verbraucht fortlaufend Ausdauer und führt mehrere Hiebe aus.",
+        "2": "Schwingt das Schwert am Ende mit besonders großer Wucht."
+      },
+      "plunging": {
+        "0": "<strong>Angriff aus dem Fall</strong>",
+        "1": "Schlägt beim Fallen aus der Luft auf den Boden, greift alle Gegner in der Bahn an und verursacht beim Aufkommen Flächenschaden."
+      }
+    },
+    "skillParams": {
+      "0": "SCH Phase 1",
+      "1": "SCH Phase 2",
+      "2": "SCH Phase 3",
+      "3": "SCH Phase 4",
+      "4": "SCH heftiger Schläge pro Runde",
+      "5": "SCH heftiger Schläge am Ende",
+      "6": "Ausdauerverbrauch heftiger Schläge",
+      "7": "Höchstdauer",
+      "8": "SCH beim Fallen",
+      "9": "SCH beim Fallen aus niedriger/großer Höhe",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "skill": {
+    "name": "Reinigungsanker",
+    "description": {
+      "0": "Schwingt ihre Kette samt Schiffsanker, fügt Gegnern in der Umgebung <electro>Elektro-Flächenschaden</electro> zu und beschwört den für eine Magd unverzichtbaren <strong>Donneranker</strong> herbei.",
+      "1": "Der <strong>Donneranker</strong> folgt dem eigenen Truppenmitglied und unterstützt dieses, abhängig davon, ob Danica aktiv auf dem Feld ist, im Kampf auf unterschiedliche Weise. Wenn Danica: ",
+      "2": [
+        " <strong>nicht auf dem Feld</strong> ist: Führt, wenn ein aktuelles Truppenmitglied Gegner mit einem Angriff des Elementartyps <electro>Elektro</electro> oder <cryo>Kryo</cryo> trifft, mit dem <strong>Donneranker</strong> einen abgestimmten Angriff aus und verursacht <electro>Elektro-Flächenschaden</electro>, 1,5 s Abklingzeit.",
+        " <strong>auf dem Feld</strong> ist: Wenn Danica Standardangriffe ausführt, schwingt sie den <strong>Donneranker</strong> und verursacht <electro>Elektro-Schaden</electro>, der nicht von anderen Elementen überdeckt werden kann. Hierbei kann sie weder heftige Schläge noch Angriffe aus dem Fall ausführen."
+      ],
+      "3": "<br/>",
+      "4": "Sammelt zudem, während der <strong>Donneranker</strong> existiert, und wenn <electro>Elektro</electro>- oder <cryo>Kryo</cryo>-Angriffe anderer aktueller Truppenmitglieder Gegner treffen oder wenn Danicas Standardangriffe mit dem <strong>Donneranker</strong> Gegner treffen, die besondere <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Entschlossenheit zur Reinigung</strong></tooltip> für Danica an.",
+      "5": "Wenn die <strong>Entschlossenheit zur Reinigung</strong> die Obergrenze erreicht, kann Danica abhängig davon, ob sie aktiv auf dem Feld ist, die gesamte <strong>Entschlossenheit zur Reinigung</strong> verbrauchen, um die entsprechende besondere Elementarfähigkeit anzuwenden. Wenn Danica:",
+      "6": [
+        " <strong>nicht auf dem Feld</strong> ist: Wendet, wenn Danica eingewechselt wird, die besondere Elementarfähigkeit <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Wille zur Bewahrung</strong></tooltip> an, generiert einen Leibgardeschild und tritt in den Zustand <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Magd – Leibgarde</strong></tooltip> ein.",
+        " <strong>auf dem Feld</strong> ist: Danica kann die besondere Elementarfähigkeit <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Wille zur Beseitigung</strong></tooltip> anwenden und in den Zustand <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Magd – Reinigerin</strong></tooltip> eintreten."
+      ],
+      "7": "<br/>",
+      "8": "Setzt, wenn während der Wirkungsdauer des <strong>Donnerankers</strong> erneut die Elementarfähigkeit angewendet wird, die Dauer des bestehenden <strong>Donnerankers</strong> nicht zurück."
+    },
+    "skillParams": {
+      "0": "Fähigkeits-SCH",
+      "1": "Schaden durch Stellar-Supraleiter bei „Wille zur Bewahrung“",
+      "2": "Schaden durch Stellar-Supraleiter bei „Wille zur Beseitigung“",
+      "3": "SCH durch abgestimmten Angriff mit Donneranker",
+      "4": "Schildstärke",
+      "5": "Elektro-Schaden Phase 1 bei Standardangriff mit Donneranker",
+      "6": "Elektro-Schaden Phase 2 bei Standardangriff mit Donneranker",
+      "7": "Elektro-Schaden Phase 3 bei Standardangriff mit Donneranker",
+      "8": "Elektro-Schaden Phase 4 bei Standardangriff mit Donneranker",
+      "9": "Dauer des Donnerankers",
+      "10": "Abklingzeit von „Wille zur Bewahrung“",
+      "11": "Abklingzeit der Fähigkeit",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "burst": {
+    "name": "Zeremonie der Weltläuterung",
+    "description": {
+      "0": "Beherrscht das Schlachtfeld mit der Etikette einer engen Vertrauten der Zarin und führt fünf aufeinanderfolgende Angriffe aus, die jeweils <electro>Elektro-Flächenschaden</electro> verursachen.",
+      "1": "<br/>",
+      "2": "<strong>Leuchten – Stellar-Supraleiter</strong>:",
+      "3": [
+        " Der erste und der fünfte Angriff verursachen zusätzlich <electro>Elektro-Flächenschaden</electro>, der als Schaden der Reaktion Stellar-Supraleiter gilt.",
+        "Verleiht Danica, wenn sie sich innerhalb von 20 s nach dem Anwenden der Spezialfähigkeit im <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Dienerzustand</strong></tooltip> befindet, je nach Zustand entsprechende Verstärkungseffekte:"
+      ],
+      "4": "Zustand <strong>Magd – Leibgarde</strong>: Erhöht basierend auf Danicas ANG den ANG aller Truppenmitglieder.",
+      "5": "Zustand <strong>Magd – Reinigerin</strong>: Füllt Danicas <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Entschlossenheit zur Reinigung</strong></tooltip> bis zur Obergrenze auf und erhöht den durch die besondere Elementarfähigkeit <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Wille zur Beseitigung</strong></tooltip> verursachten Schaden.",
+      "6": "Entfernt beim Verlassen des <strong>Dienerzustands</strong> die entsprechenden Verstärkungseffekte."
+    },
+    "skillParams": {
+      "0": "Elektro-Schaden Phase 1/Stellar-Supraleiter-Schaden",
+      "1": "Elektro-Schaden Phase 2/3/4",
+      "2": "Elektro-Schaden Phase 5/Stellar-Supraleiter-Schaden",
+      "3": "ANG-Bonus-Rate",
+      "4": "Obergrenze des ANG-Bonus",
+      "5": "Schadenserhöhung für „Wille zur Beseitigung“",
+      "6": "Dauer des Verstärkungseffekts",
+      "7": "Abklingzeit",
+      "8": "Elementarenergie",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "passive1": {
+    "name": "Gesang der urzeitlichen Wellen",
+    "description": {
+      "0": "Der <strong>Donneranker</strong> verringert zudem den <electro>Elektro-WDS</electro> von Gegnern in der Nähe um 15 %.",
+      "1": "<strong>Leuchten – Stellar-Supraleiter</strong>: Verringert den <electro>Elektro-WDS</electro> von Gegnern in der Nähe des <strong>Donnerankers</strong> zusätzlich um 15 % und verringert ihren <cryo>Kryo-WDS</cryo> um 30 %."
+    }
+  },
+  "passive2": {
+    "name": "Zeit für die große Reinigung",
+    "description": {
+      "0": "Erhöht nach dem Anwenden von <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Wille zur Beseitigung</strong></tooltip> Danicas Angriffs-GSW um 20 % und gewährt außerdem zusätzlich 25 Punkte <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Entschlossenheit zur Reinigung</strong></tooltip>, wenn sie beim Ausführen des Standardangriffs durchs Schwingen des <strong>Donnerankers</strong> Gegner trifft. Die oben genannten Effekte sind bis zu 3-fach stapelbar.",
+      "1": "Erhöht nach dem Anwenden von <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Wille zur Bewahrung</strong></tooltip> Danicas ANG um 20 %.",
+      "2": "Jeder der oben genannten Effekte hält bis zum Ende des entsprechenden <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Dienerzustands</strong></tooltip> an."
+    }
+  },
+  "passive3": {
+    "name": "Sternensegnung – Nichts übersehen",
+    "description": {
+      "0": "Wandelt, wenn ein Truppenmitglied die Reaktion Supraleiter auslöst, diese stattdessen in die Reaktion Stellar-Supraleiter um und erhöht den Basis-Schaden der Reaktion Stellar-Supraleiter von Truppenmitgliedern basierend auf Danicas ANG: Erhöht den Basis-SCH der Reaktion Stellar-Supraleiter pro 100 Punkte ANG um 0,7 %. Auf diese Weise kann der Schaden um bis zu 14 % erhöht werden.",
+      "1": "Versetzt Danica zudem, wenn sie sich im <tooltip ns=tooltips_gen baseKey18=11330003 values=[]><strong>Sternglanzfeld</strong></tooltip> befindet, in den Zustand <strong>Leuchten – Stellar-Supraleiter</strong>."
+    }
+  },
+  "passive": {
+    "name": "Anmut inmitten von Frost und Schnee",
+    "description": {
+      "0": "Verleiht den eigenen Figuren in der Truppe in Umgebungen mit bitterer Kälte den Effekt „Schneller Schritt“: Erhöht die Bewegungsgeschwindigkeit um 10 % und verringert gleichzeitig den Ausdauerverbrauch um 10 %. Dieser Effekt gilt nicht in Sphären, Gebietssäuberungen oder im Gewundenen Abgrund und ist nicht stapelbar."
+    }
+  },
+  "constellation1": {
+    "name": "Dienst im Eispalast",
+    "description": {
+      "0": "Stellt beim Anwenden der besonderen Elementarfähigkeit <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Wille zur Beseitigung</strong></tooltip> oder <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Wille zur Bewahrung</strong></tooltip> Danica zudem 20 Punkte Elementarenergie wieder her, 14 s Abklingzeit.",
+      "1": "Erhöht nach dem Anwenden der Spezialfähigkeit <tooltip ns=char_Danica_gen baseKey18=burst><strong>Zeremonie der Weltläuterung</strong></tooltip> darüber hinaus den entsprechenden Verstärkungseffekt des Zustands <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Magd – Reinigerin</strong></tooltip> um 120 % sowie den für den Zustand <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Magd – Leibgarde</strong></tooltip> um 100 %."
+    }
+  },
+  "constellation2": {
+    "name": "Gelassenheit des glühenden Treibsandes",
+    "description": {
+      "0": "Ermöglicht Danica bei jedem Kampfeintritt sofort die Anwendung der besonderen Elementarfähigkeit <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Wille zur Bewahrung</strong></tooltip>.",
+      "1": "Verleiht Danica innerhalb von 6 s nach der Anwendung dieser besonderen Elementarfähigkeit auf diese Weise „Reinigungsbefehl“: Ermöglicht Danica währenddessen, den Standardangriff gedrückt zu halten, um die besondere Elementarfähigkeit <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Wille zur Beseitigung</strong></tooltip> auszuführen, die 150 % des ursprünglichen Schadens verursacht, und in den Zustand <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Magd – Reinigerin</strong></tooltip> zu wechseln. Entfernt beim Auswechseln von Danica „Reinigungsbefehl“.",
+      "2": "Der oben genannte Effekt wird während der Dauer von <strong>Donneranker</strong> nicht erneut ausgelöst.",
+      "3": "<br/>",
+      "4": "Beim Beschwören des <strong>Donnerankers</strong> verleiht Danica zudem allen Truppenmitgliedern in der Nähe 10 Stapelungen <strong>Segenslied</strong>.",
+      "5": "Verbraucht, wenn eine Figur mit diesem Effekt Schaden durch die Reaktion Stellar-Supraleiter verursacht, 1 Stapelung <strong>Segenslied</strong>, um den verursachten Schaden um 80 % von Danicas ANG zu erhöhen.",
+      "6": "Ermöglicht Danica zudem, wenn sie im Zustand <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Magd – Reinigerin</strong></tooltip> Schaden durch die Reaktion Stellar-Supraleiter verursacht, bis zu 2 Stapelungen <strong>Segenslied</strong> zu verbrauchen, um den verursachten Schaden um 500 % von Danicas ANG zu erhöhen.",
+      "7": "Setzt, wenn die Dauer des <strong>Donnerankers</strong> zurückgesetzt wird oder die besondere Elementarfähigkeit <strong>Wille zur Beseitigung</strong> durch Gedrückthalten des Standardangriffs ausgeführt wird, die Stapelungen von <strong>Segenslied</strong> aller Truppenmitglieder in der Nähe zurück."
+    }
+  },
+  "constellation3": {
+    "name": "Schatten im Klingenwald",
+    "description": {
+      "0": "Erhöht die Stufe der Spezialfähigkeit <tooltip ns=char_Danica_gen baseKey18=burst><strong>Zeremonie der Weltläuterung</strong></tooltip> um 3.",
+      "1": "Höchststufe 15."
+    }
+  },
+  "constellation4": {
+    "name": "Schutz in bitterkalten Landen",
+    "description": {
+      "0": "Stellt, wenn das aktuelle Truppenmitglied unter dem Schutz des Leibgardeschilds Gegnern Schaden durch die Reaktion Stellar-Supraleiter zufügt, zudem anderen Truppenmitgliedern in der Nähe 3 Punkte Elementarenergie wieder her, 3,5 s Abklingzeit.",
+      "1": "Erschafft außerdem, wenn Danica in den Zustand <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Magd – Reinigerin</strong></tooltip> wechselt, einen Leibgardeschild, der bestehen bleibt, bis Danica diesen Zustand verlässt oder ausgewechselt wird."
+    }
+  },
+  "constellation5": {
+    "name": "Vermittlung inmitten von Unstimmigkeiten",
+    "description": {
+      "0": "Erhöht die Stufe der Elementarfähigkeit <tooltip ns=char_Danica_gen baseKey18=skill><strong>Reinigungsanker</strong></tooltip> um 3.",
+      "1": "Höchststufe 15."
+    }
+  },
+  "constellation6": {
+    "name": "Stern vor dem Morgengrauen",
+    "description": {
+      "0": "<tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>Steigert</strong></tooltip> den durch die Reaktion Stellar-Supraleiter von Truppenmitgliedern in der Nähe verursachten Schaden während der Wirkungsdauer des <strong>Donnerankers</strong> um 15 %.",
+      "1": "Verstärkt zudem Danicas <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Dienerzustand</strong></tooltip>:",
+      "2": "Zustand <strong>Magd – Leibgarde</strong>: Erhöht basierend auf Danicas ANG den durch die Reaktion Stellar-Supraleiter des eigenen aktuellen Truppenmitglieds verursachten Schaden pro 1.000 Punkte ANG um 10 %, max. um 40 %.",
+      "3": "Zustand <strong>Magd – Reinigerin</strong>: Erhöht basierend auf Danicas ANG die KT von Danicas besonderer Elementarfähigkeit <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Wille zur Beseitigung</strong></tooltip> pro 500 Punkte ANG um 2,5 % und ihren KSCH um 25 %. Auf diese Weise können die KT um max. 10 % und der KSCH um max. 100 % erhöht werden.",
+      "4": "Die oben genannten Verstärkungseffekte halten an, bis Danica den jeweiligen <strong>Dienerzustand</strong> verlässt."
+    }
+  }
+}

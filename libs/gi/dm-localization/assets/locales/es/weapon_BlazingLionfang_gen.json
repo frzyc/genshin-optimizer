@@ -1,0 +1,24 @@
+{
+  "name": "Colmillo Leoardiente",
+  "description": {
+    "0": "Una gran espada forjada hace mil años que lleva grabada la historia de una lucha pasada. Sus tajos son veloces como un vendaval y ardientes como las llamas."
+  },
+  "passiveName": "Canto del juramento conjunto",
+  "passiveDescription": {
+    "0": {
+      "0": "Tras permanecer en tu equipo pero no en uso durante al menos 5 s, el portador de esta arma obtiene el efecto de “chispa revitalizante”, el cual aumenta su ATQ en un <cryo>20%</cryo>. Al cambiar al portador estando en combate, infligirá a los enemigos cercanos Daño en el AdE equivalente al <cryo>280%</cryo> de su ATQ. Este efecto solo puede activarse una vez cada 14 s. Si el portador permanece en uso durante más de 10 s, el efecto de chispa revitalizante se anulará."
+    },
+    "1": {
+      "0": "Tras permanecer en tu equipo pero no en uso durante al menos 5 s, el portador de esta arma obtiene el efecto de “chispa revitalizante”, el cual aumenta su ATQ en un <cryo>25%</cryo>. Al cambiar al portador estando en combate, infligirá a los enemigos cercanos Daño en el AdE equivalente al <cryo>350%</cryo> de su ATQ. Este efecto solo puede activarse una vez cada 14 s. Si el portador permanece en uso durante más de 10 s, el efecto de chispa revitalizante se anulará."
+    },
+    "2": {
+      "0": "Tras permanecer en tu equipo pero no en uso durante al menos 5 s, el portador de esta arma obtiene el efecto de “chispa revitalizante”, el cual aumenta su ATQ en un <cryo>30%</cryo>. Al cambiar al portador estando en combate, infligirá a los enemigos cercanos Daño en el AdE equivalente al <cryo>420%</cryo> de su ATQ. Este efecto solo puede activarse una vez cada 14 s. Si el portador permanece en uso durante más de 10 s, el efecto de chispa revitalizante se anulará."
+    },
+    "3": {
+      "0": "Tras permanecer en tu equipo pero no en uso durante al menos 5 s, el portador de esta arma obtiene el efecto de “chispa revitalizante”, el cual aumenta su ATQ en un <cryo>35%</cryo>. Al cambiar al portador estando en combate, infligirá a los enemigos cercanos Daño en el AdE equivalente al <cryo>490%</cryo> de su ATQ. Este efecto solo puede activarse una vez cada 14 s. Si el portador permanece en uso durante más de 10 s, el efecto de chispa revitalizante se anulará."
+    },
+    "4": {
+      "0": "Tras permanecer en tu equipo pero no en uso durante al menos 5 s, el portador de esta arma obtiene el efecto de “chispa revitalizante”, el cual aumenta su ATQ en un <cryo>40%</cryo>. Al cambiar al portador estando en combate, infligirá a los enemigos cercanos Daño en el AdE equivalente al <cryo>560%</cryo> de su ATQ. Este efecto solo puede activarse una vez cada 14 s. Si el portador permanece en uso durante más de 10 s, el efecto de chispa revitalizante se anulará."
+    }
+  }
+}

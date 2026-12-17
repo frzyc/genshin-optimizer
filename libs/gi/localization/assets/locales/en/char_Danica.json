@@ -1,0 +1,25 @@
+{
+  "purge_dmg_": "Will to Purge DMG Bonus",
+  "formCond": "Attendant Form",
+  "form": {
+    "guard": "Maid: Royal Guard",
+    "cleaner": "Maid: Cleaner"
+  },
+  "formDesc": {
+    "guard": "Entered after using Will to Protect",
+    "cleaner": "Entered after using Will to Purge"
+  },
+  "anchorCond": "Opponents near the Storm Anchor",
+  "burst": {
+    "hit1Dmg": "1-Hit Electro DMG",
+    "hit1StellarDmg": "1-Hit Stellar-Conduct DMG",
+    "hit5Dmg": "5-Hit Electro DMG",
+    "hit5StellarDmg": "5-Hit Stellar-Conduct DMG"
+  },
+  "a4StacksCond": "Will to Purge uses in Maid: Cleaner form",
+  "c2EdictCond": "Will to Purge used through Cleansing Edict",
+  "c2EdictMult": "Will to Purge DMG multiplier",
+  "c2ChorusCond": "Characters have Raise a Chorus stacks",
+  "c6PurgeCritRate_": "Will to Purge CRIT Rate",
+  "c6PurgeCritDMG_": "Will to Purge CRIT DMG"
+}

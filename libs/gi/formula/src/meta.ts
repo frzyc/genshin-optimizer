@@ -5587,6 +5587,21 @@ export const formulas = {
       },
     },
   },
+  Anastasya: {
+    normal1: {
+      sheet: 'Anastasya',
+      name: 'normal1',
+      tag: {
+        et: 'own',
+        qt: 'formula',
+        q: 'dmg',
+        sheet: 'Anastasya',
+        move: 'normal',
+        ele: 'physical',
+        name: 'normal1',
+      },
+    },
+  },
   AratakiItto: {
     normal_0: {
       sheet: 'AratakiItto',
@@ -11105,6 +11120,20 @@ export const formulas = {
         q: 'param',
         sheet: 'Dahlia',
         name: 'c2_duration',
+      },
+    },
+  },
+  Danica: {
+    normal1: {
+      sheet: 'Danica',
+      name: 'normal1',
+      tag: {
+        et: 'own',
+        qt: 'formula',
+        q: 'dmg',
+        sheet: 'Danica',
+        move: 'normal',
+        name: 'normal1',
       },
     },
   },

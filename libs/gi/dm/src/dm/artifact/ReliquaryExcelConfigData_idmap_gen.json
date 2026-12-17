@@ -2367,6 +2367,86 @@
     15048,
     "FoundrymansCalculus"
   ],
+  "23861": [
+    15049,
+    "ChaliceOfSteadfastness"
+  ],
+  "23862": [
+    15049,
+    "PinionOfOrdainedDuty"
+  ],
+  "23863": [
+    15049,
+    "CrownOfRighteousness"
+  ],
+  "23864": [
+    15049,
+    "BlossomOfGrace"
+  ],
+  "23865": [
+    15049,
+    "SundialOfTheEverfaithful"
+  ],
+  "23866": [
+    15049,
+    "ChaliceOfSteadfastness"
+  ],
+  "23867": [
+    15049,
+    "PinionOfOrdainedDuty"
+  ],
+  "23868": [
+    15049,
+    "CrownOfRighteousness"
+  ],
+  "23869": [
+    15049,
+    "BlossomOfGrace"
+  ],
+  "23870": [
+    15049,
+    "SundialOfTheEverfaithful"
+  ],
+  "23871": [
+    15050,
+    "GobletOfVernalSplendor"
+  ],
+  "23872": [
+    15050,
+    "PlumeOfTheCrystalRill"
+  ],
+  "23873": [
+    15050,
+    "CircletOfTheSunlitFirmament"
+  ],
+  "23874": [
+    15050,
+    "BlossomOfTheEphemeralDawn"
+  ],
+  "23875": [
+    15050,
+    "SundialOfTheLingeringHours"
+  ],
+  "23876": [
+    15050,
+    "GobletOfVernalSplendor"
+  ],
+  "23877": [
+    15050,
+    "PlumeOfTheCrystalRill"
+  ],
+  "23878": [
+    15050,
+    "CircletOfTheSunlitFirmament"
+  ],
+  "23879": [
+    15050,
+    "BlossomOfTheEphemeralDawn"
+  ],
+  "23880": [
+    15050,
+    "SundialOfTheLingeringHours"
+  ],
   "24101": [
     15001,
     "GladiatorsIntoxication"
@@ -5126,6 +5206,166 @@
   "48554": [
     15048,
     "FoundrymansCalculus"
+  ],
+  "49412": [
+    15049,
+    "ChaliceOfSteadfastness"
+  ],
+  "49413": [
+    15049,
+    "ChaliceOfSteadfastness"
+  ],
+  "49422": [
+    15049,
+    "PinionOfOrdainedDuty"
+  ],
+  "49423": [
+    15049,
+    "PinionOfOrdainedDuty"
+  ],
+  "49432": [
+    15049,
+    "CrownOfRighteousness"
+  ],
+  "49433": [
+    15049,
+    "CrownOfRighteousness"
+  ],
+  "49442": [
+    15049,
+    "BlossomOfGrace"
+  ],
+  "49443": [
+    15049,
+    "BlossomOfGrace"
+  ],
+  "49452": [
+    15049,
+    "SundialOfTheEverfaithful"
+  ],
+  "49453": [
+    15049,
+    "SundialOfTheEverfaithful"
+  ],
+  "49513": [
+    15049,
+    "ChaliceOfSteadfastness"
+  ],
+  "49514": [
+    15049,
+    "ChaliceOfSteadfastness"
+  ],
+  "49523": [
+    15049,
+    "PinionOfOrdainedDuty"
+  ],
+  "49524": [
+    15049,
+    "PinionOfOrdainedDuty"
+  ],
+  "49533": [
+    15049,
+    "CrownOfRighteousness"
+  ],
+  "49534": [
+    15049,
+    "CrownOfRighteousness"
+  ],
+  "49543": [
+    15049,
+    "BlossomOfGrace"
+  ],
+  "49544": [
+    15049,
+    "BlossomOfGrace"
+  ],
+  "49553": [
+    15049,
+    "SundialOfTheEverfaithful"
+  ],
+  "49554": [
+    15049,
+    "SundialOfTheEverfaithful"
+  ],
+  "50412": [
+    15050,
+    "GobletOfVernalSplendor"
+  ],
+  "50413": [
+    15050,
+    "GobletOfVernalSplendor"
+  ],
+  "50422": [
+    15050,
+    "PlumeOfTheCrystalRill"
+  ],
+  "50423": [
+    15050,
+    "PlumeOfTheCrystalRill"
+  ],
+  "50432": [
+    15050,
+    "CircletOfTheSunlitFirmament"
+  ],
+  "50433": [
+    15050,
+    "CircletOfTheSunlitFirmament"
+  ],
+  "50442": [
+    15050,
+    "BlossomOfTheEphemeralDawn"
+  ],
+  "50443": [
+    15050,
+    "BlossomOfTheEphemeralDawn"
+  ],
+  "50452": [
+    15050,
+    "SundialOfTheLingeringHours"
+  ],
+  "50453": [
+    15050,
+    "SundialOfTheLingeringHours"
+  ],
+  "50513": [
+    15050,
+    "GobletOfVernalSplendor"
+  ],
+  "50514": [
+    15050,
+    "GobletOfVernalSplendor"
+  ],
+  "50523": [
+    15050,
+    "PlumeOfTheCrystalRill"
+  ],
+  "50524": [
+    15050,
+    "PlumeOfTheCrystalRill"
+  ],
+  "50533": [
+    15050,
+    "CircletOfTheSunlitFirmament"
+  ],
+  "50534": [
+    15050,
+    "CircletOfTheSunlitFirmament"
+  ],
+  "50543": [
+    15050,
+    "BlossomOfTheEphemeralDawn"
+  ],
+  "50544": [
+    15050,
+    "BlossomOfTheEphemeralDawn"
+  ],
+  "50553": [
+    15050,
+    "SundialOfTheLingeringHours"
+  ],
+  "50554": [
+    15050,
+    "SundialOfTheLingeringHours"
   ],
   "51110": [
     10001,

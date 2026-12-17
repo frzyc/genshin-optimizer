@@ -105,6 +105,7 @@ export const weaponIdMap: Record<number | string, WeaponKey> = {
   12433: 'MasterKey',
   12435: 'ForgedByTheGoldenMelody',
   12436: 'BladeOfAtonement',
+  12438: 'BlazingLionfang',
   12501: 'SkywardPride',
   12502: 'WolfsGravestone',
   12503: 'SongOfBrokenPines',
@@ -119,6 +120,7 @@ export const weaponIdMap: Record<number | string, WeaponKey> = {
   12514: 'AThousandBlazingSuns',
   12515: 'GestOfTheMightyWolf',
   12516: 'ATeaspoonOfTranscendence',
+  12517: 'TorrentsOfSpring',
 
   //polearm
   13101: 'BeginnersProtector',
@@ -288,5 +290,6 @@ export const weaponIdMap: Record<number | string, WeaponKey> = {
   15514: 'AstralVulturesCrimsonPlumage',
   15515: 'TheDaybreakChronicles',
   15516: 'GoldenFrostboundOath',
+  15517: 'Silverdawn',
 } as const
 export type WeaponId = keyof typeof weaponIdMap
