@@ -120,6 +120,18 @@ const optConfigSchema = z.object({
   upOptReshapeRolls: zodClampedNumber(2, 4, 2),
   upOptDefine: zodBoolean(),
   upOptDefineSubstats: zodFilteredArray(allSubstatKeys, []),
+  /** Weapon optimization (experimental) */
+  optimizeWeapons: zodBoolean(false),
+  /**
+   * IDs of the weapons the optimizer should test. `undefined` means the user
+   * never changed the selection, in which case only the weapon currently used
+   * by the character is tested.
+   */
+  weaponSelection: z.array(z.string()).optional().catch(undefined),
+  /** Allow weapons equipped on characters outside of the current team */
+  useOtherCharWeapons: zodBoolean(true),
+  /** Allow weapons used by teammates of the current team */
+  useTeammateWeapons: zodBoolean(false),
 })
 export type OptConfig = z.infer<typeof optConfigSchema>
 
@@ -144,6 +156,7 @@ export class OptConfigDataManager extends DataManager<
     const { upOptReshapeRolls } = data
     let {
       artExclusion,
+      weaponSelection,
       excludedLocations,
       generatedBuildListId,
       levelLow,
@@ -156,6 +169,12 @@ export class OptConfigDataManager extends DataManager<
     artExclusion = [...new Set(artExclusion)].filter((id) =>
       this.database.arts.keys.includes(id)
     )
+
+    // Business logic: filter weaponSelection to only IDs that exist in database
+    if (weaponSelection)
+      weaponSelection = [...new Set(weaponSelection)].filter((id) =>
+        this.database.weapons.keys.includes(id)
+      )
 
     // Business logic: filter excludedLocations to valid chars, exclude self
     excludedLocations = excludedLocations
@@ -196,6 +215,7 @@ export class OptConfigDataManager extends DataManager<
     return {
       ...data,
       artExclusion,
+      weaponSelection,
       excludedLocations,
       generatedBuildListId,
       levelLow,
@@ -223,6 +243,7 @@ export class OptConfigDataManager extends DataManager<
       useExcludedArts,
       excludedLocations,
       artExclusion,
+      weaponSelection,
       generatedBuildListId,
       ...rest
     } = optConfig

@@ -69,6 +69,13 @@ export class GOSolver extends WorkerCoordinator<WorkerCommand, WorkerResult> {
     })
 
     this.notifiedBroadcast(this.preprocess(problem))
+    const { initialThreshold } = problem
+    if (
+      initialThreshold !== undefined &&
+      Number.isFinite(initialThreshold) &&
+      !problem.plotBase
+    )
+      this.broadcast({ command: 'threshold', threshold: initialThreshold })
   }
 
   async solve() {
