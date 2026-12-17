@@ -10475,17 +10475,18 @@ export const formulaCatalog = {
     },
   },
   Claret: {
-    standardDmgInst: {
+    sharpDmgInst: {
       sheet: 'Claret',
-      name: 'standardDmgInst',
+      name: 'sharpDmgInst',
       dims: {
-        standardDmg: {
+        sharpDmg: {
           et: 'own',
           qt: 'formula',
-          q: 'standardDmg',
+          q: 'sharpDmg',
           sheet: 'Claret',
           attribute: 'electric',
-          name: 'standardDmgInst',
+          damageType1: 'sharp',
+          name: 'sharpDmgInst',
         },
       },
       exposeInProd: true,
@@ -51674,17 +51675,18 @@ export const formulaCatalog = {
     },
   },
   Sunbringer: {
-    standardDmgInst: {
+    sharpDmgInst: {
       sheet: 'Sunbringer',
-      name: 'standardDmgInst',
+      name: 'sharpDmgInst',
       dims: {
-        standardDmg: {
+        sharpDmg: {
           et: 'own',
           qt: 'formula',
-          q: 'standardDmg',
+          q: 'sharpDmg',
           sheet: 'Sunbringer',
           attribute: 'fire',
-          name: 'standardDmgInst',
+          damageType1: 'sharp',
+          name: 'sharpDmgInst',
         },
       },
       exposeInProd: true,

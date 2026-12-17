@@ -82,6 +82,18 @@ charBaseUiSheet.push(
       title: <ColorText color={attr}>{elementalData[attr]} Damage</ColorText>,
     })
   ),
+  ...allAttributeKeys.map(
+    (attr): TagField => ({
+      fieldRef: {
+        et: 'own',
+        qt: 'formula',
+        q: 'sharpDmg',
+        attribute: attr,
+        name: 'sharpDmgInst',
+      },
+      title: <ColorText color={attr}>{elementalData[attr]} Damage</ColorText>,
+    })
+  ),
   // elemental dmg with dmg types
   ...allAttributeKeys.flatMap((attr) =>
     specificDmgTypeKeys.map(
