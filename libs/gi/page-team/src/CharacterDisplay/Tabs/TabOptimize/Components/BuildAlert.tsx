@@ -3,6 +3,7 @@ import type { WeaponKey } from '@genshin-optimizer/gi/consts'
 import { WeaponName } from '@genshin-optimizer/gi/ui'
 import { Alert, Grid, LinearProgress, styled, Typography } from '@mui/material'
 import type { ReactNode } from 'react'
+import { Trans, useTranslation } from 'react-i18next'
 
 export const warningBuildNumber = 10000000
 export type BuildStatus = {
@@ -50,6 +51,7 @@ export default function BuildAlert({
   status: BuildStatus
   characterName: ReactNode
 }) {
+  const { t } = useTranslation('page_character_optimize')
   const multiWeapon = weaponsTotal > 1
   const hasTotal = multiWeapon || Number.isFinite(total)
 
@@ -121,10 +123,16 @@ export default function BuildAlert({
         <>
           {title}
           <Typography>
-            Weapon{' '}
-            <Monospace>
-              {Math.min(weaponsDone + 1, weaponsTotal)}/{weaponsTotal}
-            </Monospace>
+            <Trans
+              t={t}
+              i18nKey="weaponOpt.progress.weapon"
+              values={{
+                current: Math.min(weaponsDone + 1, weaponsTotal),
+                total: weaponsTotal,
+              }}
+            >
+              Weapon <Monospace>{'{{current}}/{{total}}'}</Monospace>
+            </Trans>
             {currentWeaponKey && (
               <>
                 : <WeaponName weaponKey={currentWeaponKey} />
@@ -148,7 +156,13 @@ export default function BuildAlert({
         {multiWeapon && (
           <>
             {' '}
-            across <Monospace>{weaponsTotal}</Monospace> weapons
+            <Trans
+              t={t}
+              i18nKey="weaponOpt.progress.acrossWeapons"
+              values={{ count: weaponsTotal }}
+            >
+              across <Monospace>{'{{count}}'}</Monospace> weapons
+            </Trans>
           </>
         )}
         . {skippedText}

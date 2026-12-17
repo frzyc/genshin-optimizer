@@ -5,7 +5,6 @@ import {
 } from '@genshin-optimizer/common/database-ui'
 import {
   useBoolState,
-  useForceUpdate,
   useMediaQueryUp,
 } from '@genshin-optimizer/common/react-util'
 import {
@@ -44,7 +43,6 @@ import {
   useGeneratedBuildList,
   useOptConfig,
   useTeammateArtifactIds,
-  useTeammateWeaponIds,
   useWeapon,
 } from '@genshin-optimizer/gi/db-ui'
 import type { OptProblemInput, SolverBuild } from '@genshin-optimizer/gi/solver'
@@ -129,7 +127,7 @@ import UseEquipped from './Components/UseEquipped'
 import { UseTeammateArt } from './Components/UseTeammateArt'
 import WeaponConfig from './Components/WeaponConfig'
 import ScalesWith from './ScalesWith'
-import { dedupeWeapons, filterWeapons, getUsableWeapons } from './weaponPool'
+import { useWeaponPool } from './useWeaponPool'
 
 type WeaponSolverBuild = SolverBuild & { weaponId: string }
 
@@ -255,67 +253,14 @@ export default function TabBuild() {
       ),
     [filteredArts]
   )
-  const allWeapons = useDataManagerValues(database.weapons)
-  const usableWeapons = useMemo(
-    () => getUsableWeapons(allWeapons, characterKey),
-    [allWeapons, characterKey]
-  )
-  // Weapon currently used by this loadout. Recomputed when any weapon changes
-  // (equipping changes weapon locations) and when the loadout's build/TC
-  // changes (e.g. changing the weapon of a saved build).
-  const [loadoutDirty, setLoadoutDirty] = useForceUpdate()
-  useEffect(
-    () => database.teams.followLoadoutDatum(loadoutDatum, setLoadoutDirty),
-    [database, loadoutDatum, setLoadoutDirty]
-  )
-  const currentWeaponId = useMemo(
-    () =>
-      loadoutDirty &&
-      allWeapons &&
-      database.teams.getLoadoutWeapon(loadoutDatum).id,
-    [loadoutDirty, allWeapons, database, loadoutDatum]
-  )
-  const teammateWeaponIds = useTeammateWeaponIds()
-  /**
-   * Weapons the optimizer will try, deduplicated (identical weapons give
-   * identical results) and ordered so that the strongest candidates go first.
-   */
-  const getWeaponCandidates = useCallback(
-    (optConfig: OptConfig, currentWeaponId?: string) =>
-      dedupeWeapons(
-        filterWeapons(
-          usableWeapons,
-          optConfig,
-          currentWeaponId,
-          characterKey,
-          teammateWeaponIds
-        ),
-        characterKey,
-        currentWeaponId
-      ),
-    [usableWeapons, characterKey, teammateWeaponIds]
-  )
-  const weaponCandidateCount = useMemo(
-    () => getWeaponCandidates(deferredBuildSetting, currentWeaponId).length,
-    [getWeaponCandidates, deferredBuildSetting, currentWeaponId]
-  )
-  const selectedWeaponCount = useMemo(
-    () =>
-      filterWeapons(
-        usableWeapons,
-        deferredBuildSetting,
-        currentWeaponId,
-        characterKey,
-        teammateWeaponIds
-      ).length,
-    [
-      usableWeapons,
-      deferredBuildSetting,
-      currentWeaponId,
-      characterKey,
-      teammateWeaponIds,
-    ]
-  )
+  const {
+    usableWeapons,
+    currentWeaponId,
+    teammateWeaponIds,
+    getWeaponCandidates,
+    weaponCandidateCount,
+    selectedWeaponCount,
+  } = useWeaponPool(characterKey, loadoutDatum, deferredBuildSetting)
   const artEntries = useDataManagerEntries(database.arts)
   const { levelTotal, allowListTotal, excludedTotal, teammateBuildTotal } =
     useMemo(() => {
