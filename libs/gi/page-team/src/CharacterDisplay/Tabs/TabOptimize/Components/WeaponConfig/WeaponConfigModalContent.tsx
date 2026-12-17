@@ -4,11 +4,15 @@ import {
   SqBadge,
 } from '@genshin-optimizer/common/ui'
 import type { CharacterKey } from '@genshin-optimizer/gi/consts'
-import { charKeyToLocCharKey } from '@genshin-optimizer/gi/consts'
+import {
+  charKeyToLocCharKey,
+  charKeyToLocGenderedCharKey,
+} from '@genshin-optimizer/gi/consts'
 import type { ICachedWeapon } from '@genshin-optimizer/gi/db'
 import {
   TeamCharacterContext,
   useDatabase,
+  useDBMeta,
   useOptConfig,
 } from '@genshin-optimizer/gi/db-ui'
 import { getWeaponStat } from '@genshin-optimizer/gi/stats'
@@ -66,7 +70,12 @@ export function WeaponConfigModalContent({
   setOptimizeWeapons: (v: boolean) => void
   condStatus: WeaponCondStatus
 }) {
-  const { t } = useTranslation('page_character_optimize')
+  const { t } = useTranslation([
+    'page_character_optimize',
+    'weaponNames_gen',
+    'charNames_gen',
+  ])
+  const { gender } = useDBMeta()
   const database = useDatabase()
   const {
     teamCharId,
@@ -114,15 +123,25 @@ export function WeaponConfigModalContent({
     const term = deferredSearch.trim().toLowerCase()
     if (!term) return sortedWeapons
     return sortedWeapons.filter((w) => {
-      // Match on key ("FavoniusSword") and on the spaced name ("favonius sword")
-      const key = w.key.toLowerCase()
-      const spaced = w.key.replace(/([a-z])([A-Z])/g, '$1 $2').toLowerCase()
-      const loc = w.location
-        ? database.chars.LocationToCharacterKey(w.location).toLowerCase()
-        : ''
-      return key.includes(term) || spaced.includes(term) || loc.includes(term)
+      // Match on the displayed (translated) weapon and owner names, and also
+      // on the keys ("FavoniusSword" / "favonius sword")
+      const owner = w.location
+        ? database.chars.LocationToCharacterKey(w.location)
+        : undefined
+      const texts = [
+        w.key,
+        w.key.replace(/([a-z])([A-Z])/g, '$1 $2'),
+        t(`weaponNames_gen:${w.key}`),
+        ...(owner
+          ? [
+              owner,
+              t(`charNames_gen:${charKeyToLocGenderedCharKey(owner, gender)}`),
+            ]
+          : []),
+      ]
+      return texts.some((text) => text.toLowerCase().includes(term))
     })
-  }, [sortedWeapons, deferredSearch, database])
+  }, [sortedWeapons, deferredSearch, database, t, gender])
 
   // Bulk selections skip blocked weapons (teammate / other character)
   const toggleRarity = useCallback(
@@ -241,8 +260,9 @@ export function WeaponConfigModalContent({
             />
             <ButtonGroup size="small" disabled={disabled}>
               {rarityQuickSelect.map((r) => {
+                // Same eligible weapons as toggleRarity (blocked ones skipped)
                 const ofRarity = usableWeapons.filter(
-                  (w) => getWeaponStat(w.key).rarity === r
+                  (w) => getWeaponStat(w.key).rarity === r && !isBlocked(w)
                 )
                 const all =
                   !!ofRarity.length &&

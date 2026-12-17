@@ -514,9 +514,13 @@ export default function TabBuild() {
         if (isCancelled) throw cancellationError
 
         const weaponProblem = i === 0 ? firstProblem : getWeaponProblem(weapon)
+        // Abort instead of skipping, so that a partial comparison is never
+        // saved as a complete one (the previous build list is kept)
         if (!weaponProblem) {
-          status.weaponsDone = i + 1
-          continue
+          console.warn(
+            `Weapon optimization aborted: no problem for ${weapon?.key}`
+          )
+          throw cancellationError
         }
         const { problem, weaponId } = weaponProblem
 
@@ -1259,7 +1263,10 @@ function CopyTcButton({ build }: { build: GeneratedBuild }) {
   } = useContext(TeamCharacterContext)
 
   const toTc = () => {
-    const weapon = database.teams.getLoadoutWeapon(loadoutDatum)
+    // Use the weapon the build was generated with, if it still exists
+    const weapon =
+      (build.weaponId && database.weapons.get(build.weaponId)) ||
+      database.teams.getLoadoutWeapon(loadoutDatum)
     const buildTcId = database.buildTcs.newFromBuild(
       characterKey,
       weapon,
