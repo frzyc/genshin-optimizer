@@ -52,7 +52,8 @@ const sheet = registerWengine(
   ),
   registerBuff(
     'cond_crit_dmg_',
-    teamBuff.combat.crit_dmg_.add(
+    teamBuff.combat.crit_dmg_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         cmpGE(

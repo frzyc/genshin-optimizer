@@ -23,7 +23,8 @@ const sheet = registerWengine(
   // Conditional buffs
   registerBuff(
     'impact_',
-    teamBuff.combat.impact_.add(
+    teamBuff.combat.impact_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         exSpecialUsed.ifOn(subscript(phase, dm.impact_))

@@ -37,21 +37,24 @@ const sheet = registerWengine(
   ),
   registerBuff(
     'passive_atk_',
-    teamBuff.combat.atk_.add(
+    teamBuff.combat.atk_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(key, percent(subscript(phase, dm.atk_)))
     ),
     showSpecialtyAndEquipped(key)
   ),
   registerBuff(
     'passive_hp_',
-    teamBuff.combat.hp_.add(
+    teamBuff.combat.hp_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(key, percent(subscript(phase, dm.hp_)))
     ),
     showSpecialtyAndEquipped(key)
   ),
   registerBuff(
     'cond_crit_dmg_',
-    teamBuff.combat.crit_dmg_.add(
+    teamBuff.combat.crit_dmg_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         activateExtendEtherVeil.ifOn(percent(subscript(phase, dm.crit_dmg_)))

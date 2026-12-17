@@ -39,7 +39,8 @@ const sheet = registerWengine(
   ),
   registerBuff(
     'aftershock_team_anomProf',
-    teamBuff.combat.anomProf.add(
+    teamBuff.combat.anomProf.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         aftershock.ifOn(subscript(phase, dm.anomProf))

@@ -40,7 +40,8 @@ const sheet = registerWengine(
   // Conditional buffs
   registerBuff(
     'cond_laceration_dmg_',
-    teamBuff.combat.laceration_dmg_.add(
+    teamBuff.combat.laceration_dmg_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         grantsShield.ifOn(percent(subscript(phase, dm.laceration_dmg_)))
@@ -51,7 +52,8 @@ const sheet = registerWengine(
   ),
   registerBuff(
     'cond_common_dmg_',
-    teamBuff.combat.common_dmg_.add(
+    teamBuff.combat.common_dmg_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         prod(aftershocks, percent(subscript(phase, dm.common_dmg_)))

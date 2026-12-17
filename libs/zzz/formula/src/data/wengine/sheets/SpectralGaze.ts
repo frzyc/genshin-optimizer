@@ -37,7 +37,8 @@ const sheet = registerWengine(
   // Conditional buffs
   registerBuff(
     'cond_defRed_',
-    enemyDebuff.common.defRed_.add(
+    enemyDebuff.common.defRed_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         hit_aftershock_electric.ifOn(subscript(phase, dm.defRed_))

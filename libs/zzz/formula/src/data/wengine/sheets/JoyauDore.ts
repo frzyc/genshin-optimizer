@@ -74,7 +74,8 @@ const sheet = registerWengine(
   ),
   registerBuff(
     'cond_anomProf',
-    teamBuff.combat.anomProf.add(
+    teamBuff.combat.anomProf.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         cmpEq(

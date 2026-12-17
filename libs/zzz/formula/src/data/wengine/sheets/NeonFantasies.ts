@@ -37,7 +37,8 @@ const sheet = registerWengine(
   ),
   registerBuff(
     'cond_common_dmg_',
-    teamBuff.combat.common_dmg_.add(
+    teamBuff.combat.common_dmg_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         prod(ether_exSpecial_basic, percent(subscript(phase, dm.common_dmg_)))
