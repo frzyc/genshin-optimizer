@@ -24,12 +24,16 @@ import {
   objPathValue,
   range,
 } from '@genshin-optimizer/common/util'
-import type { CharacterKey } from '@genshin-optimizer/gi/consts'
+import type { CharacterKey, WeaponKey } from '@genshin-optimizer/gi/consts'
 import {
   allArtifactSlotKeys,
   charKeyToLocCharKey,
 } from '@genshin-optimizer/gi/consts'
-import type { GeneratedBuild, OptConfig } from '@genshin-optimizer/gi/db'
+import type {
+  GeneratedBuild,
+  ICachedWeapon,
+  OptConfig,
+} from '@genshin-optimizer/gi/db'
 import { maxBuildsToShowList } from '@genshin-optimizer/gi/db'
 import {
   TeamCharacterContext,
@@ -41,7 +45,7 @@ import {
   useTeammateArtifactIds,
   useWeapon,
 } from '@genshin-optimizer/gi/db-ui'
-import type { OptProblemInput } from '@genshin-optimizer/gi/solver'
+import type { OptProblemInput, SolverBuild } from '@genshin-optimizer/gi/solver'
 import { GOSolver, mergeBuilds, mergePlot } from '@genshin-optimizer/gi/solver'
 import { compactArtifacts } from '@genshin-optimizer/gi/solver-tc'
 import {
@@ -121,7 +125,11 @@ import OptimizationTargetSelector from './Components/OptimizationTargetSelector'
 import StatFilterCard from './Components/StatFilterCard'
 import UseEquipped from './Components/UseEquipped'
 import { UseTeammateArt } from './Components/UseTeammateArt'
+import WeaponConfig from './Components/WeaponConfig'
 import ScalesWith from './ScalesWith'
+import { useWeaponPool } from './useWeaponPool'
+
+type WeaponSolverBuild = SolverBuild & { weaponId: string }
 
 function initBuildStatus(): BuildStatus {
   return {
@@ -245,6 +253,14 @@ export default function TabBuild() {
       ),
     [filteredArts]
   )
+  const {
+    usableWeapons,
+    currentWeaponId,
+    teammateWeaponIds,
+    getWeaponCandidates,
+    weaponCandidateCount,
+    selectedWeaponCount,
+  } = useWeaponPool(characterKey, loadoutDatum, deferredBuildSetting)
   const artEntries = useDataManagerEntries(database.arts)
   const { levelTotal, allowListTotal, excludedTotal, teammateBuildTotal } =
     useMemo(() => {
@@ -318,6 +334,7 @@ export default function TabBuild() {
       mainStatAssumptionLevel,
       allowPartial,
       maxBuildsToShow,
+      optimizeWeapons,
     } = buildSetting
     if (!characterKey || !optimizationTarget) return
     if (notificationRef.current) Notification?.requestPermission()
@@ -331,63 +348,123 @@ export default function TabBuild() {
       allowPartial
     )
 
-    const teamData = getTeamData(
-      database,
-      teamId,
-      teamCharId,
-      mainStatAssumptionLevel,
-      []
-    )
-    if (!teamData) return
-    const workerData = uiDataForTeam(teamData.teamData, gender, activeCharKey)[
-      characterKey
-    ]?.target.data[0]
-    if (!workerData) return
-    Object.assign(workerData, mergeData([workerData, dynamicData])) // Mark art fields as dynamic
-    const unoptimizedOptimizationTargetNode = objPathValue(
-      workerData.display ?? {},
-      optimizationTarget
-    ) as NumNode | undefined
-    if (!unoptimizedOptimizationTargetNode) return
-    const targetNode = unoptimizedOptimizationTargetNode
-    const valueFilter = statFilterToNumNode(workerData, statFilters)
+    // Weapons to test. `undefined` means "use the loadout weapon", which keeps
+    // the original (single weapon) behaviour.
+    const currentWeapon = database.teams.getLoadoutWeapon(loadoutDatum)
+    let weaponCandidates: Array<ICachedWeapon | undefined> = [undefined]
+    if (optimizeWeapons) {
+      const weapons = getWeaponCandidates(buildSetting, currentWeapon.id)
+      if (weapons.length) weaponCandidates = weapons
+    }
+
+    type WeaponProblem = {
+      weaponId: string
+      problem: OptProblemInput
+      targetNode: NumNode
+      plotBaseNumNode: NumNode | undefined
+    }
+    // Builds the solver problem for a given weapon
+    const getWeaponProblem = (
+      weapon: ICachedWeapon | undefined
+    ): WeaponProblem | undefined => {
+      const teamData = getTeamData(
+        database,
+        teamId,
+        teamCharId,
+        mainStatAssumptionLevel,
+        [],
+        weapon
+      )
+      if (!teamData) return undefined
+      const workerData = uiDataForTeam(
+        teamData.teamData,
+        gender,
+        activeCharKey
+      )[characterKey]?.target.data[0]
+      if (!workerData) return undefined
+      Object.assign(workerData, mergeData([workerData, dynamicData])) // Mark art fields as dynamic
+      const unoptimizedOptimizationTargetNode = objPathValue(
+        workerData.display ?? {},
+        optimizationTarget
+      ) as NumNode | undefined
+      if (!unoptimizedOptimizationTargetNode) return undefined
+      const valueFilter = statFilterToNumNode(workerData, statFilters)
+
+      const unoptimizedNodes = [
+        ...valueFilter.map((x) => x.value),
+        unoptimizedOptimizationTargetNode,
+      ]
+      const minimum = [
+        ...valueFilter.map((x) => x.minimum),
+        Number.NEGATIVE_INFINITY,
+      ]
+      const plotBaseNumNode: NumNode | undefined =
+        plotBase && objPathValue(workerData.display ?? {}, plotBase)
+      if (plotBaseNumNode) {
+        unoptimizedNodes.push(plotBaseNumNode)
+        minimum.push(Number.NEGATIVE_INFINITY)
+      }
+
+      const nodes = optimize(
+        unoptimizedNodes,
+        workerData,
+        ({ path: [p] }) => p !== 'dyn'
+      )
+      const plotBaseNode = plotBaseNumNode ? nodes.pop() : undefined
+      const optimizationTargetNode = nodes.pop()!
+
+      return {
+        weaponId: (weapon ?? currentWeapon).id,
+        targetNode: unoptimizedOptimizationTargetNode,
+        plotBaseNumNode,
+        problem: {
+          arts: split,
+          optimizationTarget: optimizationTargetNode,
+          exclusion: artSetExclusion,
+          constraints: nodes.map((value, i) => ({ value, min: minimum[i] })),
+          topN: maxBuildsToShow,
+          plotBase: plotBaseNode,
+        },
+      }
+    }
+
+    // Build the problems of all weapons before starting, so that they all use
+    // the same team state (e.g. bonus stats edited during the run do not
+    // affect later weapons). If any of them is invalid, nothing is started and
+    // the previous build list is kept.
+    const weaponProblems: WeaponProblem[] = []
+    for (const weapon of weaponCandidates) {
+      const weaponProblem = getWeaponProblem(weapon)
+      if (!weaponProblem) {
+        if (weaponCandidates.length > 1)
+          console.warn(
+            `Weapon optimization aborted: no problem for ${weapon?.key}`
+          )
+        return
+      }
+      weaponProblems.push(weaponProblem)
+    }
+    const [firstProblem] = weaponProblems
 
     setChartData(undefined)
 
-    const cancelled = new Promise<void>((r) => (cancelToken.current = r))
+    let isCancelled = false
+    const cancelled = new Promise<void>((r) => {
+      cancelToken.current = () => {
+        isCancelled = true
+        r()
+      }
+    })
 
-    const unoptimizedNodes = [
-      ...valueFilter.map((x) => x.value),
-      unoptimizedOptimizationTargetNode,
-    ]
-    const minimum = [
-      ...valueFilter.map((x) => x.minimum),
-      Number.NEGATIVE_INFINITY,
-    ]
-    const plotBaseNumNode: NumNode =
-      plotBase && objPathValue(workerData.display ?? {}, plotBase)
-    if (plotBaseNumNode) {
-      unoptimizedNodes.push(plotBaseNumNode)
-      minimum.push(Number.NEGATIVE_INFINITY)
-    }
-
-    const nodes = optimize(
-      unoptimizedNodes,
-      workerData,
-      ({ path: [p] }) => p !== 'dyn'
-    )
-    const plotBaseNode = plotBaseNumNode ? nodes.pop() : undefined
-    const optimizationTargetNode = nodes.pop()!
-
-    const problem: OptProblemInput = {
-      arts: split,
-      optimizationTarget: optimizationTargetNode,
-      exclusion: artSetExclusion,
-      constraints: nodes.map((value, i) => ({ value, min: minimum[i] })),
-
-      topN: maxBuildsToShow,
-      plotBase: plotBaseNode,
-    }
+    const newSolverStatus = () => ({
+      tested: 0,
+      failed: 0,
+      skipped: 0,
+      total: Number.NaN,
+      testedPerSecond: 0,
+      skippedPerSecond: 0,
+    })
+    // Accumulated status of the weapons that are already done
     const status: Omit<BuildStatus, 'type'> = {
       tested: 0,
       failed: 0,
@@ -396,24 +473,123 @@ export default function TabBuild() {
       testedPerSecond: 0,
       skippedPerSecond: 0,
       startTime: performance.now(),
+      weaponsTotal: weaponCandidates.length,
+      weaponsDone: 0,
+    }
+    let currentStatus = newSolverStatus()
+    let currentWeaponKey: WeaponKey = (weaponCandidates[0] ?? currentWeapon).key
+    const getCombinedStatus = (): Omit<BuildStatus, 'type'> => {
+      const curTotal = Number.isFinite(currentStatus.total)
+        ? currentStatus.total
+        : 0
+      // NaN until a total is known, like the single solver status
+      const hasTotal =
+        !!status.weaponsDone || Number.isFinite(currentStatus.total)
+      const curProgress =
+        curTotal > 0
+          ? Math.min(
+              1,
+              (currentStatus.tested + currentStatus.skipped) / curTotal
+            )
+          : 0
+      const tested = status.tested + currentStatus.tested
+      const skipped = status.skipped + currentStatus.skipped
+      // With several weapons each solver runs briefly and its per-second rate
+      // starts at 0 every time, so show the average since the start instead
+      const elapsed =
+        (performance.now() - (status.startTime ?? performance.now())) / 1000
+      const multiWeapon = weaponCandidates.length > 1
+      return {
+        ...status,
+        tested,
+        failed: status.failed + currentStatus.failed,
+        skipped,
+        total: hasTotal ? status.total + curTotal : Number.NaN,
+        testedPerSecond: multiWeapon
+          ? elapsed > 0
+            ? tested / elapsed
+            : 0
+          : currentStatus.testedPerSecond,
+        skippedPerSecond: multiWeapon
+          ? elapsed > 0
+            ? skipped / elapsed
+            : 0
+          : currentStatus.skippedPerSecond,
+        currentWeaponKey,
+        weaponProgress:
+          ((status.weaponsDone ?? 0) + curProgress) /
+          Math.max(1, weaponCandidates.length),
+      }
     }
     const statusUpdateTimer = setInterval(
-      () => setBuildStatus({ type: 'active', ...status }),
+      () => setBuildStatus({ type: 'active', ...getCombinedStatus() }),
       100
     )
 
     const cancellationError = new Error()
     try {
-      const solver = new GOSolver(problem, status, maxWorkers)
-      cancelled.then(() => solver.cancel(cancellationError))
+      let mergedBuilds: WeaponSolverBuild[] = []
+      const plots: Partial<Record<number, WeaponSolverBuild>>[] = []
+      const { targetNode, plotBaseNumNode } = firstProblem
 
-      const results = await solver.solve()
-      solver.cancel() // Done using `solver`
+      for (let i = 0; i < weaponCandidates.length; i++) {
+        if (isCancelled) throw cancellationError
+        const weapon = weaponCandidates[i]
+        currentWeaponKey = (weapon ?? currentWeapon).key
+        currentStatus = newSolverStatus()
+        // Let the UI update between weapons
+        await new Promise((r) => setTimeout(r))
+        if (isCancelled) throw cancellationError
+
+        const { problem, weaponId } = weaponProblems[i]
+
+        // Anything below the current N-th best build (over all the weapons
+        // tested so far) can never make it to the final list.
+        const initialThreshold =
+          mergedBuilds.length >= maxBuildsToShow
+            ? mergedBuilds[maxBuildsToShow - 1].value
+            : undefined
+
+        const solver = new GOSolver(
+          { ...problem, initialThreshold },
+          currentStatus,
+          maxWorkers
+        )
+        cancelled.then(() => solver.cancel(cancellationError))
+
+        const results = await solver.solve()
+        solver.cancel() // Done using `solver`
+
+        mergedBuilds = mergeBuilds(
+          [
+            mergedBuilds,
+            ...results.map((x) => x.builds.map((b) => ({ ...b, weaponId }))),
+          ],
+          maxBuildsToShow
+        )
+        if (plotBaseNumNode)
+          for (const { plotData } of results) {
+            const tagged: Partial<Record<number, WeaponSolverBuild>> = {}
+            for (const [k, b] of Object.entries(plotData ?? {}) as Array<
+              [string, SolverBuild | undefined]
+            >)
+              if (b) tagged[Number(k)] = { ...b, weaponId }
+            plots.push(tagged)
+          }
+
+        status.tested += currentStatus.tested
+        status.failed += currentStatus.failed
+        status.skipped += currentStatus.skipped
+        if (Number.isFinite(currentStatus.total))
+          status.total += currentStatus.total
+        status.weaponsDone = i + 1
+        currentStatus = newSolverStatus()
+        currentStatus.total = 0
+      }
 
       cancelToken.current = () => {}
-      const weaponId = database.teams.getLoadoutWeapon(loadoutDatum).id
       if (plotBaseNumNode) {
-        const plotData = mergePlot(results.map((x) => x.plotData!))
+        const plotData = mergePlot(plots)
         const solverBuilds = Object.values(plotData)
         const targetNodeinfo = targetNode.info && resolveInfo(targetNode.info)
         const plotBaseNumNodeInfo =
@@ -433,7 +609,7 @@ export default function TabBuild() {
           plotNode: plotBaseNumNode,
           data: solverBuilds
             .filter(notEmpty)
-            .map(({ value, plot, artifactIds }) => ({
+            .map(({ value, plot, artifactIds, weaponId }) => ({
               artifactIds: objKeyMap(allArtifactSlotKeys, (slotKey) =>
                 artifactIds.find(
                   (aId) => database.arts.get(aId)?.slotKey === slotKey
@@ -445,10 +621,7 @@ export default function TabBuild() {
             })),
         })
       }
-      const builds = mergeBuilds(
-        results.map((x) => x.builds),
-        maxBuildsToShow
-      )
+      const builds = mergedBuilds
       if (process.env['NODE_ENV'] === 'development')
         console.log('Build Result', builds)
 
@@ -459,14 +632,14 @@ export default function TabBuild() {
               (aId) => database.arts.get(aId)?.slotKey === slotKey
             )
           ),
-          weaponId,
+          weaponId: build.weaponId,
         })),
         buildDate: Date.now(),
       })
 
       setTimeout(async () => {
         // Using a ref because a user can cancel the notification while the build is going.
-        if (results && notificationRef.current) {
+        if (notificationRef.current) {
           audio.play()
           if (!tabFocused.current)
             if (Notification?.permission === 'granted')
@@ -490,11 +663,14 @@ export default function TabBuild() {
       status.failed = 0
       status.skipped = 0
       status.total = 0
+      currentStatus = newSolverStatus()
+      currentStatus.total = 0
     } finally {
       clearInterval(statusUpdateTimer)
+      cancelToken.current = () => {}
       setBuildStatus({
         type: 'inactive',
-        ...status,
+        ...getCombinedStatus(),
         finishTime: performance.now(),
       })
     }
@@ -502,6 +678,7 @@ export default function TabBuild() {
     buildSetting,
     characterKey,
     getFilteredArts,
+    getWeaponCandidates,
     database,
     teamId,
     teamCharId,
@@ -689,6 +866,14 @@ export default function TabBuild() {
             gap: 1,
           }}
         >
+          <WeaponConfig
+            disabled={generatingBuilds}
+            usableWeapons={usableWeapons}
+            currentWeaponId={currentWeaponId}
+            teammateWeaponIds={teammateWeaponIds}
+            selectedWeaponCount={selectedWeaponCount}
+            weaponCandidateCount={weaponCandidateCount}
+          />
           <ArtifactSetConfig disabled={generatingBuilds} />
 
           {/* use equipped */}
@@ -1097,7 +1282,10 @@ function CopyTcButton({ build }: { build: GeneratedBuild }) {
   } = useContext(TeamCharacterContext)
 
   const toTc = () => {
-    const weapon = database.teams.getLoadoutWeapon(loadoutDatum)
+    // Use the weapon the build was generated with, if it still exists
+    const weapon =
+      (build.weaponId && database.weapons.get(build.weaponId)) ||
+      database.teams.getLoadoutWeapon(loadoutDatum)
     const buildTcId = database.buildTcs.newFromBuild(
       characterKey,
       weapon,
