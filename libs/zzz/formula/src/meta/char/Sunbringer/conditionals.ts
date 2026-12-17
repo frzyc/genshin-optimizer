@@ -1,22 +1,9 @@
 // WARNING: Generated file, do not modify
 export const conditionals = {
-  boolConditional: {
+  allWishedUnited: {
     sheet: 'Sunbringer',
-    name: 'boolConditional',
+    name: 'allWishedUnited',
     type: 'bool',
   },
-  listConditional: {
-    sheet: 'Sunbringer',
-    name: 'listConditional',
-    type: 'list',
-    list: ['val1', 'val2'],
-  },
-  numConditional: {
-    sheet: 'Sunbringer',
-    name: 'numConditional',
-    type: 'num',
-    int_only: true,
-    min: 0,
-    max: 2,
-  },
+  eternalDay: { sheet: 'Sunbringer', name: 'eternalDay', type: 'bool' },
 } as const

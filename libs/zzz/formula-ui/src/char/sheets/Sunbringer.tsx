@@ -1,25 +1,66 @@
 import type { CharacterKey } from '@genshin-optimizer/zzz/consts'
 import { Sunbringer } from '@genshin-optimizer/zzz/formula'
 import { trans } from '../../util'
-import { createBaseSheet } from '../sheetUtil'
+import { createBaseSheet, fieldForBuff } from '../sheetUtil'
 
 const key: CharacterKey = 'Sunbringer'
-// TODO: Cleanup
-// biome-ignore lint/suspicious/noTsIgnore: temp
-//@ts-ignore
-// biome-ignore lint/correctness/noUnusedVariables: temp
 const [, ch] = trans('char', key)
-// TODO: Cleanup
-// biome-ignore lint/suspicious/noTsIgnore: temp
-//@ts-ignore
-// biome-ignore lint/correctness/noUnusedVariables: temp
 const cond = Sunbringer.conditionals
-// TODO: Cleanup
-// biome-ignore lint/suspicious/noTsIgnore: temp
-//@ts-ignore
-// biome-ignore lint/correctness/noUnusedVariables: temp
 const buff = Sunbringer.buffs
 
-const sheet = createBaseSheet(key)
+const sheet = createBaseSheet(key, {
+  core: [
+    {
+      type: 'fields',
+      fields: [fieldForBuff(buff.core_initial_crit_)],
+    },
+    {
+      type: 'conditional',
+      conditional: {
+        label: ch('eternalDay'),
+        metadata: cond.eternalDay,
+        fields: [
+          fieldForBuff(buff.core_crit_),
+          fieldForBuff(buff.core_defIgn_),
+        ],
+      },
+    },
+    {
+      type: 'fields',
+      fields: [
+        fieldForBuff(buff.core_dazeInc_),
+        fieldForBuff(buff.core_assistFollowUp_dmg_),
+      ],
+    },
+  ],
+  ability: [
+    {
+      type: 'conditional',
+      conditional: {
+        label: ch('allWishesUnited'),
+        metadata: cond.allWishedUnited,
+        fields: [fieldForBuff(buff.ability_laceration_dmg_)],
+      },
+    },
+  ],
+  m1: [
+    {
+      type: 'fields',
+      fields: [fieldForBuff(buff.m1_fire_resIgn_)],
+    },
+  ],
+  m4: [
+    {
+      type: 'fields',
+      fields: [fieldForBuff(buff.m4_common_dmg_)],
+    },
+  ],
+  m6: [
+    {
+      type: 'fields',
+      fields: [fieldForBuff(buff.m6_defIgn_)],
+    },
+  ],
+})
 
 export default sheet
