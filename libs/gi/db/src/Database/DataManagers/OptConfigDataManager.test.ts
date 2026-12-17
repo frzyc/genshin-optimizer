@@ -82,6 +82,46 @@ describe('OptConfigDataManager', () => {
     expect(result?.artExclusion).toEqual([artId])
   })
 
+  it('should default weapon optimization settings', () => {
+    const id = optConfigs.new()
+    const cfg = optConfigs.get(id)
+    expect(cfg?.optimizeWeapons).toBe(false)
+    // undefined = only the currently used weapon is tested
+    expect(cfg?.weaponSelection).toBeUndefined()
+    expect(cfg?.useOtherCharWeapons).toBe(true)
+    expect(cfg?.useTeammateWeapons).toBe(false)
+  })
+
+  it('should filter weaponSelection to only existing weapon IDs', () => {
+    const id = optConfigs.new()
+    const weaponId = database.weapons.new({
+      key: 'DullBlade',
+      level: 1,
+      ascension: 0,
+      refinement: 1,
+      location: '',
+      lock: false,
+    })
+    const invalid = {
+      ...optConfigs.get(id),
+      weaponSelection: [weaponId, 'INVALID_ID', weaponId],
+    }
+    const result = optConfigs['validate'](invalid, id)
+    expect(result?.weaponSelection).toEqual([weaponId])
+  })
+
+  it('should keep an explicitly empty weaponSelection', () => {
+    const id = optConfigs.new({ weaponSelection: [] })
+    expect(optConfigs.get(id)?.weaponSelection).toEqual([])
+  })
+
+  it('should not export user-specific weapon settings', () => {
+    const id = optConfigs.new({ weaponSelection: [] })
+    const exported = optConfigs.export(id) as Record<string, unknown>
+    expect(exported['weaponSelection']).toBeUndefined()
+    expect(exported['optimizeWeapons']).toBe(false)
+  })
+
   it('should ensure levelLow <= levelHigh', () => {
     const id = optConfigs.new()
     const invalid = {

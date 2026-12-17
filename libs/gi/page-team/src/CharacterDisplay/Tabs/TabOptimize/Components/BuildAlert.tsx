@@ -1,4 +1,6 @@
 import { timeStringMs } from '@genshin-optimizer/common/util'
+import type { WeaponKey } from '@genshin-optimizer/gi/consts'
+import { WeaponName } from '@genshin-optimizer/gi/ui'
 import { Alert, Grid, LinearProgress, styled, Typography } from '@mui/material'
 import type { ReactNode } from 'react'
 
@@ -13,6 +15,10 @@ export type BuildStatus = {
   skippedPerSecond: number // number of configs skipped in the last second (none are tested)
   startTime?: number
   finishTime?: number
+  weaponsTotal?: number // number of (distinct) weapons being tested
+  weaponsDone?: number // number of weapons whose optimization is complete
+  currentWeaponKey?: WeaponKey // weapon currently being optimized
+  weaponProgress?: number // overall progress across all weapons, in [0, 1]
 }
 
 const Monospace = styled('strong')({
@@ -34,13 +40,18 @@ export default function BuildAlert({
     skippedPerSecond,
     startTime,
     finishTime,
+    weaponsTotal = 1,
+    weaponsDone = 0,
+    currentWeaponKey,
+    weaponProgress,
   },
   characterName,
 }: {
   status: BuildStatus
   characterName: ReactNode
 }) {
-  const hasTotal = Number.isFinite(total)
+  const multiWeapon = weaponsTotal > 1
+  const hasTotal = multiWeapon || Number.isFinite(total)
 
   const generatingBuilds = type !== 'inactive'
   const unskipped = total - skipped
@@ -94,14 +105,34 @@ export default function BuildAlert({
   let progress = undefined as undefined | number
 
   if (generatingBuilds) {
-    progress = ((tested + skipped) / total) * 100
+    progress = multiWeapon
+      ? (weaponProgress ?? 0) * 100
+      : ((tested + skipped) / total) * 100
     title = (
       <Typography>
         Generating and testing {testedString}
-        {hasTotal ? <>/{unskippedString}</> : undefined} build configurations
-        against the criteria for <b>{characterName}</b>. {skippedText}
+        {!multiWeapon && hasTotal ? <>/{unskippedString}</> : undefined} build
+        configurations against the criteria for <b>{characterName}</b>.{' '}
+        {skippedText}
       </Typography>
     )
+    if (multiWeapon)
+      title = (
+        <>
+          {title}
+          <Typography>
+            Weapon{' '}
+            <Monospace>
+              {Math.min(weaponsDone + 1, weaponsTotal)}/{weaponsTotal}
+            </Monospace>
+            {currentWeaponKey && (
+              <>
+                : <WeaponName weaponKey={currentWeaponKey} />
+              </>
+            )}
+          </Typography>
+        </>
+      )
     subtitle = (
       <Typography>
         Time elapsed: {durationString} | {testedPerSecondString} builds tested
@@ -113,7 +144,14 @@ export default function BuildAlert({
     title = (
       <Typography>
         Generated and tested {testedString} Build configurations against the
-        criteria for <b>{characterName}</b>. {skippedText}
+        criteria for <b>{characterName}</b>
+        {multiWeapon && (
+          <>
+            {' '}
+            across <Monospace>{weaponsTotal}</Monospace> weapons
+          </>
+        )}
+        . {skippedText}
       </Typography>
     )
     subtitle = (
