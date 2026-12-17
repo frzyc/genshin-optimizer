@@ -95,13 +95,13 @@ const sheet = register(
     )
   ),
 
-  customShield('specialAllVoicesShield', prod(own.final.hp, percent(0.02))),
+  customShield('specialAllVoicesShield', prod(own.initial.hp, percent(0.02))),
   customShield(
     'specialSongsInHarmonyShield',
-    prod(own.final.hp, percent(0.04))
+    prod(own.initial.hp, percent(0.04))
   ),
-  customShield('exSpecialShield', prod(own.final.hp, percent(0.08))),
-  customShield('entrySkillShield', prod(own.final.hp, percent(0.04))),
+  customShield('exSpecialShield', prod(own.initial.hp, percent(0.08))),
+  customShield('entrySkillShield', prod(own.initial.hp, percent(0.04))),
 
   // Buffs
   registerBuff(
