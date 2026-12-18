@@ -369,20 +369,33 @@ const c6DoomStellar = scSsNodes(
   prod(dm.constellation6.doomMult, c2HonorMult)
 )
 
+// With Radiance, the second Palestar Crown instance and the final instance of
+// each Blessing of Honor attack deal Stellar DMG instead, so the Cryo fields
+// have one instance fewer (none for single-instance attacks)
+const notRadiance = (node: NumNode) =>
+  equal(condA0StellarRadiance, undefined, node)
+const withRadiance = (node: NumNode) =>
+  unequal(condA0StellarRadiance, undefined, node)
+const crownHitCount = 2
+const spearHitCount = [1, 2, 1, 3, 3] as const
+const hitMulti = (count: number) => (count > 1 ? count : undefined)
+
+const spearCryoNode = (arr: number[]) =>
+  customDmgNode(
+    prod(
+      subscript(input.total.skillIndex, arr, { unit: '%' }),
+      input.total.atk,
+      c2HonorMult
+    ),
+    'normal',
+    hitEle.cryo
+  )
 const spearNodes: Record<string, NumNode> = Object.fromEntries(
   dm.skill.spearHitArr.flatMap((arr, i) => [
-    [
-      `spear${i}`,
-      customDmgNode(
-        prod(
-          subscript(input.total.skillIndex, arr, { unit: '%' }),
-          input.total.atk,
-          c2HonorMult
-        ),
-        'normal',
-        hitEle.cryo
-      ),
-    ],
+    [`spear${i}`, notRadiance(spearCryoNode(arr))],
+    ...(spearHitCount[i] > 1
+      ? [[`spearRadiance${i}`, withRadiance(spearCryoNode(arr))]]
+      : []),
     [`spearSc${i}`, spearStellar[i].sc],
     [`spearSs${i}`, spearStellar[i].ss],
   ])
@@ -406,7 +419,8 @@ const dmgFormulas = {
   skill: {
     tapDmg: dmgNode('atk', dm.skill.tapDmg, 'skill'),
     holdDmg: dmgNode('atk', dm.skill.holdDmg, 'skill'),
-    crownDmg: dmgNode('atk', dm.skill.crownDmg, 'skill'),
+    crownDmg: notRadiance(dmgNode('atk', dm.skill.crownDmg, 'skill')),
+    crownRadianceDmg: withRadiance(dmgNode('atk', dm.skill.crownDmg, 'skill')),
     crownScDmg: crownStellar.sc,
     crownSsDmg: crownStellar.ss,
     ...spearNodes,
@@ -503,8 +517,6 @@ export const data = dataObjForCharacterSheet(
   }
 )
 
-const hitMulti = [undefined, 2, undefined, 3, 3] as const
-
 const sheet: TalentSheet = {
   auto: ct.talentTem('auto', [
     {
@@ -575,7 +587,13 @@ const sheet: TalentSheet = {
         {
           node: infoMut(dmgFormulas.skill.crownDmg, {
             name: ct.chg('skill.skillParams.2'),
-            multi: 2,
+            multi: hitMulti(crownHitCount),
+          }),
+        },
+        {
+          node: infoMut(dmgFormulas.skill.crownRadianceDmg, {
+            name: ct.chg('skill.skillParams.2'),
+            multi: hitMulti(crownHitCount - 1),
           }),
         },
         {
@@ -621,9 +639,19 @@ const sheet: TalentSheet = {
             {
               node: infoMut(spearNodes[`spear${i}`], {
                 name: ct.chg(`skill.skillParams.${i + 4}`),
-                multi: hitMulti[i],
+                multi: hitMulti(spearHitCount[i]),
               }),
             },
+            ...(spearNodes[`spearRadiance${i}`]
+              ? [
+                  {
+                    node: infoMut(spearNodes[`spearRadiance${i}`], {
+                      name: ct.chg(`skill.skillParams.${i + 4}`),
+                      multi: hitMulti(spearHitCount[i] - 1),
+                    }),
+                  },
+                ]
+              : []),
             {
               node: infoMut(spearNodes[`spearSc${i}`], {
                 name: ct.ch(`spearSc.${i}`),

@@ -250,6 +250,7 @@ const a4Cleaner_atkSPD_ = greaterEq(
   )
 )
 
+// C2 and C6 scale with Danica's total ATK, Royal Guard bonus included
 // C2: Cleansing Edict and Raise a Chorus
 const [condC2EdictPath, condC2Edict] = cond(key, 'c2Edict')
 const c2EdictMult = sum(
@@ -268,7 +269,7 @@ const c2Chorus_stellarconduct_dmgIncDisp = infoMut(
     equal(
       condC2Chorus,
       'on',
-      prod(percent(dm.constellation2.team_atkRatio), input.premod.atk)
+      prod(percent(dm.constellation2.team_atkRatio), input.total.atk)
     )
   ),
   { path: 'stellarconduct_dmgInc', isTeamBuff: true }
@@ -291,7 +292,7 @@ const c2ChorusSelf_stellarconduct_dmgInc = infoMut(
           { cleaner: percent(dm.constellation2.cleaner_atkRatio) },
           percent(dm.constellation2.team_atkRatio)
         ),
-        input.premod.atk
+        input.total.atk
       )
     )
   ),
@@ -314,7 +315,7 @@ const c6Guard_stellarconduct_dmg_disp = infoMut(
       min(
         prod(
           percent(dm.constellation6.guard_stellarconduct_dmg_),
-          input.premod.atk,
+          input.total.atk,
           1 / dm.constellation6.guardAtkStep
         ),
         percent(dm.constellation6.guardMax_stellarconduct_dmg_)
@@ -338,7 +339,7 @@ const c6Cleaner_critRate_ = infoMut(
       min(
         prod(
           percent(dm.constellation6.cleaner_critRate_),
-          input.premod.atk,
+          input.total.atk,
           1 / dm.constellation6.cleanerAtkStep
         ),
         percent(dm.constellation6.cleanerMax_critRate_)
@@ -357,7 +358,7 @@ const c6Cleaner_critDMG_ = infoMut(
       min(
         prod(
           percent(dm.constellation6.cleaner_critDMG_),
-          input.premod.atk,
+          input.total.atk,
           1 / dm.constellation6.cleanerAtkStep
         ),
         percent(dm.constellation6.cleanerMax_critDMG_)
@@ -452,6 +453,7 @@ const dmgFormulas = {
         'electro'
       )
     ),
+    burstGuard_atkDisp,
   },
   passive3: {
     a0_stellarconduct_baseDmg_,
