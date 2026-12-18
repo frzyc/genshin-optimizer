@@ -36,7 +36,8 @@ const sheet = registerDisc(
   // Conditional buffs
   registerBuff(
     'set4_sharp_dmg_',
-    teamBuff.combat.sharp_dmg_.add(
+    teamBuff.combat.sharp_dmg_.addOnce(
+      key,
       cmpGE(
         discCount,
         4,

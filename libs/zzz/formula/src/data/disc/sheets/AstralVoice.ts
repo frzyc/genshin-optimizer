@@ -21,7 +21,8 @@ const sheet = registerDisc(
   entriesForDisc(key),
   registerBuff(
     'set4_team_dmg_',
-    teamBuff.combat.common_dmg_.add(
+    teamBuff.combat.common_dmg_.addOnce(
+      key,
       cmpGE(discCount, 4, prod(astral, percent(0.08)))
     ),
     showCond4Set
