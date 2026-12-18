@@ -853,15 +853,19 @@ const sheet: TalentSheet = {
     ct.fieldsTem('constellation6', {
       canShow: equal(condForm, 'cleaner', 1),
       fields: [
+        // Copies without the stat path, since naming a node with a path
+        // renames that stat everywhere
         {
-          node: infoMut(c6Cleaner_critRate_, {
-            name: ct.ch('c6PurgeCritRate_'),
-          }),
+          node: infoMut(
+            { ...c6Cleaner_critRate_, info: {} },
+            { name: ct.ch('c6PurgeCritRate_'), unit: '%' }
+          ),
         },
         {
-          node: infoMut(c6Cleaner_critDMG_, {
-            name: ct.ch('c6PurgeCritDMG_'),
-          }),
+          node: infoMut(
+            { ...c6Cleaner_critDMG_, info: {} },
+            { name: ct.ch('c6PurgeCritDMG_'), unit: '%' }
+          ),
         },
       ],
     }),
