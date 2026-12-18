@@ -1,0 +1,204 @@
+{
+  "name": "達妮卡",
+  "title": "冬宮侍影",
+  "description": "至冬宮的宮廷女僕長，行事嚴謹，戰力強悍。",
+  "constellationName": "逆戟鯨座",
+  "auto": {
+    "name": "至潔典律",
+    "fields": {
+      "normal": {
+        "0": "<strong>普通攻擊</strong>",
+        "1": "進行至多四段的連續揮砍。"
+      },
+      "charged": {
+        "0": "<strong>重擊</strong>",
+        "1": "持續消耗體力，快速進行連續的斬擊。",
+        "2": "重擊結束時，會進行一次格外有力的揮砍。"
+      },
+      "plunging": {
+        "0": "<strong>下落攻擊</strong>",
+        "1": "從空中下墜衝擊地面，攻擊下落路徑上的敵人，並在落地時造成範圍傷害。"
+      }
+    },
+    "skillParams": {
+      "0": "一段傷害",
+      "1": "二段傷害",
+      "2": "三段傷害",
+      "3": "四段傷害",
+      "4": "重擊循環傷害",
+      "5": "重擊終結傷害",
+      "6": "重擊體力消耗",
+      "7": "最大持續時間",
+      "8": "下墜期間傷害",
+      "9": "低空/高空墜地衝擊傷害",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "skill": {
+    "name": "滌塵準錨",
+    "description": {
+      "0": "揮動鎖鏈與船錨，對周圍的敵人造成<electro>雷元素範圍傷害</electro>，並召喚出作為女僕必備的<strong>準雷定錨</strong>。",
+      "1": "<strong>準雷定錨</strong>將跟隨隊伍中自己的角色，並會依據達妮卡是否處於場上，以不同的方式協助戰鬥。若達妮卡處於：",
+      "2": [
+        "<strong>後臺</strong>：隊伍中目前場上角色的元素類型為<electro>雷元素</electro>或<cryo>冰元素</cryo>的攻擊命中敵人時，<strong>準雷定錨</strong>將進行協同攻擊，造成<electro>雷元素範圍傷害</electro>，該效果每1.5秒至多觸發一次。",
+        "<strong>場上</strong>：達妮卡進行普通攻擊時，將轉為揮舞<strong>準雷定錨</strong>，造成無法被附魔覆蓋的<electro>雷元素傷害</electro>，無法進行重擊與下落攻擊。"
+      ],
+      "3": "<br/>",
+      "4": "此外，<strong>準雷定錨</strong>存在期間，隊伍中目前場上其他角色的元素類型為<electro>雷元素</electro>或<cryo>冰元素</cryo>的攻擊命中敵人時，或達妮卡揮舞<strong>準雷定錨</strong>進行的普通攻擊命中敵人時，還會為達妮卡累積特殊的<tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>滌塵的心意</strong></tooltip>。",
+      "5": "<strong>滌塵的心意</strong>累積至上限時，依據達妮卡是否處於場上，可以消耗所有的<strong>滌塵的心意</strong>，施放對應的特殊元素戰技。若達妮卡處於：",
+      "6": [
+        "<strong>後臺</strong>：將達妮卡切換至場上時，將施放特殊的元素戰技<tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>護持之志</strong></tooltip>，展開御衛護盾，並使達妮卡進入<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>女僕·御前護衛</strong></tooltip>形態。",
+        "<strong>場上</strong>：達妮卡可以施放特殊的元素戰技<tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>蕩除之志</strong></tooltip>，並進入<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>女僕·清掃者</strong></tooltip>形態。"
+      ],
+      "7": "<br/>",
+      "8": "<strong>準雷定錨</strong>存在期間，再次施放元素戰技時，不會重置已有的<strong>準雷定錨</strong>持續時間。"
+    },
+    "skillParams": {
+      "0": "技能傷害",
+      "1": "護持之志星超導傷害",
+      "2": "蕩除之志星超導傷害",
+      "3": "準雷定錨協同攻擊傷害",
+      "4": "護盾吸收量",
+      "5": "準雷定錨普通攻擊一段雷元素傷害",
+      "6": "準雷定錨普通攻擊二段雷元素傷害",
+      "7": "準雷定錨普通攻擊三段雷元素傷害",
+      "8": "準雷定錨普通攻擊四段雷元素傷害",
+      "9": "準雷定錨持續時間",
+      "10": "護持之志冷卻時間",
+      "11": "技能冷卻時間",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "burst": {
+    "name": "淨世衛儀",
+    "description": {
+      "0": "以女皇近臣之儀統御戰場，連續進行五段攻擊，分別造成<electro>雷元素範圍傷害</electro>。",
+      "1": "<br/>",
+      "2": "<strong>輝映·星超導</strong>：",
+      "3": [
+        "第一段與第五段攻擊還會額外造成視為星超導反應傷害的<electro>雷元素範圍傷害</electro>。",
+        "施放元素爆發後的20秒內，若達妮卡處於<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>侍者形態</strong></tooltip>，還會分別獲得對應的強化效果。若達妮卡處於："
+      ],
+      "4": "<strong>女僕·御前護衛</strong>形態：隊伍中所有角色的攻擊力提升，提升值基於達妮卡的攻擊力。",
+      "5": "<strong>女僕·清掃者</strong>形態：使達妮卡的<tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>滌塵的心意</strong></tooltip>累積至上限，並使特殊元素戰技<tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>蕩除之志</strong></tooltip>造成更高的傷害。",
+      "6": "退出<strong>侍者形態</strong>時，移除對應的強化效果。"
+    },
+    "skillParams": {
+      "0": "一段雷元素傷害/星超導傷害",
+      "1": "二段/三段/四段雷元素傷害",
+      "2": "五段雷元素傷害/星超導傷害",
+      "3": "攻擊力加成比例",
+      "4": "攻擊力加成上限",
+      "5": "蕩除之志傷害提升",
+      "6": "強化效果持續時間",
+      "7": "冷卻時間",
+      "8": "元素能量",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "passive1": {
+    "name": "古海浪的詠歌",
+    "description": {
+      "0": "<strong>準雷定錨</strong>還會使附近敵人的<electro>雷元素抗性</electro>降低15%。",
+      "1": "<strong>輝映·星超導</strong>：<strong>準雷定錨</strong>附近敵人的<electro>雷元素抗性</electro>額外降低15%，<cryo>冰元素抗性</cryo>降低30%。"
+    }
+  },
+  "passive2": {
+    "name": "應是掃除之日",
+    "description": {
+      "0": "施放<tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>蕩除之志</strong></tooltip>後，達妮卡的攻擊速度提升20%，且揮舞<strong>準雷定錨</strong>進行普通攻擊命中敵人時，還會額外獲得25點<tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>滌塵的心意</strong></tooltip>。上述效果至多疊加3層。",
+      "1": "施放<tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>護持之志</strong></tooltip>後，達妮卡的攻擊力提升20%。",
+      "2": "上述每種效果分別持續至對應的<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>侍者形態</strong></tooltip>結束。"
+    }
+  },
+  "passive3": {
+    "name": "星耀祝禮·纖毫不遺",
+    "description": {
+      "0": "隊伍中的角色觸發超導反應時，將轉為觸發星超導反應，且基於達妮卡的攻擊力，提升隊伍中角色造成的星超導反應的基礎傷害：每100點攻擊力都將提升0.7%星超導反應的基礎傷害，至多依此方式提升14%傷害。",
+      "1": "此外，處於<tooltip ns=tooltips_gen baseKey18=11330003 values=[]><strong>極星輝域</strong></tooltip>中時，達妮卡將會進入<strong>輝映·星超導</strong>狀態。"
+    }
+  },
+  "passive": {
+    "name": "霜雪無犯之姿",
+    "description": {
+      "0": "在嚴寒環境下，隊伍中自己的角色獲得迅行效果：移動速度提高10%。同時，體力消耗降低10%。該效果在秘境、征討領域、深境螺旋中無效，迅行效果無法疊加。"
+    }
+  },
+  "constellation1": {
+    "name": "冰宮殿的奉侍",
+    "description": {
+      "0": "施放特殊元素戰技<tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>蕩除之志</strong></tooltip>或<tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>護持之志</strong></tooltip>時，還會為達妮卡恢復20點元素能量，該效果每14秒至多觸發一次。",
+      "1": "此外，施放元素爆發<tooltip ns=char_Danica_gen baseKey18=burst><strong>淨世衛儀</strong></tooltip>後，<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>女僕·清掃者</strong></tooltip>形態對應的強化效果提升120%，<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>女僕·御前護衛</strong></tooltip>形態對應的強化效果提升100%。"
+    }
+  },
+  "constellation2": {
+    "name": "熾流砂的靜心",
+    "description": {
+      "0": "每次進入戰鬥時，達妮卡可以立刻施放特殊元素戰技<tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>護持之志</strong></tooltip>。",
+      "1": "依此方式施放該特殊元素戰技後的6秒內，達妮卡將獲得「清掃御令」：期間，達妮卡可以長按普通攻擊施放特殊元素戰技<tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>蕩除之志</strong></tooltip>，造成原本150%的傷害，並切換至<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>女僕·清掃者</strong></tooltip>形態。達妮卡退場時，將移除「清掃御令」。",
+      "2": "上述效果在<strong>準雷定錨</strong>的持續期間內不會再次觸發。",
+      "3": "<br/>",
+      "4": "召喚<strong>準雷定錨</strong>時，達妮卡還會為隊伍中附近的所有角色賦予10層<strong>祝歌</strong>。",
+      "5": "持有該效果的角色造成星超導反應傷害時，將消耗一層<strong>祝歌</strong>，提升造成的傷害，提升值相當於達妮卡攻擊力的80%。",
+      "6": "此外，達妮卡在<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>女僕·清掃者</strong></tooltip>形態下造成星超導反應傷害時，可以消耗至多2層<strong>祝歌</strong>，提升造成的傷害，提升值相當於達妮卡攻擊力的500%。",
+      "7": "重置<strong>準雷定錨</strong>的持續時間或透過長按普通攻擊施放特殊元素戰技<strong>蕩除之志</strong>時，將重置隊伍中附近的所有角色擁有的<strong>祝歌</strong>層數。"
+    }
+  },
+  "constellation3": {
+    "name": "刃林鋒的遊影",
+    "description": {
+      "0": "元素爆發<tooltip ns=char_Danica_gen baseKey18=burst><strong>淨世衛儀</strong></tooltip>的技能等級提高3級。",
+      "1": "至多提升至15級。"
+    }
+  },
+  "constellation4": {
+    "name": "苦寒地的護持",
+    "description": {
+      "0": "處於御衛護盾庇護下的目前場上角色對敵人造成星超導反應傷害時，還會為隊伍中附近的其他角色恢復3點元素能量，該效果每3.5秒至多觸發一次。",
+      "1": "此外，達妮卡進入<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>女僕·清掃者</strong></tooltip>形態時，也會展開御衛護盾，持續至達妮卡退出該形態或退場。"
+    }
+  },
+  "constellation5": {
+    "name": "糾葛場的斡旋",
+    "description": {
+      "0": "元素戰技<tooltip ns=char_Danica_gen baseKey18=skill><strong>滌塵準錨</strong></tooltip>的技能等級提高3級。",
+      "1": "至多提升至15級。"
+    }
+  },
+  "constellation6": {
+    "name": "醒於晨前之星",
+    "description": {
+      "0": "<strong>準雷定錨</strong>存在期間，隊伍中附近的角色造成的星超導反應傷害<tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>擢升</strong></tooltip>15%。",
+      "1": "此外，達妮卡的<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>侍者形態</strong></tooltip>獲得強化：",
+      "2": "<strong>女僕·御前護衛</strong>形態：基於達妮卡的攻擊力，每1000點攻擊力都會使隊伍中目前場上角色造成的星超導反應傷害提升10%，至多提升40%。",
+      "3": "<strong>女僕·清掃者</strong>形態：基於達妮卡的攻擊力，每500點攻擊力都會使達妮卡的特殊元素戰技<tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>蕩除之志</strong></tooltip>的暴擊率提升2.5%，暴擊傷害提升25%，至多依此方式使暴擊率提升10%，暴擊傷害提升100%。",
+      "4": "上述強化效果持續至達妮卡退出對應的<strong>侍者形態</strong>。"
+    }
+  }
+}

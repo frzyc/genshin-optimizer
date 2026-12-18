@@ -341,6 +341,9 @@
   "CelebrationChronalNexus": {
     "name": "Núcleo Crônico de Celebração"
   },
+  "OdeOfAspiration": {
+    "name": "Ode de Aspiração"
+  },
   "PyroSigil": {
     "name": "Selo Pyro"
   },
@@ -1220,8 +1223,14 @@
   "Vesna": {
     "name": "Vesna"
   },
+  "Danica": {
+    "name": "Danica"
+  },
   "Alyosha": {
     "name": "Alyosha"
+  },
+  "Anastasya": {
+    "name": "Anastasya"
   },
   "Odette": {
     "name": "Odette"
@@ -1334,8 +1343,14 @@
   "VesnasStellaFortuna": {
     "name": "Stella Fortuna de Vesna"
   },
+  "DanicasStellaFortuna": {
+    "name": "Stella Fortuna de Danica"
+  },
   "AlyoshasStellaFortuna": {
     "name": "Stella Fortuna de Alyosha"
+  },
+  "AnastasyasStellaFortuna": {
+    "name": "Stella Fortuna de Anastasya"
   },
   "OdettesStellaFortuna": {
     "name": "Stella Fortuna de Odette"
@@ -9485,6 +9500,12 @@
   "RecipeSnowyNocturne": {
     "name": "Receita: Noturno Nevado"
   },
+  "RecipeBerryCrumbleRoll": {
+    "name": "Receita: Rolinho de Biscoito com Bagas"
+  },
+  "RecipeTeaPartyPreludeLuckyLatte": {
+    "name": "Receita: Prelúdio da Festa do Chá: Latte da Sorte"
+  },
   "CraftedItems": {
     "name": "Produtos Combinados"
   },
@@ -10390,6 +10411,18 @@
   },
   "ShatteredStabilityAnchor": {
     "name": "Âncora Estabilizante Destruída"
+  },
+  "EffulgentIllusionsArmor": {
+    "name": "Armadura da Ilusão Radiante"
+  },
+  "EffulgentIllusionsCrown": {
+    "name": "Coroa da Ilusão Radiante"
+  },
+  "EffulgentIllusionsEssence": {
+    "name": "Essência da Ilusão Radiante"
+  },
+  "DamagedFlint": {
+    "name": "Sílex Danificado"
   },
   "TileOfDecarabiansTower": {
     "name": "Fragmento de Azulejo de Decarabian"
@@ -14669,6 +14702,18 @@
   "SplendidGiftBox": {
     "name": "Caixa de Presente Esplêndida"
   },
+  "PortablePalaceMaidSpecialTrainingProgramCalendar": {
+    "name": "Calendário do \"Programa de Treinamento Especial para Empregadas do Palácio\" Portátil"
+  },
+  "PalaceMaidSpecialTrainingProgram": {
+    "name": "Programa de Treinamento Especial para Empregadas do Palácio"
+  },
+  "MorozovasNotes": {
+    "name": "Anotações de Morozova"
+  },
+  "PostelnitskayaCourtHousekeepingManual": {
+    "name": "Manual de Tarefas Domésticas da Corte de Postelnitskaya"
+  },
   "LetterCopy": {
     "name": "Cópia da Carta"
   },
@@ -14705,6 +14750,9 @@
   "CaseRecordIV": {
     "name": "Arquivo do Incidente IV"
   },
+  "ALetterFromTheFatui": {
+    "name": "Carta dos Fatui"
+  },
   "TearsAmongTheStars": {
     "name": "Lágrima das Estrelas"
   },
@@ -14713,6 +14761,12 @@
   },
   "MoonPrayerBlossomFromColumbina": {
     "name": "Flor da Oração Lunar de Columbina"
+  },
+  "MemoriesBeforeDawn": {
+    "name": "Memórias Antes do \"Alvorecer\""
+  },
+  "OrbOfFulfilledWishes": {
+    "name": "Orbe dos Desejos Realizados"
   },
   "SilkFlowerSeed": {
     "name": "Semente de Flor de Seda"
@@ -15223,6 +15277,36 @@
   },
   "RoyalCaviarBlini": {
     "name": "Blini com Caviar Real"
+  },
+  "GraceOfEverwinter": {
+    "name": "Graça do Inverno Eterno"
+  },
+  "OrderOfTheMorning": {
+    "name": "Ordem da Manhã"
+  },
+  "SuspiciousBerryCrumbleRoll": {
+    "name": "Rolinho de Biscoito com Bagas Estranho"
+  },
+  "BerryCrumbleRoll": {
+    "name": "Rolinho de Biscoito com Bagas"
+  },
+  "DeliciousBerryCrumbleRoll": {
+    "name": "Rolinho de Biscoito com Bagas Delicioso"
+  },
+  "AnastasyaThemedIceCream": {
+    "name": "Sorvete de Anastasya"
+  },
+  "DanicaThemedIceCream": {
+    "name": "Sorvete de Danica"
+  },
+  "SuspiciousTeaPartyPreludeLuckyLatte": {
+    "name": "Prelúdio da Festa do Chá: Latte da Sorte Estranho"
+  },
+  "TeaPartyPreludeLuckyLatte": {
+    "name": "Prelúdio da Festa do Chá: Latte da Sorte"
+  },
+  "DeliciousTeaPartyPreludeLuckyLatte": {
+    "name": "Prelúdio da Festa do Chá: Latte da Sorte Delicioso"
   },
   "WingsOfFirstFlight": {
     "name": "Planador de Iniciante"
@@ -16081,6 +16165,9 @@
   },
   "TeaScentedTassel": {
     "name": "Borla com Cheiro de Chá"
+  },
+  "CondensedCrystallum": {
+    "name": "Cristal Coagulado"
   },
   "FalconsDance": {
     "name": "Dança do Falcão"
@@ -17130,7 +17217,16 @@
     "name": "Conquista: Serenidade"
   },
   "TravelNotesSacredSpirit": {
-    "name": "Passe de Batalha: Espírito Sagrado"
+    "name": "Passe de Batalha: Crônicas do Espírito Sagrado"
+  },
+  "AnastasyaMiracle": {
+    "name": "Anastasya: Milagre"
+  },
+  "DanicaHaven": {
+    "name": "Danica: Refúgio"
+  },
+  "TravelNotesBequeathedBounty": {
+    "name": "Passe de Batalha: Presente Duradouro"
   },
   "EchoDandelionKnight": {
     "name": "Eco: Cavaleira de Dandelion"
@@ -17603,6 +17699,9 @@
   "MityasAccessoryBox": {
     "name": "Caixa de Ornamentos de Mitya"
   },
+  "ASmallGiftForDanica": {
+    "name": "Presentinho para Danica"
+  },
   "InstructionsAnemoculusResonanceStone": {
     "name": "Instruções: Pedra de Ressonância de Anemoculus"
   },
@@ -17809,6 +17908,9 @@
   },
   "SphereOfFleetingShadow": {
     "name": "Esfera da Sombra Passageira"
+  },
+  "WinterlightFrostpane": {
+    "name": "Janela Gelada Brilhosa"
   },
   "TheMountainCloudsLetDownGoldenRain": {
     "name": "As Nuvens Montanhosas Jorram Chuva Dourada"
@@ -18385,6 +18487,18 @@
   },
   "ComfortingTheClerk": {
     "name": "Consolando o Atendente"
+  },
+  "DignifiedPoise": {
+    "name": "Postura Digna"
+  },
+  "CasualStretches": {
+    "name": "Alongamento Casual"
+  },
+  "FeathermoonRingDance": {
+    "name": "Dança dos Anéis Pluma Lunar"
+  },
+  "AdeptalCountenance": {
+    "name": "Semblante Adepti"
   },
   "FantasticalMarvel": {
     "name": "Maravilha Fantástica"
@@ -19058,6 +19172,9 @@
   "DawnsReturn": {
     "name": "Retorno da Alvorada"
   },
+  "MasterAdventurer": {
+    "name": "Grande Mestre Aventureira"
+  },
   "MagicGuide": {
     "name": "Guia de Magia"
   },
@@ -19661,6 +19778,12 @@
   "ElementalTransfigurationBurningBlessing": {
     "name": "Transfiguração Elemental: Benção de Queimadura"
   },
+  "TheEyeOfIbniBelum": {
+    "name": "Olho de Ibni-Belum"
+  },
+  "ElementalTransfigurationFrozenBlessing": {
+    "name": "Transfiguração Elemental: Bênção Congelada"
+  },
   "ElementalResonanceWovenIce": {
     "name": "Ressonância Elemental: Entrelaçamento Cryo"
   },
@@ -19937,6 +20060,9 @@
   "StreamingSong": {
     "name": "Canção Fluente"
   },
+  "ToTheMoon": {
+    "name": "Até a Lua"
+  },
   "Origin": {
     "name": "Primordial"
   },
@@ -20201,8 +20327,11 @@
   "UnbreakableDurandarte": {
     "name": "Indestrutível: Durankagard"
   },
-  "ExaiphanesBlade": {
-    "name": "Sabre da Ponta Estelar"
+  "ExaiphanesBladeFirstLight": {
+    "name": "Sabre da Ponta Estelar: Primeira Luz"
+  },
+  "ExaiphanesBladeBrilliance": {
+    "name": "Sabre da Ponta Estelar: Esplendor"
   },
   "AdventurerCamp": {
     "name": "Acampamento Temporário do Aventureiro"
@@ -20531,6 +20660,33 @@
   "CrescentMoonSerenity": {
     "name": "Serenidade da Lua Crescente"
   },
+  "AStayBeforeTheCurtainsRise": {
+    "name": "A Estadia Antes do Espetáculo"
+  },
+  "HospitalityInEveryDetail": {
+    "name": "Recepção de Etiqueta Impecável"
+  },
+  "AMomentOfQuietContemplation": {
+    "name": "Contemplação Suspensa"
+  },
+  "CozyHomeByTheHearth": {
+    "name": "Lar Aquecido pela Lareira"
+  },
+  "ACornerOfTheFrostboundCity": {
+    "name": "Um Canto da Cidade Gélida"
+  },
+  "SnowCoveredPond": {
+    "name": "Lagoa Coberta de Neve"
+  },
+  "AFineVintageBrewedFromMemories": {
+    "name": "Bebida Feita de Velhas Lembranças"
+  },
+  "StrongholdOfIronDiscipline": {
+    "name": "Acampamento Impenetrável"
+  },
+  "HomeInTheGlowOfLanterns": {
+    "name": "Lar Aconchegante sob as Luzes"
+  },
   "TimberWallWithJadeEaves": {
     "name": "Parede de Madeira com Beiral de Jade"
   },
@@ -20551,6 +20707,9 @@
   },
   "BasesCoolingSecret": {
     "name": "Segredo do Frescor da Base"
+  },
+  "FrostPatternedWallOfTheGrandHall": {
+    "name": "Parede de Geada do Alto Pavilhão"
   },
   "TraditionalCedarFlooring": {
     "name": "Assoalho Tradicional de Cedro Fragrante"
@@ -20573,6 +20732,9 @@
   "BaseAlloyFlooring": {
     "name": "Piso de Metal da Base"
   },
+  "GrandHallsUnadornedStone": {
+    "name": "Alto Pavilhão Ordenado de Pedra"
+  },
   "CheckeredCedarCeiling": {
     "name": "Teto Xadrez de Cedro"
   },
@@ -20593,6 +20755,9 @@
   },
   "BasePaneledCeiling": {
     "name": "Painéis de Teto da Base"
+  },
+  "GrandHallsOrderlyDome": {
+    "name": "Cúpula Ordeira do Alto Pavilhão"
   },
   "TwoTierCandleChandelier": {
     "name": "Lustre com Dupla Camada de Velas"
@@ -20836,6 +21001,9 @@
   },
   "BasesSoftTranquility": {
     "name": "Tranquilidade da Base"
+  },
+  "CrystallineSplendorOfTheGrandHall": {
+    "name": "Esplendor Cristalino do Alto Pavilhão"
   },
   "NorthernBirchFoldingCounter": {
     "name": "Balcão Dobrável de Vidoeiro do Norte"
@@ -21116,6 +21284,18 @@
   "CandlePerchTallSquareTable": {
     "name": "Mesa Quadrada Alta \"Poleiro de Velas\""
   },
+  "TheaterMirrorGleamOfPassingShadows": {
+    "name": "Espelho do Teatro: Luzes e Sombras"
+  },
+  "DiningRoundTableMirthfulFeast": {
+    "name": "Mesa de Jantar Redonda: Banquete Contente"
+  },
+  "CourtLongTableQuietudeOfTheLongNight": {
+    "name": "Mesa Longa da Corte: Quietude da Noite Longa"
+  },
+  "CourtRoundTableMomentOfRepose": {
+    "name": "Mesa Redonda da Corte: Momento de Descanso"
+  },
   "BreezeBlessedBed": {
     "name": "Cama Suave Como a Brisa"
   },
@@ -21295,6 +21475,9 @@
   },
   "IndoorSeatClashingColors": {
     "name": "Assento Interno: \"Cores Combatentes\""
+  },
+  "CourtChairDignifiedBearing": {
+    "name": "Cadeira da Corte: Estabilidade Digna"
   },
   "NorthernStoneHearth": {
     "name": "Lareira de Pedra do Norte"
@@ -21577,6 +21760,9 @@
   },
   "TracesAlongTheEdges": {
     "name": "Traços Pelas Bordas"
+  },
+  "CourtCarpetWreathOfWhitePlumes": {
+    "name": "Tapete da Corte: Grinalda de Plumas Brancas"
   },
   "VibrantPotBornInFlames": {
     "name": "Vaso Vibrante - Nascido das Chamas"
@@ -21890,6 +22076,21 @@
   "SteadyCompanionThroughDreams": {
     "name": "Companheiro dos Sonhos Firme"
   },
+  "TheaterOrnamentPrismaticFrostlight": {
+    "name": "Ornamento do Teatro: Luz Gélida Prismática"
+  },
+  "DiningBeverageDispenserBrimmingFragrance": {
+    "name": "Dispensário de Bebidas: Fragrância Transbordante"
+  },
+  "DiningBeverageDispenserBouquetAwaitingTheTap": {
+    "name": "Dispensário de Bebidas: Buquê na Torneira"
+  },
+  "DiningTeapotFlavorSealedInCeladon": {
+    "name": "Bule de Jantar: Sabor Selado em Porcelana"
+  },
+  "DiningDrinkwareLinesTracedInGold": {
+    "name": "Taça de Jantar: Linhas Douradas"
+  },
   "RealizationsFromTheLandOfWisdom": {
     "name": "Despertar do Local da Sagacidade"
   },
@@ -22057,6 +22258,15 @@
   },
   "PureIntention": {
     "name": "Intenção Pura"
+  },
+  "TheaterPaintingSwirlingFrostFeathers": {
+    "name": "Pintura do Teatro: Penas Gélidas Rodopiantes"
+  },
+  "TheaterFireplaceSnowmeltWarmth": {
+    "name": "Lareira do Teatro: Calor da Neve Derretida"
+  },
+  "CourtPaintingBranchedLightning": {
+    "name": "Pintura da Corte: Raios em Ramos"
   },
   "StrawHut": {
     "name": "Cabana de Palha"
@@ -22882,6 +23092,12 @@
   },
   "BasePillarUniversalBeacon": {
     "name": "Pilar da Base - \"Sinalizador Universal\""
+  },
+  "TownFlooringSupport": {
+    "name": "Assoalho da Torre: Suporte"
+  },
+  "MetalFloorIronRailsInFormation": {
+    "name": "Piso de Metal: Como Trilhos de Ferro"
   },
   "LargeWinchandAxleCrane": {
     "name": "Guindaste Grande de Guincho e Eixo"
@@ -24020,6 +24236,9 @@
   "TavernCabinetTheArtOfDisplay": {
     "name": "Armário da Taverna: Arte da Exposição"
   },
+  "MetalBookshelfVolumesInOrder": {
+    "name": "Estante de Metal: Volumes em Ordem"
+  },
   "PoolOfSapphireGrace": {
     "name": "Piscina da Nuvem de Espíritos"
   },
@@ -24254,6 +24473,9 @@
   "FactoryRailingClearDemarcation": {
     "name": "Grade da Fábrica: Demarcação Clara"
   },
+  "TownRailingProtectiveBorder": {
+    "name": "Cerca da Cidade: Borda Protetora"
+  },
   "SmoothWoodenBench": {
     "name": "Banco de Madeira Liso"
   },
@@ -24331,6 +24553,9 @@
   },
   "StableSupport": {
     "name": "Suporte Estável"
+  },
+  "MetalSquareStoolOrderlyCaseFiles": {
+    "name": "Banco Quadrado de Metal: Casos Arquivados"
   },
   "TwoStoryHilichurlSentryTower": {
     "name": "Torre de Vigia Dupla dos Hilichurls"
@@ -24430,6 +24655,9 @@
   },
   "DrapedSatin": {
     "name": "Cetim Drapeado"
+  },
+  "MetalLongTableASteadfastSurface": {
+    "name": "Mesa Longa de Metal: Caso Resolvido"
   },
   "WineShopDisplayCounterToYourHeartsContent": {
     "name": "Balcão de Loja de Vinhos: \"Para Alegrar Seu Coração\""
@@ -24685,5 +24913,8 @@
   },
   "WhereFishSwimAndWatersSing": {
     "name": "Onde Peixes Nadam e Águas Cantam"
+  },
+  "AGiftForLiftingTheVeil": {
+    "name": "Um Presente Por Levantar o Véu"
   }
 }

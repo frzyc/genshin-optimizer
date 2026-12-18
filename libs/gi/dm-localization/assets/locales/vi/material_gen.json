@@ -341,6 +341,9 @@
   "CelebrationChronalNexus": {
     "name": "Lõi Sử Ký - Lễ Hội"
   },
+  "OdeOfAspiration": {
+    "name": "Ca Tụng Trong Lòng"
+  },
   "PyroSigil": {
     "name": "Ấn Hỏa"
   },
@@ -1220,8 +1223,14 @@
   "Vesna": {
     "name": "Vesna"
   },
+  "Danica": {
+    "name": "Danica"
+  },
   "Alyosha": {
     "name": "Alyosha"
+  },
+  "Anastasya": {
+    "name": "Anastasya"
   },
   "Odette": {
     "name": "Odette"
@@ -1334,8 +1343,14 @@
   "VesnasStellaFortuna": {
     "name": "Chòm Sao Của Vesna"
   },
+  "DanicasStellaFortuna": {
+    "name": "Chòm Sao Của Danica"
+  },
   "AlyoshasStellaFortuna": {
     "name": "Chòm Sao Của Alyosha"
+  },
+  "AnastasyasStellaFortuna": {
+    "name": "Chòm Sao Của Anastasya"
   },
   "OdettesStellaFortuna": {
     "name": "Chòm Sao Của Odette"
@@ -2286,7 +2301,7 @@
     "name": "Giấc Mơ Tan Vỡ - Thạch Tâm"
   },
   "DiaryOfRoaldTheAdventurerQingxuPool": {
-    "name": "Nhật Ký Nhà Mạo Hiểm Roald - Cửa Biển Thanh Hư"
+    "name": "Nhật Ký Nhà Mạo Hiểm Roald - Bến Thanh Hư"
   },
   "TravelersNotes": {
     "name": "Bút Ký Của Nhà Lữ Hành"
@@ -9485,6 +9500,12 @@
   "RecipeSnowyNocturne": {
     "name": "Công Thức: Dạ Khúc Tuyết Trắng"
   },
+  "RecipeBerryCrumbleRoll": {
+    "name": "Công Thức: Bánh Cuộn Giòn Quả Mọng"
+  },
+  "RecipeTeaPartyPreludeLuckyLatte": {
+    "name": "Công Thức: Khúc Dạo Đầu Tiệc Trà - Latte May Mắn"
+  },
   "CraftedItems": {
     "name": "Sản Phẩm Ghép"
   },
@@ -10390,6 +10411,18 @@
   },
   "ShatteredStabilityAnchor": {
     "name": "Mỏ Neo Ổn Định Vỡ Nát"
+  },
+  "EffulgentIllusionsArmor": {
+    "name": "Giáp Ảo Ảnh Rực Rỡ"
+  },
+  "EffulgentIllusionsCrown": {
+    "name": "Vương Miện Ảo Ảnh Rực Rỡ"
+  },
+  "EffulgentIllusionsEssence": {
+    "name": "Nguồn Gốc Ảo Ảnh Rực Rỡ"
+  },
+  "DamagedFlint": {
+    "name": "Tảng Đá Vỡ"
   },
   "TileOfDecarabiansTower": {
     "name": "Ngói Vỡ Vua Tháp Cô Độc"
@@ -14669,6 +14702,18 @@
   "SplendidGiftBox": {
     "name": "Hộp Quà Đặc Sắc"
   },
+  "PortablePalaceMaidSpecialTrainingProgramCalendar": {
+    "name": "Lịch Trình \"Kế Hoạch Huấn Luyện Hầu Gái Hoàng Gia\" Bỏ Túi"
+  },
+  "PalaceMaidSpecialTrainingProgram": {
+    "name": "Kế Hoạch Huấn Luyện Hầu Gái Hoàng Gia"
+  },
+  "MorozovasNotes": {
+    "name": "Ghi Chép Của Morozova"
+  },
+  "PostelnitskayaCourtHousekeepingManual": {
+    "name": "Sổ Tay Quản Gia Hoàng Cung Postelnitskaya"
+  },
   "LetterCopy": {
     "name": "Bản Sao Thư"
   },
@@ -14705,6 +14750,9 @@
   "CaseRecordIV": {
     "name": "Hồ Sơ Vụ Án IV"
   },
+  "ALetterFromTheFatui": {
+    "name": "Thư Của Fatui"
+  },
   "TearsAmongTheStars": {
     "name": "Giọt Lệ Giữa Những Vì Sao"
   },
@@ -14713,6 +14761,12 @@
   },
   "MoonPrayerBlossomFromColumbina": {
     "name": "Hoa Cầu Nguyệt Columbina Tặng"
+  },
+  "MemoriesBeforeDawn": {
+    "name": "Hồi Ức Trước \"Bình Minh\""
+  },
+  "OrbOfFulfilledWishes": {
+    "name": "Trân Châu Nguyện Ước"
   },
   "SilkFlowerSeed": {
     "name": "Hạt giống Hoa Nghê Thường"
@@ -15223,6 +15277,36 @@
   },
   "RoyalCaviarBlini": {
     "name": "Blini Trứng Cá Muối Đặc Chế Hoàng Gia"
+  },
+  "GraceOfEverwinter": {
+    "name": "Ân Điển Của Mùa Đông Vĩnh Cửu"
+  },
+  "OrderOfTheMorning": {
+    "name": "Trật Tự Buổi Sớm"
+  },
+  "SuspiciousBerryCrumbleRoll": {
+    "name": "Bánh Cuộn Giòn Quả Mọng Kỳ Lạ"
+  },
+  "BerryCrumbleRoll": {
+    "name": "Bánh Cuộn Giòn Quả Mọng"
+  },
+  "DeliciousBerryCrumbleRoll": {
+    "name": "Bánh Cuộn Giòn Quả Mọng Ngon"
+  },
+  "AnastasyaThemedIceCream": {
+    "name": "Kem - Anastasya"
+  },
+  "DanicaThemedIceCream": {
+    "name": "Kem - Danica"
+  },
+  "SuspiciousTeaPartyPreludeLuckyLatte": {
+    "name": "Khúc Dạo Đầu Tiệc Trà - Latte May Mắn Kỳ Lạ"
+  },
+  "TeaPartyPreludeLuckyLatte": {
+    "name": "Khúc Dạo Đầu Tiệc Trà - Latte May Mắn"
+  },
+  "DeliciousTeaPartyPreludeLuckyLatte": {
+    "name": "Khúc Dạo Đầu Tiệc Trà - Latte May Mắn Ngon"
   },
   "WingsOfFirstFlight": {
     "name": "Đôi Cánh Sơ Khai"
@@ -16081,6 +16165,9 @@
   },
   "TeaScentedTassel": {
     "name": "Thanh Tiễn Thùy Anh"
+  },
+  "CondensedCrystallum": {
+    "name": "Kết Tinh Ngưng Đọng"
   },
   "FalconsDance": {
     "name": "Vũ Điệu Chim Ưng"
@@ -17132,6 +17219,15 @@
   "TravelNotesSacredSpirit": {
     "name": "Nhật Ký Hành Trình - Linh Thánh"
   },
+  "AnastasyaMiracle": {
+    "name": "Anastasya - Kỳ Tích"
+  },
+  "DanicaHaven": {
+    "name": "Danica - Neo Đậu"
+  },
+  "TravelNotesBequeathedBounty": {
+    "name": "Nhật Ký Hành Trình - Để Lại"
+  },
   "EchoDandelionKnight": {
     "name": "Vết Tích - Kỵ Sĩ Bồ Công Anh"
   },
@@ -17603,6 +17699,9 @@
   "MityasAccessoryBox": {
     "name": "Hộp Phụ Kiện Của Mitya"
   },
+  "ASmallGiftForDanica": {
+    "name": "Món Quà Nhỏ Dành Cho Danica"
+  },
   "InstructionsAnemoculusResonanceStone": {
     "name": "Giải Thích: Đá Cộng Hưởng Phong Thần Đồng"
   },
@@ -17809,6 +17908,9 @@
   },
   "SphereOfFleetingShadow": {
     "name": "Quả Cầu Cơ Quan Ảo Ảnh"
+  },
+  "WinterlightFrostpane": {
+    "name": "Khung Cửa Tuyết Rạng Ngời"
   },
   "TheMountainCloudsLetDownGoldenRain": {
     "name": "Mây Trôi Nghìn Trùng Đón Tiếng Mưa"
@@ -18385,6 +18487,18 @@
   },
   "ComfortingTheClerk": {
     "name": "Xoa Dịu Nhân Viên"
+  },
+  "DignifiedPoise": {
+    "name": "Dáng Vẻ Đoan Trang"
+  },
+  "CasualStretches": {
+    "name": "Tập Luyện Nhẹ Nhàng"
+  },
+  "FeathermoonRingDance": {
+    "name": "Vũ Điệu Tiễn Nguyệt Hoàn"
+  },
+  "AdeptalCountenance": {
+    "name": "Dáng Vẻ Tiên Gia"
   },
   "FantasticalMarvel": {
     "name": "Ảo Kịch Tuyệt Ý"
@@ -19058,6 +19172,9 @@
   "DawnsReturn": {
     "name": "Bình Minh Trở Lại"
   },
+  "MasterAdventurer": {
+    "name": "Nhà Mạo Hiểm Bậc Thầy"
+  },
   "MagicGuide": {
     "name": "Tóm Tắt Ma Pháp"
   },
@@ -19661,6 +19778,12 @@
   "ElementalTransfigurationBurningBlessing": {
     "name": "Biến Ảo Nguyên Tố: Chúc Phúc Thiêu Đốt"
   },
+  "TheEyeOfIbniBelum": {
+    "name": "Mắt Ibni-Belum"
+  },
+  "ElementalTransfigurationFrozenBlessing": {
+    "name": "Biến Ảo Nguyên Tố: Chúc Phúc Đóng Băng"
+  },
   "ElementalResonanceWovenIce": {
     "name": "Cộng Hưởng Nguyên Tố: Băng Giao Thoa"
   },
@@ -19937,6 +20060,9 @@
   "StreamingSong": {
     "name": "Khúc Ca Trôi Nổi"
   },
+  "ToTheMoon": {
+    "name": "Du Ngoạn Mặt Trăng"
+  },
   "Origin": {
     "name": "Nguyên Sơ"
   },
@@ -20201,8 +20327,11 @@
   "UnbreakableDurandarte": {
     "name": "Bất Hoại - Durandal"
   },
-  "ExaiphanesBlade": {
-    "name": "Thanh Kiếm Exaiphanes"
+  "ExaiphanesBladeFirstLight": {
+    "name": "Thanh Kiếm Exaiphanes - Bừng Sáng"
+  },
+  "ExaiphanesBladeBrilliance": {
+    "name": "Thanh Kiếm Exaiphanes - Rạng Rỡ"
   },
   "AdventurerCamp": {
     "name": "Doanh trại tạm thời của Nhà Mạo Hiểm"
@@ -20531,6 +20660,33 @@
   "CrescentMoonSerenity": {
     "name": "Cảnh Lặng Của Tân Nguyệt"
   },
+  "AStayBeforeTheCurtainsRise": {
+    "name": "Nơi Dừng Chân Trước Giờ Mở Màn"
+  },
+  "HospitalityInEveryDetail": {
+    "name": "Tiếp Đãi Chu Đáo"
+  },
+  "AMomentOfQuietContemplation": {
+    "name": "Lắng Đọng Trong Suy Tư"
+  },
+  "CozyHomeByTheHearth": {
+    "name": "Mái Ấm Bên Lò Sưởi"
+  },
+  "ACornerOfTheFrostboundCity": {
+    "name": "Một Góc Thành Phố Băng Giá"
+  },
+  "SnowCoveredPond": {
+    "name": "Hồ Nhỏ Phủ Tuyết"
+  },
+  "AFineVintageBrewedFromMemories": {
+    "name": "Thức Uống Ủ Từ Ký Ức Xưa"
+  },
+  "StrongholdOfIronDiscipline": {
+    "name": "Doanh Trại Kỷ Luật Thép"
+  },
+  "HomeInTheGlowOfLanterns": {
+    "name": "Chốn Về Dưới Ánh Đèn"
+  },
   "TimberWallWithJadeEaves": {
     "name": "Tường Cao Mặt Ngọc"
   },
@@ -20551,6 +20707,9 @@
   },
   "BasesCoolingSecret": {
     "name": "Bí Quyết Mát Mẻ Của Căn Cứ"
+  },
+  "FrostPatternedWallOfTheGrandHall": {
+    "name": "Tường Sương Đại Sảnh"
   },
   "TraditionalCedarFlooring": {
     "name": "Sàn Gỗ Thùy Hương Truyền Thống"
@@ -20573,6 +20732,9 @@
   "BaseAlloyFlooring": {
     "name": "Sàn Hợp Kim Của Căn Cứ"
   },
+  "GrandHallsUnadornedStone": {
+    "name": "Đá Thô Ngay Ngắn Đại Sảnh"
+  },
   "CheckeredCedarCeiling": {
     "name": "Trần Caro Gỗ Thùy Hương"
   },
@@ -20593,6 +20755,9 @@
   },
   "BasePaneledCeiling": {
     "name": "Mái Vững Chắc Của Căn Cứ"
+  },
+  "GrandHallsOrderlyDome": {
+    "name": "Trần Nhà Đại Sảnh"
   },
   "TwoTierCandleChandelier": {
     "name": "Đèn Chùm Giá Nến 2 Tầng"
@@ -20836,6 +21001,9 @@
   },
   "BasesSoftTranquility": {
     "name": "Ánh Sáng Tĩnh Lặng Của Căn Cứ"
+  },
+  "CrystallineSplendorOfTheGrandHall": {
+    "name": "Ánh Pha Lê Đại Sảnh"
   },
   "NorthernBirchFoldingCounter": {
     "name": "Quầy Hàng Chữ L Gỗ Hoa Cực Bắc"
@@ -21116,6 +21284,18 @@
   "CandlePerchTallSquareTable": {
     "name": "Bàn Vuông Cao Đặt Nến"
   },
+  "TheaterMirrorGleamOfPassingShadows": {
+    "name": "Gương Nhà Hát - Tia Sáng Vút Qua"
+  },
+  "DiningRoundTableMirthfulFeast": {
+    "name": "Bàn Tròn Nhà Hàng - Tiệc Vui Rộn Ràng"
+  },
+  "CourtLongTableQuietudeOfTheLongNight": {
+    "name": "Bàn Dài Cung Đình - Đêm Dài Tĩnh Lặng"
+  },
+  "CourtRoundTableMomentOfRepose": {
+    "name": "Bàn Tròn Cung Đình - Khoảnh Khắc Thảnh Thơi"
+  },
   "BreezeBlessedBed": {
     "name": "Giường Bảo Vệ Êm Ái"
   },
@@ -21295,6 +21475,9 @@
   },
   "IndoorSeatClashingColors": {
     "name": "Ghế Trong Nhà - Nghệ Thuật Tương Phản"
+  },
+  "CourtChairDignifiedBearing": {
+    "name": "Ghế Cung Đình - Phong Thái Đĩnh Đạc"
   },
   "NorthernStoneHearth": {
     "name": "Lò Sưởi Bằng Đá Bắc Địa"
@@ -21577,6 +21760,9 @@
   },
   "TracesAlongTheEdges": {
     "name": "Dấu Vết Sườn Núi"
+  },
+  "CourtCarpetWreathOfWhitePlumes": {
+    "name": "Thảm Cung Đình - Hoa Văn Lông Trắng"
   },
   "VibrantPotBornInFlames": {
     "name": "Gốm Sắc Màu - Sinh Ra Từ Lửa"
@@ -21890,6 +22076,21 @@
   "SteadyCompanionThroughDreams": {
     "name": "Đồng Hành Cùng Giấc Mơ"
   },
+  "TheaterOrnamentPrismaticFrostlight": {
+    "name": "Trang Trí Nhà Hát - Sắc Sương Phản Chiếu"
+  },
+  "DiningBeverageDispenserBrimmingFragrance": {
+    "name": "Thùng Đồ Uống Nhà Hàng - Hương Thơm Tràn Đầy"
+  },
+  "DiningBeverageDispenserBouquetAwaitingTheTap": {
+    "name": "Thùng Đồ Uống Nhà Hàng - Hương Nồng Chờ Đợi"
+  },
+  "DiningTeapotFlavorSealedInCeladon": {
+    "name": "Ấm Trà Nhà Hàng - Sứ Xanh Lưu Hương"
+  },
+  "DiningDrinkwareLinesTracedInGold": {
+    "name": "Cốc Nhà Hàng - Đường Viền Nạm Vàng"
+  },
   "RealizationsFromTheLandOfWisdom": {
     "name": "Thức Tỉnh Ở Vùng Đất Trí Tuệ"
   },
@@ -22057,6 +22258,15 @@
   },
   "PureIntention": {
     "name": "Lý Tưởng Thuần Khiết"
+  },
+  "TheaterPaintingSwirlingFrostFeathers": {
+    "name": "Tranh Treo Nhà Hát - Lông Vũ Sương Xoay Tròn"
+  },
+  "TheaterFireplaceSnowmeltWarmth": {
+    "name": "Lò Sưởi Nhà Hát - Tuyết Tan Ấm Áp"
+  },
+  "CourtPaintingBranchedLightning": {
+    "name": "Tranh Treo Cung Đình - Sét Ngưng Thành Cành"
   },
   "StrawHut": {
     "name": "Nhà Tranh"
@@ -22882,6 +23092,12 @@
   },
   "BasePillarUniversalBeacon": {
     "name": "Trụ Căn Cứ - Tín Hiệu Vạn Năng"
+  },
+  "TownFlooringSupport": {
+    "name": "Sàn Thị Trấn - Chống Đỡ"
+  },
+  "MetalFloorIronRailsInFormation": {
+    "name": "Sàn Kim Loại - Sắt Xếp Thành Đường"
   },
   "LargeWinchandAxleCrane": {
     "name": "Thiết Bị Nâng Hạ Trục Quay Cỡ Lớn"
@@ -24020,6 +24236,9 @@
   "TavernCabinetTheArtOfDisplay": {
     "name": "Tủ Đứng Quán Rượu - Triết Lý Trưng Bày"
   },
+  "MetalBookshelfVolumesInOrder": {
+    "name": "Kệ Sách Kim Loại - Sắp Xếp Ngay Ngắn"
+  },
   "PoolOfSapphireGrace": {
     "name": "Hồ Linh Vân"
   },
@@ -24254,6 +24473,9 @@
   "FactoryRailingClearDemarcation": {
     "name": "Lan Can Xưởng - Ranh Giới Rõ Ràng"
   },
+  "TownRailingProtectiveBorder": {
+    "name": "Lan Can Thị Trấn - Che Chắn"
+  },
   "SmoothWoodenBench": {
     "name": "Ghế Gỗ Dài"
   },
@@ -24331,6 +24553,9 @@
   },
   "StableSupport": {
     "name": "Chỗ Dựa Vững Chắc"
+  },
+  "MetalSquareStoolOrderlyCaseFiles": {
+    "name": "Ghế Vuông Kim Loại - Ngay Ngắn Chỉnh Tề"
   },
   "TwoStoryHilichurlSentryTower": {
     "name": "Tháp Canh Hilichurl Hai Tầng"
@@ -24430,6 +24655,9 @@
   },
   "DrapedSatin": {
     "name": "Lụa Mềm Buông Rủ"
+  },
+  "MetalLongTableASteadfastSurface": {
+    "name": "Bàn Dài Kim Loại - Giải Quyết Trọng Án"
   },
   "WineShopDisplayCounterToYourHeartsContent": {
     "name": "Tủ Rượu - Uống Cạn Trăm Ly"
@@ -24685,5 +24913,8 @@
   },
   "WhereFishSwimAndWatersSing": {
     "name": "Khúc Ca Của Cá Và Nước"
+  },
+  "AGiftForLiftingTheVeil": {
+    "name": "Món Quà Của Sự Mở Màn"
   }
 }

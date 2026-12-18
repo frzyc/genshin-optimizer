@@ -341,6 +341,9 @@
   "CelebrationChronalNexus": {
     "name": "Celebration Chronal Nexus"
   },
+  "OdeOfAspiration": {
+    "name": "Ode of Aspiration"
+  },
   "PyroSigil": {
     "name": "Pyro Sigil"
   },
@@ -1220,8 +1223,14 @@
   "Vesna": {
     "name": "Vesna"
   },
+  "Danica": {
+    "name": "Danica"
+  },
   "Alyosha": {
     "name": "Alyosha"
+  },
+  "Anastasya": {
+    "name": "Anastasya"
   },
   "Odette": {
     "name": "Odette"
@@ -1334,8 +1343,14 @@
   "VesnasStellaFortuna": {
     "name": "Vesna's Stella Fortuna"
   },
+  "DanicasStellaFortuna": {
+    "name": "Danica's Stella Fortuna"
+  },
   "AlyoshasStellaFortuna": {
     "name": "Alyosha's Stella Fortuna"
+  },
+  "AnastasyasStellaFortuna": {
+    "name": "Anastasya's Stella Fortuna"
   },
   "OdettesStellaFortuna": {
     "name": "Odette's Stella Fortuna"
@@ -9485,6 +9500,12 @@
   "RecipeSnowyNocturne": {
     "name": "Recipe: Snowy Nocturne"
   },
+  "RecipeBerryCrumbleRoll": {
+    "name": "Recipe: Berry Crumble Roll"
+  },
+  "RecipeTeaPartyPreludeLuckyLatte": {
+    "name": "Recipe: Tea Party Prelude: Lucky Latte"
+  },
   "CraftedItems": {
     "name": "Crafted Items"
   },
@@ -10390,6 +10411,18 @@
   },
   "ShatteredStabilityAnchor": {
     "name": "Shattered Stability Anchor"
+  },
+  "EffulgentIllusionsArmor": {
+    "name": "Effulgent Illusion's Armor"
+  },
+  "EffulgentIllusionsCrown": {
+    "name": "Effulgent Illusion's Crown"
+  },
+  "EffulgentIllusionsEssence": {
+    "name": "Effulgent Illusion's Essence"
+  },
+  "DamagedFlint": {
+    "name": "Damaged Flint"
   },
   "TileOfDecarabiansTower": {
     "name": "Tile of Decarabian's Tower"
@@ -14669,6 +14702,18 @@
   "SplendidGiftBox": {
     "name": "Splendid Gift Box"
   },
+  "PortablePalaceMaidSpecialTrainingProgramCalendar": {
+    "name": "Portable \"Palace Maid Special Training Program\" Calendar"
+  },
+  "PalaceMaidSpecialTrainingProgram": {
+    "name": "Palace Maid Special Training Program"
+  },
+  "MorozovasNotes": {
+    "name": "Morozova's Notes"
+  },
+  "PostelnitskayaCourtHousekeepingManual": {
+    "name": "Postelnitskaya Court Housekeeping Manual"
+  },
   "LetterCopy": {
     "name": "Letter Copy"
   },
@@ -14705,6 +14750,9 @@
   "CaseRecordIV": {
     "name": "Case Record (IV)"
   },
+  "ALetterFromTheFatui": {
+    "name": "A Letter from the Fatui"
+  },
   "TearsAmongTheStars": {
     "name": "Tears Among the Stars"
   },
@@ -14713,6 +14761,12 @@
   },
   "MoonPrayerBlossomFromColumbina": {
     "name": "Moon-Prayer Blossom From Columbina"
+  },
+  "MemoriesBeforeDawn": {
+    "name": "Memories Before \"Dawn\""
+  },
+  "OrbOfFulfilledWishes": {
+    "name": "Orb of Fulfilled Wishes"
   },
   "SilkFlowerSeed": {
     "name": "Silk Flower Seed"
@@ -15223,6 +15277,36 @@
   },
   "RoyalCaviarBlini": {
     "name": "Royal Caviar Blini"
+  },
+  "GraceOfEverwinter": {
+    "name": "Grace of Everwinter"
+  },
+  "OrderOfTheMorning": {
+    "name": "Order of the Morning"
+  },
+  "SuspiciousBerryCrumbleRoll": {
+    "name": "Suspicious Berry Crumble Roll"
+  },
+  "BerryCrumbleRoll": {
+    "name": "Berry Crumble Roll"
+  },
+  "DeliciousBerryCrumbleRoll": {
+    "name": "Delicious Berry Crumble Roll"
+  },
+  "AnastasyaThemedIceCream": {
+    "name": "Anastasya-Themed Ice Cream"
+  },
+  "DanicaThemedIceCream": {
+    "name": "Danica-Themed Ice Cream"
+  },
+  "SuspiciousTeaPartyPreludeLuckyLatte": {
+    "name": "Suspicious Tea Party Prelude: Lucky Latte"
+  },
+  "TeaPartyPreludeLuckyLatte": {
+    "name": "Tea Party Prelude: Lucky Latte"
+  },
+  "DeliciousTeaPartyPreludeLuckyLatte": {
+    "name": "Delicious Tea Party Prelude: Lucky Latte"
   },
   "WingsOfFirstFlight": {
     "name": "Wings of First Flight"
@@ -16081,6 +16165,9 @@
   },
   "TeaScentedTassel": {
     "name": "Tea-Scented Tassel"
+  },
+  "CondensedCrystallum": {
+    "name": "Condensed Crystallum"
   },
   "FalconsDance": {
     "name": "Falcon's Dance"
@@ -17132,6 +17219,15 @@
   "TravelNotesSacredSpirit": {
     "name": "Travel Notes: Sacred Spirit"
   },
+  "AnastasyaMiracle": {
+    "name": "Anastasya: Miracle"
+  },
+  "DanicaHaven": {
+    "name": "Danica: Haven"
+  },
+  "TravelNotesBequeathedBounty": {
+    "name": "Travel Notes: Bequeathed Bounty"
+  },
   "EchoDandelionKnight": {
     "name": "Echo: Dandelion Knight"
   },
@@ -17603,6 +17699,9 @@
   "MityasAccessoryBox": {
     "name": "Mitya's Accessory Box"
   },
+  "ASmallGiftForDanica": {
+    "name": "A Small Gift for Danica"
+  },
   "InstructionsAnemoculusResonanceStone": {
     "name": "Instructions: Anemoculus Resonance Stone"
   },
@@ -17809,6 +17908,9 @@
   },
   "SphereOfFleetingShadow": {
     "name": "Sphere of Fleeting Shadow"
+  },
+  "WinterlightFrostpane": {
+    "name": "Winterlight Frostpane"
   },
   "TheMountainCloudsLetDownGoldenRain": {
     "name": "The Mountain Clouds Let Down Golden Rain"
@@ -18385,6 +18487,18 @@
   },
   "ComfortingTheClerk": {
     "name": "Comforting the Clerk"
+  },
+  "DignifiedPoise": {
+    "name": "Dignified Poise"
+  },
+  "CasualStretches": {
+    "name": "Casual Stretches"
+  },
+  "FeathermoonRingDance": {
+    "name": "Feathermoon Ring Dance"
+  },
+  "AdeptalCountenance": {
+    "name": "Adeptal Countenance"
   },
   "FantasticalMarvel": {
     "name": "Fantastical Marvel"
@@ -19058,6 +19172,9 @@
   "DawnsReturn": {
     "name": "Dawn's Return"
   },
+  "MasterAdventurer": {
+    "name": "Master Adventurer"
+  },
   "MagicGuide": {
     "name": "Magic Guide"
   },
@@ -19661,6 +19778,12 @@
   "ElementalTransfigurationBurningBlessing": {
     "name": "Elemental Transfiguration: Burning Blessing"
   },
+  "TheEyeOfIbniBelum": {
+    "name": "The Eye of Ibni-Belum"
+  },
+  "ElementalTransfigurationFrozenBlessing": {
+    "name": "Elemental Transfiguration: Frozen Blessing"
+  },
   "ElementalResonanceWovenIce": {
     "name": "Elemental Resonance: Woven Ice"
   },
@@ -19937,6 +20060,9 @@
   "StreamingSong": {
     "name": "Streaming Song"
   },
+  "ToTheMoon": {
+    "name": "To the Moon"
+  },
   "Origin": {
     "name": "Origin"
   },
@@ -20201,8 +20327,11 @@
   "UnbreakableDurandarte": {
     "name": "Unbreakable: Durandarte"
   },
-  "ExaiphanesBlade": {
-    "name": "Exaiphanes Blade"
+  "ExaiphanesBladeFirstLight": {
+    "name": "Exaiphanes Blade: First Light"
+  },
+  "ExaiphanesBladeBrilliance": {
+    "name": "Exaiphanes Blade: Brilliance"
   },
   "AdventurerCamp": {
     "name": "Adventurer Camp"
@@ -20531,6 +20660,33 @@
   "CrescentMoonSerenity": {
     "name": "Crescent Moon Serenity"
   },
+  "AStayBeforeTheCurtainsRise": {
+    "name": "A Stay Before the Curtains Rise"
+  },
+  "HospitalityInEveryDetail": {
+    "name": "Hospitality in Every Detail"
+  },
+  "AMomentOfQuietContemplation": {
+    "name": "A Moment of Quiet Contemplation"
+  },
+  "CozyHomeByTheHearth": {
+    "name": "Cozy Home by the Hearth"
+  },
+  "ACornerOfTheFrostboundCity": {
+    "name": "A Corner of the Frostbound City"
+  },
+  "SnowCoveredPond": {
+    "name": "Snow-Covered Pond"
+  },
+  "AFineVintageBrewedFromMemories": {
+    "name": "A Fine Vintage Brewed from Memories"
+  },
+  "StrongholdOfIronDiscipline": {
+    "name": "Stronghold of Iron Discipline"
+  },
+  "HomeInTheGlowOfLanterns": {
+    "name": "Home in the Glow of Lanterns"
+  },
   "TimberWallWithJadeEaves": {
     "name": "Timber Wall With Jade Eaves"
   },
@@ -20551,6 +20707,9 @@
   },
   "BasesCoolingSecret": {
     "name": "Base's Cooling Secret"
+  },
+  "FrostPatternedWallOfTheGrandHall": {
+    "name": "Frost-Patterned Wall of the Grand Hall"
   },
   "TraditionalCedarFlooring": {
     "name": "Traditional Cedar Flooring"
@@ -20573,6 +20732,9 @@
   "BaseAlloyFlooring": {
     "name": "Base Alloy Flooring"
   },
+  "GrandHallsUnadornedStone": {
+    "name": "Grand Hall's Unadorned Stone"
+  },
   "CheckeredCedarCeiling": {
     "name": "Checkered Cedar Ceiling"
   },
@@ -20593,6 +20755,9 @@
   },
   "BasePaneledCeiling": {
     "name": "Base Paneled Ceiling"
+  },
+  "GrandHallsOrderlyDome": {
+    "name": "Grand Hall's Orderly Dome"
   },
   "TwoTierCandleChandelier": {
     "name": "Two-Tier Candle Chandelier"
@@ -20836,6 +21001,9 @@
   },
   "BasesSoftTranquility": {
     "name": "Base's Soft Tranquility"
+  },
+  "CrystallineSplendorOfTheGrandHall": {
+    "name": "Crystalline Splendor of the Grand Hall"
   },
   "NorthernBirchFoldingCounter": {
     "name": "Northern Birch Folding Counter"
@@ -21116,6 +21284,18 @@
   "CandlePerchTallSquareTable": {
     "name": "\"Candle Perch\" Tall Square Table"
   },
+  "TheaterMirrorGleamOfPassingShadows": {
+    "name": "Theater Mirror: Gleam of Passing Shadows"
+  },
+  "DiningRoundTableMirthfulFeast": {
+    "name": "Dining Round Table: Mirthful Feast"
+  },
+  "CourtLongTableQuietudeOfTheLongNight": {
+    "name": "Court Long Table: Quietude of the Long Night"
+  },
+  "CourtRoundTableMomentOfRepose": {
+    "name": "Court Round Table: Moment of Repose"
+  },
   "BreezeBlessedBed": {
     "name": "Breeze-Blessed Bed"
   },
@@ -21295,6 +21475,9 @@
   },
   "IndoorSeatClashingColors": {
     "name": "Indoor Seat: \"Clashing Colors\""
+  },
+  "CourtChairDignifiedBearing": {
+    "name": "Court Chair: Dignified Bearing"
   },
   "NorthernStoneHearth": {
     "name": "Northern Stone Hearth"
@@ -21577,6 +21760,9 @@
   },
   "TracesAlongTheEdges": {
     "name": "Traces Along the Edges"
+  },
+  "CourtCarpetWreathOfWhitePlumes": {
+    "name": "Court Carpet: Wreath of White Plumes"
   },
   "VibrantPotBornInFlames": {
     "name": "Vibrant Pot: Born in Flames"
@@ -21890,6 +22076,21 @@
   "SteadyCompanionThroughDreams": {
     "name": "\"Steady Companion Through Dreams\""
   },
+  "TheaterOrnamentPrismaticFrostlight": {
+    "name": "Theater Ornament: Prismatic Frostlight"
+  },
+  "DiningBeverageDispenserBrimmingFragrance": {
+    "name": "Dining Beverage Dispenser: Brimming Fragrance"
+  },
+  "DiningBeverageDispenserBouquetAwaitingTheTap": {
+    "name": "Dining Beverage Dispenser: Bouquet Awaiting the Tap"
+  },
+  "DiningTeapotFlavorSealedInCeladon": {
+    "name": "Dining Teapot: Flavor Sealed in Celadon"
+  },
+  "DiningDrinkwareLinesTracedInGold": {
+    "name": "Dining Drinkware: Lines Traced in Gold"
+  },
   "RealizationsFromTheLandOfWisdom": {
     "name": "\"Realizations from the Land of Wisdom\""
   },
@@ -22057,6 +22258,15 @@
   },
   "PureIntention": {
     "name": "Pure Intention"
+  },
+  "TheaterPaintingSwirlingFrostFeathers": {
+    "name": "Theater Painting: Swirling Frost Feathers"
+  },
+  "TheaterFireplaceSnowmeltWarmth": {
+    "name": "Theater Fireplace: Snowmelt Warmth"
+  },
+  "CourtPaintingBranchedLightning": {
+    "name": "Court Painting: Branched Lightning"
   },
   "StrawHut": {
     "name": "Straw Hut"
@@ -22882,6 +23092,12 @@
   },
   "BasePillarUniversalBeacon": {
     "name": "Base Pillar: Universal Beacon"
+  },
+  "TownFlooringSupport": {
+    "name": "Town Flooring: Support"
+  },
+  "MetalFloorIronRailsInFormation": {
+    "name": "Metal Floor: Iron Rails in Formation"
   },
   "LargeWinchandAxleCrane": {
     "name": "Large Winch-and-Axle Crane"
@@ -24020,6 +24236,9 @@
   "TavernCabinetTheArtOfDisplay": {
     "name": "Tavern Cabinet: The Art of Display"
   },
+  "MetalBookshelfVolumesInOrder": {
+    "name": "Metal Bookshelf: Volumes in Order"
+  },
   "PoolOfSapphireGrace": {
     "name": "Pool of Sapphire Grace"
   },
@@ -24254,6 +24473,9 @@
   "FactoryRailingClearDemarcation": {
     "name": "Factory Railing: Clear Demarcation"
   },
+  "TownRailingProtectiveBorder": {
+    "name": "Town Railing: Protective Border"
+  },
   "SmoothWoodenBench": {
     "name": "Smooth Wooden Bench"
   },
@@ -24331,6 +24553,9 @@
   },
   "StableSupport": {
     "name": "Stable Support"
+  },
+  "MetalSquareStoolOrderlyCaseFiles": {
+    "name": "Metal Square Stool: Orderly Case Files"
   },
   "TwoStoryHilichurlSentryTower": {
     "name": "Two-Story Hilichurl Sentry Tower"
@@ -24430,6 +24655,9 @@
   },
   "DrapedSatin": {
     "name": "Draped Satin"
+  },
+  "MetalLongTableASteadfastSurface": {
+    "name": "Metal Long Table: A Steadfast Surface"
   },
   "WineShopDisplayCounterToYourHeartsContent": {
     "name": "Wine Shop Display Counter: To Your Heart's Content"
@@ -24685,5 +24913,8 @@
   },
   "WhereFishSwimAndWatersSing": {
     "name": "Where Fish Swim and Waters Sing"
+  },
+  "AGiftForLiftingTheVeil": {
+    "name": "A Gift for Lifting the Veil"
   }
 }

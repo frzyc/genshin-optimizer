@@ -1,0 +1,204 @@
+{
+  "name": "Danica",
+  "title": "Winter Palace's Attendant Shadow",
+  "description": "Kepala Pelayan Zapolyarny Palace yang tindak tanduknya penuh ketelitian dan juga tangguh dalam pertempuran.",
+  "constellationName": "Orcinus Orca",
+  "auto": {
+    "name": "Canon of Cleanliness",
+    "fields": {
+      "normal": {
+        "0": "<strong>Normal Attack</strong>",
+        "1": "Melancarkan hingga 4 serangan berturut-turut."
+      },
+      "charged": {
+        "0": "<strong>Charged Attack</strong>",
+        "1": "Terus menguras Stamina untuk melancarkan tebasan berkelanjutan.",
+        "2": "Diakhiri dengan sebuah tebasan yang sangat kuat."
+      },
+      "plunging": {
+        "0": "<strong>Plunging Attack</strong>",
+        "1": "Menerjang dari udara untuk menghantam tanah, menyerang semua musuh di jalurnya dan mengakibatkan DMG Area saat mendarat."
+      }
+    },
+    "skillParams": {
+      "0": "DMG Tahap 1",
+      "1": "DMG Tahap 2",
+      "2": "DMG Tahap 3",
+      "3": "DMG Tahap 4",
+      "4": "DMG Berputar Charged Attack",
+      "5": "DMG Akhir Charged Attack",
+      "6": "Konsumsi Stamina Charged Attack",
+      "7": "Durasi Maksimum",
+      "8": "DMG Selama Plunging",
+      "9": "DMG Plunging Attack Rendah/Tinggi",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "skill": {
+    "name": "Scouring Anchor",
+    "description": {
+      "0": "Mengayunkan rantai dan jangkarnya untuk mengakibatkan <electro>Electro DMG Area</electro> kepada musuh di sekitar, serta memanggil <strong>Storm Anchor</strong> yang merupakan perlengkapan wajib seorang pelayan.",
+      "1": "<strong>Storm Anchor</strong> akan mengikuti Karakter aktif dalam party dan memberikan bantuan dalam pertempuran dengan cara yang berbeda berdasarkan apakah Danica sedang berada di medan pertempuran atau tidak. Jika Danica:",
+      "2": [
+        "<strong>Tidak berada di medan pertempuran</strong>: Saat serangan Karakter aktif dalam party dengan jenis elemen <electro>Electro</electro> atau <cryo>Cryo</cryo> mengenai musuh, maka <strong>Storm Anchor</strong> akan melancarkan serangan terkoordinasi yang mengakibatkan <electro>Electro DMG Area</electro>. Efek ini dapat terpicu sekali setiap 1,5 detik;",
+        "<strong>Berada di medan pertempuran</strong>: Saat Danica melancarkan Normal Attack, ia akan mengayunkan <strong>Storm Anchor</strong> dan mengakibatkan <electro>Electro DMG</electro> yang tidak bisa ditimpa Elemental Infusion lainnya. Danica tidak dapat melancarkan Charged Attack dan Plunging Attack."
+      ],
+      "3": "<br/>",
+      "4": "Selain itu, selama <strong>Storm Anchor</strong> aktif, Danica juga akan mengakumulasi <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Will to Cleanse</strong></tooltip> yang khusus saat serangan Karakter aktif lain dalam party dengan jenis elemen <electro>Electro</electro> atau <cryo>Cryo</cryo> mengenai musuh, atau saat Normal Attack yang dilancarkan Danica dengan mengayunkan <strong>Storm Anchor</strong> mengenai musuh.",
+      "5": "Saat <strong>Will to Cleanse</strong> diakumulasi hingga batas maksimum, Danica dapat mengonsumsi seluruh <strong>Will to Cleanse</strong> untuk melancarkan Elemental Skill Khusus tergantung apakah Danica sedang berada di medan pertempuran atau tidak. Jika Danica:",
+      "6": [
+        "<strong>Tidak berada di medan pertempuran</strong>: Berganti Karakter ke Danica akan melancarkan Elemental Skill Khusus <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Will to Protect</strong></tooltip> untuk menciptakan Royal Aegis dan memasuki wujud <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Maid: Royal Guard</strong></tooltip>.",
+        "<strong>Berada di medan pertempuran</strong>: Danica dapat melancarkan Elemental Skill Khusus <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Will to Purge</strong></tooltip> untuk memasuki wujud <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Maid: Cleaner</strong></tooltip>."
+      ],
+      "7": "<br/>",
+      "8": "Selama <strong>Storm Anchor</strong> masih aktif, melancarkan Elemental Skill sekali lagi tidak akan memperbarui durasi <strong>Storm Anchor</strong> yang sudah ada."
+    },
+    "skillParams": {
+      "0": "DMG Skill",
+      "1": "DMG Stellar-Conduct Will to Protect",
+      "2": "DMG Stellar-Conduct Will to Purge",
+      "3": "DMG Serangan Terkoordinasi Storm Anchor",
+      "4": "Ketahanan Perisai",
+      "5": "Electro DMG dari Normal Attack Storm Anchor Tahap 1",
+      "6": "Electro DMG dari Normal Attack Storm Anchor Tahap 2",
+      "7": "Electro DMG dari Normal Attack Storm Anchor Tahap 3",
+      "8": "Electro DMG dari Normal Attack Storm Anchor Tahap 4",
+      "9": "Durasi Storm Anchor",
+      "10": "Cooldown Will to Protect",
+      "11": "Cooldown",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "burst": {
+    "name": "Rite to Cleanse the World",
+    "description": {
+      "0": "Memimpin medan perang dengan wibawa sebagai orang kepercayaan Tsaritsa, melancarkan lima serangan berturut-turut yang masing-masing mengakibatkan <electro>Electro DMG Area</electro>.",
+      "1": "<br/>",
+      "2": "<strong>Radiance: Stellar-Conduct</strong>:",
+      "3": [
+        "Serangan pertama dan kelima juga akan mengakibatkan <electro>Electro DMG Area</electro> tambahan yang dianggap sebagai DMG reaksi Stellar-Conduct.",
+        "Selama kurun waktu 20 detik setelah melancarkan Elemental Burst, Danica juga akan memperoleh efek penguatan yang sesuai jika berada dalam wujud <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Attendant Form</strong></tooltip> yang berbeda. Jika Danica berada dalam wujud:"
+      ],
+      "4": "<strong>Maid: Royal Guard</strong>: ATK seluruh anggota party meningkat berdasarkan ATK Danica.",
+      "5": "<strong>Maid: Cleaner</strong>: Akan mengisi <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Will to Cleanse</strong></tooltip> Danica hingga penuh dan meningkatkan DMG Elemental Skill Khusus <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Will to Purge</strong></tooltip>.",
+      "6": "Saat keluar dari wujud <strong>Attendant Form</strong>, maka efek penguatan yang sesuai akan dihapus."
+    },
+    "skillParams": {
+      "0": "Electro DMG Tahap 1/DMG Stellar-Conduct",
+      "1": "Electro DMG Tahap 2/3/4",
+      "2": "Electro DMG Tahap 5/DMG Stellar-Conduct",
+      "3": "Rasio Bonus ATK",
+      "4": "Bonus ATK Maksimum",
+      "5": "Peningkatan DMG Will to Purge",
+      "6": "Durasi Efek Penguatan",
+      "7": "Cooldown",
+      "8": "Konsumsi Energy",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "passive1": {
+    "name": "Hymn of Ancient Waves",
+    "description": {
+      "0": "<strong>Storm Anchor</strong> juga mengurangi <electro>Electro RES</electro> musuh di sekitarnya sebesar 15%.",
+      "1": "<strong>Radiance: Stellar-Conduct</strong>: <electro>Electro RES</electro> musuh di sekitar <strong>Storm Anchor</strong> berkurang lagi sebesar 15% dan <cryo>Cryo RES</cryo>-nya berkurang sebesar 30%."
+    }
+  },
+  "passive2": {
+    "name": "Time to Clean House",
+    "description": {
+      "0": "Setelah melancarkan <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Will to Purge</strong></tooltip>, ATK SPD Danica meningkat 20% dan saat Normal Attack yang dilancarkan Danica dengan mengayunkan <strong>Storm Anchor</strong> mengenai musuh, dia juga memperoleh 25 poin <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Will to Cleanse</strong></tooltip> tambahan. Efek ini dapat ditumpuk hingga 3 kali.",
+      "1": "ATK Danica meningkat 20% setelah melancarkan <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Will to Protect</strong></tooltip>.",
+      "2": "Setiap efek di atas bertahan hingga status <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Attendant Form</strong></tooltip> yang bersangkutan berakhir."
+    }
+  },
+  "passive3": {
+    "name": "Stellar Jubilee: Nothing Overlooked",
+    "description": {
+      "0": "Saat Karakter di dalam party memicu reaksi Superconduct, reaksi ini akan diubah menjadi reaksi Stellar-Conduct. DMG dasar reaksi Stellar-Conduct Karakter di dalam party meningkat berdasarkan ATK Danica: Untuk setiap 100 poin ATK, DMG dasarnya meningkat 0,7%, dapat meningkat hingga maksimum 14% dengan cara ini.",
+      "1": "Selain itu, saat Danica berada dalam area <tooltip ns=tooltips_gen baseKey18=11330003 values=[]><strong>Polestar Field</strong></tooltip>, ia akan memasuki status <strong>Radiance: Stellar-Conduct</strong>."
+    }
+  },
+  "passive": {
+    "name": "Unbothered by Frost and Snow",
+    "description": {
+      "0": "Saat di lingkungan yang sangat dingin, anggota party sendiri mendapatkan efek Swift Stride: Movement SPD +10% dan konsumsi Stamina -10%. Efek ini tidak aktif dalam Domain, Domain Trounce, atau Spiral Abyss. Efek Swift Stride tidak dapat ditumpuk."
+    }
+  },
+  "constellation1": {
+    "name": "Service in the Frozen Palace",
+    "description": {
+      "0": "Saat melancarkan Elemental Skill Khusus <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Will to Purge</strong></tooltip> atau <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Will to Protect</strong></tooltip>, Danica juga akan memulihkan 20 Energy. Efek ini dapat terpicu sekali setiap 14 detik.",
+      "1": "Selain itu, setelah melancarkan Elemental Burst <tooltip ns=char_Danica_gen baseKey18=burst><strong>Rite to Cleanse the World</strong></tooltip>, efek penguatan dari status <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Maid: Cleaner</strong></tooltip> akan meningkat 120%, sedangkan efek penguatan yang sesuai dari status <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Maid: Royal Guard</strong></tooltip> akan meningkat 100%."
+    }
+  },
+  "constellation2": {
+    "name": "Stillness Amid Searing Sands",
+    "description": {
+      "0": "Setiap kali memasuki pertempuran, Danica bisa langsung melancarkan Elemental Skill Khusus <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Will to Protect</strong></tooltip>.",
+      "1": "Setelah melancarkan Elemental Skill Khusus dengan cara ini, Danica akan memperoleh efek Cleansing Edict selama 6 detik. Selama efek ini berlangsung, Danica bisa menahan Normal Attack untuk melancarkan Elemental Skill Khusus <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Will to Purge</strong></tooltip>, mengakibatkan DMG sebesar 150% dari DMG awalnya, dan berubah ke status <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Maid: Cleaner</strong></tooltip>. Efek Cleansing Edict akan hilang saat Danica meninggalkan medan pertempuran.",
+      "2": "Efek di atas tidak dapat terpicu lagi selama <strong>Storm Anchor</strong> aktif.",
+      "3": "<br/>",
+      "4": "Saat memanggil <strong>Storm Anchor</strong>, Danica juga akan memberikan 10 lapis <strong>Raise a Chorus</strong> kepada seluruh Karakter dalam party di sekitar.",
+      "5": "Saat Karakter yang memiliki efek ini mengakibatkan DMG reaksi Stellar-Conduct, maka satu lapis <strong>Raise a Chorus</strong> akan dikonsumsi untuk meningkatkan DMG yang diakibatkan sebesar 80% ATK Danica.",
+      "6": "Selain itu, saat Danica mengakibatkan DMG reaksi Stellar-Conduct dalam status <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Maid: Cleaner</strong></tooltip>, dia bisa mengonsumsi hingga 2 lapis <strong>Raise a Chorus</strong> untuk meningkatkan DMG yang diakibatkan sebesar 500% ATK-nya.",
+      "7": "Saat durasi <strong>Storm Anchor</strong> diulang atau saat Danica melancarkan Elemental Skill Khusus <strong>Will to Purge</strong> dengan menahan Normal Attack, maka jumlah lapisan <strong>Raise a Chorus</strong> yang dimiliki seluruh Karakter dalam party di sekitar akan diperbarui."
+    }
+  },
+  "constellation3": {
+    "name": "Shadow in a Forest of Blades",
+    "description": {
+      "0": "Meningkatkan 3 level Elemental Burst <tooltip ns=char_Danica_gen baseKey18=burst><strong>Rite to Cleanse the World</strong></tooltip>.",
+      "1": "Maksimum: Lv. 15."
+    }
+  },
+  "constellation4": {
+    "name": "Shield in the Bitter Cold",
+    "description": {
+      "0": "Saat Karakter aktif yang sedang dilindungi Royal Aegis mengakibatkan DMG reaksi Stellar-Conduct terhadap musuh, anggota party lain di sekitar juga akan mendapatkan 3 Energy. Efek ini hanya dapat terpicu sekali setiap 3,5 detik.",
+      "1": "Selain itu, saat memasuki status <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Maid: Cleaner</strong></tooltip>, Danica juga akan menciptakan Royal Aegis yang bertahan hingga Danica keluar dari bentuk tersebut atau meninggalkan medan pertempuran."
+    }
+  },
+  "constellation5": {
+    "name": "Mediation Amid Discord",
+    "description": {
+      "0": "Meningkatkan 3 level Elemental Skill <tooltip ns=char_Danica_gen baseKey18=skill><strong>Scouring Anchor</strong></tooltip>.",
+      "1": "Maksimum: Lv. 15."
+    }
+  },
+  "constellation6": {
+    "name": "The Star That Wakes Ere Dawn Breaks",
+    "description": {
+      "0": "Selama <strong>Storm Anchor</strong> aktif, DMG reaksi Stellar-Conduct yang diakibatkan Karakter di sekitar dalam party <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>bertumbuh</strong></tooltip> 15%.",
+      "1": "Selain itu, <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Attendant Form</strong></tooltip> milik Danica diperkuat:",
+      "2": "<strong>Maid: Royal Guard</strong>: Untuk setiap 1.000 ATK Danica, DMG reaksi Stellar-Conduct yang diakibatkan Karakter aktif dalam party meningkat 10%, hingga maksimum 40%.",
+      "3": "<strong>Maid: Cleaner</strong>: Untuk setiap 500 ATK Danica, CRIT Rate untuk Elemental Skill Khusus <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Will to Purge</strong></tooltip> milik Danica meningkat 2,5% dan CRIT DMG-nya meningkat 25%, hingga maksimum peningkatan CRIT Rate sebesar 10% dan CRIT DMG sebesar 100%.",
+      "4": "Efek penguatan di atas bertahan hingga Danica keluar dari status <strong>Attendant Form</strong> yang bersangkutan."
+    }
+  }
+}

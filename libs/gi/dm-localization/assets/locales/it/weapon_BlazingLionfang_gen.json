@@ -1,0 +1,24 @@
+{
+  "name": "Zanna leonina ardente",
+  "description": {
+    "0": "Uno spadone forgiato mille anni or sono, su cui è incisa una storia di conflitti. La sua lama fende l'aria rapida come una bufera e feroce come una fiamma."
+  },
+  "passiveName": "Canzone del nostro patto",
+  "passiveDescription": {
+    "0": {
+      "0": "Dopo che il personaggio equipaggiato con quest'arma è rimasto fuori campo per almeno 5 s, ottiene l'effetto Scintilla rivitalizzante, che aumenta l'ATT di un <cryo>20%</cryo>. Durante il combattimento, facendo entrare il personaggio in campo, quest'ultimo infligge DAN ad area agli avversari vicini pari a un <cryo>280%</cryo> del suo ATT. Quest'effetto può innescarsi una volta ogni 14 s. L'effetto Scintilla rivitalizzante termina quando il personaggio è rimasto in campo per più di 10 s."
+    },
+    "1": {
+      "0": "Dopo che il personaggio equipaggiato con quest'arma è rimasto fuori campo per almeno 5 s, ottiene l'effetto Scintilla rivitalizzante, che aumenta l'ATT di un <cryo>25%</cryo>. Durante il combattimento, facendo entrare il personaggio in campo, quest'ultimo infligge DAN ad area agli avversari vicini pari a un <cryo>350%</cryo> del suo ATT. Quest'effetto può innescarsi una volta ogni 14 s. L'effetto Scintilla rivitalizzante termina quando il personaggio è rimasto in campo per più di 10 s."
+    },
+    "2": {
+      "0": "Dopo che il personaggio equipaggiato con quest'arma è rimasto fuori campo per almeno 5 s, ottiene l'effetto Scintilla rivitalizzante, che aumenta l'ATT di un <cryo>30%</cryo>. Durante il combattimento, facendo entrare il personaggio in campo, quest'ultimo infligge DAN ad area agli avversari vicini pari a un <cryo>420%</cryo> del suo ATT. Quest'effetto può innescarsi una volta ogni 14 s. L'effetto Scintilla rivitalizzante termina quando il personaggio è rimasto in campo per più di 10 s."
+    },
+    "3": {
+      "0": "Dopo che il personaggio equipaggiato con quest'arma è rimasto fuori campo per almeno 5 s, ottiene l'effetto Scintilla rivitalizzante, che aumenta l'ATT di un <cryo>35%</cryo>. Durante il combattimento, facendo entrare il personaggio in campo, quest'ultimo infligge DAN ad area agli avversari vicini pari a un <cryo>490%</cryo> del suo ATT. Quest'effetto può innescarsi una volta ogni 14 s. L'effetto Scintilla rivitalizzante termina quando il personaggio è rimasto in campo per più di 10 s."
+    },
+    "4": {
+      "0": "Dopo che il personaggio equipaggiato con quest'arma è rimasto fuori campo per almeno 5 s, ottiene l'effetto Scintilla rivitalizzante, che aumenta l'ATT di un <cryo>40%</cryo>. Durante il combattimento, facendo entrare il personaggio in campo, quest'ultimo infligge DAN ad area agli avversari vicini pari a un <cryo>560%</cryo> del suo ATT. Quest'effetto può innescarsi una volta ogni 14 s. L'effetto Scintilla rivitalizzante termina quando il personaggio è rimasto in campo per più di 10 s."
+    }
+  }
+}

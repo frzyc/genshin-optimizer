@@ -1,0 +1,24 @@
+{
+  "name": "Alevli Aslandiş",
+  "description": {
+    "0": "Bin yıl önce dövülmüş, üzerine bir mücadele destanı kazınmış bir büyük kılıç. Keskin ağzı fırtına kadar hızlı, alev kadar hırçın savrulur."
+  },
+  "passiveName": "Yeminimizin Şarkısı",
+  "passiveDescription": {
+    "0": {
+      "0": "Kuşanan karakter en az 5 saniye boyunca alan dışında kaldığında Canlandırıcı Kıvılcım etkisini kazanır: Saldırı <cryo>%20</cryo> artar. Savaş sırasında bu karaktere geçiş yapıldığında, yakındaki düşmanlara kuşanan karakterin Saldırısının <cryo>%280'i</cryo> kadar Alan Hasarı verilir. Bu etki 14 saniyede bir tetiklenebilir. Karakter 10 saniyeden uzun süre alanda kalırsa Canlandırıcı Kıvılcım etkisi iptal edilir."
+    },
+    "1": {
+      "0": "Kuşanan karakter en az 5 saniye boyunca alan dışında kaldığında Canlandırıcı Kıvılcım etkisini kazanır: Saldırı <cryo>%25</cryo> artar. Savaş sırasında bu karaktere geçiş yapıldığında, yakındaki düşmanlara kuşanan karakterin Saldırısının <cryo>%350'si</cryo> kadar Alan Hasarı verilir. Bu etki 14 saniyede bir tetiklenebilir. Karakter 10 saniyeden uzun süre alanda kalırsa Canlandırıcı Kıvılcım etkisi iptal edilir."
+    },
+    "2": {
+      "0": "Kuşanan karakter en az 5 saniye boyunca alan dışında kaldığında Canlandırıcı Kıvılcım etkisini kazanır: Saldırı <cryo>%30</cryo> artar. Savaş sırasında bu karaktere geçiş yapıldığında, yakındaki düşmanlara kuşanan karakterin Saldırısının <cryo>%420'si</cryo> kadar Alan Hasarı verilir. Bu etki 14 saniyede bir tetiklenebilir. Karakter 10 saniyeden uzun süre alanda kalırsa Canlandırıcı Kıvılcım etkisi iptal edilir."
+    },
+    "3": {
+      "0": "Kuşanan karakter en az 5 saniye boyunca alan dışında kaldığında Canlandırıcı Kıvılcım etkisini kazanır: Saldırı <cryo>%35</cryo> artar. Savaş sırasında bu karaktere geçiş yapıldığında, yakındaki düşmanlara kuşanan karakterin Saldırısının <cryo>%490'ı</cryo> kadar Alan Hasarı verilir. Bu etki 14 saniyede bir tetiklenebilir. Karakter 10 saniyeden uzun süre alanda kalırsa Canlandırıcı Kıvılcım etkisi iptal edilir."
+    },
+    "4": {
+      "0": "Kuşanan karakter en az 5 saniye boyunca alan dışında kaldığında Canlandırıcı Kıvılcım etkisini kazanır: Saldırı <cryo>%40</cryo> artar. Savaş sırasında bu karaktere geçiş yapıldığında, yakındaki düşmanlara kuşanan karakterin Saldırısının <cryo>%560'ı</cryo> kadar Alan Hasarı verilir. Bu etki 14 saniyede bir tetiklenebilir. Karakter 10 saniyeden uzun süre alanda kalırsa Canlandırıcı Kıvılcım etkisi iptal edilir."
+    }
+  }
+}

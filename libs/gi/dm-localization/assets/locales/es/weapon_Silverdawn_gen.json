@@ -1,0 +1,24 @@
+{
+  "name": "Alba Argéntea",
+  "description": {
+    "0": "Un arco largo tan claro como un amanecer invernal. Según los registros, fue forjado con la primera llama cristalina de la Antorcha Kresnik."
+  },
+  "passiveName": "Obertura a la estrella blanca",
+  "passiveDescription": {
+    "0": {
+      "0": "Cuando el portador de esta arma use su Habilidad Elemental o Definitiva, obtendrá el efecto de “legado de la corona blanca”, el cual aumenta en un <cryo>40%</cryo> su ATQ y el Daño CRIT de las reacciones de Destello Estelar durante 6 s. Mientras este efecto esté activo, cada vez que el portador cause una reacción de Destello Estelar o inflija daño de Destello Estelar, la duración de dicho efecto se prolongará en 3 s. Esto solo puede ocurrir una vez cada 0.1 s y hasta un máximo de 8 veces por activación del efecto de legado de la corona blanca. Además, cuando el portador cause una reacción de Destello Estelar o inflija daño de Destello Estelar, también recuperará <cryo>10</cryo> pts. de Energía Elemental. Esto solo puede ocurrir una vez cada 18 s. Estos efectos se pueden activar incluso cuando el portador de esta arma está en tu equipo pero no en uso."
+    },
+    "1": {
+      "0": "Cuando el portador de esta arma use su Habilidad Elemental o Definitiva, obtendrá el efecto de “legado de la corona blanca”, el cual aumenta en un <cryo>52%</cryo> su ATQ y el Daño CRIT de las reacciones de Destello Estelar durante 6 s. Mientras este efecto esté activo, cada vez que el portador cause una reacción de Destello Estelar o inflija daño de Destello Estelar, la duración de dicho efecto se prolongará en 3 s. Esto solo puede ocurrir una vez cada 0.1 s y hasta un máximo de 8 veces por activación del efecto de legado de la corona blanca. Además, cuando el portador cause una reacción de Destello Estelar o inflija daño de Destello Estelar, también recuperará <cryo>10.5</cryo> pts. de Energía Elemental. Esto solo puede ocurrir una vez cada 18 s. Estos efectos se pueden activar incluso cuando el portador de esta arma está en tu equipo pero no en uso."
+    },
+    "2": {
+      "0": "Cuando el portador de esta arma use su Habilidad Elemental o Definitiva, obtendrá el efecto de “legado de la corona blanca”, el cual aumenta en un <cryo>64%</cryo> su ATQ y el Daño CRIT de las reacciones de Destello Estelar durante 6 s. Mientras este efecto esté activo, cada vez que el portador cause una reacción de Destello Estelar o inflija daño de Destello Estelar, la duración de dicho efecto se prolongará en 3 s. Esto solo puede ocurrir una vez cada 0.1 s y hasta un máximo de 8 veces por activación del efecto de legado de la corona blanca. Además, cuando el portador cause una reacción de Destello Estelar o inflija daño de Destello Estelar, también recuperará <cryo>11</cryo> pts. de Energía Elemental. Esto solo puede ocurrir una vez cada 18 s. Estos efectos se pueden activar incluso cuando el portador de esta arma está en tu equipo pero no en uso."
+    },
+    "3": {
+      "0": "Cuando el portador de esta arma use su Habilidad Elemental o Definitiva, obtendrá el efecto de “legado de la corona blanca”, el cual aumenta en un <cryo>76%</cryo> su ATQ y el Daño CRIT de las reacciones de Destello Estelar durante 6 s. Mientras este efecto esté activo, cada vez que el portador cause una reacción de Destello Estelar o inflija daño de Destello Estelar, la duración de dicho efecto se prolongará en 3 s. Esto solo puede ocurrir una vez cada 0.1 s y hasta un máximo de 8 veces por activación del efecto de legado de la corona blanca. Además, cuando el portador cause una reacción de Destello Estelar o inflija daño de Destello Estelar, también recuperará <cryo>11.5</cryo> pts. de Energía Elemental. Esto solo puede ocurrir una vez cada 18 s. Estos efectos se pueden activar incluso cuando el portador de esta arma está en tu equipo pero no en uso."
+    },
+    "4": {
+      "0": "Cuando el portador de esta arma use su Habilidad Elemental o Definitiva, obtendrá el efecto de “legado de la corona blanca”, el cual aumenta en un <cryo>88%</cryo> su ATQ y el Daño CRIT de las reacciones de Destello Estelar durante 6 s. Mientras este efecto esté activo, cada vez que el portador cause una reacción de Destello Estelar o inflija daño de Destello Estelar, la duración de dicho efecto se prolongará en 3 s. Esto solo puede ocurrir una vez cada 0.1 s y hasta un máximo de 8 veces por activación del efecto de legado de la corona blanca. Además, cuando el portador cause una reacción de Destello Estelar o inflija daño de Destello Estelar, también recuperará <cryo>12</cryo> pts. de Energía Elemental. Esto solo puede ocurrir una vez cada 18 s. Estos efectos se pueden activar incluso cuando el portador de esta arma está en tu equipo pero no en uso."
+    }
+  }
+}

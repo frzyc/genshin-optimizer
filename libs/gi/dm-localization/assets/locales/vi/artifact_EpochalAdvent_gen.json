@@ -1,0 +1,29 @@
+{
+  "setName": "Buổi Đầu Của Lịch Sử",
+  "setEffects": {
+    "2": "Tấn Công tăng 18%.",
+    "4": "Khi người trang bị thi triển Kỹ Năng Nguyên Tố, Kỹ Năng Nộ hoặc thực hiện Tấn Công Thường, sẽ nhận được 1 \"Ánh Sao\", tối đa sở hữu 2. Khi có Ánh Sao, người trang bị sẽ nhận được \"Ánh Sáng Bất Diệt\": Sát Thương Nguyên Tố Băng gây ra tăng 20% Tỷ Lệ Bạo Kích, nếu sát thương đó là sát thương phản ứng Tinh Tú Lấp Lánh, Tỷ Lệ Bạo Kích tăng thêm 20%. Khi người trang bị trong trận, mỗi 3s sẽ xóa 1 Ánh Sao. Sau khi toàn bộ Ánh Sao đã tắt, sẽ xóa bỏ Ánh Sáng Bất Diệt."
+  },
+  "pieces": {
+    "flower": {
+      "name": "Đóa Hoa Ân Điển",
+      "desc": "Đóa hoa không bao giờ tàn úa tượng trưng cho sự phồn vinh đã được định sẵn, cũng là minh chứng cho tình yêu vô điều kiện mà bầu trời cao dành cho đại địa."
+    },
+    "plume": {
+      "name": "Lông Vũ Nhận Lệnh",
+      "desc": "Lông vũ không bao giờ phai màu tượng trưng cho lòng trung thành với bầu trời cao, và sự đền đáp xứng đáng nhất cho lòng trung thành, chính là bản thân lòng trung thành."
+    },
+    "sands": {
+      "name": "Đồng Hồ Tín Nhiệm",
+      "desc": "Đồng hồ mặt trời không ngừng chuyển động, tượng trưng cho đức tin kiên định, sẵn sàng trả mọi giá để bảo vệ \"sự vĩnh hằng\"."
+    },
+    "goblet": {
+      "name": "Chiếc Ly Kiên Trung",
+      "desc": "Ly chứa đầy giọt lệ kiên cường tượng trưng cho lòng trung trinh bất biến, ngươi phải yêu tất cả mọi người hơn bất kỳ ai."
+    },
+    "circlet": {
+      "name": "Vương Miện Công Lý",
+      "desc": "Vương miện bất diệt tượng trưng cho công lý vĩnh hằng. Đứng trước công lý, điều cần có là sự phục tùng chứ không phải thấu hiểu."
+    }
+  }
+}

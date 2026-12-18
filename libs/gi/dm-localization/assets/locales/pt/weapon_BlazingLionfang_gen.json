@@ -1,0 +1,24 @@
+{
+  "name": "Presa do Leão Ardente",
+  "description": {
+    "0": "Um Espadão forjado há milhares de anos. Um fragmento da resistência do passado está incrustado nele. Sua lâmina é ágil como o vento e ardente como as chamas."
+  },
+  "passiveName": "Canto do Juramento",
+  "passiveDescription": {
+    "0": {
+      "0": "Após o portador ficar fora de campo por pelo menos 5s, obtém o efeito \"Faísca do Renascimento\": aumenta o ATQ em <cryo>20%</cryo>. Em combate, ao entrar em campo, causa Dano em uma AdE equivalente a <cryo>280%</cryo> do ATQ do portador nos inimigos próximos. Este efeito pode ser desencadeado no máximo 1 vez a cada 14s. O efeito Faísca do Renascimento será removido após o personagem ficar ativo mais de 10s."
+    },
+    "1": {
+      "0": "Após o portador ficar fora de campo por pelo menos 5s, obtém o efeito \"Faísca do Renascimento\": aumenta o ATQ em <cryo>25%</cryo>. Em combate, ao entrar em campo, causa Dano em uma AdE equivalente a <cryo>350%</cryo> do ATQ do portador nos inimigos próximos. Este efeito pode ser desencadeado no máximo 1 vez a cada 14s. O efeito Faísca do Renascimento será removido após o personagem ficar ativo mais de 10s."
+    },
+    "2": {
+      "0": "Após o portador ficar fora de campo por pelo menos 5s, obtém o efeito \"Faísca do Renascimento\": aumenta o ATQ em <cryo>30%</cryo>. Em combate, ao entrar em campo, causa Dano em uma AdE equivalente a <cryo>420%</cryo> do ATQ do portador nos inimigos próximos. Este efeito pode ser desencadeado no máximo 1 vez a cada 14s. O efeito Faísca do Renascimento será removido após o personagem ficar ativo mais de 10s."
+    },
+    "3": {
+      "0": "Após o portador ficar fora de campo por pelo menos 5s, obtém o efeito \"Faísca do Renascimento\": aumenta o ATQ em <cryo>35%</cryo>. Em combate, ao entrar em campo, causa Dano em uma AdE equivalente a <cryo>490%</cryo> do ATQ do portador nos inimigos próximos. Este efeito pode ser desencadeado no máximo 1 vez a cada 14s. O efeito Faísca do Renascimento será removido após o personagem ficar ativo mais de 10s."
+    },
+    "4": {
+      "0": "Após o portador ficar fora de campo por pelo menos 5s, obtém o efeito \"Faísca do Renascimento\": aumenta o ATQ em <cryo>40%</cryo>. Em combate, ao entrar em campo, causa Dano em uma AdE equivalente a <cryo>560%</cryo> do ATQ do portador nos inimigos próximos. Este efeito pode ser desencadeado no máximo 1 vez a cada 14s. O efeito Faísca do Renascimento será removido após o personagem ficar ativo mais de 10s."
+    }
+  }
+}

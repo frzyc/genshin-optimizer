@@ -1,0 +1,213 @@
+{
+  "name": "Dánica",
+  "title": "La Sombra del Palacio Invernal",
+  "description": "La jefa de las sirvientas de la corte del Palacio Zapoliarni, de proceder riguroso y poder de combate formidable.",
+  "constellationName": "Orcinus Orca",
+  "auto": {
+    "name": "Canon de limpieza",
+    "fields": {
+      "normal": {
+        "0": "<strong>Ataque Normal</strong>",
+        "1": "Realiza hasta 4 tajos consecutivos."
+      },
+      "charged": {
+        "0": "<strong>Ataque Cargado</strong>",
+        "1": "Consume Aguante de manera constante para realizar golpes de mandoble continuos.",
+        "2": "Cuando termine el Ataque Cargado, realizará un tajo aún más poderoso."
+      },
+      "plunging": {
+        "0": "<strong>Ataque Descendente</strong>",
+        "1": "Se lanza desde el aire para golpear el suelo, atacando a los enemigos que encuentre en su trayecto e infligiendo Daño en el AdE en el momento del impacto."
+      }
+    },
+    "skillParams": {
+      "0": "Daño de 1er golpe",
+      "1": "Daño de 2.º golpe",
+      "2": "Daño de 3er golpe",
+      "3": "Daño de 4.º golpe",
+      "4": "Daño de ATQ Cargado en ciclo",
+      "5": "Daño final de Ataque Cargado",
+      "6": "Coste de Aguante de ATQ Cargado",
+      "7": "Duración máx.",
+      "8": "Daño de Caída",
+      "9": "Daño de impacto de caída baja/alta",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "skill": {
+    "name": "Ancla purificadora",
+    "description": {
+      "0": "Blande su cadena y ancla para infligir <electro>Daño Electro en el AdE</electro> a los enemigos cercanos e invoca el <strong>ancla truenopreciso</strong>, esencial para toda sirvienta que se precie.",
+      "1": "El <strong>ancla truenopreciso</strong> seguirá a tus personajes del equipo y asistirá en combate de diferentes formas dependiendo de si Dánica se encuentra o no en el campo de batalla. Si Dánica:",
+      "2": [
+        "<strong>Está en el equipo pero no en uso</strong>: el <strong>ancla truenopreciso</strong> realizará un ataque coordinado que inflige <electro>Daño Electro en el AdE</electro> cuando el personaje en uso del equipo golpee a un enemigo con un ataque <electro>Electro</electro> o <cryo>Cryo</cryo>. Este efecto solo puede ocurrir una vez cada 1.5 s.",
+        "<strong>Está en uso</strong>: blandirá el <strong>ancla truenopreciso</strong> para realizar Ataques Normales que infligirán <electro>Daño Electro</electro>, el cual no puede sustituirse imbuyéndose de otro elemento. Dánica tampoco podrá realizar Ataques Cargados o Descendentes."
+      ],
+      "3": "<br/>",
+      "4": "Además, mientras el <strong>ancla truenopreciso</strong> esté activa, cuando los demás personajes en uso del equipo golpeen a un enemigo con un ataque <electro>Electro</electro> o <cryo>Cryo</cryo> o cuando Dánica blanda la propia <strong>ancla truenopreciso</strong> para golpear a un enemigo con un Ataque Normal, Dánica acumulará el recurso especial de <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>determinación purificadora</strong></tooltip>.",
+      "5": "Cuando la <strong>determinación purificadora</strong> alcance el límite máximo, Dánica podrá consumirla toda para usar la Habilidad Elemental especial correspondiente dependiendo de si se encuentra o no en el campo de batalla. Si Dánica:",
+      "6": [
+        "<strong>Está en el equipo pero no en uso</strong>: al cambiar a Dánica, esta desatará la Habilidad Elemental especial <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Voluntad protectora</strong></tooltip>, con lo que creará un escudo de guardia imperial y entrará en el estado de <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>sirvienta: guardia imperial</strong></tooltip>.",
+        "<strong>Está en uso</strong>: podrá usar la Habilidad Elemental especial <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Voluntad aniquiladora</strong></tooltip> y entrará en el estado de <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>sirvienta: purgadora</strong></tooltip>."
+      ],
+      "7": "<br/>",
+      "8": "Mientras el <strong>ancla truenopreciso</strong> esté activa, su duración no se reiniciará al volver a usar la Habilidad Elemental."
+    },
+    "skillParams": {
+      "0": "Daño de habilidad",
+      "1": "Daño de Superconductor Estelar de Voluntad protectora",
+      "2": "Daño de Superconductor Estelar de Voluntad aniquiladora",
+      "3": "Daño de ATQ coordinado de ancla truenopreciso",
+      "4": "Absorción de escudo",
+      "5": "Daño Electro de 1er golpe de ATQ Normal de ancla truenopreciso",
+      "6": "Daño Electro de 2.º golpe de ATQ Normal de ancla truenopreciso",
+      "7": "Daño Electro de 3er golpe de ATQ Normal de ancla truenopreciso",
+      "8": "Daño Electro de 4.º golpe de ATQ Normal de ancla truenopreciso",
+      "9": "Duración de ancla truenopreciso",
+      "10": "TdE de Voluntad protectora",
+      "11": "TdE de la habilidad",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "burst": {
+    "name": "Ceremonia purgadora",
+    "description": {
+      "0": "Como sierva de confianza de la Zarina, Dánica toma el control del campo de batalla, desatando 5 ataques consecutivos que infligen <electro>Daño Electro en el AdE</electro>.",
+      "1": "<br/>",
+      "2": "<strong>Esplendor: Superconductor Estelar</strong>",
+      "3": [
+        "El primer y quinto ataque infligirán <electro>Daño Electro en el AdE</electro> adicional considerado como daño de Superconductor Estelar.",
+        "Tras usar su Habilidad Definitiva, si Dánica se encuentra en un <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>estado de sirvienta</strong></tooltip>, obtendrá el fortalecimiento correspondiente durante 20 s. Si Dánica se encuentra en el:"
+      ],
+      "4": "- Estado de <strong>sirvienta: guardia imperial</strong>",
+      "5": "El ATQ de todos los miembros del equipo aumentará según el ATQ de Dánica.",
+      "6": "- Estado de <strong>sirvienta: purgadora</strong>",
+      "7": "La <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>determinación purificadora</strong></tooltip> de Dánica alcanzará el máximo y su Habilidad Elemental especial <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Voluntad aniquiladora</strong></tooltip> infligirá más daño.",
+      "8": "Cuando salga de cualquier <strong>estado de sirvienta</strong>, perderá el fortalecimiento correspondiente."
+    },
+    "skillParams": {
+      "0": "Daño Electro/Daño de Superconductor Estelar de 1er golpe",
+      "1": "Daño Electro de 2.º/3er/4.º golpe",
+      "2": "Daño Electro/Daño de Superconductor Estelar de 5.º golpe",
+      "3": "Proporción de Bono de ATQ",
+      "4": "Bono de ATQ máximo",
+      "5": "Aumento de daño de Voluntad aniquiladora",
+      "6": "Duración de efecto de fortalecimiento",
+      "7": "TdE",
+      "8": "Energía Elemental",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "passive1": {
+    "name": "Cantar de las antiguas olas",
+    "description": {
+      "0": "El <strong>ancla truenopreciso</strong> también reducirá la <electro>RES Electro</electro> de los enemigos cercanos en un 15%.",
+      "1": "<strong>Esplendor: Superconductor Estelar</strong>",
+      "2": "La <electro>RES Electro</electro> de los enemigos cercanos al <strong>ancla truenopreciso</strong> se reducirá en un 15% adicional, y su <cryo>RES Cryo</cryo> en un 30%."
+    }
+  },
+  "passive2": {
+    "name": "Día de la limpieza",
+    "description": {
+      "0": "Tras usar <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Voluntad aniquiladora</strong></tooltip>, la Vel. de Ataque de Dánica aumentará en un 20% y, al golpear a un enemigo con un Ataque Normal usando el <strong>ancla truenopreciso</strong>, obtendrá 25 pts. adicionales de <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>determinación purificadora</strong></tooltip>. Estos efectos pueden acumularse hasta 3 veces.",
+      "1": "Tras usar <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Voluntad protectora</strong></tooltip>, el ATQ de Dánica aumentará en un 20%.",
+      "2": "Cada uno de estos efectos durará hasta que el <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>estado de sirvienta</strong></tooltip> correspondiente termine."
+    }
+  },
+  "passive3": {
+    "name": "Bendición fulgorestelar: Ni una sola mancha",
+    "description": {
+      "0": "Cuando un personaje del equipo cause una reacción de Superconductor, esta se transformará en una reacción de Superconductor Estelar. El daño base de las reacciones de Superconductor Estelar de los personajes del equipo aumentará en un 0.7% por cada 100 pts. de ATQ que tenga Dánica. Como máximo, dicho daño puede aumentar en un 14% de esta manera.",
+      "1": "Además, Dánica entrará en el estado de <strong>esplendor: Superconductor Estelar</strong> mientras se encuentre dentro de un <tooltip ns=tooltips_gen baseKey18=11330003 values=[]><strong>campo estrellapolar</strong></tooltip>."
+    }
+  },
+  "passive": {
+    "name": "Impasible ante el hielo y la nieve",
+    "description": {
+      "0": "Tus personajes del equipo obtienen el efecto de “paso ligero” en las zonas de frío extremo, de manera que su Vel. Movimiento aumenta en un 10% y el Coste de Aguante se reduce en un 10%. Este efecto no se activará en dominios, Dominios de la cruzada o en la Espiral del Abismo, y no se podrá acumular con otros efectos de paso ligero."
+    }
+  },
+  "constellation1": {
+    "name": "Sirvienta del palacio helado",
+    "description": {
+      "0": "Al usar la Habilidad Elemental especial <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Voluntad aniquiladora</strong></tooltip> o <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Voluntad protectora</strong></tooltip>, Dánica también recuperará 20 pts. de Energía Elemental. Este efecto solo puede ocurrir una vez cada 14 s.",
+      "1": "Además, tras usar la Habilidad Definitiva, <tooltip ns=char_Danica_gen baseKey18=burst><strong>Ceremonia purgadora</strong></tooltip>, el efecto de fortalecimiento correspondiente al estado de <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>sirvienta: purgadora</strong></tooltip> aumentará en un 120%, y el de <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>sirvienta: guardia imperial</strong></tooltip> aumentará en un 100%."
+    }
+  },
+  "constellation2": {
+    "name": "Serenidad entre arenas ardientes",
+    "description": {
+      "0": "Cada vez que entre en combate, Dánica podrá usar inmediatamente su Habilidad Elemental especial <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Voluntad protectora</strong></tooltip>.",
+      "1": "Al usar dicha habilidad de esta forma, Dánica obtendrá el efecto de “edicto de limpieza” durante 6 s, de manera que podrá mantener pulsado el Ataque Normal para usar la Habilidad Elemental especial <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Voluntad aniquiladora</strong></tooltip>, que infligirá un 150% del daño original y hará que Dánica entre en el estado de <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>sirvienta: purgadora</strong></tooltip>. Cuando Dánica abandone el campo de batalla, se eliminará el edicto de limpieza.",
+      "2": "El efecto anterior no podrá volver a ocurrir mientras el <strong>ancla truenopreciso</strong> esté activa.",
+      "3": "<br/>",
+      "4": "Al invocar el <strong>ancla truenopreciso</strong>, Dánica también otorgará a todos los personajes cercanos del equipo 10 cargas de <strong>himno celebrativo</strong>.",
+      "5": "Cuando un personaje con este efecto inflija daño de Superconductor Estelar, consumirá una carga de <strong>himno celebrativo</strong> para aumentar el daño infligido en una cantidad equivalente al 80% del ATQ de Dánica.",
+      "6": "Además, cuando Dánica inflija daño de Superconductor Estelar en el estado de <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>sirvienta: purgadora</strong></tooltip>, podrá consumir hasta un máximo de 2 cargas de <strong>himno celebrativo</strong> para aumentar el daño infligido en una cantidad equivalente al 500% de su ATQ.",
+      "7": "Al reiniciar la duración del <strong>ancla truenopreciso</strong> o al usar la Habilidad Elemental especial <strong>Voluntad aniquiladora</strong> manteniendo pulsado el Ataque Normal, también se restablecerán las cargas de <strong>himno celebrativo</strong> que tengan todos los personajes cercanos del equipo."
+    }
+  },
+  "constellation3": {
+    "name": "Sombra del bosque afilado",
+    "description": {
+      "0": "Aumenta el nivel de habilidad de <tooltip ns=char_Danica_gen baseKey18=burst><strong>Ceremonia purgadora</strong></tooltip> +3.",
+      "1": "Puede ser aumentado hasta Niv. 15."
+    }
+  },
+  "constellation4": {
+    "name": "Égida de las tierras gélidas",
+    "description": {
+      "0": "Cuando el personaje en uso inflija daño de Superconductor Estelar a un enemigo mientras cuente con la protección del escudo de guardia imperial, los demás personajes cercanos del equipo recuperarán 3 pts. de Energía Elemental. Este efecto solo puede ocurrir una vez cada 3.5 s.",
+      "1": "Además, cuando Dánica entre en el estado de <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>sirvienta: purgadora</strong></tooltip>, también creará un escudo de guardia imperial, que durará hasta que Dánica salga de dicho estado o abandone el campo de batalla."
+    }
+  },
+  "constellation5": {
+    "name": "Mediación en la discordia",
+    "description": {
+      "0": "Aumenta el nivel de habilidad de <tooltip ns=char_Danica_gen baseKey18=skill><strong>Ancla purificadora</strong></tooltip> +3.",
+      "1": "Puede ser aumentado hasta Niv. 15."
+    }
+  },
+  "constellation6": {
+    "name": "Estrella del despertar del alba",
+    "description": {
+      "0": "Mientras el <strong>ancla truenopreciso</strong> esté activa, el daño de Superconductor Estelar infligido por los personajes cercanos del equipo <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>ascenderá</strong></tooltip> en un 15%.",
+      "1": "Además, fortalece el <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>estado de sirvienta</strong></tooltip> de Dánica:",
+      "2": [
+        "Estado de <strong>sirvienta: guardia imperial</strong>"
+      ],
+      "3": "El daño de Superconductor Estelar infligido por el personaje en uso del equipo aumentará en un 10% por cada 1000 pts. de ATQ que tenga Dánica, hasta un máximo del 40%.",
+      "4": [
+        "Estado de <strong>sirvienta: purgadora</strong>"
+      ],
+      "5": "La Prob. CRIT y el Daño CRIT de la Habilidad Elemental especial <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Voluntad aniquiladora</strong></tooltip> aumentarán en un 2.5% y un 25% respectivamente por cada 500 pts. de ATQ que tenga Dánica. La Prob. CRIT y el Daño CRIT pueden aumentar hasta un máximo del 10% y el 100% respectivamente de esta forma.",
+      "6": "Estos fortalecimientos durarán hasta que Dánica salga del <strong>estado de sirvienta</strong> correspondiente."
+    }
+  }
+}
