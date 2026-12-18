@@ -107,9 +107,6 @@ const dm = {
     critDMG_: skillParam_gen.passive1[0][0],
     duration: skillParam_gen.passive1[1][0],
   },
-  passive2: {
-    stellarswirl_mult_: skillParam_gen.passive2[1][0],
-  },
   passive3: {
     ssDuration: skillParam_gen.passive3![0][0],
     base_stellar_dmg_: skillParam_gen.passive3![1][0],
@@ -222,12 +219,10 @@ const c1Accolades_eleMas = greaterEq(
   )
 )
 
-// Ascension 4 passive: Stellar Swirl base reaction multiplier
-const a4_stellarswirl_mult_ = greaterEq(
-  input.asc,
-  4,
-  percent(dm.passive2.stellarswirl_mult_)
-)
+// Ascension 4 passive: the +10% Stellar Swirl base reaction multiplier only
+// applies to the Stellar Swirl reaction, whose multiplier is a constant in WR
+// (`stellarswirl_mult_` only affects talent-based Stellar Swirl DMG), so it is
+// not modeled here.
 
 // C2
 const [condC2SkillPath, condC2Skill] = cond(key, 'c2Skill')
@@ -424,7 +419,17 @@ const dmgFormulas = {
     triumphSsDmg: triumphStellar.ss,
     evernightScDmg: evernightStellar.sc,
     evernightSsDmg: evernightStellar.ss,
-    doomDmg: dmgNode('atk', dm.burst.doomDmg, 'burst', undefined, c2HonorMult),
+    // Palestar Edict: Doom slashes scale with the burst level but are
+    // considered Elemental Skill DMG
+    doomDmg: customDmgNode(
+      prod(
+        subscript(input.total.burstIndex, dm.burst.doomDmg, { unit: '%' }),
+        input.total.atk,
+        c2HonorMult
+      ),
+      'skill',
+      hitEle.cryo
+    ),
     ...doomNodes,
   },
   passive3: {
@@ -471,7 +476,6 @@ export const data = dataObjForCharacterSheet(
       premod: {
         stellarconduct_baseDmg_: a0_stellarconduct_baseDmg_,
         stellarswirl_baseDmg_: a0_stellarswirl_baseDmg_,
-        stellarswirl_mult_: a4_stellarswirl_mult_,
         critDMG_: a1Accolades_critDMG_,
         atk_: c1Accolades_atk_,
         eleMas: c1Accolades_eleMas,
@@ -769,16 +773,7 @@ const sheet: TalentSheet = {
       ],
     }),
   ]),
-  passive2: ct.talentTem('passive2', [
-    ct.fieldsTem('passive2', {
-      teamBuff: true,
-      fields: [
-        {
-          node: a4_stellarswirl_mult_,
-        },
-      ],
-    }),
-  ]),
+  passive2: ct.talentTem('passive2'),
   passive3: ct.talentTem('passive3', [
     ct.headerTem('passive3', {
       teamBuff: true,

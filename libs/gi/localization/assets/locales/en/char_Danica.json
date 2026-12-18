@@ -9,7 +9,7 @@
     "guard": "Entered after using Will to Protect",
     "cleaner": "Entered after using Will to Purge"
   },
-  "anchorCond": "Opponents near the Storm Anchor",
+  "anchorCond": "Storm Anchor is present (opponents nearby)",
   "burst": {
     "hit1Dmg": "1-Hit Electro DMG",
     "hit1StellarDmg": "1-Hit Stellar-Conduct DMG",

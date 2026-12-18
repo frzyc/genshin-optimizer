@@ -25,16 +25,21 @@ const spark_atk_ = equal(
   'on',
   subscript(input.weapon.refinement, atk_arr)
 )
+// The switch-in DMG is part of the Revitalizing Spark effect
 const dmg = equal(
   input.weapon.key,
   key,
-  customDmgNode(
-    prod(
-      subscript(input.weapon.refinement, dmg_arr, { unit: '%' }),
-      input.total.atk
-    ),
-    'elemental',
-    { hit: { ele: constant('physical') } }
+  equal(
+    condSpark,
+    'on',
+    customDmgNode(
+      prod(
+        subscript(input.weapon.refinement, dmg_arr, { unit: '%' }),
+        input.total.atk
+      ),
+      'elemental',
+      { hit: { ele: constant('physical') } }
+    )
   )
 )
 
@@ -53,19 +58,6 @@ const data = dataObjForWeaponSheet(
 const sheet: IWeaponSheet = {
   document: [
     {
-      header: headerTemplate(key, st('base')),
-      fields: [
-        {
-          node: infoMut(dmg, { name: trm('switchDmg') }),
-        },
-        {
-          text: stg('cd'),
-          value: 14,
-          unit: 's',
-        },
-      ],
-    },
-    {
       value: condSpark,
       path: condSparkPath,
       header: headerTemplate(key, st('conditional')),
@@ -75,6 +67,14 @@ const sheet: IWeaponSheet = {
           fields: [
             {
               node: spark_atk_,
+            },
+            {
+              node: infoMut(dmg, { name: trm('switchDmg') }),
+            },
+            {
+              text: stg('cd'),
+              value: 14,
+              unit: 's',
             },
           ],
         },

@@ -26,7 +26,9 @@ if (!atk_arr)
   throw new Error(`data_gen.refinementBonus.atk_ for ${key} was undefined`)
 const stellarconduct_dmg_arr = [-1, 0.2, 0.25, 0.3, 0.35, 0.4]
 
-const atk_ = subscript(input.weapon.refinement, atk_arr)
+const atk_ = infoMut(subscript(input.weapon.refinement, atk_arr), {
+  path: 'atk_',
+})
 
 // "Attendant's Measure": `on` is the base effect, `enhanced` is the effect
 // after it has been enhanced by a Stellar-Conduct hit (bonuses are doubled)
