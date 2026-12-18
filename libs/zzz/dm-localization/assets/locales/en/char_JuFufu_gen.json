@@ -187,46 +187,74 @@
     "name": "Core Passive: Fu-rocious Might",
     "desc": [
       {
-        "0": "When Ju Fufu isn't using Hu Wei, it will automatically attack enemies and gain <ct color=#FFFFFF>Might</ct> upon hitting them.",
-        "1": "When Hu Wei hits an enemy and has at least 100 <ct color=#FFFFFF>Might</ct>, and Ju Fufu is not the currently active character, Ju Fufu will launch <ct color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</ct> centered around the target enemy. Upon activation, all squad members gain the <ct color=#FFFFFF>Tiger's Roar</ct> effect: CRIT DMG increases by <ct color=#2BAD00>10%</ct>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.",
-        "2": "While in the <ct color=#FFFFFF>Tiger's Roar</ct> state, character <ct color=#FFFFFF>Chain Attack</ct>/<ct color=#FFFFFF>Ultimate</ct> DMG increases by <ct color=#2BAD00>10%/20%</ct>.",
-        "3": "The <ct color=#FFFFFF>Tiger's Roar</ct> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <ct color=#FFFFFF>Tiger's Roar</ct> state, Impact increases by <ct color=#2BAD00>25</ct>."
+        "0": "When Ju Fufu's initial ATK exceeds 2,800, every 100 points of initial ATK above this threshold increases her Impact by 3.4, up to a maximum additional increase of 20.",
+        "1": "When Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <ct color=#FFFFFF>Might</ct> upon hitting them.",
+        "2": "When Hu Wei hits an enemy and has at least 100 <ct color=#FFFFFF>Might</ct>, and Ju Fufu is not the currently active character, Ju Fufu will launch <ct color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</ct> centered around the target enemy. Upon activation, all squad members gain the <ct color=#FFFFFF>Tiger's Roar</ct> effect: CRIT DMG increases by <ct color=#2BAD00>10%</ct>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.",
+        "3": "While in the <ct color=#FFFFFF>Tiger's Roar</ct> state, character <ct color=#FFFFFF>Chain Attack</ct>/<ct color=#FFFFFF>Ultimate</ct> DMG increases by <ct color=#2BAD00>10%/20%</ct>.",
+        "4": "The <ct color=#FFFFFF>Tiger's Roar</ct> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <ct color=#FFFFFF>Tiger's Roar</ct> state, Impact increases by <ct color=#2BAD00>25</ct>.",
+        "5": "When Ju Fufu enters combat, if her Energy is below 60, it is immediately restored to 60. In Investigation Zone mode, this effect can trigger once every 180s.",
+        "6": "When any squad member hits a Stunned Boss enemy with an attack, Ju Fufu immediately gains 100 Might. This effect can trigger once every 20s. ",
+        "7": "When Chain Attack: Suppressing Tiger Cauldron hits a Stunned Boss enemy, 4 Momentum is refunded."
       },
       {
-        "0": "When Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <ct color=#FFFFFF>Might</ct> upon hitting them.",
-        "1": "When Hu Wei hits an enemy and has at least 100 <ct color=#FFFFFF>Might</ct>, and Ju Fufu is not the currently active character, Ju Fufu will launch <ct color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</ct> centered around the target enemy. Upon activation, all squad members gain the <ct color=#FFFFFF>Tiger's Roar</ct> effect: CRIT DMG increases by <ct color=#2BAD00>11.7%</ct>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.",
-        "2": "While in the <ct color=#FFFFFF>Tiger's Roar</ct> state, character <ct color=#FFFFFF>Chain Attack</ct>/<ct color=#FFFFFF>Ultimate</ct> DMG increases by <ct color=#2BAD00>11.7%/23.3%</ct>.",
-        "3": "The <ct color=#FFFFFF>Tiger's Roar</ct> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <ct color=#FFFFFF>Tiger's Roar</ct> state, Impact increases by <ct color=#2BAD00>29.2</ct>."
+        "0": "When Ju Fufu's initial ATK exceeds 2,800, every 100 points of initial ATK above this threshold increases her Impact by 3.4, up to a maximum additional increase of 20.",
+        "1": "When Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <ct color=#FFFFFF>Might</ct> upon hitting them.",
+        "2": "When Hu Wei hits an enemy and has at least 100 <ct color=#FFFFFF>Might</ct>, and Ju Fufu is not the currently active character, Ju Fufu will launch <ct color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</ct> centered around the target enemy. Upon activation, all squad members gain the <ct color=#FFFFFF>Tiger's Roar</ct> effect: CRIT DMG increases by <ct color=#2BAD00>11.7%</ct>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.",
+        "3": "While in the <ct color=#FFFFFF>Tiger's Roar</ct> state, character <ct color=#FFFFFF>Chain Attack</ct>/<ct color=#FFFFFF>Ultimate</ct> DMG increases by <ct color=#2BAD00>11.7%/23.3%</ct>.",
+        "4": "The <ct color=#FFFFFF>Tiger's Roar</ct> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <ct color=#FFFFFF>Tiger's Roar</ct> state, Impact increases by <ct color=#2BAD00>29.2</ct>.",
+        "5": "When Ju Fufu enters combat, if her Energy is below 60, it is immediately restored to 60. In Investigation Zone mode, this effect can trigger once every 180s.",
+        "6": "When any squad member hits a Stunned Boss enemy with an attack, Ju Fufu immediately gains 100 Might. This effect can trigger once every 20s. ",
+        "7": "When Chain Attack: Suppressing Tiger Cauldron hits a Stunned Boss enemy, 4 Momentum is refunded."
       },
       {
-        "0": "When Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <ct color=#FFFFFF>Might</ct> upon hitting them.",
-        "1": "When Hu Wei hits an enemy and has at least 100 <ct color=#FFFFFF>Might</ct>, and Ju Fufu is not the currently active character, Ju Fufu will launch <ct color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</ct> centered around the target enemy. Upon activation, all squad members gain the <ct color=#FFFFFF>Tiger's Roar</ct> effect: CRIT DMG increases by <ct color=#2BAD00>13.3%</ct>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.",
-        "2": "While in the <ct color=#FFFFFF>Tiger's Roar</ct> state, character <ct color=#FFFFFF>Chain Attack</ct>/<ct color=#FFFFFF>Ultimate</ct> DMG increases by <ct color=#2BAD00>13.3%/26.7%</ct>.",
-        "3": "The <ct color=#FFFFFF>Tiger's Roar</ct> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <ct color=#FFFFFF>Tiger's Roar</ct> state, Impact increases by <ct color=#2BAD00>33.3</ct>."
+        "0": "When Ju Fufu's initial ATK exceeds 2,800, every 100 points of initial ATK above this threshold increases her Impact by 3.4, up to a maximum additional increase of 20.",
+        "1": "When Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <ct color=#FFFFFF>Might</ct> upon hitting them.",
+        "2": "When Hu Wei hits an enemy and has at least 100 <ct color=#FFFFFF>Might</ct>, and Ju Fufu is not the currently active character, Ju Fufu will launch <ct color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</ct> centered around the target enemy. Upon activation, all squad members gain the <ct color=#FFFFFF>Tiger's Roar</ct> effect: CRIT DMG increases by <ct color=#2BAD00>13.3%</ct>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.",
+        "3": "While in the <ct color=#FFFFFF>Tiger's Roar</ct> state, character <ct color=#FFFFFF>Chain Attack</ct>/<ct color=#FFFFFF>Ultimate</ct> DMG increases by <ct color=#2BAD00>13.3%/26.7%</ct>.",
+        "4": "The <ct color=#FFFFFF>Tiger's Roar</ct> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <ct color=#FFFFFF>Tiger's Roar</ct> state, Impact increases by <ct color=#2BAD00>33.3</ct>.",
+        "5": "When Ju Fufu enters combat, if her Energy is below 60, it is immediately restored to 60. In Investigation Zone mode, this effect can trigger once every 180s.",
+        "6": "When any squad member hits a Stunned Boss enemy with an attack, Ju Fufu immediately gains 100 Might. This effect can trigger once every 20s. ",
+        "7": "When Chain Attack: Suppressing Tiger Cauldron hits a Stunned Boss enemy, 4 Momentum is refunded."
       },
       {
-        "0": "When Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <ct color=#FFFFFF>Might</ct> upon hitting them.",
-        "1": "When Hu Wei hits an enemy and has at least 100 <ct color=#FFFFFF>Might</ct>, and Ju Fufu is not the currently active character, Ju Fufu will launch <ct color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</ct> centered around the target enemy. Upon activation, all squad members gain the <ct color=#FFFFFF>Tiger's Roar</ct> effect: CRIT DMG increases by <ct color=#2BAD00>15%</ct>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.",
-        "2": "While in the <ct color=#FFFFFF>Tiger's Roar</ct> state, character <ct color=#FFFFFF>Chain Attack</ct>/<ct color=#FFFFFF>Ultimate</ct> DMG increases by <ct color=#2BAD00>15%/30%</ct>.",
-        "3": "The <ct color=#FFFFFF>Tiger's Roar</ct> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <ct color=#FFFFFF>Tiger's Roar</ct> state, Impact increases by <ct color=#2BAD00>37.5</ct>."
+        "0": "When Ju Fufu's initial ATK exceeds 2,800, every 100 points of initial ATK above this threshold increases her Impact by 3.4, up to a maximum additional increase of 20.",
+        "1": "When Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <ct color=#FFFFFF>Might</ct> upon hitting them.",
+        "2": "When Hu Wei hits an enemy and has at least 100 <ct color=#FFFFFF>Might</ct>, and Ju Fufu is not the currently active character, Ju Fufu will launch <ct color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</ct> centered around the target enemy. Upon activation, all squad members gain the <ct color=#FFFFFF>Tiger's Roar</ct> effect: CRIT DMG increases by <ct color=#2BAD00>15%</ct>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.",
+        "3": "While in the <ct color=#FFFFFF>Tiger's Roar</ct> state, character <ct color=#FFFFFF>Chain Attack</ct>/<ct color=#FFFFFF>Ultimate</ct> DMG increases by <ct color=#2BAD00>15%/30%</ct>.",
+        "4": "The <ct color=#FFFFFF>Tiger's Roar</ct> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <ct color=#FFFFFF>Tiger's Roar</ct> state, Impact increases by <ct color=#2BAD00>37.5</ct>.",
+        "5": "When Ju Fufu enters combat, if her Energy is below 60, it is immediately restored to 60. In Investigation Zone mode, this effect can trigger once every 180s.",
+        "6": "When any squad member hits a Stunned Boss enemy with an attack, Ju Fufu immediately gains 100 Might. This effect can trigger once every 20s. ",
+        "7": "When Chain Attack: Suppressing Tiger Cauldron hits a Stunned Boss enemy, 4 Momentum is refunded."
       },
       {
-        "0": "When Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <ct color=#FFFFFF>Might</ct> upon hitting them.",
-        "1": "When Hu Wei hits an enemy and has at least 100 <ct color=#FFFFFF>Might</ct>, and Ju Fufu is not the currently active character, Ju Fufu will launch <ct color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</ct> centered around the target enemy. Upon activation, all squad members gain the <ct color=#FFFFFF>Tiger's Roar</ct> effect: CRIT DMG increases by <ct color=#2BAD00>16.7%</ct>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.",
-        "2": "While in the <ct color=#FFFFFF>Tiger's Roar</ct> state, character <ct color=#FFFFFF>Chain Attack</ct>/<ct color=#FFFFFF>Ultimate</ct> DMG increases by <ct color=#2BAD00>16.7%/33.3%</ct>.",
-        "3": "The <ct color=#FFFFFF>Tiger's Roar</ct> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <ct color=#FFFFFF>Tiger's Roar</ct> state, Impact increases by <ct color=#2BAD00>41.7</ct>."
+        "0": "When Ju Fufu's initial ATK exceeds 2,800, every 100 points of initial ATK above this threshold increases her Impact by 3.4, up to a maximum additional increase of 20.",
+        "1": "When Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <ct color=#FFFFFF>Might</ct> upon hitting them.",
+        "2": "When Hu Wei hits an enemy and has at least 100 <ct color=#FFFFFF>Might</ct>, and Ju Fufu is not the currently active character, Ju Fufu will launch <ct color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</ct> centered around the target enemy. Upon activation, all squad members gain the <ct color=#FFFFFF>Tiger's Roar</ct> effect: CRIT DMG increases by <ct color=#2BAD00>16.7%</ct>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.",
+        "3": "While in the <ct color=#FFFFFF>Tiger's Roar</ct> state, character <ct color=#FFFFFF>Chain Attack</ct>/<ct color=#FFFFFF>Ultimate</ct> DMG increases by <ct color=#2BAD00>16.7%/33.3%</ct>.",
+        "4": "The <ct color=#FFFFFF>Tiger's Roar</ct> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <ct color=#FFFFFF>Tiger's Roar</ct> state, Impact increases by <ct color=#2BAD00>41.7</ct>.",
+        "5": "When Ju Fufu enters combat, if her Energy is below 60, it is immediately restored to 60. In Investigation Zone mode, this effect can trigger once every 180s.",
+        "6": "When any squad member hits a Stunned Boss enemy with an attack, Ju Fufu immediately gains 100 Might. This effect can trigger once every 20s. ",
+        "7": "When Chain Attack: Suppressing Tiger Cauldron hits a Stunned Boss enemy, 4 Momentum is refunded."
       },
       {
-        "0": "When Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <ct color=#FFFFFF>Might</ct> upon hitting them.",
-        "1": "When Hu Wei hits an enemy and has at least 100 <ct color=#FFFFFF>Might</ct>, and Ju Fufu is not the currently active character, Ju Fufu will launch <ct color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</ct> centered around the target enemy. Upon activation, all squad members gain the <ct color=#FFFFFF>Tiger's Roar</ct> effect: CRIT DMG increases by <ct color=#2BAD00>18.3%</ct>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.",
-        "2": "While in the <ct color=#FFFFFF>Tiger's Roar</ct> state, character <ct color=#FFFFFF>Chain Attack</ct>/<ct color=#FFFFFF>Ultimate</ct> DMG increases by <ct color=#2BAD00>18.3%/36.7%</ct>.",
-        "3": "The <ct color=#FFFFFF>Tiger's Roar</ct> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <ct color=#FFFFFF>Tiger's Roar</ct> state, Impact increases by <ct color=#2BAD00>45.8</ct>."
+        "0": "When Ju Fufu's initial ATK exceeds 2,800, every 100 points of initial ATK above this threshold increases her Impact by 3.4, up to a maximum additional increase of 20.",
+        "1": "When Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <ct color=#FFFFFF>Might</ct> upon hitting them.",
+        "2": "When Hu Wei hits an enemy and has at least 100 <ct color=#FFFFFF>Might</ct>, and Ju Fufu is not the currently active character, Ju Fufu will launch <ct color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</ct> centered around the target enemy. Upon activation, all squad members gain the <ct color=#FFFFFF>Tiger's Roar</ct> effect: CRIT DMG increases by <ct color=#2BAD00>18.3%</ct>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.",
+        "3": "While in the <ct color=#FFFFFF>Tiger's Roar</ct> state, character <ct color=#FFFFFF>Chain Attack</ct>/<ct color=#FFFFFF>Ultimate</ct> DMG increases by <ct color=#2BAD00>18.3%/36.7%</ct>.",
+        "4": "The <ct color=#FFFFFF>Tiger's Roar</ct> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <ct color=#FFFFFF>Tiger's Roar</ct> state, Impact increases by <ct color=#2BAD00>45.8</ct>.",
+        "5": "When Ju Fufu enters combat, if her Energy is below 60, it is immediately restored to 60. In Investigation Zone mode, this effect can trigger once every 180s.",
+        "6": "When any squad member hits a Stunned Boss enemy with an attack, Ju Fufu immediately gains 100 Might. This effect can trigger once every 20s. ",
+        "7": "When Chain Attack: Suppressing Tiger Cauldron hits a Stunned Boss enemy, 4 Momentum is refunded."
       },
       {
-        "0": "When Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <ct color=#FFFFFF>Might</ct> upon hitting them.",
-        "1": "When Hu Wei hits an enemy and has at least 100 <ct color=#FFFFFF>Might</ct>, and Ju Fufu is not the currently active character, Ju Fufu will launch <ct color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</ct> centered around the target enemy. Upon activation, all squad members gain the <ct color=#FFFFFF>Tiger's Roar</ct> effect: CRIT DMG increases by <ct color=#2BAD00>20%</ct>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.",
-        "2": "While in the <ct color=#FFFFFF>Tiger's Roar</ct> state, character <ct color=#FFFFFF>Chain Attack</ct>/<ct color=#FFFFFF>Ultimate</ct> DMG increases by <ct color=#2BAD00>20%/40%</ct>.",
-        "3": "The <ct color=#FFFFFF>Tiger's Roar</ct> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <ct color=#FFFFFF>Tiger's Roar</ct> state, Impact increases by <ct color=#2BAD00>50</ct>."
+        "0": "When Ju Fufu's initial ATK exceeds 2,800, every 100 points of initial ATK above this threshold increases her Impact by 3.4, up to a maximum additional increase of 20.",
+        "1": "When Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <ct color=#FFFFFF>Might</ct> upon hitting them.",
+        "2": "When Hu Wei hits an enemy and has at least 100 <ct color=#FFFFFF>Might</ct>, and Ju Fufu is not the currently active character, Ju Fufu will launch <ct color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</ct> centered around the target enemy. Upon activation, all squad members gain the <ct color=#FFFFFF>Tiger's Roar</ct> effect: CRIT DMG increases by <ct color=#2BAD00>20%</ct>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.",
+        "3": "While in the <ct color=#FFFFFF>Tiger's Roar</ct> state, character <ct color=#FFFFFF>Chain Attack</ct>/<ct color=#FFFFFF>Ultimate</ct> DMG increases by <ct color=#2BAD00>20%/40%</ct>.",
+        "4": "The <ct color=#FFFFFF>Tiger's Roar</ct> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <ct color=#FFFFFF>Tiger's Roar</ct> state, Impact increases by <ct color=#2BAD00>50</ct>.",
+        "5": "When Ju Fufu enters combat, if her Energy is below 60, it is immediately restored to 60. In Investigation Zone mode, this effect can trigger once every 180s.",
+        "6": "When any squad member hits a Stunned Boss enemy with an attack, Ju Fufu immediately gains 100 Might. This effect can trigger once every 20s. ",
+        "7": "When Chain Attack: Suppressing Tiger Cauldron hits a Stunned Boss enemy, 4 Momentum is refunded."
       }
     ]
   },
@@ -234,7 +262,8 @@
     "name": "Additional Ability: Aura of Authority",
     "desc": {
       "0": "When another character in your squad is an <ct color=#FFFFFF>Attack</ct> or <ct color=#FFFFFF>Rupture</ct> character:",
-      "1": "The maximum Decibels for all characters in the squad increases by 1,000. When an <ct color=#FFFFFF>Attack</ct> or <ct color=#FFFFFF>Rupture</ct> character uses an <ct color=#FFFFFF>Ultimate</ct>, that character gains 300 Decibels."
+      "1": "The maximum Decibels for all characters in the squad increases by 1,000. When an <ct color=#FFFFFF>Attack</ct> or <ct color=#FFFFFF>Rupture</ct> character uses an <ct color=#FFFFFF>Ultimate</ct>, that character gains 300 Decibels.",
+      "2": "When a character in the Tiger's Roar state hits an enemy with an attack, the enemy's Stun DMG Multiplier is increased by 20%. This effect is removed when the Stun ends."
     }
   },
   "mindscapes": {
@@ -293,5 +322,16 @@
       }
     }
   },
-  "potential": {}
+  "potential": {
+    "name": "Potential Awakening: Righteous Soul",
+    "desc": [
+      "",
+      "",
+      "While in the Tiger's Roar state, the character's Chain Attack and Ultimate final DMG is increased by <ct color=#2BAD00>3%</ct> and <ct color=#2BAD00>8%</ct>, respectively. Daze dealt by Basic Attack: Hu Wei is increased by <ct color=#2BAD00>16%</ct>, and Daze dealt by Dash Attack: Tiger Seven Forms - Mountain King's Game - Hu Wei is increased by <ct color=#2BAD00>16%</ct>.",
+      "While in the Tiger's Roar state, the character's Chain Attack and Ultimate final DMG is increased by <ct color=#2BAD00>4.7%</ct> and <ct color=#2BAD00>12%</ct>, respectively. Daze dealt by Basic Attack: Hu Wei is increased by <ct color=#2BAD00>24%</ct>, and Daze dealt by Dash Attack: Tiger Seven Forms - Mountain King's Game - Hu Wei is increased by <ct color=#2BAD00>24%</ct>.",
+      "While in the Tiger's Roar state, the character's Chain Attack and Ultimate final DMG is increased by <ct color=#2BAD00>6.4%</ct> and <ct color=#2BAD00>16%</ct>, respectively. Daze dealt by Basic Attack: Hu Wei is increased by <ct color=#2BAD00>32%</ct>, and Daze dealt by Dash Attack: Tiger Seven Forms - Mountain King's Game - Hu Wei is increased by <ct color=#2BAD00>32%</ct>.",
+      "While in the Tiger's Roar state, the character's Chain Attack and Ultimate final DMG is increased by <ct color=#2BAD00>8.1%</ct> and <ct color=#2BAD00>20%</ct>, respectively. Daze dealt by Basic Attack: Hu Wei is increased by <ct color=#2BAD00>40%</ct>, and Daze dealt by Dash Attack: Tiger Seven Forms - Mountain King's Game - Hu Wei is increased by <ct color=#2BAD00>40%</ct>.",
+      "While in the Tiger's Roar state, the character's Chain Attack and Ultimate final DMG is increased by <ct color=#2BAD00>10%</ct> and <ct color=#2BAD00>25%</ct>, respectively. Daze dealt by Basic Attack: Hu Wei is increased by <ct color=#2BAD00>50%</ct>, and Daze dealt by Dash Attack: Tiger Seven Forms - Mountain King's Game - Hu Wei is increased by <ct color=#2BAD00>50%</ct>."
+    ]
+  }
 }

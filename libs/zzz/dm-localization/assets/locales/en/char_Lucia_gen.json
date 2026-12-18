@@ -224,7 +224,7 @@
   "mindscapes": {
     "1": {
       "name": "Secret Friend",
-      "desc": "When <ct color=#FFFFFF>Dreamer's Nursery Rhyme</ct> deals additional DMG, ignore 18% of enemy All-Attribute RES and have 5% increased Decibel Generation Rate. Each time Lucia performs a skill upgrade, she gains 1 stack of <ct color=#FFFFFF>Echo</ct>, stacking up to 4 times. When <ct color=#FFFFFF>Dreamer's Nursery Rhyme</ct> ends, if Lucia has any <ct color=#FFFFFF>Echo</ct> stacks, 1 stack is consumed to reapply <ct color=#FFFFFF>Dreamer's Nursery Rhyme</ct> to all squad members.",
+      "desc": "When <ct color=#FFFFFF>Dreamer's Nursery Rhyme</ct> deals additional DMG, ignore 18% of enemy All-Attribute DMG RES and have 5% increased Decibel Generation Rate. Each time Lucia performs a skill upgrade, she gains 1 stack of <ct color=#FFFFFF>Echo</ct>, stacking up to 4 times. When <ct color=#FFFFFF>Dreamer's Nursery Rhyme</ct> ends, if Lucia has any <ct color=#FFFFFF>Echo</ct> stacks, 1 stack is consumed to reapply <ct color=#FFFFFF>Dreamer's Nursery Rhyme</ct> to all squad members.",
       "flavor": {
         "0": "As a child, Lucia's grandmother took her by the hand and led her into the Hollows.",
         "1": "From that moment on, she roamed its darkened trails and hunted in its boundless depths. With her brush, she painted the Ethereals she encountered, and the glow of Ether became the brilliance that lit her childhood.",

@@ -258,7 +258,7 @@
   "mindscapes": {
     "1": {
       "name": "Luxurious Cat House",
-      "desc": "Orphie & Magus' Special Attack: Corrosive Flash, EX Special Attack: Crimson Vortex, EX Special Attack: Heat Charge, and EX Special Attack: Fiery Eruption ignore 15% of target's <ct color=#FF5521>Fire RES</ct>, and Agents with Zeroed In deal 20% increased DMG.",
+      "desc": "Orphie & Magus' Special Attack: Corrosive Flash, EX Special Attack: Crimson Vortex, EX Special Attack: Heat Charge, and EX Special Attack: Fiery Eruption ignore 15% of target's <ct color=#FF5521>Fire DMG RES</ct>, and Agents with Zeroed In deal 20% increased DMG.",
       "flavor": {
         "0": "The corners of Orphie's room are filled with all sorts of cat supplies: a cat tree for climbing, a soft cushion, a scratching post that won't break, and carefully selected toys...",
         "1": "\"I'm always worried about finding a sick, homeless cat near the outpost... If I have these things ready in advance, it'll be easier for them to stay here...\"",

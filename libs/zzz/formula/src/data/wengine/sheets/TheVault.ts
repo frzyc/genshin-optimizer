@@ -23,7 +23,8 @@ const sheet = registerWengine(
   // Conditional buffs
   registerBuff(
     'cond_dmg_',
-    teamBuff.combat.common_dmg_.add(
+    teamBuff.combat.common_dmg_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(key, ether_hit.ifOn(subscript(phase, dm.dmg_)))
     ),
     showSpecialtyAndEquipped(key)

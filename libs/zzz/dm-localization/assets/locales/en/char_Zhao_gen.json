@@ -255,7 +255,7 @@
   "mindscapes": {
     "1": {
       "name": "Righteous Verdict",
-      "desc": "When Zhao switches out of being the active character, all squad members' DMG ignores 15% of the target's All-Attribute RES for 50s.",
+      "desc": "When Zhao switches out of being the active character, all squad members' DMG ignores 15% of the target's All-Attribute DMG RES for 50s.",
       "flavor": {
         "0": "\"Don't let that cute face fool you! I'll never forget that meeting — right there in front of a few dozen people, she pointed her finger and, with the sweetest expression, delivered the coldest verdict: 'If your company refuses any single item in this rectification list, you will be removed from TOPS. This isn't a threat — it's the objectively correct conclusion.' That image is forever etched in my mind! ...Still, I have to thank Miss Zhao.\"",
         "1": "—A company manager who revived his business after a brutal restructuring, speaking with a conflicted look as he rubbed his temples."

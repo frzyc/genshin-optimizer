@@ -195,6 +195,22 @@
     "name": "Windborne",
     "desc": "Each time Severian triggers a Perfect Dodge, he gains 1 stack of <ct color=#FFFFFF>Windborne</ct>. When Severian has <ct color=#FFFFFF>Windborne</ct>, switching to Severian or having Severian enter via a Quick Assist consumes this effect and automatically uses his <ct color=#FFFFFF>Entry Skill</ct>."
   },
+  "1000044": {
+    "name": "Improvised Performance",
+    "desc": {
+      "0": "When Kafka uses an <ct color=#FFFFFF>EX Special Attack</ct>, she gains <ct color=#FFFFFF>Improvised Performance</ct>.",
+      "1": "Up to 120 points of <ct color=#FFFFFF>Improvised Performance</ct> can be stored. When she has at least 90 points, hold <IconNormal /> to consume 90 points and use <ct color=#FFFFFF>Basic Attack: Discordant Echo</ct>."
+    }
+  },
+  "1000045": {
+    "name": "Hunter's Overture",
+    "desc": {
+      "0": "After using <ct color=#FFFFFF>Special Attack: Nocturne Hunt</ct>, Kafka enters <ct color=#FFFFFF>Hunter's Overture</ct>.",
+      "1": "Press <IconNormal /> to use <ct color=#FFFFFF>EX Special Attack: Nocturne Hunt - Recitative</ct>.",
+      "2": "Press <IconSpecialReady /> to use <ct color=#FFFFFF>EX Special Attack: Nocturne Hunt - Aria</ct>.",
+      "3": "Press <IconEvade /> to exit the stance."
+    }
+  },
   "1000046": {
     "name": "Combustion Attack",
     "desc": {
@@ -213,6 +229,114 @@
   "1000049": {
     "name": "Ascension",
     "desc": "Using EX Special Attack: Falling Sun grants 1 point of Ascension. Phoenix can have up to 1 point of Ascension. While Phoenix has Ascension, press <IconSpecial /> to use <ct color=#FFFFFF>EX Special Attack: Blazing Slash</ct>."
+  },
+  "1000050": {
+    "name": "Lightning Surge",
+    "desc": {
+      "0": "When the 4th attack of a <ct color=#FFFFFF>Basic Attack</ct> or the final hit of <ct color=#FFFFFF>EX Special Attack: Nocturne Hunt - Recitative</ct> strikes an enemy affected by an Attribute Anomaly, or when an enemy affected by an Attribute Anomaly attacks, <ct color=#FFFFFF>Lightning Surge</ct> triggers.",
+      "1": "<ct color=#FFFFFF>Lightning Surge</ct> deals <ct color=#FFFFFF>Disorder</ct> DMG with an additional multiplier based on Kafka's Anomaly Proficiency. The DMG can bounce to nearby enemies up to 3 times, decreasing with each bounce."
+    }
+  },
+  "1000051": {
+    "name": "Backstage Concerto",
+    "desc": {
+      "0": "If another character is switched onto the field while Robin is manually using Special Attack: All Voices Sing With Me, or if Robin remains on the field and automatically uses Special Attack: All Voices Sing With Me, she enters the Backstage Concerto state for 80s. Repeated triggers reset the duration. At the same time, she grants all squad members Harmonic Shield equal to 2% of her initial Max HP for 15s.",
+      "1": "While Robin is in the Backstage Concerto state, she can only be actively switched in through Entry Skill: Moment of Starglow, Chain Attack: Booming Beat, Counter Assist: Neverending Harmony, or Chain Parry. She exits the Backstage Concerto state upon switching in.",
+      "2": "While Backstage Concerto is active, all squad members gain the Guardian Aria effect, which persists for an additional 15s after Robin exits the Backstage Concerto state."
+    }
+  },
+  "1000052": {
+    "name": "Starglow",
+    "desc": {
+      "0": "While in Backstage Concerto, when another active squad member hits an enemy with an attack, Robin performs an Aftershock attack and gains Starglow. Up to 160 points of Starglow can be held.",
+      "1": "When Starglow reaches at least 120 points, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 points of Starglow and exiting the Backstage Concerto state."
+    }
+  },
+  "1000053": {
+    "name": "Accent Beat",
+    "desc": {
+      "0": "Using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 point of Accent Beat. A maximum of 1 point of Accent Beat can be held.",
+      "1": "When entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 point of Accent Beat, increasing both the DEF bonus provided by the Guardian Aria state and its maximum limit by an additional 25%."
+    }
+  },
+  "1000054": {
+    "name": "Guardian Aria",
+    "desc": {
+      "0": "While in the Backstage Concerto state, all squad members gain the Guardian Aria effect, which persists for an additional 15s after Robin exits the Backstage Concerto state.",
+      "1": "While Guardian Aria is active, DEF is increased based on Robin's initial Max HP. The DEF bonus reaches its maximum when Robin's initial Max HP reaches 26,000."
+    }
+  },
+  "1000055": {
+    "name": "Rousing Aria",
+    "desc": "Whenever a squad member gains Harmonic Shield, they enter the Rousing Aria state, increasing their damage for 20s. Repeated triggers reset the duration."
+  },
+  "1000056": {
+    "name": "Harmonic Shield",
+    "desc": "When Robin uses certain skills, she grants all squad members varying amounts of Harmonic Shield based on her initial Max HP for 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield points and extend the duration of Harmonic Shield, up to a maximum of 60s. The accumulated Shield points cannot exceed 12% of Robin's initial Max HP. Each character's Harmonic Shield points and duration are calculated independently."
+  },
+  "1000057": {
+    "name": "Wishfire",
+    "desc": {
+      "0": "When any Agent in the squad triggers Maim, Sunbringer gains <ct color=#FFFFFF>Wishfire</ct>. When an enemy affected by Gash is defeated, Sunbringer recovers <ct color=#FFFFFF>Wishfire</ct> based on the number of <ct color=#FFFFFF>Gash</ct> stacks on the target.",
+      "1": "A maximum of 160 <ct color=#FFFFFF>Wishfire</ct> can be accumulated. When Sunbringer has at least 120 <ct color=#FFFFFF>Wishfire</ct> and holds no Chain Teeth, Flag Order, or Wishcore, hold <IconNormal /> to consume 120 <ct color=#FFFFFF>Wishfire</ct> and activate <ct color=#FFFFFF>Basic Attack: Flagbearer - Gathering Blades</ct>."
+    }
+  },
+  "1000058": {
+    "name": "Chain Teeth",
+    "desc": {
+      "0": "After using <ct color=#FFFFFF>Basic Attack: Flagbearer - Gathering Blades</ct>, Sunbringer gains <ct color=#FFFFFF>Chain Teeth</ct>.",
+      "1": "When Sunbringer has <ct color=#FFFFFF>Chain Teeth</ct>, press <IconSpecialReadySunbringer /> to consume <ct color=#FFFFFF>Chain Teeth</ct> and activate <ct color=#FFFFFF>EX Special Attack: Nightburn - Eternal Darkness's Demise</ct>."
+    }
+  },
+  "1000059": {
+    "name": "Flag Order",
+    "desc": {
+      "0": "After using <ct color=#FFFFFF>Basic Attack: Flagbearer - Gathering Blades</ct>, Sunbringer gains <ct color=#FFFFFF>Flag Order</ct>.",
+      "1": "When Sunbringer has <ct color=#FFFFFF>Flag Order</ct>, press <IconSpecialReadySunbringer /> to consume <ct color=#FFFFFF>Flag Order</ct> and activate <ct color=#FFFFFF>EX Special Attack: Kindled Light - Torch of Eternal Day</ct>.",
+      "2": "When using <ct color=#FFFFFF>Ultimate: \"Face the Road Ahead, Together\"</ct>, <ct color=#FFFFFF>Flag Order</ct> can be consumed and converted into Wishcore."
+    }
+  },
+  "1000060": {
+    "name": "Wishcore",
+    "desc": {
+      "0": "When Sunbringer uses <ct color=#FFFFFF>Ultimate: \"Face the Road Ahead, Together\"</ct>, Flag Order can be consumed and converted into <ct color=#FFFFFF>Wishcore</ct>.",
+      "1": "When Sunbringer has <ct color=#FFFFFF>Wishcore</ct>, press <IconUltSunbringer /> to activate <ct color=#FFFFFF>Ultimate: \"This Wish, Shall Reshape the World\"</ct>.",
+      "2": "When both <ct color=#FFFFFF>Wishcore</ct> and Decibels are sufficient, this skill takes priority."
+    }
+  },
+  "1000061": {
+    "name": "Embermark",
+    "desc": {
+      "0": "Certain Sunbringer's skills and Maim DMG dealt by any Agent in the squad cause enemies to accumulate <ct color=#FFFFFF>Embermark</ct>.",
+      "1": "Removing <ct color=#FFFFFF>Embermark</ct> triggers Emberburst, directly reducing the target's HP by an equivalent amount.",
+      "2": "When Sunbringer's attacks hit Normal or Elite enemies, or when the heavy attack of an <ct color=#FFFFFF>EX Special Attack</ct> or <ct color=#FFFFFF>Chain Attack</ct> hits a Boss enemy, if the target's accumulated <ct color=#FFFFFF>Embermark</ct> is equal to or greater than its remaining HP, the target is executed."
+    }
+  },
+  "1000062": {
+    "name": "Emberburst",
+    "desc": "When the Finishing Move of Eldreda's <ct color=#FFFFFF>EX Special Attack: Kindled Light - Torch of Eternal Day</ct> or <ct color=#FFFFFF>Ultimate: \"This Wish, Shall Reshape the World\"</ct> hits an enemy, all Embermark on the target is removed to trigger one instance of <ct color=#FFFFFF>Emberburst</ct>, directly reducing the target's HP by an equivalent amount."
+  },
+  "1000063": {
+    "name": "Eternal Day",
+    "desc": {
+      "0": "Upon entering combat, Sunbringer gains the <ct color=#FFFFFF>Eternal Day</ct> effect, increasing CRIT Rate and causing DMG dealt to ignore a portion of the target's DEF.",
+      "1": "Sunbringer regains the <ct color=#FFFFFF>Eternal Day</ct> effect when using any <ct color=#FFFFFF>EX Special Attack</ct> or <ct color=#FFFFFF>Basic Attack: Flagbearer - Gathering Blades</ct>.",
+      "2": "While controlling Dracaene or when another squad member is the active Agent, the duration of <ct color=#FFFFFF>Eternal Day</ct> stops decreasing."
+    }
+  },
+  "1000064": {
+    "name": "All Wishes United",
+    "desc": {
+      "0": "When Sunbringer triggers <ct color=#FFFFFF>Additional Ability: Mark of a Leader</ct>, all <ct color=#FFFFFF>Armorer</ct> Agents in the squad enter the <ct color=#FFFFFF>All Wishes United</ct> state.",
+      "1": "While in the <ct color=#FFFFFF>All Wishes United</ct> state, Laceration DMG is increased. Entering this state again resets its duration."
+    }
+  },
+  "1000065": {
+    "name": "Preparation",
+    "desc": {
+      "0": "When Sunbringer hits a Stunned enemy with <ct color=#FFFFFF>Ultimate: \"Face the Road Ahead, Together\"</ct>, if Sunbringer does not have Flag Order, the <ct color=#FFFFFF>Preparation</ct> effect is gained.",
+      "1": "While Sunbringer has the <ct color=#FFFFFF>Preparation</ct> effect, the next time <ct color=#FFFFFF>Flag Order</ct> is gained, the <ct color=#FFFFFF>Preparation</ct> effect is consumed, converting <ct color=#FFFFFF>Flag Order</ct> into Wishcore. This effect does not stack."
+    }
   },
   "2000001": {
     "name": "Corruptive Barrier",
@@ -493,6 +617,31 @@
       "2": "The Sharpness gauge is displayed below HP, and the amount required for an EX Special Attack is shown on the gauge as a red marker."
     }
   },
+  "3000041": {
+    "name": "Frostbite",
+    "desc": "As Hoshimi Miyabi accumulates <ct color=#98EFF0>Frost Anomaly Buildup</ct>, <ct color=#FFAF2C>it has its own independent Attribute Anomaly Buildup gauge</ct> and the <ct color=#98EFF0>Freeze</ct>, <ct color=#98EFF0>Shatter</ct>, and <ct color=#98EFF0>Frostbite</ct> effects triggered by it can react with other Attribute Anomalies, including <ct color=#98EFF0>Ice Attribute Anomaly</ct>, to trigger Disorder."
+  },
+  "3000042": {
+    "name": "Auric Ink Point",
+    "desc": {
+      "0": "Yixuan's exclusive combat resource.",
+      "1": "After using Ultimate: Endless Talisman Suppression, Yixuan gains <ct color=#FFAF2C>1</ct> Auric Ink Point. When Yixuan has an Auric Ink Point, she can enter the Light as Air state during Dodge: Nimbus Step and trigger Basic Attack: Auric Array. After using Ultimate: Qingming Skyshade, if she has sufficient Auric Ink Points, she can also quickly follow up with Basic Attack: Auric Array."
+    }
+  },
+  "3000043": {
+    "name": "Blade Etiquette",
+    "desc": {
+      "0": "Alice's exclusive combat resource.",
+      "1": "When Alice's attacks hit enemies, or when she triggers Assault via Attribute Anomaly Buildup, Blade Etiquette is accumulated. With <ct color=#FFAF2C>at least 1 bar of</ct> Blade Etiquette, hold <IconNormal /> to unleash Basic Attack: Starshine Waltz. Continuously <ct color=#FFAF2C>hold</ct> to charge, consuming Blade Etiquette in the process, up to a <ct color=#FFAF2C>maximum of 3 bars</ct>. The higher the charge level, the more powerful the final slash."
+    }
+  },
+  "3000044": {
+    "name": "Polarity Assault",
+    "desc": {
+      "0": "A special Assault effect.",
+      "1": "When triggered, ignores Attribute Anomaly build-up progress to deal DMG equal to <ct color=#FFAF2C>100%</ct> of the original Assault's DMG. It can also trigger Disorder with other Attribute Anomalies, including <ct color=#F0D12B>Physical Attribute Anomaly</ct>."
+    }
+  },
   "4000001": {
     "name": "Basic Technique",
     "desc": "There are 3 buffs that can reduce the required score of an order, making the order <IconMap:Icon_SummerTide_SIcon01> -1, <IconMap:Icon_SummerTide_SIcon02> -1, and <IconMap:Icon_SummerTide_SIcon03> -1"
@@ -599,7 +748,7 @@
   },
   "4000027": {
     "name": "Disorder",
-    "desc": "After triggering Disorder, this Agent's DMG ignores <ct color=#2BAD00>6%</ct> of the target's All-Attribute RES for <ct color=#2BAD00>12</ct>s. Repeated triggers reset the duration."
+    "desc": "After triggering Disorder, this Agent's DMG ignore <ct color=#2BAD00>6%</ct> of the target's All-Attribute DMG RES for <ct color=#2BAD00>12</ct>s. Repeated triggers reset the duration."
   },
   "4000028": {
     "name": "Follow-up Attack",
@@ -717,6 +866,26 @@
       "0": "The Fireball Build relies on frequently crafting other Cards to obtain Fields of Fire.",
       "1": "Effect of the 1-star version: Increases this Card's DMG by 100% for each Fields of Fire Card played"
     }
+  },
+  "4000055": {
+    "name": "Faction",
+    "desc": "An Agent's affiliated organization or faction. Deploying Agents from eligible factions activates the corresponding Faction Bond."
+  },
+  "4000056": {
+    "name": "Specialty",
+    "desc": "An Agent's combat role. Deploying Agents with eligible roles activates the corresponding Bonds."
+  },
+  "4000057": {
+    "name": "Bond Deployment Count",
+    "desc": "Bond effects are triggered when the required number of Agents are deployed. Both teams share the same deployed Agent count for bonds."
+  },
+  "4000058": {
+    "name": "Specialty",
+    "desc": "While Agents have very different approaches to combat, some of their defining combat characteristics can be grouped into categories called specialties."
+  },
+  "4000059": {
+    "name": "Heroes",
+    "desc": "Agents in New Eridu have all kinds of social connections. Those who share common experiences or close bonds are known collectively as Heroes."
   },
   "10000081": {
     "name": "Windbloom",

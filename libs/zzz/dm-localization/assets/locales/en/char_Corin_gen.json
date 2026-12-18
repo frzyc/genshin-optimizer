@@ -126,18 +126,14 @@
       ]
     },
     "DefensiveAssistPPleaseAllowMe": {
-      "name": "Defensive Assist: P—Please Allow Me!",
+      "name": "Defensive Assist: P��Please Allow Me!",
       "desc": {
         "0": "When the character on field is about to be attacked, press <IconSwitch /> to activate:",
         "1": "Parries the enemy's attack, dealing massive Daze.",
         "2": "This skill excels at parrying enemy attacks and reduces the consumption of <ct color=#FFFFFF>Assist Points</ct> when the character is under intense attacks.",
         "3": "Character is invulnerable while using this skill."
       },
-      "params": [
-        "Light Defensive ",
-        "Heavy Defensive ",
-        "Chain Defensive "
-      ]
+      "params": []
     },
     "AssistFollowUpQuickSweep": {
       "name": "Assist Follow-Up: Quick Sweep",
@@ -183,7 +179,7 @@
     },
     "2": {
       "name": "Atomic Smash",
-      "desc": "When Corin's <ct color=#FFFFFF>EX Special Attack</ct>, <ct color=#FFFFFF>Chain Attack</ct> or <ct color=#FFFFFF>Ultimate</ct> hits an enemy, the target's <ct color=#F0D12B>Physical RES</ct> is reduced by 0.5%, stacking up to 20 times and lasting 5s. The duration of each stack is calculated separately.",
+      "desc": "When Corin's <ct color=#FFFFFF>EX Special Attack</ct>, <ct color=#FFFFFF>Chain Attack</ct> or <ct color=#FFFFFF>Ultimate</ct> hits an enemy, the target's <ct color=#F0D12B>Physical DMG RES</ct> is reduced by 0.5%, stacking up to 20 times and lasting 5s. The duration of each stack is calculated separately.",
       "flavor": {
         "0": "\"Sorry, Mr. or Ms. Ethereal!\"",
         "1": "\"But I've got work to do... I really am sorry!\"",

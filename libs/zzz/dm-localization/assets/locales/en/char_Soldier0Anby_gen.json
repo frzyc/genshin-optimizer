@@ -254,7 +254,7 @@
     },
     "4": {
       "name": "Silver Reverb",
-      "desc": "When hitting an enemy marked with <ct color=#FFFFFF>Silver Star</ct>, Soldier 0 - Anby ignores 12% of the target's <ct color=#2EB6FF>Electric RES</ct>.",
+      "desc": "When hitting an enemy marked with <ct color=#FFFFFF>Silver Star</ct>, Soldier 0 - Anby ignores 12% of the target's <ct color=#2EB6FF>Electric DMG RES</ct>.",
       "flavor": {
         "0": "\"Anby, you just came back from the Hollow. Do you want to take a shower?\"",
         "1": "\"You go ahead, Proxy. I still need to organize some information...\"",

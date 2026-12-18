@@ -250,7 +250,7 @@
   "mindscapes": {
     "1": {
       "name": "Orderly Elegance",
-      "desc": "<ct color=#FFFFFF>Sweeping Cyclone</ct> from <ct color=#FFFFFF>Additional Ability: Tea Party Etiquette</ct> deals an additional 20% Daze. When Velina triggers <ct color=#FFFFFF>Vortex</ct>, she ignores 20% of the target's <ct color=#FFFFFF>All-Attribute RES</ct>. When squad members deal <ct color=#A6C5FD>Windswept</ct> DMG, 20% of the target's <ct color=#A6C5FD>Wind RES</ct> is ignored.",
+      "desc": "<ct color=#FFFFFF>Sweeping Cyclone</ct> from <ct color=#FFFFFF>Additional Ability: Tea Party Etiquette</ct> deals an additional 20% Daze. When Velina triggers <ct color=#FFFFFF>Vortex</ct>, she ignores 20% of the target's <ct color=#FFFFFF>All-Attribute DMG RES</ct>. When squad members deal <ct color=#A6C5FD>Windswept</ct> DMG, 20% of the target's <ct color=#A6C5FD>Wind DMG RES</ct> is ignored.",
       "flavor": {
         "0": "Every word and gesture is placed precisely where it belongs.",
         "1": "Before the other party even realizes it, they willingly accept the boundaries, rhythm, and outcome she has arranged—",

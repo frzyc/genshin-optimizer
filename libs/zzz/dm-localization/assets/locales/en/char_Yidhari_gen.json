@@ -275,7 +275,7 @@
   "mindscapes": {
     "1": {
       "name": "The Past Lost Beneath the Abyss",
-      "desc": "The Adrenaline cost to activate Yidhari's <ct color=#FFFFFF>EX Special Attack</ct> is reduced by 10. After using <ct color=#FFFFFF>EX Special Attack: Frost Coil</ct> or <ct color=#FFFFFF>EX Special Attack: Glacial Crush</ct>, keeping hold of the Basic Attack or Special Attack button consumes 35 Adrenaline to forgo healing and immediately chain into another <ct color=#FFFFFF>EX Special Attack: Glacial Crush</ct>. The HP restored by this <ct color=#FFFFFF>EX Special Attack: Glacial Crush</ct> is increased by 100% of the original value. Yidhari's <ct color=#FFFFFF>Basic Attacks</ct> and <ct color=#FFFFFF>EX Special Attacks</ct> ignore 20% of targets' <ct color=#98EFF0>Ice RES</ct>.",
+      "desc": "The Adrenaline cost to activate Yidhari's <ct color=#FFFFFF>EX Special Attack</ct> is reduced by 10. After using <ct color=#FFFFFF>EX Special Attack: Frost Coil</ct> or <ct color=#FFFFFF>EX Special Attack: Glacial Crush</ct>, keeping hold of the Basic Attack or Special Attack button consumes 35 Adrenaline to forgo healing and immediately chain into another <ct color=#FFFFFF>EX Special Attack: Glacial Crush</ct>. The HP restored by this <ct color=#FFFFFF>EX Special Attack: Glacial Crush</ct> is increased by 100% of the original value. Yidhari's <ct color=#FFFFFF>Basic Attacks</ct> and <ct color=#FFFFFF>EX Special Attacks</ct> ignore 20% of targets' <ct color=#98EFF0>Ice DMG RES</ct>.",
       "flavor": {
         "0": "She plunged into an unfathomable abyss.",
         "1": "—What is this place, and where will it carry her?",

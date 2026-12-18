@@ -39,7 +39,8 @@ const sheet = registerWengine(
   // Conditional buffs
   registerBuff(
     'team_atk_',
-    teamBuff.combat.atk_.add(
+    teamBuff.combat.atk_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         prod(launch_ex_attack, percent(subscript(phase, dm.atk_)))

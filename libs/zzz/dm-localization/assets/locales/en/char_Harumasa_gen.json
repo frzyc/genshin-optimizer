@@ -286,7 +286,7 @@
     },
     "6": {
       "name": "Tacit Understanding",
-      "desc": "After <ct color=#FFFFFF>Ha-Oto no Ya</ct> hits Stunned enemies or enemies under Attribute Anomalies, Harumasa will ignore 15% of the target's <ct color=#2EB6FF>Electric RES</ct> for 12s. Every 12 times an enemy is hit by <ct color=#FFFFFF>Ha-Oto no Ya</ct>, trigger an extra electromagnetic explosion, dealing 1,500% of Harumasa's ATK to the target as <ct color=#2EB6FF>Electric DMG</ct>.",
+      "desc": "After <ct color=#FFFFFF>Ha-Oto no Ya</ct> hits Stunned enemies or enemies under Attribute Anomalies, Harumasa will ignore 15% of the target's <ct color=#2EB6FF>Electric DMG RES</ct> for 12s. Every 12 times an enemy is hit by <ct color=#FFFFFF>Ha-Oto no Ya</ct>, trigger an extra electromagnetic explosion, dealing 1,500% of Harumasa's ATK to the target as <ct color=#2EB6FF>Electric DMG</ct>.",
       "flavor": {
         "0": "\"My master taught me a lot of things, like how to draw a bow, how to wield a blade, and how to survive in this world with this body of mine.\"",
         "1": "\"...What happened after that?\"",
@@ -300,23 +300,23 @@
       "",
       "",
       {
-        "0": "When activating an <ct color=#FFFFFF>EX Special Attack</ct>, <ct color=#FFFFFF>Chain Attack</ct>, or <ct color=#FFFFFF>Ultimate</ct>, increases ATK by <ct color=#2BAD00>4%</ct>. Dash Attack: Hiten no Tsuru - Slash and Chasing Thunder ignore <ct color=#2BAD00>5%</ct> of the target's <ct color=#2EB6FF>Electric RES</ct> for 12s. Repeated triggers reset the duration.",
+        "0": "When activating an <ct color=#FFFFFF>EX Special Attack</ct>, <ct color=#FFFFFF>Chain Attack</ct>, or <ct color=#FFFFFF>Ultimate</ct>, increases ATK by <ct color=#2BAD00>4%</ct>. Dash Attack: Hiten no Tsuru - Slash and Chasing Thunder ignore <ct color=#2BAD00>5%</ct> of the target's <ct color=#2EB6FF>Electric DMG RES</ct> for 12s. Repeated triggers reset the duration.",
         "1": "Extends the duration of Core Passive's Gleaming Edge to 10s."
       },
       {
-        "0": "When activating an <ct color=#FFFFFF>EX Special Attack</ct>, <ct color=#FFFFFF>Chain Attack</ct>, or <ct color=#FFFFFF>Ultimate</ct>, increases ATK by <ct color=#2BAD00>6%</ct>. Dash Attack: Hiten no Tsuru - Slash and Chasing Thunder ignore <ct color=#2BAD00>7.5%</ct> of the target's <ct color=#2EB6FF>Electric RES</ct> for 12s. Repeated triggers reset the duration.",
+        "0": "When activating an <ct color=#FFFFFF>EX Special Attack</ct>, <ct color=#FFFFFF>Chain Attack</ct>, or <ct color=#FFFFFF>Ultimate</ct>, increases ATK by <ct color=#2BAD00>6%</ct>. Dash Attack: Hiten no Tsuru - Slash and Chasing Thunder ignore <ct color=#2BAD00>7.5%</ct> of the target's <ct color=#2EB6FF>Electric DMG RES</ct> for 12s. Repeated triggers reset the duration.",
         "1": "Extends the duration of Core Passive's Gleaming Edge to 10s."
       },
       {
-        "0": "When activating an <ct color=#FFFFFF>EX Special Attack</ct>, <ct color=#FFFFFF>Chain Attack</ct>, or <ct color=#FFFFFF>Ultimate</ct>, increases ATK by <ct color=#2BAD00>8%</ct>. Dash Attack: Hiten no Tsuru - Slash and Chasing Thunder ignore <ct color=#2BAD00>10%</ct> of the target's <ct color=#2EB6FF>Electric RES</ct> for 12s. Repeated triggers reset the duration.",
+        "0": "When activating an <ct color=#FFFFFF>EX Special Attack</ct>, <ct color=#FFFFFF>Chain Attack</ct>, or <ct color=#FFFFFF>Ultimate</ct>, increases ATK by <ct color=#2BAD00>8%</ct>. Dash Attack: Hiten no Tsuru - Slash and Chasing Thunder ignore <ct color=#2BAD00>10%</ct> of the target's <ct color=#2EB6FF>Electric DMG RES</ct> for 12s. Repeated triggers reset the duration.",
         "1": "Extends the duration of Core Passive's Gleaming Edge to 10s."
       },
       {
-        "0": "When activating an <ct color=#FFFFFF>EX Special Attack</ct>, <ct color=#FFFFFF>Chain Attack</ct>, or <ct color=#FFFFFF>Ultimate</ct>, increases ATK by <ct color=#2BAD00>10%</ct>. Dash Attack: Hiten no Tsuru - Slash and Chasing Thunder ignore <ct color=#2BAD00>12.5%</ct> of the target's <ct color=#2EB6FF>Electric RES</ct> for 12s. Repeated triggers reset the duration.",
+        "0": "When activating an <ct color=#FFFFFF>EX Special Attack</ct>, <ct color=#FFFFFF>Chain Attack</ct>, or <ct color=#FFFFFF>Ultimate</ct>, increases ATK by <ct color=#2BAD00>10%</ct>. Dash Attack: Hiten no Tsuru - Slash and Chasing Thunder ignore <ct color=#2BAD00>12.5%</ct> of the target's <ct color=#2EB6FF>Electric DMG RES</ct> for 12s. Repeated triggers reset the duration.",
         "1": "Extends the duration of Core Passive's Gleaming Edge to 10s."
       },
       {
-        "0": "When activating an <ct color=#FFFFFF>EX Special Attack</ct>, <ct color=#FFFFFF>Chain Attack</ct>, or <ct color=#FFFFFF>Ultimate</ct>, increases ATK by <ct color=#2BAD00>12%</ct>. Dash Attack: Hiten no Tsuru - Slash and Chasing Thunder ignore <ct color=#2BAD00>15%</ct> of the target's <ct color=#2EB6FF>Electric RES</ct> for 12s. Repeated triggers reset the duration.",
+        "0": "When activating an <ct color=#FFFFFF>EX Special Attack</ct>, <ct color=#FFFFFF>Chain Attack</ct>, or <ct color=#FFFFFF>Ultimate</ct>, increases ATK by <ct color=#2BAD00>12%</ct>. Dash Attack: Hiten no Tsuru - Slash and Chasing Thunder ignore <ct color=#2BAD00>15%</ct> of the target's <ct color=#2EB6FF>Electric DMG RES</ct> for 12s. Repeated triggers reset the duration.",
         "1": "Extends the duration of Core Passive's Gleaming Edge to 10s."
       }
     ]

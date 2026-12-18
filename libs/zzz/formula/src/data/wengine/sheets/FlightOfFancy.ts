@@ -19,6 +19,8 @@ const sheet = registerWengine(
   key,
   // Handles base stats and passive buffs
   entriesForWengine(key),
+
+  // Passive buffs
   registerBuff(
     'anomBuildup_',
     ownBuff.combat.anomBuildup_.add(
@@ -26,7 +28,6 @@ const sheet = registerWengine(
     ),
     showSpecialtyAndEquipped(key)
   ),
-
   // Conditional buffs
   registerBuff(
     'etherDmg_anomProf',

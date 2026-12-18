@@ -38,7 +38,8 @@ const sheet = registerWengine(
   // Conditional buffs
   registerBuff(
     'cond_dmg_',
-    teamBuff.combat.common_dmg_.add(
+    teamBuff.combat.common_dmg_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         interrupt_perfdodge.ifOn(subscript(phase, dm.dmg_))
@@ -48,7 +49,8 @@ const sheet = registerWengine(
   ),
   registerBuff(
     'daze_',
-    teamBuff.combat.dazeInc_.add(
+    teamBuff.combat.dazeInc_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         interrupt_perfdodge.ifOn(subscript(phase, dm.daze_))

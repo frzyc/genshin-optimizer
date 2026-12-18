@@ -212,7 +212,7 @@
     },
     "4": {
       "name": "Ether Perforation",
-      "desc": "When Zhu Yuan hits an enemy with <ct color=#FFFFFF>Enhanced Shotshells</ct>, her <ct color=#FFFFFF>Basic Attack: Please Do Not Resist</ct> and <ct color=#FFFFFF>Dash Attack: Overwhelming Firepower</ct> ignore 25% of the target's <ct color=#FE437E>Ether RES</ct>.",
+      "desc": "When Zhu Yuan hits an enemy with <ct color=#FFFFFF>Enhanced Shotshells</ct>, her <ct color=#FFFFFF>Basic Attack: Please Do Not Resist</ct> and <ct color=#FFFFFF>Dash Attack: Overwhelming Firepower</ct> ignore 25% of the target's <ct color=#FE437E>Ether DMG RES</ct>.",
       "flavor": "When in battle, the gangs in the Hollows often try to quietly calculate how many bullets their enemies have left. What they don't know is that Zhu Yuan's custom magazine can recharge itself with the Ether in the air..."
     },
     "5": {

@@ -23,7 +23,8 @@ const sheet = registerWengine(
   // Conditional buffs
   registerBuff(
     'anomMas',
-    teamBuff.combat.anomMas.add(
+    teamBuff.combat.anomMas.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         exSpecialOrChainUsed.ifOn(subscript(phase, dm.anomMas_anomProf))
@@ -33,7 +34,8 @@ const sheet = registerWengine(
   ),
   registerBuff(
     'anomProf',
-    teamBuff.combat.anomProf.add(
+    teamBuff.combat.anomProf.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         exSpecialOrChainUsed.ifOn(subscript(phase, dm.anomMas_anomProf))

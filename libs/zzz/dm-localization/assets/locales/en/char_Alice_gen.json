@@ -264,7 +264,7 @@
     },
     "4": {
       "name": "Rosemary on Her Lips",
-      "desc": "Alice ignores 10% of the target's <ct color=#F0D12B>Physical RES</ct>. Enhanced <ct color=#FFFFFF>Basic Attack: Celestial Overture</ct> accumulates 25% more <ct color=#F0D12B>Physical Anomaly Buildup</ct>.",
+      "desc": "Alice ignores 10% of the target's <ct color=#F0D12B>Physical DMG RES</ct>. Enhanced <ct color=#FFFFFF>Basic Attack: Celestial Overture</ct> accumulates 25% more <ct color=#F0D12B>Physical Anomaly Buildup</ct>.",
       "flavor": {
         "0": "The scent of rosemary lingered between her lips,",
         "1": "A vow searing and resolute, carried on every breath of frost.",

@@ -38,7 +38,8 @@ const sheet = registerWengine(
   // Conditional buffs
   registerBuff(
     'cond_enerRegen_',
-    teamBuff.combat.enerRegen_.add(
+    teamBuff.combat.enerRegen_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         when_attacked.ifOn(subscript(phase, dm.enerRegen_))

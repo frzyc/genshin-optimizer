@@ -8,9 +8,5 @@ const sheet = registerWengine(
   key,
   // Handles base stats and passive buffs
   entriesForWengine(key)
-
-  // Conditional buffs
-  // TODO: decibal
-  // TODO: energy
 )
 export default sheet

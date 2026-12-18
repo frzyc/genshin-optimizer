@@ -20,6 +20,7 @@ import CrimsonMoonCasket from './maps/CrimsonMoonCasket'
 import CrimsonThirst from './maps/CrimsonThirst'
 import DeepSeaVisitor from './maps/DeepSeaVisitor'
 import DemaraBatteryMarkII from './maps/DemaraBatteryMarkII'
+import DragonfireMirage from './maps/DragonfireMirage'
 import DreamlitHearth from './maps/DreamlitHearth'
 import DrillRigRedAxis from './maps/DrillRigRedAxis'
 import ElectroLipGloss from './maps/ElectroLipGloss'
@@ -39,6 +40,7 @@ import IceJadeTeapot from './maps/IceJadeTeapot'
 import IdentityBase from './maps/IdentityBase'
 import IdentityInflection from './maps/IdentityInflection'
 import IncarceratingGrip from './maps/IncarceratingGrip'
+import IridescentStarsong from './maps/IridescentStarsong'
 import JoyauDore from './maps/JoyauDore'
 import KaboomTheCannon from './maps/KaboomTheCannon'
 import KnightsExtolment from './maps/KnightsExtolment'
@@ -65,6 +67,7 @@ import QingmingBirdcage from './maps/QingmingBirdcage'
 import RadiowaveJourney from './maps/RadiowaveJourney'
 import RainforestGourmet from './maps/RainforestGourmet'
 import ReelProjector from './maps/ReelProjector'
+import RequiemAraneae from './maps/RequiemAraneae'
 import ReverbMarkI from './maps/ReverbMarkI'
 import ReverbMarkII from './maps/ReverbMarkII'
 import ReverbMarkIII from './maps/ReverbMarkIII'
@@ -125,6 +128,7 @@ const maps = {
   CrimsonThirst,
   DeepSeaVisitor,
   DemaraBatteryMarkII,
+  DragonfireMirage,
   DreamlitHearth,
   DrillRigRedAxis,
   ElectroLipGloss,
@@ -144,6 +148,7 @@ const maps = {
   IdentityBase,
   IdentityInflection,
   IncarceratingGrip,
+  IridescentStarsong,
   JoyauDore,
   KaboomTheCannon,
   KnightsExtolment,
@@ -170,6 +175,7 @@ const maps = {
   RadiowaveJourney,
   RainforestGourmet,
   ReelProjector,
+  RequiemAraneae,
   ReverbMarkI,
   ReverbMarkII,
   ReverbMarkIII,

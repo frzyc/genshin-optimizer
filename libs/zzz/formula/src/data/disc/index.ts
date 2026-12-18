@@ -1,6 +1,7 @@
 // WARNING: Generated file, do not modify
 import type { TagMapNodeEntries } from '../util'
 import AstralVoice from './sheets/AstralVoice'
+import BloodwingNocturne from './sheets/BloodwingNocturne'
 import BranchBladeSong from './sheets/BranchBladeSong'
 import BunnyInWonderland from './sheets/BunnyInWonderland'
 import ChaosJazz from './sheets/ChaosJazz'
@@ -12,6 +13,7 @@ import FreedomBlues from './sheets/FreedomBlues'
 import HormonePunk from './sheets/HormonePunk'
 import InfernoMetal from './sheets/InfernoMetal'
 import KingOfTheSummit from './sheets/KingOfTheSummit'
+import MonumentOfTheStar from './sheets/MonumentOfTheStar'
 import MoonlightLullaby from './sheets/MoonlightLullaby'
 import NotesFromTheChained from './sheets/NotesFromTheChained'
 import PhaethonsMelody from './sheets/PhaethonsMelody'
@@ -33,6 +35,7 @@ import YunkuiTales from './sheets/YunkuiTales'
 
 const data: TagMapNodeEntries[] = [
   AstralVoice,
+  BloodwingNocturne,
   BranchBladeSong,
   BunnyInWonderland,
   ChaosJazz,
@@ -44,6 +47,7 @@ const data: TagMapNodeEntries[] = [
   HormonePunk,
   InfernoMetal,
   KingOfTheSummit,
+  MonumentOfTheStar,
   MoonlightLullaby,
   NotesFromTheChained,
   PhaethonsMelody,

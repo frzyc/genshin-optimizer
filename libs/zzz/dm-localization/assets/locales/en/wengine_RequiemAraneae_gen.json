@@ -1,0 +1,18 @@
+{
+  "name": "Requiem Araneae",
+  "desc": {
+    "0": "The spider's web twists and tangles, and she lies hidden within, patiently waiting for her prey to fall into her trap.",
+    "1": "\"Your fate is already sealed. No amount of struggling will change that...\"",
+    "2": "\"And now... time to say bye.\""
+  },
+  "desc2": "Equip to increase Anomaly Agents' combat capabilities",
+  "desc3": "The deadliest predators are often the ones disguised as prey.",
+  "phase": "A Thousand Silken Threads",
+  "phaseDescs": [
+    "When the equipper deals <ct color=#2EB6FF>Electric DMG</ct> with an <ct color=#FFFFFF>EX Special Attack</ct>, their Anomaly Proficiency increases by <ct color=#2BAD00>30</ct> for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by <ct color=#2BAD00>35%</ct>, and <ct color=#FFFFFF>Disorder</ct> DMG increases by <ct color=#2BAD00>15%</ct>.",
+    "When the equipper deals <ct color=#2EB6FF>Electric DMG</ct> with an <ct color=#FFFFFF>EX Special Attack</ct>, their Anomaly Proficiency increases by <ct color=#2BAD00>35</ct> for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by <ct color=#2BAD00>40.3%</ct>, and <ct color=#FFFFFF>Disorder</ct> DMG increases by <ct color=#2BAD00>17%</ct>.",
+    "When the equipper deals <ct color=#2EB6FF>Electric DMG</ct> with an <ct color=#FFFFFF>EX Special Attack</ct>, their Anomaly Proficiency increases by <ct color=#2BAD00>39</ct> for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by <ct color=#2BAD00>45.5%</ct>, and <ct color=#FFFFFF>Disorder</ct> DMG increases by <ct color=#2BAD00>20%</ct>.",
+    "When the equipper deals <ct color=#2EB6FF>Electric DMG</ct> with an <ct color=#FFFFFF>EX Special Attack</ct>, their Anomaly Proficiency increases by <ct color=#2BAD00>44</ct> for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by <ct color=#2BAD00>50.8%</ct>, and <ct color=#FFFFFF>Disorder</ct> DMG increases by <ct color=#2BAD00>22%</ct>.",
+    "When the equipper deals <ct color=#2EB6FF>Electric DMG</ct> with an <ct color=#FFFFFF>EX Special Attack</ct>, their Anomaly Proficiency increases by <ct color=#2BAD00>48</ct> for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by <ct color=#2BAD00>56%</ct>, and <ct color=#FFFFFF>Disorder</ct> DMG increases by <ct color=#2BAD00>24%</ct>."
+  ]
+}

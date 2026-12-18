@@ -249,7 +249,7 @@
   "mindscapes": {
     "1": {
       "name": "Lazy Spotlight",
-      "desc": "When <ct color=#FFFFFF>EX Special Attack: The Unbearable Weight of Love</ct> or <ct color=#FFFFFF>Basic Attack: Adorable Explosive Impact</ct> hits an enemy, the enemy's All-Attribute RES decreases by 18% for 40s. Repeated triggers refresh the duration. When entering the battlefield, Nangong Yu's <ct color=#FFFFFF>Downbeat</ct> is restored to the maximum. In Investigation Zone Mode, this effect can trigger once every 180s.",
+      "desc": "When <ct color=#FFFFFF>EX Special Attack: The Unbearable Weight of Love</ct> or <ct color=#FFFFFF>Basic Attack: Adorable Explosive Impact</ct> hits an enemy, the enemy's All-Attribute DMG RES decreases by 18% for 40s. Repeated triggers refresh the duration. When entering the battlefield, Nangong Yu's <ct color=#FFFFFF>Downbeat</ct> is restored to the maximum. In Investigation Zone Mode, this effect can trigger once every 180s.",
       "flavor": "Dreams are such troublesome and expensive things. When the spotlight shines on her, it just feels a little warm, that's all. Honestly, watching Sunna blush from being teased, seeing Aria short-circuit from nerves, or discovering our next lucky break might be far more entertaining to her."
     },
     "2": {
