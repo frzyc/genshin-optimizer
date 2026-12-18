@@ -470,8 +470,12 @@ export const data = dataObjForCharacterSheet(key, dmgFormulas, {
     stellarconduct_dmgInc: c2ChorusSelf_stellarconduct_dmgInc,
   },
   teamBuff: {
-    premod: {
+    // The Royal Guard ATK bonus reads Danica's premod ATK, so it is added to
+    // total ATK (like Iansan) to avoid a dependency loop on Danica herself
+    total: {
       atk: burstGuard_atk,
+    },
+    premod: {
       stellarconduct_baseDmg_: a0_stellarconduct_baseDmg_,
       stellarconduct_dmgInc: c2Chorus_stellarconduct_dmgInc,
       stellarconduct_specialDmg_: c6Anchor_stellarconduct_specialDmg_,
