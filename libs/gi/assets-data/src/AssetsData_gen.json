@@ -1451,6 +1451,20 @@
       "sands": "UI_RelicIcon_15048_5",
       "goblet": "UI_RelicIcon_15048_1",
       "circlet": "UI_RelicIcon_15048_3"
+    },
+    "EpochalAdvent": {
+      "flower": "UI_RelicIcon_15049_4",
+      "plume": "UI_RelicIcon_15049_2",
+      "sands": "UI_RelicIcon_15049_5",
+      "goblet": "UI_RelicIcon_15049_1",
+      "circlet": "UI_RelicIcon_15049_3"
+    },
+    "EmpyreanSojourn": {
+      "flower": "UI_RelicIcon_15050_4",
+      "plume": "UI_RelicIcon_15050_2",
+      "sands": "UI_RelicIcon_15050_5",
+      "goblet": "UI_RelicIcon_15050_1",
+      "circlet": "UI_RelicIcon_15050_3"
     }
   },
   "chars": {

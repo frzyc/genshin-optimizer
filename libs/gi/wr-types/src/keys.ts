@@ -177,6 +177,8 @@ export const allNonModStats = [
     `${sr}_mult_` as const,
   ]),
   'stellarconduct_electro_critDMG_' as const,
+  'stellarconduct_cryo_critRate_' as const,
+  'stellarswirl_cryo_critRate_' as const,
   ...allEleEnemyResKeys,
   'enemyDefRed_' as const,
   'enemyDefIgn_' as const,

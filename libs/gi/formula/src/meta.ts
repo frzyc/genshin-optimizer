@@ -900,6 +900,13 @@ export const conditionals = {
       type: 'bool',
     },
   },
+  EpochalAdvent: {
+    undyingRadiance: {
+      sheet: 'EpochalAdvent',
+      name: 'undyingRadiance',
+      type: 'bool',
+    },
+  },
   Escoffier: {
     a4SkillBurstHit: {
       sheet: 'Escoffier',

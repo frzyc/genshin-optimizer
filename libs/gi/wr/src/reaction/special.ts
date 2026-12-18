@@ -46,7 +46,11 @@ export function specialReactionDmgNode(
         sum(
           input.total.critRate_,
           input.total[`${variant}_critRate_`],
-          input.total[`${resist}_critRate_`]
+          input.total[`${resist}_critRate_`],
+          ...(resist === 'cryo' &&
+          (variant === 'stellarconduct' || variant === 'stellarswirl')
+            ? [input.total[`${variant}_cryo_critRate_`]]
+            : [])
         ),
         one
       ),

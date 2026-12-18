@@ -242,6 +242,9 @@ allStellarReactionKeys.forEach((sr) => {
 })
 // One-off for Valeriy C6
 statMap['stellarconduct_electro_critDMG_'] = 'Stellar-Conduct Electro CRIT DMG'
+// One-offs for Epochal Advent 4pc
+statMap['stellarconduct_cryo_critRate_'] = 'Stellar-Conduct Cryo CRIT Rate'
+statMap['stellarswirl_cryo_critRate_'] = 'Stellar Swirl Cryo CRIT Rate'
 
 type TransformativeReactionsCritRateKey =
   `${CrittableTransformativeReactionsKey}_critRate_`
@@ -298,6 +301,8 @@ export type StatKey =
   | StellarReactionsDirectDmgIncKey
   | StellarReactionsMultKey
   | 'stellarconduct_electro_critDMG_'
+  | 'stellarconduct_cryo_critRate_'
+  | 'stellarswirl_cryo_critRate_'
   | CrystallizeKey
   | AmplifyingReactionsDmgKey
   | AmplifyingReactionsMultiKey
