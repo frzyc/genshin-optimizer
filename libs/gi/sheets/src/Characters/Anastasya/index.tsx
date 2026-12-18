@@ -1,22 +1,26 @@
 import { objKeyValMap } from '@genshin-optimizer/common/util'
 import {
+  allElementKeys,
   allStellarReactionKeys,
   type CharacterKey,
 } from '@genshin-optimizer/gi/consts'
 import { allStats } from '@genshin-optimizer/gi/stats'
-import type { NumNode } from '@genshin-optimizer/gi/wr'
+import type { Data, NumNode } from '@genshin-optimizer/gi/wr'
 import {
   constant,
   equal,
   greaterEq,
   infoMut,
   input,
+  lookup,
   min,
+  naught,
   one,
   percent,
   prod,
   subscript,
   sum,
+  tally,
   target,
   unequal,
 } from '@genshin-optimizer/gi/wr'
@@ -107,6 +111,9 @@ const dm = {
     critDMG_: skillParam_gen.passive1[0][0],
     duration: skillParam_gen.passive1[1][0],
   },
+  passive2: {
+    stellarswirl_reactionMult_: skillParam_gen.passive2[1][0],
+  },
   passive3: {
     ssDuration: skillParam_gen.passive3![0][0],
     base_stellar_dmg_: skillParam_gen.passive3![1][0],
@@ -115,6 +122,7 @@ const dm = {
   constellation1: {
     cryo_atk_: skillParam_gen.constellation1[0],
     eleMas: skillParam_gen.constellation1[1],
+    sealedSelfMult: skillParam_gen.constellation1[2],
   },
   constellation2: {
     love_stellar_critDMG_: skillParam_gen.constellation2[0],
@@ -159,30 +167,50 @@ const [condBlessingPath, condBlessing] = cond(key, 'blessing')
 
 // Burst: To the New World active
 const [condNewWorldPath, condNewWorld] = cond(key, 'newWorld')
-const newWorld_stellar_dmg_disp = equal(
+const newWorld_stellar_dmg_ = equal(
   condNewWorld,
   'on',
   subscript(input.total.burstIndex, dm.burst.stellar_dmg_, { unit: '%' })
 )
 const newWorld_stellar_dmg_obj = objKeyValMap(stellarKeys, (k) => [
   `${k}_dmg_`,
-  { ...newWorld_stellar_dmg_disp },
+  { ...newWorld_stellar_dmg_ },
 ])
 
 // Ascension 1 passive: Accolades (and C1/C4 enhancements)
+// Every party member holds 1 Accolade. The Accolades of Sealed members are
+// split equally among the members who are not Sealed: Love Seals Anastasya
+// (C1: the split Accolades give 300%), Honor Seals the other members.
 const [condAccoladesPath, condAccolades] = cond(key, 'accolades')
+const [condSealedPath, condSealed] = cond(key, 'sealed')
+const partySize = sum(...allElementKeys.map((ele) => tally[ele]))
+// 1 / (number of members who are not Sealed when Anastasya is Sealed)
+const sealedSelfShare = subscript(partySize, [0, 0, 1, 1 / 2, 1 / 3])
+const c1SealedSelfMult = sum(
+  one,
+  greaterEq(input.constellation, 1, dm.constellation1.sealedSelfMult - 1)
+)
+const accoladeCount = lookup(
+  condSealed,
+  {
+    self: unequal(
+      target.charKey,
+      key,
+      sum(one, prod(sealedSelfShare, c1SealedSelfMult))
+    ),
+    others: equal(target.charKey, key, partySize),
+  },
+  one
+)
 const c4AccoladesMult = sum(
   one,
   greaterEq(input.constellation, 4, dm.constellation4.accolades_mult - 1)
 )
+const accoladesMult = prod(accoladeCount, c4AccoladesMult)
 const a1Accolades_critDMG_ = greaterEq(
   input.asc,
   1,
-  equal(
-    condAccolades,
-    'on',
-    prod(c4AccoladesMult, percent(dm.passive1.critDMG_))
-  )
+  equal(condAccolades, 'on', prod(accoladesMult, percent(dm.passive1.critDMG_)))
 )
 const c1Accolades_atk_ = greaterEq(
   input.constellation,
@@ -196,7 +224,7 @@ const c1Accolades_atk_ = greaterEq(
       equal(
         target.charEle,
         'cryo',
-        prod(c4AccoladesMult, percent(dm.constellation1.cryo_atk_))
+        prod(accoladesMult, percent(dm.constellation1.cryo_atk_))
       )
     )
   )
@@ -213,16 +241,50 @@ const c1Accolades_eleMas = greaterEq(
       unequal(
         target.charEle,
         'cryo',
-        prod(c4AccoladesMult, dm.constellation1.eleMas)
+        prod(accoladesMult, dm.constellation1.eleMas)
       )
     )
   )
 )
+// C6 Honor: the extra Doom attack counts every member's Accolades for
+// Anastasya, on top of those she already holds (none while she is Sealed)
+const c6DoomExtraAccolades = prod(
+  lookup(condSealed, { self: partySize, others: naught }, sum(partySize, -1)),
+  c4AccoladesMult
+)
+const c6DoomAccolades = {
+  premod: {
+    critDMG_: greaterEq(
+      input.asc,
+      1,
+      equal(
+        condAccolades,
+        'on',
+        prod(c6DoomExtraAccolades, percent(dm.passive1.critDMG_))
+      )
+    ),
+    atk_: greaterEq(
+      input.constellation,
+      1,
+      greaterEq(
+        input.asc,
+        1,
+        equal(
+          condAccolades,
+          'on',
+          prod(c6DoomExtraAccolades, percent(dm.constellation1.cryo_atk_))
+        )
+      )
+    ),
+  },
+}
 
-// Ascension 4 passive: the +10% Stellar Swirl base reaction multiplier only
-// applies to the Stellar Swirl reaction, whose multiplier is a constant in WR
-// (`stellarswirl_mult_` only affects talent-based Stellar Swirl DMG), so it is
-// not modeled here.
+// Ascension 4 passive: Stellar Swirl base reaction multiplier for the party
+const a4_stellarswirl_reactionMult_ = greaterEq(
+  input.asc,
+  4,
+  percent(dm.passive2.stellarswirl_reactionMult_)
+)
 
 // C2
 const [condC2SkillPath, condC2Skill] = cond(key, 'c2Skill')
@@ -295,7 +357,8 @@ function scSsNodes(
   [scArr, ssArr]: readonly [number[], number[]],
   talentType: 'skill' | 'burst',
   scGate: 'radiance' | 'notSs',
-  specialMultiplier?: NumNode
+  specialMultiplier?: NumNode,
+  additional?: Data
 ) {
   return {
     sc: equal(
@@ -309,7 +372,7 @@ function scSsNodes(
         talentType,
         'stellarconduct',
         'cryo',
-        undefined,
+        additional,
         specialMultiplier
       )
     ),
@@ -322,7 +385,7 @@ function scSsNodes(
         talentType,
         'stellarswirl',
         'cryo',
-        undefined,
+        additional,
         specialMultiplier
       )
     ),
@@ -366,7 +429,8 @@ const c6DoomStellar = scSsNodes(
   dm.burst.doomStellarArr[2],
   'burst',
   'notSs',
-  prod(dm.constellation6.doomMult, c2HonorMult)
+  prod(dm.constellation6.doomMult, c2HonorMult),
+  c6DoomAccolades
 )
 
 // With Radiance, the second Palestar Crown instance and the final instance of
@@ -493,6 +557,7 @@ export const data = dataObjForCharacterSheet(
         critDMG_: a1Accolades_critDMG_,
         atk_: c1Accolades_atk_,
         eleMas: c1Accolades_eleMas,
+        stellarswirl_reactionMult_: a4_stellarswirl_reactionMult_,
         ...newWorld_stellar_dmg_obj,
         ...c2Love_stellar_critDMG_obj,
       },
@@ -788,6 +853,37 @@ const sheet: TalentSheet = {
         },
       },
     }),
+    ct.condTem('passive1', {
+      path: condSealedPath,
+      value: condSealed,
+      teamBuff: true,
+      canShow: equal(condAccolades, 'on', 1),
+      name: ct.ch('sealedCond'),
+      states: {
+        self: {
+          name: ct.ch('sealed.self'),
+          fields: [
+            {
+              node: infoMut(
+                { ...accoladeCount },
+                { name: ct.ch('accoladesHeld'), fixed: 2 }
+              ),
+            },
+          ],
+        },
+        others: {
+          name: ct.ch('sealed.others'),
+          fields: [
+            {
+              node: infoMut(
+                { ...accoladeCount },
+                { name: ct.ch('accoladesHeld'), fixed: 2 }
+              ),
+            },
+          ],
+        },
+      },
+    }),
     ct.headerTem('constellation1', {
       canShow: equal(condAccolades, 'on', 1),
       teamBuff: true,
@@ -801,7 +897,16 @@ const sheet: TalentSheet = {
       ],
     }),
   ]),
-  passive2: ct.talentTem('passive2'),
+  passive2: ct.talentTem('passive2', [
+    ct.headerTem('passive2', {
+      teamBuff: true,
+      fields: [
+        {
+          node: a4_stellarswirl_reactionMult_,
+        },
+      ],
+    }),
+  ]),
   passive3: ct.talentTem('passive3', [
     ct.headerTem('passive3', {
       teamBuff: true,

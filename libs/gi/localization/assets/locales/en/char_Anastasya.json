@@ -39,6 +39,12 @@
     "2": "Palestar Edict: Doom 3-Hit Stellar Swirl DMG"
   },
   "newWorldCond": "To the New World is active",
+  "sealedCond": "Sealed party members",
+  "sealed": {
+    "self": "Anastasya (Blessing of Love)",
+    "others": "Other party members (Blessing of Honor)"
+  },
+  "accoladesHeld": "Accolades held",
   "c2HonorMult": "Blessing of Honor: Normal Attack, The Evernight Yields to Dawn and Doom DMG",
   "c6TriumphScDmg": "Triumph (200%) Stellar-Conduct DMG",
   "c6TriumphSsDmg": "Triumph (200%) Stellar Swirl DMG",

@@ -92,6 +92,7 @@ for (const reaction of allStellarReactionKeys) {
   allNonModStatNodes[`${reaction}_baseDmg_`].info!.variant = reaction
   allNonModStatNodes[`${reaction}_specialDmg_`].info!.variant = reaction
   allNonModStatNodes[`${reaction}_mult_`].info!.variant = reaction
+  allNonModStatNodes[`${reaction}_reactionMult_`].info!.variant = reaction
 }
 allNonModStatNodes.stellarconduct_electro_critDMG_.info!.variant =
   'stellarconduct'

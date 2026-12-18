@@ -51,14 +51,14 @@ const measure_stellarconduct_dmg_ = equal(
   target.charKey,
   measure_stellarconduct_dmg_disp
 )
-const measure_atk_disp = infoMut(
+const measure_atk_ = infoMut(
   equal(condMeasure, 'enhanced', subscript(input.weapon.refinement, atk_arr)),
   { path: 'atk_' }
 )
 
 const data = dataObjForWeaponSheet(key, {
   premod: {
-    atk_: sum(atk_, measure_atk_disp),
+    atk_: sum(atk_, measure_atk_),
   },
   teamBuff: {
     premod: {
@@ -101,7 +101,7 @@ const sheet: IWeaponSheet = {
           name: trm('measureEnhanced'),
           fields: [
             {
-              node: measure_atk_disp,
+              node: measure_atk_,
             },
             {
               node: measure_stellarconduct_dmg_disp,

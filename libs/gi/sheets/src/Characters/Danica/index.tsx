@@ -155,7 +155,7 @@ const c1GuardMult = sum(
   one,
   greaterEq(input.constellation, 1, dm.constellation1.guardEnhance)
 )
-const burstGuard_atkDisp = infoMut(
+const burstGuard_atk = infoMut(
   equal(
     condBurst,
     'on',
@@ -178,7 +178,6 @@ const burstGuard_atkDisp = infoMut(
   ),
   { path: 'atk', isTeamBuff: true }
 )
-const burstGuard_atk = { ...burstGuard_atkDisp }
 
 // Burst: Maid: Cleaner enhancement (Will to Purge DMG), enhanced by C1
 const c1CleanerMult = sum(
@@ -279,24 +278,21 @@ const c2Chorus_stellarconduct_dmgInc = unequal(
   key,
   c2Chorus_stellarconduct_dmgIncDisp
 )
-const c2ChorusSelf_stellarconduct_dmgInc = infoMut(
-  greaterEq(
-    input.constellation,
-    2,
-    equal(
-      condC2Chorus,
-      'on',
-      prod(
-        lookup(
-          condForm,
-          { cleaner: percent(dm.constellation2.cleaner_atkRatio) },
-          percent(dm.constellation2.team_atkRatio)
-        ),
-        input.total.atk
-      )
+const c2ChorusSelf_stellarconduct_dmgInc = greaterEq(
+  input.constellation,
+  2,
+  equal(
+    condC2Chorus,
+    'on',
+    prod(
+      lookup(
+        condForm,
+        { cleaner: percent(dm.constellation2.cleaner_atkRatio) },
+        percent(dm.constellation2.team_atkRatio)
+      ),
+      input.total.atk
     )
-  ),
-  { path: 'stellarconduct_dmgInc' }
+  )
 )
 
 // C6
@@ -346,7 +342,7 @@ const c6Cleaner_critRate_ = infoMut(
       )
     )
   ),
-  { path: 'critRate_' }
+  { name: ct.ch('c6PurgeCritRate_'), unit: '%' }
 )
 const c6Cleaner_critDMG_ = infoMut(
   greaterEq(
@@ -365,7 +361,7 @@ const c6Cleaner_critDMG_ = infoMut(
       )
     )
   ),
-  { path: 'critDMG_' }
+  { name: ct.ch('c6PurgeCritDMG_'), unit: '%' }
 )
 
 const skillShield = shieldNodeTalent(
@@ -453,7 +449,7 @@ const dmgFormulas = {
         'electro'
       )
     ),
-    burstGuard_atkDisp,
+    burstGuard_atk,
   },
   passive3: {
     a0_stellarconduct_baseDmg_,
@@ -700,7 +696,7 @@ const sheet: TalentSheet = {
         on: {
           fields: [
             {
-              node: burstGuard_atkDisp,
+              node: burstGuard_atk,
             },
             {
               node: burstCleaner_purge_dmg_,
@@ -853,19 +849,11 @@ const sheet: TalentSheet = {
     ct.fieldsTem('constellation6', {
       canShow: equal(condForm, 'cleaner', 1),
       fields: [
-        // Copies without the stat path, since naming a node with a path
-        // renames that stat everywhere
         {
-          node: infoMut(
-            { ...c6Cleaner_critRate_, info: {} },
-            { name: ct.ch('c6PurgeCritRate_'), unit: '%' }
-          ),
+          node: c6Cleaner_critRate_,
         },
         {
-          node: infoMut(
-            { ...c6Cleaner_critDMG_, info: {} },
-            { name: ct.ch('c6PurgeCritDMG_'), unit: '%' }
-          ),
+          node: c6Cleaner_critDMG_,
         },
       ],
     }),

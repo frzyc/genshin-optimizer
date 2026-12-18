@@ -229,6 +229,7 @@ type StellarReactionsSpecialDmgKey = `${StellarReactionKey}_specialDmg_`
 type StellarReactionsReactionDmgIncKey = `${StellarReactionKey}_reactionDmgInc`
 type StellarReactionsDirectDmgIncKey = `${StellarReactionKey}_directDmgInc`
 type StellarReactionsMultKey = `${StellarReactionKey}_mult_`
+type StellarReactionsReactionMultKey = `${StellarReactionKey}_reactionMult_`
 allStellarReactionKeys.forEach((sr) => {
   statMap[`${sr}_baseDmg_`] =
     `${transformativeReactions[sr].name} Base DMG Multiplier`
@@ -239,6 +240,8 @@ allStellarReactionKeys.forEach((sr) => {
   statMap[`${sr}_directDmgInc`] =
     `${transformativeReactions[sr].name} Direct DMG Increase`
   statMap[`${sr}_mult_`] = `${transformativeReactions[sr].name} Multiplier`
+  statMap[`${sr}_reactionMult_`] =
+    `${transformativeReactions[sr].name} Base Reaction Multiplier`
 })
 // One-off for Valeriy C6
 statMap['stellarconduct_electro_critDMG_'] = 'Stellar-Conduct Electro CRIT DMG'
@@ -300,6 +303,7 @@ export type StatKey =
   | StellarReactionsReactionDmgIncKey
   | StellarReactionsDirectDmgIncKey
   | StellarReactionsMultKey
+  | StellarReactionsReactionMultKey
   | 'stellarconduct_electro_critDMG_'
   | 'stellarconduct_cryo_critRate_'
   | 'stellarswirl_cryo_critRate_'

@@ -5,7 +5,7 @@ import type {
 } from '@genshin-optimizer/gi/consts'
 import { input } from '../formula'
 import type { Data, NumNode } from '../type'
-import { infoMut, one, sum } from '../utils'
+import { infoMut, one, prod, sum } from '../utils'
 import { transMulti1 } from './multi'
 import { specialReactionDmgNode } from './special'
 
@@ -39,7 +39,10 @@ function stellarDmgMultiplier(
   base: 'reaction' | MainStatKey | SubstatKey,
   variant: StellarReactionKey
 ) {
-  if (base === 'reaction') return transMulti1
+  // The base reaction multiplier bonus only applies to reaction-based DMG;
+  // talent-based Stellar DMG uses `${variant}_mult_` instead
+  if (base === 'reaction')
+    return prod(transMulti1, sum(one, input.total[`${variant}_reactionMult_`]))
   switch (variant) {
     case 'stellarconduct':
       return sum(one, input.total[`${variant}_mult_`])
