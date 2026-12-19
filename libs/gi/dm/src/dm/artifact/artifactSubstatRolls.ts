@@ -22,6 +22,15 @@ function getRolls(
     key.endsWith('_') ? roll * 100 : roll
   )
 
+  function displayPercent(value: number) {
+    const tenths = value * 10
+    // For 4-star CRIT Rate, [0, 0, 0, 3] gives 9.6499996%. Casting
+    // 96.499996 back to float32 rounds it up to 96.5 and loses 9.6% (#2303).
+    const scaled =
+      rarity === '4' && key === 'critRate_' ? tenths : Math.fround(tenths)
+    return (Math.round(scaled) / 10).toFixed(1)
+  }
+
   const root: RollValue = {
     accurateValue: 0,
     accurateString: '',
@@ -46,7 +55,7 @@ function getRolls(
       const fastValue = current.fastValue + fastPossibleRolls[i]
 
       const accurateString = key.endsWith('_')
-        ? (Math.round(Math.fround(accurateValue * 10)) / 10).toFixed(1)
+        ? displayPercent(accurateValue)
         : Math.round(accurateValue).toFixed(0)
       const fastString = key.endsWith('_')
         ? (Math.round(fastValue * 10) / 10).toFixed(1)
