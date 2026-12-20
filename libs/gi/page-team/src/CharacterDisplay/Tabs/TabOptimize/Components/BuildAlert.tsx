@@ -47,13 +47,13 @@ function useBuildStatus(buildStatus: BuildStatus): BuildStatus {
       },
       [buildStatus]
     ),
-    () => {
+    useCallback(() => {
       if (buildStatus.changed) {
         buildStatus.changed = false
         last.current = { ...buildStatus }
       }
       return last.current
-    }
+    }, [buildStatus])
   )
 }
 
