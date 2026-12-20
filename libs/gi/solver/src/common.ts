@@ -557,7 +557,7 @@ export function mergeBuilds(
   maxNum: number
 ): SolverBuild[] {
   return builds
-    .flat()
+    .flat(1)
     .sort((a, b) => b.value - a.value)
     .slice(0, maxNum)
 }
@@ -567,7 +567,7 @@ export function mergePlot(plots: PlotData[]): PlotData {
     maxCount = 1500
   let keys = new Set(
     plots.flatMap((x) =>
-      Object.values(x).map((v) => v && Math.round(v.plot! / scale))
+      [...x.values()].map((v) => Math.round(v.plot! / scale))
     )
   )
   while (keys.size > maxCount) {
@@ -578,12 +578,12 @@ export function mergePlot(plots: PlotData[]): PlotData {
         .map((key) => Math.round(key / reductionScaling))
     )
   }
-  const result: PlotData = {}
+  const result: PlotData = new Map()
   for (const plot of plots)
-    for (const build of Object.values(plot)) {
-      if (!build) continue
+    for (const build of plot.values()) {
       const x = Math.round(build.plot! / scale) * scale
-      if (!result[x] || result[x]!.value < build.value) result[x] = build
+      const y = result.get(x)
+      if (!y || y.value < build.value) result.set(x, build)
     }
   return result
 }
@@ -838,7 +838,7 @@ export type ArtifactsBySlot = {
   values: Record<ArtifactSlotKey, ArtifactBuildData[]>
 }
 
-export type PlotData = Partial<Record<number, SolverBuild>>
+export type PlotData = Map<number, SolverBuild>
 export interface SolverBuild {
   value: number
   plot?: number

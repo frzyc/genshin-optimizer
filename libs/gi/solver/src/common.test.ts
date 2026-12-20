@@ -14,7 +14,12 @@ import {
   threshold,
 } from '@genshin-optimizer/gi/wr'
 import type { ArtifactBuildData, ArtifactsBySlot } from './common'
-import { artSetPerm, exclusionToAllowed, pruneAll } from './common'
+import {
+  artSetPerm,
+  exclusionToAllowed,
+  mergePlot,
+  pruneAll,
+} from './common'
 
 function* allCombinations(
   sets: Record<ArtifactSlotKey, Iterable<ArtifactSetKey>>
@@ -28,6 +33,26 @@ function* allCombinations(
 }
 
 describe('common.ts', () => {
+  test('mergePlot merges Map plot data', () => {
+    const low = { value: 10, plot: 2, artifactIds: ['low'] }
+    const high = { value: 20, plot: 2, artifactIds: ['high'] }
+    const other = { value: 30, plot: 3, artifactIds: ['other'] }
+    const result = mergePlot([
+      new Map([
+        [2, low],
+        [3, other],
+      ]),
+      new Map([[2, high]]),
+    ])
+
+    expect(result).toEqual(
+      new Map([
+        [2, high],
+        [3, other],
+      ])
+    )
+  })
+
   describe('artSetPerm should handle', () => {
     const filter: ArtSetExclusion = {
       Adventurer: [2, 4],
