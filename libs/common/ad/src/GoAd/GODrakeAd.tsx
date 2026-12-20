@@ -4,6 +4,7 @@ import type { ReactNode } from 'react'
 import type { AdDims } from '../type'
 import { GO_LINK, isGOURL } from '../urlUtil'
 import drake from './drake.png'
+
 function GODrakeAd({ children }: { children: ReactNode }) {
   return (
     <Box
@@ -26,11 +27,13 @@ function GODrakeAd({ children }: { children: ReactNode }) {
       <Box
         component="img"
         src={drake}
-        maxWidth="100%"
-        maxHeight="100%"
-        width="100%"
-        height="100%"
-        sx={{ objectFit: 'contain' }}
+        sx={{
+          maxWidth: '100%',
+          maxHeight: '100%',
+          width: '100%',
+          height: '100%',
+          objectFit: 'contain',
+        }}
       />
     </Box>
   )

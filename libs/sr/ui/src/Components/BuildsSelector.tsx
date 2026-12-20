@@ -7,14 +7,22 @@ import { useTranslation } from 'react-i18next'
 export function BuildsSelector({
   maxBuildsToShow,
   optConfigId,
-}: { maxBuildsToShow: number; optConfigId: string }) {
+}: {
+  maxBuildsToShow: number
+  optConfigId: string
+}) {
   const { database } = useDatabaseContext()
   const { t } = useTranslation('page_optimize')
 
   return (
     <DropdownButton title={t('build', { count: maxBuildsToShow })}>
       <MenuItem>
-        <Typography variant="caption" color="info.main">
+        <Typography
+          variant="caption"
+          sx={{
+            color: 'info.main',
+          }}
+        >
           {t('buildDropdownDesc')}
         </Typography>
       </MenuItem>

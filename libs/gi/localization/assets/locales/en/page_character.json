@@ -98,6 +98,7 @@
     "maxRolls": "This substat can have a maximum of 30 rolls.",
     "maxRollsMain": "Because at least one main stat has the same attribute, this substat can have a maximum of {{value}} rolls.",
     "feasibilityAlert": "The current substat distribution requires at least <strong>{{minSubLines}}</strong> lines of substats. Need to assign <strong>{{minOtherRolls}}</strong> rolls to other substats for this solution to be feasible.",
+    "noDistributionAlert": "Could not find a substat distribution that satisfies the current stat filters and substat limits. Try lowering the stat filter thresholds or increasing the number of substats to distribute.",
     "optAlert": {
       "scalesWith": "The selected Optimization target and constraints scales with: ",
       "distribute": ". The solver will only distribute stats to these substats.",
@@ -108,7 +109,7 @@
     "team_reso": "Team Resonance",
     "resonance_tip": "The party must be full with 4 characters in order for Elemental Resonance to take effect."
   },
-  "noLoadout": "Looks like you haven't added any loadout/Teams with this character yet. You need to create a loadout+team with this character to <strong>create builds</strong>, <strong>theorycraft</strong>, or <strong>optimize</strong>.",
+  "noLoadout": "Looks like you haven't added any loadout/Teams with this character yet. You need to add this character to a team to <strong>theorycraft</strong> or <strong>optimize</strong>.",
   "teammateUsing": {
     "weapon": "Teammate <strong><1></1></strong> is using this weapon.",
     "artifact": "Teammate <strong><1></1></strong> is using this <3></3>"

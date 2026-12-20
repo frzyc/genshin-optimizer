@@ -7,7 +7,7 @@ import {
 } from '@genshin-optimizer/common/ui'
 import type { WenginePhaseKey } from '@genshin-optimizer/zzz/assets'
 import {
-  specialityDefIcon,
+  specialtyDefIcon,
   wengineAsset,
   wenginePhaseIcon,
 } from '@genshin-optimizer/zzz/assets'
@@ -28,7 +28,7 @@ import {
   Typography,
 } from '@mui/material'
 import type { ReactNode } from 'react'
-import { Suspense, memo, useCallback } from 'react'
+import { memo, Suspense, useCallback } from 'react'
 import { useTranslation } from 'react-i18next'
 import { StatDisplay } from '../Character'
 import { LocationAutocomplete } from '../Character/LocationAutocomplete'
@@ -56,10 +56,7 @@ export const WengineCard = memo(function WengineCard({
 }) {
   const { database } = useDatabaseContext()
   const wengine = useWengine(wengineId)
-  const onEditCB = useCallback(
-    () => onEdit && onEdit(wengineId),
-    [wengineId, onEdit]
-  )
+  const onEditCB = useCallback(() => onEdit?.(wengineId), [wengineId, onEdit])
   const setLocation = useCallback(
     (location: LocationKey) => database.wengines.set(wengineId, { location }),
     [database.wengines, wengineId]
@@ -165,15 +162,17 @@ export function WengineCardObj({
                         noWrap
                         variant="subtitle1"
                         align="center"
-                        fontWeight="bold"
-                        maxWidth={'100%'}
-                        width="200px"
                         onClick={onShow}
+                        sx={{
+                          fontWeight: 'bold',
+                          maxWidth: '100%',
+                          width: '200px',
+                        }}
                       >
                         {
                           <ImgIcon
                             size={2}
-                            src={specialityDefIcon(wengineStat.type)}
+                            src={specialtyDefIcon(wengineStat.type)}
                           />
                         }{' '}
                         <WengineName wKey={key} />
@@ -194,10 +193,12 @@ export function WengineCardObj({
                   />
                 </Box>
                 <Box
-                  display="flex"
-                  justifyContent="space-between"
-                  width="100%"
-                  alignItems="center"
+                  sx={{
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    width: '100%',
+                    alignItems: 'center',
+                  }}
                 >
                   <Typography
                     sx={{
@@ -220,11 +221,13 @@ export function WengineCardObj({
             </CardThemed>
             <Stack spacing={1} sx={{ pt: 1 }}>
               <Box
-                display="flex"
-                gap={1}
-                alignItems="center"
-                width={'100%'}
-                color={`${rarityColor[wengineStat.rarity]}.main`}
+                sx={{
+                  display: 'flex',
+                  gap: 1,
+                  alignItems: 'center',
+                  width: '100%',
+                  color: `${rarityColor[wengineStat.rarity]}.main`,
+                }}
               >
                 <Typography
                   variant="subtitle1"
@@ -236,10 +239,10 @@ export function WengineCardObj({
                     fontWeight: 'bold',
                   }}
                 >
-                  <StatDisplay statKey={'atk'} />
+                  <StatDisplay statKey={wengineStat['base_statkey']} />
                 </Typography>
                 <Typography variant="subtitle1" sx={{ fontWeight: 'bold' }}>
-                  {wengineStats['atk_base'].toFixed()}
+                  {wengineStats[wengineStat['base_statkey']].toFixed()}
                 </Typography>
               </Box>
               <WengineSubstatDisplay
@@ -250,7 +253,11 @@ export function WengineCardObj({
           </CardContent>
         </ConditionalWrapper>
 
-        <Box flexGrow={1} />
+        <Box
+          sx={{
+            flexGrow: 1,
+          }}
+        />
         <Box
           sx={{
             p: 1,
@@ -268,11 +275,13 @@ export function WengineCardObj({
             )}
           </Box>
           <Box
-            display="flex"
-            gap={1}
-            alignItems="stretch"
-            height="100%"
-            sx={{ '& .MuiButton-root': { minWidth: 0, height: '100%' } }}
+            sx={{
+              display: 'flex',
+              gap: 1,
+              alignItems: 'stretch',
+              height: '100%',
+              '& .MuiButton-root': { minWidth: 0, height: '100%' },
+            }}
           >
             {!!onEdit && (
               <BootstrapTooltip

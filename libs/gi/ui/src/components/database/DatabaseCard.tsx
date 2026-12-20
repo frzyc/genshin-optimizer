@@ -8,7 +8,8 @@ import {
   ModalWrapper,
   TextFieldLazy,
 } from '@genshin-optimizer/common/ui'
-import { range } from '@genshin-optimizer/common/util'
+import { range, shouldShowDevComponents } from '@genshin-optimizer/common/util'
+import { addDevData } from '@genshin-optimizer/gi/db'
 import { DatabaseContext } from '@genshin-optimizer/gi/db-ui'
 import { Delete, Download, ImportExport, Upload } from '@mui/icons-material'
 import ContentPasteIcon from '@mui/icons-material/ContentPaste'
@@ -36,7 +37,7 @@ export function DatabaseCard({ readOnly = false }: { readOnly?: boolean }) {
       <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
         <Grid container spacing={2} columns={{ xs: 1, md: 2 }}>
           {range(0, 3).map((i) => (
-            <Grid key={i} item xs={1}>
+            <Grid key={i} size={1}>
               <DataCard index={i} readOnly={readOnly} />
             </Grid>
           ))}
@@ -108,6 +109,17 @@ function DataCard({ index, readOnly }: { index: number; readOnly: boolean }) {
     setDatabase(index, database)
   }, [index, setDatabase, mainDB, current, database])
 
+  const onAddDevData = useCallback(() => {
+    if (
+      !window.confirm(
+        `Add ${1000} 5-star artifacts (Lv.20) and all 5-star weapons (max level) to "${name}"?`
+      )
+    )
+      return
+    const { artsAdded, weaponsAdded } = addDevData(database)
+    alert(`Added ${artsAdded} artifacts and ${weaponsAdded} weapons.`)
+  }, [database, name])
+
   return (
     <CardThemed
       sx={{
@@ -154,8 +166,17 @@ function DataCard({ index, readOnly }: { index: number; readOnly: boolean }) {
       </CardContent>
       <Divider />
       <CardContent>
-        <Box display="flex" gap={2}>
-          <Box flexGrow={1}>
+        <Box
+          sx={{
+            display: 'flex',
+            gap: 2,
+          }}
+        >
+          <Box
+            sx={{
+              flexGrow: 1,
+            }}
+          >
             <Typography noWrap>
               <Trans t={t} i18nKey="count.chars" /> <strong>{numChar}</strong>
             </Typography>
@@ -180,7 +201,7 @@ function DataCard({ index, readOnly }: { index: number; readOnly: boolean }) {
           </Box>
           <Box>
             <Grid container spacing={1} columns={{ xs: 2 }}>
-              <Grid item xs={1}>
+              <Grid size={1}>
                 <Button
                   fullWidth
                   disabled={!hasData}
@@ -191,13 +212,14 @@ function DataCard({ index, readOnly }: { index: number; readOnly: boolean }) {
                   <Trans t={t} i18nKey="DatabaseCard.button.copy" />
                 </Button>
               </Grid>
-              <Grid item xs={1}>
+              <Grid size={1}>
                 <ModalWrapper open={uploadOpen} onClose={onClose}>
                   <UploadCard index={index} onReplace={onClose} />
                 </ModalWrapper>
                 <Button
                   fullWidth
                   component="span"
+                  nativeButton={false}
                   color="info"
                   startIcon={<Upload />}
                   onClick={onOpen}
@@ -206,7 +228,7 @@ function DataCard({ index, readOnly }: { index: number; readOnly: boolean }) {
                   {t('DatabaseCard.button.upload')}
                 </Button>
               </Grid>
-              <Grid item xs={1}>
+              <Grid size={1}>
                 <Button
                   fullWidth
                   disabled={!hasData}
@@ -216,7 +238,7 @@ function DataCard({ index, readOnly }: { index: number; readOnly: boolean }) {
                   {t('DatabaseCard.button.download')}
                 </Button>
               </Grid>
-              <Grid item xs={1}>
+              <Grid size={1}>
                 <Button
                   fullWidth
                   disabled={!hasData || readOnly}
@@ -227,6 +249,18 @@ function DataCard({ index, readOnly }: { index: number; readOnly: boolean }) {
                   {t('DatabaseCard.button.delete')}
                 </Button>
               </Grid>
+              {shouldShowDevComponents && (
+                <Grid size={2}>
+                  <Button
+                    fullWidth
+                    color="warning"
+                    disabled={readOnly}
+                    onClick={onAddDevData}
+                  >
+                    Add Dev Data
+                  </Button>
+                </Grid>
+              )}
             </Grid>
             {!!lastEdit && (
               <Typography noWrap align="center" style={{ paddingTop: '1.5em' }}>

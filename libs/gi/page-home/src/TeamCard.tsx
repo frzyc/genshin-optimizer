@@ -1,4 +1,5 @@
 import { CardThemed } from '@genshin-optimizer/common/ui'
+import GroupsIcon from '@mui/icons-material/Groups'
 import {
   Box,
   CardContent,
@@ -8,6 +9,7 @@ import {
   Link,
   Typography,
 } from '@mui/material'
+import { useTranslation } from 'react-i18next'
 import d1 from './teamIcons/d1.png'
 import frzyc from './teamIcons/frzyc.png'
 import lantua from './teamIcons/lantua.png'
@@ -20,8 +22,6 @@ import van from './teamIcons/van.webp'
 import vlad from './teamIcons/vlad.jpg'
 import yae from './teamIcons/yae.png'
 
-import GroupsIcon from '@mui/icons-material/Groups'
-import { useTranslation } from 'react-i18next'
 const team = [
   {
     name: 'frzyc',
@@ -114,7 +114,13 @@ export default function TeamCard() {
       <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 1 }}>
         <Grid container columns={{ xs: 6, md: 12 }} spacing={1}>
           {team.map(({ name, img, title, subtitle, url }, i) => (
-            <Grid item key={name} xs={i < 2 ? 3 : 2} md={i <= 2 ? 4 : 3}>
+            <Grid
+              key={name}
+              size={{
+                xs: i < 2 ? 3 : 2,
+                md: i <= 2 ? 4 : 3,
+              }}
+            >
               <CardThemed bgt="light" sx={{ height: '100%' }}>
                 <CardContent>
                   <Box
@@ -122,16 +128,23 @@ export default function TeamCard() {
                     src={img}
                     sx={{ width: '100%', height: 'auto', borderRadius: '50%' }}
                   />
-                  <Box display="flex" flexDirection="column">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      flexDirection: 'column',
+                    }}
+                  >
                     {url ? (
                       <Typography
                         variant="h6"
-                        sx={{ textAlign: 'center' }}
-                        color="inherit"
                         component={Link}
                         href={url}
                         target="_blank"
                         rel="noopener"
+                        sx={{
+                          color: 'inherit',
+                          textAlign: 'center',
+                        }}
                       >
                         <strong>{name}</strong>
                       </Typography>
@@ -149,11 +162,12 @@ export default function TeamCard() {
                     <Typography
                       variant="subtitle2"
                       sx={{
+                        color: 'secondary.light',
                         textAlign: 'center',
+
                         transform:
                           name === 'Stain' ? 'rotate(180deg)' : undefined,
                       }}
-                      color="secondary.light"
                     >
                       {subtitle}
                     </Typography>

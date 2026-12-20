@@ -20,16 +20,21 @@ export function AdditiveReactionModeText({
   const trigger = reaction === 'spread' ? 'dendro' : 'electro'
 
   return (
-    <Box display="flex" alignItems="center">
+    <Box
+      sx={{
+        display: 'flex',
+        alignItems: 'center',
+      }}
+    >
       <ColorText color={reaction}>{t(`reaction.${reaction}`)}</ColorText>
       <SqBadge sx={sqBadgeStyle} color={'dendro'}>
         <DendroIcon {...iconInlineProps} />
       </SqBadge>
-      {`+`}
+      {'+'}
       <SqBadge sx={sqBadgeStyle} color={'electro'}>
         <ElectroIcon {...iconInlineProps} />
       </SqBadge>
-      {`+`}
+      {'+'}
       <SqBadge sx={sqBadgeStyle} color={trigger}>
         <ElementIcon ele={trigger} iconProps={iconInlineProps} />
       </SqBadge>

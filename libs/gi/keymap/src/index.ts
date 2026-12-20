@@ -1,36 +1,43 @@
+import elementalData from './ElementalData'
 import type { EleEnemyResKey, StatKey, Unit } from './KeyMap'
 import {
-  KeyMap,
   allEleDmgKeys,
   allEleEnemyResKeys,
   allEleResKeys,
+  KeyMap,
 } from './KeyMap'
 import type {
   AdditiveReactionsKey,
   AmplifyingReactionsKey,
   CrittableTransformativeReactionsKey,
+  HitMoveKey,
 } from './StatConstants'
 import {
   crittableTransformativeReactions,
   crystallizeLevelMultipliers,
+  hitMoves,
   transformativeReactionLevelMultipliers,
   transformativeReactions,
 } from './StatConstants'
-export {
-  KeyMap,
-  allEleDmgKeys,
-  allEleEnemyResKeys,
-  allEleResKeys,
-  crittableTransformativeReactions,
-  crystallizeLevelMultipliers,
-  transformativeReactionLevelMultipliers,
-  transformativeReactions,
-}
+
 export type {
   AdditiveReactionsKey,
   AmplifyingReactionsKey,
   CrittableTransformativeReactionsKey,
   EleEnemyResKey,
+  HitMoveKey,
   StatKey,
   Unit,
+}
+export {
+  allEleDmgKeys,
+  allEleEnemyResKeys,
+  allEleResKeys,
+  crittableTransformativeReactions,
+  crystallizeLevelMultipliers,
+  elementalData,
+  hitMoves,
+  KeyMap,
+  transformativeReactionLevelMultipliers,
+  transformativeReactions,
 }

@@ -5,8 +5,8 @@ import {
 } from '@genshin-optimizer/common/ui'
 import { lightConeAsset } from '@genshin-optimizer/sr/assets'
 import {
-  type LocationKey,
   ascensionMaxLevel,
+  type LocationKey,
 } from '@genshin-optimizer/sr/consts'
 import type { Calculator } from '@genshin-optimizer/sr/formula'
 import {
@@ -117,7 +117,13 @@ export function LightConeCard({
             <Typography component="span" variant="h5">
               {t('common_gen:lv')} {level}
             </Typography>
-            <Typography component="span" variant="h5" color="text.secondary">
+            <Typography
+              component="span"
+              variant="h5"
+              sx={{
+                color: 'text.secondary',
+              }}
+            >
               /{ascensionMaxLevel[ascension]}
             </Typography>
             <Typography variant="h6">
@@ -177,11 +183,13 @@ export function LightConeCard({
             )}
           </Box>
           <Box
-            display="flex"
-            gap={1}
-            alignItems="stretch"
-            height="100%"
-            sx={{ '& .MuiButton-root': { minWidth: 0, height: '100%' } }}
+            sx={{
+              display: 'flex',
+              gap: 1,
+              alignItems: 'stretch',
+              height: '100%',
+              '& .MuiButton-root': { minWidth: 0, height: '100%' },
+            }}
           >
             {!!onEdit && (
               <BootstrapTooltip

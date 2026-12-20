@@ -254,6 +254,24 @@
   "JointExhibitionPopularity": {
     "name": "Joint Exhibition Popularity"
   },
+  "PalsSynergy": {
+    "name": "Pals Synergy"
+  },
+  "VenuePopularity": {
+    "name": "Venue Popularity"
+  },
+  "TournamentPoints": {
+    "name": "Tournament Point"
+  },
+  "FervorCoupon": {
+    "name": "Fervor Coupon"
+  },
+  "PrimeIceResource": {
+    "name": "Prime Ice Count"
+  },
+  "VictoryEmblem": {
+    "name": "Victory Emblem"
+  },
   "Primogem": {
     "name": "Primogem"
   },
@@ -320,6 +338,9 @@
   "PrismaticCrystal": {
     "name": "Prismatic Crystal"
   },
+  "CelebrationChronalNexus": {
+    "name": "Celebration Chronal Nexus"
+  },
   "PyroSigil": {
     "name": "Pyro Sigil"
   },
@@ -376,6 +397,24 @@
   },
   "CollectiveOfPlentyReputationEXP": {
     "name": "EXP Reputasi \"Berlimpah Jaya\""
+  },
+  "PredictionScore": {
+    "name": "Skor Prediksi"
+  },
+  "FestiveCheer": {
+    "name": "Festive Cheer"
+  },
+  "ExpeditionInsights": {
+    "name": "Expedition Insights"
+  },
+  "EasternThreatSuppression": {
+    "name": "Eastern Threat Suppression"
+  },
+  "CentralThreatSuppression": {
+    "name": "Central Threat Suppression"
+  },
+  "NorthernThreatSuppression": {
+    "name": "Northern Threat Suppression"
   },
   "MemoryOfEternalFlames": {
     "name": "Memory of Eternal Flames"
@@ -1007,6 +1046,12 @@
   "LargeMagneticEnergyOrb": {
     "name": "Large Magnetic Energy Orb"
   },
+  "SnezhnayanPowerEnergyOrb": {
+    "name": "Snezhnayan Power Energy Orb"
+  },
+  "SnezhnayanMaterialEnergyOrb": {
+    "name": "Snezhnayan Material Energy Orb"
+  },
   "TestRandomTreasureChest": {
     "name": ""
   },
@@ -1148,8 +1193,38 @@
   "Varka": {
     "name": "Varka"
   },
+  "Lohen": {
+    "name": "Lohen"
+  },
   "Linnea": {
     "name": "Linnea"
+  },
+  "Nicole": {
+    "name": "Nicole"
+  },
+  "Prune": {
+    "name": "Prune"
+  },
+  "Sandrone": {
+    "name": "Sandrone"
+  },
+  "Mitya": {
+    "name": "Mitya"
+  },
+  "Valeriy": {
+    "name": "Valeriy"
+  },
+  "Vodyanitsa": {
+    "name": "Vodyanitsa"
+  },
+  "Vesna": {
+    "name": "Vesna"
+  },
+  "Alyosha": {
+    "name": "Alyosha"
+  },
+  "Odette": {
+    "name": "Odette"
   },
   "KachinasStellaFortuna": {
     "name": "Kachina's Stella Fortuna"
@@ -1232,8 +1307,38 @@
   "VarkasStellaFortuna": {
     "name": "Varka's Stella Fortuna"
   },
+  "LohensStellaFortuna": {
+    "name": "Lohen's Stella Fortuna"
+  },
   "LinneasStellaFortuna": {
     "name": "Linnea's Stella Fortuna"
+  },
+  "NicolesStellaFortuna": {
+    "name": "Nicole's Stella Fortuna"
+  },
+  "PrunesStellaFortuna": {
+    "name": "Prune's Stella Fortuna"
+  },
+  "SandronesStellaFortuna": {
+    "name": "Sandrone's Stella Fortuna"
+  },
+  "MityasStellaFortuna": {
+    "name": "Mitya's Stella Fortuna"
+  },
+  "ValeriysStellaFortuna": {
+    "name": "Valeriy's Stella Fortuna"
+  },
+  "VodyanitsasStellaFortuna": {
+    "name": "Vodyanitsa's Stella Fortuna"
+  },
+  "VesnasStellaFortuna": {
+    "name": "Vesna's Stella Fortuna"
+  },
+  "AlyoshasStellaFortuna": {
+    "name": "Alyosha's Stella Fortuna"
+  },
+  "OdettesStellaFortuna": {
+    "name": "Odette's Stella Fortuna"
   },
   "Apple": {
     "name": "Apple"
@@ -1822,6 +1927,15 @@
   },
   "FischlDictionaryDieNeuauflageDerPrinzessin": {
     "name": "Fischl Dictionary: Die Neuauflage der Prinzessin"
+  },
+  "TheOriginsOfTheExperiment": {
+    "name": "Tentang Asal Eksperimen"
+  },
+  "NotesOnTheExperimentalSubjects": {
+    "name": "Catatan Tentang Subjek Eksperimen"
+  },
+  "ScribbledNotes": {
+    "name": "Catatan Coretan"
   },
   "WyattsRedKey": {
     "name": "Kunci Merah Wyatt"
@@ -3698,11 +3812,47 @@
   "PineAmber": {
     "name": "Pine Amber"
   },
+  "TeardropOfTheMoon": {
+    "name": "Teardrop of the Moon"
+  },
   "WindrestFlower": {
     "name": "Windrest Flower"
   },
   "EtherwingMoth": {
     "name": "Etherwing Moth"
+  },
+  "FairyWormwood": {
+    "name": "Fairy Wormwood"
+  },
+  "Kristallfold": {
+    "name": "Kristallfold"
+  },
+  "FrostfairyFlower": {
+    "name": "Frostfairy Flower"
+  },
+  "Flockingweed": {
+    "name": "Flockingweed"
+  },
+  "GoldenFern": {
+    "name": "Golden Fern"
+  },
+  "RedBeet": {
+    "name": "Red Beet"
+  },
+  "Glaciafruit": {
+    "name": "Glaciafruit"
+  },
+  "SnowballFlower": {
+    "name": "Snowball Flower"
+  },
+  "Rimecurrant": {
+    "name": "Rimecurrant"
+  },
+  "Lumifluorite": {
+    "name": "Lumifluorite"
+  },
+  "Lanternberry": {
+    "name": "Lanternberry"
   },
   "BirchWood": {
     "name": "Birch Wood"
@@ -3790,6 +3940,18 @@
   },
   "AlderWood": {
     "name": "Alder Wood"
+  },
+  "SnowPoplarWood": {
+    "name": "Snow Poplar Wood"
+  },
+  "WhiteBirchWood": {
+    "name": "White Birch Wood"
+  },
+  "BluebeechWood": {
+    "name": "Bluebeech Wood"
+  },
+  "LarchWood": {
+    "name": "Larch Wood"
   },
   "Fabric": {
     "name": "Fabric"
@@ -5357,6 +5519,33 @@
   "PhilosophiesOfVagrancy": {
     "name": "Philosophies of Vagrancy"
   },
+  "TeachingsOfCharity": {
+    "name": "Teachings of Charity"
+  },
+  "GuideToCharity": {
+    "name": "Guide to Charity"
+  },
+  "PhilosophiesOfCharity": {
+    "name": "Philosophies of Charity"
+  },
+  "TeachingsOfFortitude": {
+    "name": "Teachings of Fortitude"
+  },
+  "GuideToFortitude": {
+    "name": "Guide to Fortitude"
+  },
+  "PhilosophiesOfFortitude": {
+    "name": "Philosophies of Fortitude"
+  },
+  "TeachingsOfGlory": {
+    "name": "Teachings of Glory"
+  },
+  "GuideToGlory": {
+    "name": "Guide to Glory"
+  },
+  "PhilosophiesOfGlory": {
+    "name": "Philosophies of Glory"
+  },
   "SanctifyingDroplet": {
     "name": "Sanctifying Droplet"
   },
@@ -5471,11 +5660,23 @@
   "BorderlandShrineOfDepthsKey": {
     "name": "Borderland Shrine of Depths Key"
   },
+  "KuuhenkiShrineKey": {
+    "name": "Kuuhenki Shrine Key"
+  },
   "MnemonicCluster": {
     "name": "Skill Cluster"
   },
   "MemoryFactor": {
     "name": "Memory Factor"
+  },
+  "Cryoculus": {
+    "name": "Cryoculus"
+  },
+  "ShadowWingdrop": {
+    "name": "Shadow Wingdrop"
+  },
+  "SnezhnayaShrineOfDepthsKey": {
+    "name": "Snezhnaya Shrine of Depths Key"
   },
   "Dish": {
     "name": "Masakan"
@@ -8318,6 +8519,105 @@
   "SugarSculptureLinnea": {
     "name": "Sugar Sculpture: Linnea"
   },
+  "SuspiciousStuffedTofuWithMincedMeat": {
+    "name": "Suspicious Stuffed Tofu with Minced Meat"
+  },
+  "StuffedTofuWithMincedMeat": {
+    "name": "Stuffed Tofu with Minced Meat"
+  },
+  "DeliciousStuffedTofuWithMincedMeat": {
+    "name": "Delicious Stuffed Tofu with Minced Meat"
+  },
+  "SuspiciousMintBubblegum": {
+    "name": "Suspicious Mint Bubblegum"
+  },
+  "MintBubblegum": {
+    "name": "Mint Bubblegum"
+  },
+  "DeliciousMintBubblegum": {
+    "name": "Delicious Mint Bubblegum"
+  },
+  "SpinningSpecial": {
+    "name": "Spinning Special"
+  },
+  "GildedChest": {
+    "name": "Gilded Chest"
+  },
+  "BoredomBustingBubblegum": {
+    "name": "Boredom-Busting Bubblegum"
+  },
+  "TeaPartyPolyphony": {
+    "name": "Tea Party Polyphony"
+  },
+  "SuspiciousBirchSteamedPorkRibs": {
+    "name": "Suspicious Birch-Steamed Pork Ribs"
+  },
+  "BirchSteamedPorkRibs": {
+    "name": "Birch-Steamed Pork Ribs"
+  },
+  "DeliciousBirchSteamedPorkRibs": {
+    "name": "Delicious Birch-Steamed Pork Ribs"
+  },
+  "SuspiciousMeatFilledRyeBun": {
+    "name": "Suspicious Meat-Filled Rye Bun"
+  },
+  "MeatFilledRyeBun": {
+    "name": "Meat-Filled Rye Bun"
+  },
+  "DeliciousMeatFilledRyeBun": {
+    "name": "Delicious Meat-Filled Rye Bun"
+  },
+  "TeaPartyPreludeHerbalTea": {
+    "name": "Tea Party Prelude: Herbal Tea"
+  },
+  "TeaPartyPreludeArtfulLatte": {
+    "name": "Tea Party Prelude: Artful Latte"
+  },
+  "SuspiciousZharkoye": {
+    "name": "Suspicious Zharkoye"
+  },
+  "Zharkoye": {
+    "name": "Zharkoye"
+  },
+  "DeliciousZharkoye": {
+    "name": "Delicious Zharkoye"
+  },
+  "SuspiciousPodvoryeSmokedSausage": {
+    "name": "Suspicious Podvorye Smoked Sausage"
+  },
+  "PodvoryeSmokedSausage": {
+    "name": "Podvorye Smoked Sausage"
+  },
+  "DeliciousPodvoryeSmokedSausage": {
+    "name": "Delicious Podvorye Smoked Sausage"
+  },
+  "SuspiciousStroganina": {
+    "name": "Suspicious Stroganina"
+  },
+  "Stroganina": {
+    "name": "Stroganina"
+  },
+  "DeliciousStroganina": {
+    "name": "Delicious Stroganina"
+  },
+  "SuspiciousSnowrealmOkroshkas": {
+    "name": "Suspicious Snowrealm Okroshkas"
+  },
+  "SnowrealmOkroshkas": {
+    "name": "Snowrealm Okroshkas"
+  },
+  "DeliciousSnowrealmOkroshkas": {
+    "name": "Delicious Snowrealm Okroshkas"
+  },
+  "SuspiciousBorscht": {
+    "name": "Suspicious Borscht"
+  },
+  "Borscht": {
+    "name": "Borscht"
+  },
+  "DeliciousBorscht": {
+    "name": "Delicious Borscht"
+  },
   "RecipeItem": {
     "name": "Bahan Resep"
   },
@@ -9119,6 +9419,72 @@
   "RecipeMillhavensMorningPlate": {
     "name": "Resep: Millhaven's Morning Plate"
   },
+  "RecipeStuffedTofuWithMincedMeat": {
+    "name": "Resep: Stuffed Tofu with Minced Meat"
+  },
+  "RecipeMintBubblegum": {
+    "name": "Resep: Mint Bubblegum"
+  },
+  "RecipeBirchSteamedPorkRibs": {
+    "name": "Resep: Birch-Steamed Pork Ribs"
+  },
+  "RecipeMeatFilledRyeBun": {
+    "name": "Resep: Meat-Filled Rye Bun"
+  },
+  "RecipeZharkoye": {
+    "name": "Resep: Zharkoye"
+  },
+  "RecipePodvoryeSmokedSausage": {
+    "name": "Resep: Podvorye Smoked Sausage"
+  },
+  "RecipeStroganina": {
+    "name": "Resep: Stroganina"
+  },
+  "RecipeSnowrealmOkroshkas": {
+    "name": "Resep: Snowrealm Okroshkas"
+  },
+  "RecipeBorscht": {
+    "name": "Resep: Borscht"
+  },
+  "RecipeRimecurrantIceCream": {
+    "name": "Resep: Rimecurrant Ice Cream"
+  },
+  "RecipeGlupovRyeBread": {
+    "name": "Resep: Glupov Rye Bread"
+  },
+  "RecipeMedovik": {
+    "name": "Resep: Medovik"
+  },
+  "RecipeSnezhnayaShashliks": {
+    "name": "Resep: Snezhnaya Shashliks"
+  },
+  "RecipeSnowballBloomsAtopSnowfields": {
+    "name": "Resep: Snowball Blooms Atop Snowfields"
+  },
+  "RecipeSweetScoops": {
+    "name": "Resep: Sweet Scoops"
+  },
+  "RecipeRoyalGrilledFish": {
+    "name": "Resep: Royal Grilled Fish"
+  },
+  "RecipeCelestialTeaCrisp": {
+    "name": "Resep: Celestial Tea Crisp"
+  },
+  "RecipeMors": {
+    "name": "Resep: Mors"
+  },
+  "RecipeChickenKitezhgrad": {
+    "name": "Resep: Chicken Kitezhgrad"
+  },
+  "RecipeCaviarBlini": {
+    "name": "Resep: Caviar Blini"
+  },
+  "RecipeSolyanka": {
+    "name": "Resep:Solyanka"
+  },
+  "RecipeSnowyNocturne": {
+    "name": "Resep: Snowy Nocturne"
+  },
   "CraftedItems": {
     "name": "Hasil Craft"
   },
@@ -9166,6 +9532,9 @@
   },
   "RyeFlour": {
     "name": "Rye Flour"
+  },
+  "Honey": {
+    "name": "Honey"
   },
   "HeatshieldPotion": {
     "name": "Heatshield Potion"
@@ -9259,6 +9628,9 @@
   },
   "RefreshingLakkaBait": {
     "name": "Refreshing Lakka Bait"
+  },
+  "GlimmeringBait": {
+    "name": "Glimmering Bait"
   },
   "PrimordialEssence": {
     "name": "Primordial Essence"
@@ -9686,6 +10058,60 @@
   "JeweledFlamingHilt": {
     "name": "Jeweled Flaming Hilt"
   },
+  "FracturedLunarIron": {
+    "name": "Fractured Lunar Iron"
+  },
+  "DepletedLunarIron": {
+    "name": "Depleted Lunar Iron"
+  },
+  "UnblemishedLunarIron": {
+    "name": "Unblemished Lunar Iron"
+  },
+  "EtherealGlimmershard": {
+    "name": "Ethereal Glimmershard"
+  },
+  "EtherealCrystal": {
+    "name": "Ethereal Crystal"
+  },
+  "EtherealCrystalscaleStone": {
+    "name": "Ethereal Crystalscale Stone"
+  },
+  "ChimericCore": {
+    "name": "Chimeric Core"
+  },
+  "SymbioticChimericNucleus": {
+    "name": "Symbiotic Chimeric Nucleus"
+  },
+  "PrimeChimericNexus": {
+    "name": "Prime Chimeric Nexus"
+  },
+  "AccretedFragment": {
+    "name": "Accreted Fragment"
+  },
+  "AccretedMass": {
+    "name": "Accreted Mass"
+  },
+  "AccretedGrowth": {
+    "name": "Accreted Growth"
+  },
+  "HollowRootOfLife": {
+    "name": "Hollow Root of Life"
+  },
+  "SproutNodeOfLife": {
+    "name": "Sprout Node of Life"
+  },
+  "CoiledCoreOfLife": {
+    "name": "Coiled Core of Life"
+  },
+  "SnowbornHeartshard": {
+    "name": "Snowborn Heartshard"
+  },
+  "SnowbornMirrorheart": {
+    "name": "Snowborn Mirrorheart"
+  },
+  "SnowbornHeartOfIgnorance": {
+    "name": "Snowborn Heart of Ignorance"
+  },
   "HurricaneSeed": {
     "name": "Hurricane Seed"
   },
@@ -9944,6 +10370,27 @@
   "PlumeOfTheFallenWatcher": {
     "name": "Plume of the Fallen Watcher"
   },
+  "CounterfeitResin": {
+    "name": "Counterfeit Resin"
+  },
+  "TwistedWitheredBranch": {
+    "name": "Twisted Withered Branch"
+  },
+  "ProfanedSprout": {
+    "name": "Profaned Sprout"
+  },
+  "UnscorchedBlossomBranch": {
+    "name": "Unscorched Blossom Branch"
+  },
+  "SeveredTailOfTheSkyRoamer": {
+    "name": "Severed Tail of the Sky-Roamer"
+  },
+  "VagabondsCrackedArmor": {
+    "name": "Vagabond's Cracked Armor"
+  },
+  "ShatteredStabilityAnchor": {
+    "name": "Shattered Stability Anchor"
+  },
   "TileOfDecarabiansTower": {
     "name": "Tile of Decarabian's Tower"
   },
@@ -10195,6 +10642,42 @@
   },
   "AureateRadianceOfTheFarNorthScions": {
     "name": "Aureate Radiance of the Far-North Scions"
+  },
+  "RiseOfThePaleStarArmy": {
+    "name": "Rise of the Pale Star Army"
+  },
+  "MusterOfThePaleStarArmy": {
+    "name": "Muster of the Pale Star Army"
+  },
+  "ClarionOfThePaleStarArmy": {
+    "name": "Clarion of the Pale Star Army"
+  },
+  "TriumphOfThePaleStarArmy": {
+    "name": "Triumph of the Pale Star Army"
+  },
+  "MeasuredPourOfTheCellaredSpiritualNectar": {
+    "name": "Measured Pour of the Cellared Spiritual Nectar"
+  },
+  "IntoxicationOfTheCellaredSpiritualNectar": {
+    "name": "Intoxication of the Cellared Spiritual Nectar"
+  },
+  "ExhilarationOfTheCellaredSpiritualNectar": {
+    "name": "Exhilaration of the Cellared Spiritual Nectar"
+  },
+  "RevelryOfTheCellaredSpiritualNectar": {
+    "name": "Revelry of the Cellared Spiritual Nectar"
+  },
+  "TheFrostEmperorsRevival": {
+    "name": "The Frost Emperor's Revival"
+  },
+  "TheFrostEmperorsCeremony": {
+    "name": "The Frost Emperor's Ceremony"
+  },
+  "TheFrostEmperorsLament": {
+    "name": "The Frost Emperor's Lament"
+  },
+  "TheFrostEmperorsFarewell": {
+    "name": "The Frost Emperor's Farewell"
   },
   "StarterSupplyBundle": {
     "name": "Starter Supply Bundle"
@@ -13172,9 +13655,6 @@
   "EasybreezeHolidayResortMap": {
     "name": "Peta Easybreeze Holiday Resort"
   },
-  "ScribbledNotes": {
-    "name": "Catatan Coretan"
-  },
   "BeautifullyWrittenNotes": {
     "name": "Catatan dengan Tulisan Indah"
   },
@@ -13469,6 +13949,12 @@
   "TheShiniestAndBrightestBerylConch": {
     "name": "Beryl Conch \"Paling Berkilau dan Terang\""
   },
+  "PebbleOfCrystallineEssence": {
+    "name": "Kerikil Esensi Kristal"
+  },
+  "SnegovikLaboratoryKey": {
+    "name": "Kunci Laboratorium Snegovik"
+  },
   "RhinedottirsGift": {
     "name": "\"Hadiah\" Rhinedottir"
   },
@@ -13525,6 +14011,21 @@
   },
   "Moonlight": {
     "name": "Cahaya Rembulan"
+  },
+  "RedKey": {
+    "name": "Kunci Merah"
+  },
+  "WhiteKey": {
+    "name": "Kunci Putih"
+  },
+  "BlueKey": {
+    "name": "Kunci Biru"
+  },
+  "InvitationToTheRitual": {
+    "name": "Undangan Menyaksikan \"Upacara\""
+  },
+  "SeveredFragmentOfIkhor": {
+    "name": "Pecahan Ikhor yang Terpisah"
   },
   "LostNotesIV": {
     "name": "Catatan yang Hilang (IV)"
@@ -13673,6 +14174,9 @@
   "AncientHandwriting": {
     "name": "Tulisan Tangan Kuno"
   },
+  "SecretSourceAncientMoonsFount": {
+    "name": "Sumber Rahasia: Ancient Moon's Fount"
+  },
   "ALetterCarriedByTheWind": {
     "name": "Surat yang Terbawa Angin"
   },
@@ -13681,6 +14185,9 @@
   },
   "VarkasSecretStashOfCash": {
     "name": "Uang Simpanan Pribadi Varka"
+  },
+  "PaimonsNotes": {
+    "name": "Catatan Paimon"
   },
   "OnFungiCommunitiesDraftManuscript": {
     "name": "Manuskrip Sementara \"Ciri Khas Spesies Fungus\""
@@ -13727,11 +14234,23 @@
   "AStackOfPaper": {
     "name": "Tumpukan Kertas"
   },
+  "PebbleOfFreezingHeart": {
+    "name": "Kerikil Beku Berhati Dingin"
+  },
+  "PebbleOfSerpentineAlgae": {
+    "name": "Kerikil Ganggang Ular"
+  },
   "SelectedMoonfallSilver": {
     "name": "Moonfall Silver Pilihan"
   },
+  "LegendaryThiefsTreasureLocation": {
+    "name": "Lokasi \"Harta Karun Pencuri Ulung\""
+  },
   "LohensWorkReport": {
     "name": "Laporan Kerja Lohen"
+  },
+  "LohensFriendshipFee": {
+    "name": "Lohen's \"Friendship Fee\""
   },
   "ArcadiaTheEntombedCapital": {
     "name": "Arcadia, Ibu Kota yang Terkubur"
@@ -13745,23 +14264,446 @@
   "VerasMelancholyFinalVolumeVersionI": {
     "name": "Kemelankolisan Vera (Volume Terakhir Versi I)"
   },
-  "TheDreamOfRhonabwy": {
-    "name": "Mimpi Rhonabwy"
+  "TheDreamOfRhonabouillet": {
+    "name": "Mimpi Rhonabouillet"
   },
   "TheSongOfAyKhanoum": {
     "name": "Kidung Ay-Khanoum"
   },
-  "TheCanonOfLoveDivineInspirationAndVirtue": {
-    "name": "Kitab Cinta, Inspirasi Ilahi, dan Kebajikan"
+  "RevelationsOfDivineLove": {
+    "name": "Wahyu Kasih Ilahi"
   },
   "Note": {
     "name": "Catatan"
+  },
+  "PhotoWithTheLittleWitchesAndTheirImaginaryFriends": {
+    "name": "Foto dengan Penyihir Cilik dan Teman Khayalannya"
+  },
+  "UnnamedPotionFormula": {
+    "name": "Resep Potion Tanpa Nama"
+  },
+  "NotesByACertainNobleIndividualI": {
+    "name": "Catatan Seorang Bangsawan (I)"
+  },
+  "NotesByACertainNobleIndividualII": {
+    "name": "Catatan Seorang Bangsawan (II)"
+  },
+  "NotesByACertainNobleIndividualIII": {
+    "name": "Catatan Seorang Bangsawan (III)"
+  },
+  "NotesByACertainNobleIndividualIV": {
+    "name": "Catatan Seorang Bangsawan (IV)"
+  },
+  "NotesByACertainNobleIndividualV": {
+    "name": "Catatan Seorang Bangsawan (V)"
+  },
+  "NotesByACertainNobleIndividualVI": {
+    "name": "Catatan Seorang Bangsawan (VI)"
+  },
+  "AnomalousTreeMarrowI": {
+    "name": "Sumsum Pohon Heterogen I"
+  },
+  "AnomalousTreeMarrowII": {
+    "name": "Sumsum Pohon Heterogen II"
+  },
+  "AnomalousTreeMarrowIII": {
+    "name": "Sumsum Pohon Heterogen III"
+  },
+  "AnomalousTreeMarrow": {
+    "name": "Sumsum Pohon Heterogen"
+  },
+  "DangoMilkInfusedWithMagic": {
+    "name": "Susu Dango \"Rasa Sihir\""
+  },
+  "PrimalConstructComponent": {
+    "name": "Komponen Primal Construct"
+  },
+  "WitnessOfTheMoon": {
+    "name": "Saksi Bulan"
+  },
+  "LostFlowerOfAncientTimes": {
+    "name": "Bunga Kuno yang Hilang"
+  },
+  "NeatlyWrittenNotes": {
+    "name": "Catatan dengan Tulisan Rapi"
+  },
+  "NotesLeftByUnknownPerson": {
+    "name": "Catatan yang Ditulis Entah Oleh Siapa"
+  },
+  "IzmaylovGuardsJournal": {
+    "name": "Jurnal Penjaga Izmaylov"
+  },
+  "YettobeCompletedNewHighTableRules": {
+    "name": "\"Hukum Baru High Table\" yang Belum Selesai"
+  },
+  "SandronesTeaPartyInvitationLetter": {
+    "name": "Surat Undangan Pesta Teh Sandrone"
+  },
+  "MetalControlWheel": {
+    "name": "Roda Kendali Logam"
+  },
+  "SewerLiftControlWheel": {
+    "name": "Roda Kendali Lift Saluran Pembuangan"
+  },
+  "LiftControlWheel": {
+    "name": "Roda Kendali Lift"
   },
   "AncientMondstadtRoyalSeal": {
     "name": "Ancient Mondstadt Royal Seal"
   },
   "SegmentDomainControlModuleZeroParticle": {
     "name": "Segment Domain Control Module: Zero Particle"
+  },
+  "FrostMoonSeal": {
+    "name": "Frost Moon Seal"
+  },
+  "FamilyPortraitByMamere": {
+    "name": "\"Foto Keluarga\" yang Dilukis Mamere"
+  },
+  "AlainGuillotinsEpitaph": {
+    "name": "Epitaf Alain Guillotin"
+  },
+  "OddlyShapedEmblem": {
+    "name": "Lencana Berbentuk Aneh"
+  },
+  "VIPPass": {
+    "name": "Tanda Pengenal Tamu VIP"
+  },
+  "GangMembersForgottenKey": {
+    "name": "Kunci yang Ditinggalkan Anggota Geng"
+  },
+  "SmeltedKristallOre": {
+    "name": "Bijih Kristall yang Dilebur"
+  },
+  "SewerEntranceExitGuide": {
+    "name": "Panduan Keluar Masuk Saluran Pembuangan"
+  },
+  "StrangeCard": {
+    "name": "Kartu Aneh"
+  },
+  "ShadowRealmVaultAccessCard": {
+    "name": "Kartu Akses Brankas Alam Bayangan"
+  },
+  "IncompleteDataBlock": {
+    "name": "Blok Data Tak Lengkap"
+  },
+  "EnvoysMedal": {
+    "name": "Lencana Duta Khusus"
+  },
+  "Gobblefin": {
+    "name": "Gobblefin"
+  },
+  "MoongazersEngravingI": {
+    "name": "Ukiran Penatap Bulan (I)"
+  },
+  "MoongazersEngravingII": {
+    "name": "Ukiran Penatap Bulan (II)"
+  },
+  "IntricatelyPatternedButton": {
+    "name": "Kancing Berpola Rumit"
+  },
+  "SnezhnayaVestnik": {
+    "name": "Snezhnaya Vestnik"
+  },
+  "LetterFromXiangling": {
+    "name": "Surat dari Xiangling"
+  },
+  "ChampionsTrophyOfTheFirstAdventurersTournament": {
+    "name": "Trofi Juara \"Gebyar Kompetisi Petualang\" Perdana"
+  },
+  "Rumbletwig": {
+    "name": "Rumbletwig"
+  },
+  "HatBucket": {
+    "name": "Topi: Ember Bagus"
+  },
+  "HatPolite": {
+    "name": "Topi: Sopan"
+  },
+  "HatPointy": {
+    "name": "Topi: Runcing"
+  },
+  "HatFunTopper": {
+    "name": "Topi: Lucu"
+  },
+  "SnowSwanFeather": {
+    "name": "Bulu Angsa Salju"
+  },
+  "TideSongIceflower": {
+    "name": "Bunga Es Lagu Pasang Surut"
+  },
+  "ScarfWarmRed": {
+    "name": "Syal: Merah Hangat"
+  },
+  "ScarfNoveltyBrace": {
+    "name": "Syal: Penjepit Unik"
+  },
+  "ScarfPlaid": {
+    "name": "Syal: Kotak-Kotak"
+  },
+  "ScarfDreamStar": {
+    "name": "Syal: Bintang Mimpi"
+  },
+  "StalkerHood": {
+    "name": "Tudung Penguntit"
+  },
+  "KeyOfAncientDesign": {
+    "name": "Kunci Tua Berdesain Kuno"
+  },
+  "OrderIllustration": {
+    "name": "Ilustrasi Pesanan"
+  },
+  "TrainDecorationGuide": {
+    "name": "Panduan Dekorasi Kereta"
+  },
+  "BlackSnowSwanArchive": {
+    "name": "Arsip \"Black Snow Swan\""
+  },
+  "OdettesPerformancePhoto": {
+    "name": "Foto Penampilan Odette"
+  },
+  "AutographedBlackSnowSwanPoster": {
+    "name": "Poster \"Black Snow Swan\" Bertanda Tangan"
+  },
+  "WhiteFeatherBookmark": {
+    "name": "Pembatas Buku Bulu Putih"
+  },
+  "StardustTrailRadiantGlow": {
+    "name": "Stardust Trail: Radiant Glow"
+  },
+  "VodyanitsasSpecialNotebook": {
+    "name": "Buku Catatan Spesial Vodyanitsa"
+  },
+  "RemnantIncenseGuideSnowgrave": {
+    "name": "Remnant Incense Guide - Snowgrave"
+  },
+  "RemnantIncenseGuideFellfrostPeak": {
+    "name": "Remnant Incense Guide - Fellfrost Peak"
+  },
+  "RemnantIncenseGuideEverfrozenEarth": {
+    "name": "Remnant Incense Guide - Everfrozen Earth"
+  },
+  "HappyQuackyPhonographDucky": {
+    "name": "Gramofon Bebek Kwek-Kwek"
+  },
+  "SpiritSeekerPreviewCommemorativePhoto": {
+    "name": "Foto Peringatan Pratayang \"Spirit Seeker\""
+  },
+  "BranchesOfNastyasHead": {
+    "name": "Dedaunan di Kepala Nastya"
+  },
+  "NastyasHandDrawnDiagram": {
+    "name": "Diagram yang Digambar Tangan oleh Nastya"
+  },
+  "YoungKidsDrawings": {
+    "name": "Coretan Anak-Anak"
+  },
+  "EntranceDoorLeverForACertainBasementRoom": {
+    "name": "Tuas Pintu Masuk Suatu Ruangan Bawah Tanah"
+  },
+  "ExitDoorLeverForACertainBasementRoom": {
+    "name": "Tuas Pintu Keluar Suatu Ruangan Bawah Tanah"
+  },
+  "DruzhnaSpecialDispatchOrder": {
+    "name": "Surat Perintah Penugasan Khusus Druzhna"
+  },
+  "KresnikEnergy": {
+    "name": "Kresnik Energy"
+  },
+  "PeculiarReagentSample": {
+    "name": "Sampel Reagen Aneh"
+  },
+  "TheSigilGivenByLanYan": {
+    "name": "Sigil Pemberian Lan Yan"
+  },
+  "StardustTrailRadiantGlowSigil": {
+    "name": "Stardust Trail: Radiant Glow Sigil"
+  },
+  "PolestarBalletAnthologyI": {
+    "name": "Koleksi Drama Tari Polaris (I)"
+  },
+  "PolestarBalletAnthologyII": {
+    "name": "Koleksi Drama Tari Polaris (II)"
+  },
+  "PolestarBalletAnthologyIII": {
+    "name": "Koleksi Drama Tari Polaris (III)"
+  },
+  "PolestarBalletAnthologyIV": {
+    "name": "Koleksi Drama Tari Polaris (IV)"
+  },
+  "GeneralHistoryOfSnezhnayaI": {
+    "name": "Sejarah Umum Snezhnaya (I)"
+  },
+  "GeneralHistoryOfSnezhnayaII": {
+    "name": "Sejarah Umum Snezhnaya (II)"
+  },
+  "IceCreamContainer": {
+    "name": "Ice Cream Container"
+  },
+  "SpecialIceCreamContainer": {
+    "name": "Special Ice Cream Container"
+  },
+  "VesnasDivineSenseCompass": {
+    "name": "\"Kompas Indra Dewa\" Vesna"
+  },
+  "PictureOfNastyaWithHerMom": {
+    "name": "Foto Nastya bersama Ibunya"
+  },
+  "RecordsOfTheOrderbearer": {
+    "name": "Catatan Pelaksana Perintah"
+  },
+  "InvestigationNotes": {
+    "name": "Catatan Investigasi"
+  },
+  "TheAlchemistsNotesI": {
+    "name": "Catatan Alkemis (I)"
+  },
+  "TheAlchemistsNotesII": {
+    "name": "Catatan Alkemis (II)"
+  },
+  "GrandDukeAlvissNotes": {
+    "name": "Catatan Grand Duke Alvis"
+  },
+  "TheAshenTravelersNotes": {
+    "name": "Catatan Pengembara yang Berdebu"
+  },
+  "DocumentWithYellowedPages": {
+    "name": "Dokumen dengan Halaman Menguning"
+  },
+  "RequestToExpandVIPRoom": {
+    "name": "Surat Permohonan Perluasan Ruang VIP"
+  },
+  "WorksiteKey": {
+    "name": "Kunci Area Kerja"
+  },
+  "HighLevelAccessCard": {
+    "name": "Kartu Akses Tingkat Tinggi"
+  },
+  "PowerModule": {
+    "name": "Modul Suplai Energi"
+  },
+  "TreeheartPrism": {
+    "name": "Prisma Jantung Pohon"
+  },
+  "ConstructAppearanceFlutterwing": {
+    "name": "Tampilan Construct: Sayap Kupu"
+  },
+  "VodyanitsasSpecialHandwrittenTicket": {
+    "name": "Tiket Tulis Tangan Spesial dari Vodyanitsa"
+  },
+  "VodyanitsasGift": {
+    "name": "Vodyanitsa's Gift"
+  },
+  "PreciousPearl": {
+    "name": "Mutiara Berharga"
+  },
+  "OrdinaryJewelryBox": {
+    "name": "Kotak Perhiasan Biasa"
+  },
+  "MaryyushkasTreasuredGem": {
+    "name": "Permata Berharga Maryyushka"
+  },
+  "TheCellarForgesHeirloomVintage": {
+    "name": "Anggur Legendaris Warisan The Cellar Forge"
+  },
+  "OneinaHundredOre": {
+    "name": "Bijih Mineral Teramat Langka"
+  },
+  "ExquisitelyCraftedGlasses": {
+    "name": "Kacamata Karya Elok"
+  },
+  "SomeonesHeadscarf": {
+    "name": "Bandana Seseorang"
+  },
+  "FinelyCraftedSuitcase": {
+    "name": "Koper Garapan Apik"
+  },
+  "OldBowlerHat": {
+    "name": "Topi Bundar Tua"
+  },
+  "DelicateCorsage": {
+    "name": "Korsase Indah"
+  },
+  "NotesOnNovokitezhgrad": {
+    "name": "Catatan Pengamatan Novokitezhgrad"
+  },
+  "OkurovTownSewerSystemDesignPlan": {
+    "name": "Rancangan Sistem Saluran Pembuangan Kota Okurov"
+  },
+  "BorschtRecommendedByButurlina": {
+    "name": "Borscht Rekomendasi Buturlina"
+  },
+  "SmokedSausageRecommendedByButurlina": {
+    "name": "Smoked Sausage Rekomendasi Buturlina"
+  },
+  "ZharkoyeRecommendedByIliana": {
+    "name": "Zharkoye Rekomenadasi Iliana"
+  },
+  "ColorfulCrystal": {
+    "name": "Kristal Warna-warni"
+  },
+  "PremiumAccessoryCustomizationBox": {
+    "name": "Premium Accessory Customization Box"
+  },
+  "StardustTrailFieryGleam": {
+    "name": "Stardust Trail: Fiery Gleam"
+  },
+  "StardustTrailFieryGleamSigil": {
+    "name": "Stardust Trail: Fiery Gleam Sigil"
+  },
+  "RemnantIncenseGuideTeploOasis": {
+    "name": "Remnant Incense Guide - Teplo Oasis"
+  },
+  "RemnantIncenseGuideNovokitezhgrad": {
+    "name": "Remnant Incense Guide - Novokitezhgrad"
+  },
+  "DanicasSpecialTeaAndTreats": {
+    "name": "Danica's Special Tea and Treats"
+  },
+  "ClueImageMinecart": {
+    "name": "Gambar Petunjuk: Kereta Tambang"
+  },
+  "ClueImageFurnaceAsh": {
+    "name": "Gambar Petunjuk: Abu Perapian"
+  },
+  "SplendidGiftBox": {
+    "name": "Splendid Gift Box"
+  },
+  "LetterCopy": {
+    "name": "Salinan Surat"
+  },
+  "SuspiciousAdvertisement": {
+    "name": "Iklan Mencurigakan"
+  },
+  "BetweenTheNewspaperPages": {
+    "name": "Di Antara Halaman Koran"
+  },
+  "GeneralHistoryOfSnezhnayaSupplementI": {
+    "name": "Sejarah Umum Snezhnaya: Edisi Tambahan (I)"
+  },
+  "GeneralHistoryOfSnezhnayaSupplementII": {
+    "name": "Sejarah Umum Snezhnaya: Edisi Tambahan (II)"
+  },
+  "GeneralHistoryOfSnezhnayaSupplementIII": {
+    "name": "Sejarah Umum Snezhnaya: Edisi Tambahan (III)"
+  },
+  "BelyiAndChernyi": {
+    "name": "Belyi dan Chernyi"
+  },
+  "HeartOfTheAbyssalBeast": {
+    "name": "Jantung Sang Monster Abyss"
+  },
+  "CaseRecordI": {
+    "name": "Berkas Kasus (I)"
+  },
+  "CaseRecordII": {
+    "name": "Berkas Kasus (II)"
+  },
+  "CaseRecordIII": {
+    "name": "Berkas Kasus (III)"
+  },
+  "CaseRecordIV": {
+    "name": "Berkas Kasus (IV)"
   },
   "TearsAmongTheStars": {
     "name": "Air Mata di Lautan Bintang"
@@ -13900,6 +14842,30 @@
   },
   "PineAmberSeed": {
     "name": "Pine Amber Seed"
+  },
+  "FrostfairyFlowerSeed": {
+    "name": "Frostfairy Flower Seed"
+  },
+  "FlockingweedSeed": {
+    "name": "Flockingweed Seed"
+  },
+  "GoldenFernSpore": {
+    "name": "Golden Fern Spore"
+  },
+  "RedBeetSeed": {
+    "name": "Red Beet Seed"
+  },
+  "RimecurrantSeed": {
+    "name": "Rimecurrant Seed"
+  },
+  "SnowballFlowerSeed": {
+    "name": "Snowball Flower Seed"
+  },
+  "FairyWormwoodSeed": {
+    "name": "Fairy Wormwood Seed"
+  },
+  "KristallfoldSpore": {
+    "name": "Kristallfold Spore"
   },
   "Medaka": {
     "name": "Medaka"
@@ -14060,6 +15026,204 @@
   "CeruleanDoppeldrake": {
     "name": "Cerulean Doppeldrake"
   },
+  "CharcoalSnowfin": {
+    "name": "Charcoal Snowfin"
+  },
+  "CreamSnowfin": {
+    "name": "Cream Snowfin"
+  },
+  "MoonlightSnowfin": {
+    "name": "Moonlight Snowfin"
+  },
+  "RubyStarbloomFish": {
+    "name": "Ruby Starbloom Fish"
+  },
+  "FrostpetalStarbloomFish": {
+    "name": "Frostpetal Starbloom Fish"
+  },
+  "IridescentStarbloomFish": {
+    "name": "Iridescent Starbloom Fish"
+  },
+  "SuspiciousRimecurrantIceCream": {
+    "name": "Suspicious Rimecurrant Ice Cream"
+  },
+  "RimecurrantIceCream": {
+    "name": "Rimecurrant Ice Cream"
+  },
+  "DeliciousRimecurrantIceCream": {
+    "name": "Delicious Rimecurrant Ice Cream"
+  },
+  "SuspiciousGlupovRyeBread": {
+    "name": "Suspicious Glupov Rye Bread"
+  },
+  "GlupovRyeBread": {
+    "name": "Glupov Rye Bread"
+  },
+  "DeliciousGlupovRyeBread": {
+    "name": "Delicious Glupov Rye Bread"
+  },
+  "SuspiciousMedovik": {
+    "name": "Suspicious Medovik"
+  },
+  "Medovik": {
+    "name": "Medovik"
+  },
+  "DeliciousMedovik": {
+    "name": "Delicious Medovik"
+  },
+  "SuspiciousSnezhnayaShashliks": {
+    "name": "Suspicious Snezhnaya Shashliks"
+  },
+  "SnezhnayaShashliks": {
+    "name": "Snezhnaya Shashliks"
+  },
+  "DeliciousSnezhnayaShashliks": {
+    "name": "Delicious Snezhnaya Shashliks"
+  },
+  "SuspiciousSnowballBloomsAtopSnowfields": {
+    "name": "Suspicious Snowball Blooms Atop Snowfields"
+  },
+  "SnowballBloomsAtopSnowfields": {
+    "name": "Snowball Blooms Atop Snowfields"
+  },
+  "DeliciousSnowballBloomsAtopSnowfields": {
+    "name": "Delicious Snowball Blooms Atop Snowfields"
+  },
+  "TheBullseyeRoast": {
+    "name": "The Bullseye Roast"
+  },
+  "LakesideSnowSwan": {
+    "name": "Lakeside Snow Swan"
+  },
+  "SuspiciousSweetScoops": {
+    "name": "Suspicious Sweet Scoops"
+  },
+  "SweetScoops": {
+    "name": "Sweet Scoops"
+  },
+  "DeliciousSweetScoops": {
+    "name": "Delicious Sweet Scoops"
+  },
+  "AlyoshaThemedIceCream": {
+    "name": "Alyosha-Themed Ice Cream"
+  },
+  "OdetteThemedIceCream": {
+    "name": "Odette-Themed Ice Cream"
+  },
+  "Kvass": {
+    "name": "Kvass"
+  },
+  "SpicedHoneyBrew": {
+    "name": "Spiced Honey Brew"
+  },
+  "GlacialStarbrew": {
+    "name": "Glacial Starbrew"
+  },
+  "RegularIceCream": {
+    "name": "Regular Ice Cream"
+  },
+  "SuspiciousRoyalGrilledFish": {
+    "name": "Suspicious Royal Grilled Fish"
+  },
+  "RoyalGrilledFish": {
+    "name": "Royal Grilled Fish"
+  },
+  "DeliciousRoyalGrilledFish": {
+    "name": "Delicious Royal Grilled Fish"
+  },
+  "SuspiciousCelestialTeaCrisp": {
+    "name": "Suspicious Celestial Tea Crisp"
+  },
+  "CelestialTeaCrisp": {
+    "name": "Celestial Tea Crisp"
+  },
+  "DeliciousCelestialTeaCrisp": {
+    "name": "Delicious Celestial Tea Crisp"
+  },
+  "SuspiciousMors": {
+    "name": "Suspicious Mors"
+  },
+  "Mors": {
+    "name": "Mors"
+  },
+  "DeliciousMors": {
+    "name": "Delicious Mors"
+  },
+  "IridescentAria": {
+    "name": "Iridescent Aria"
+  },
+  "HoarfrostSoup": {
+    "name": "Hoarfrost Soup"
+  },
+  "VesnaThemedIceCream": {
+    "name": "Vesna-Themed Ice Cream"
+  },
+  "VodyanitsaThemedIceCream": {
+    "name": "Vodyanitsa-Themed Ice Cream"
+  },
+  "SuspiciousChickenKitezhgrad": {
+    "name": "Suspicious Chicken Kitezhgrad"
+  },
+  "ChickenKitezhgrad": {
+    "name": "Chicken Kitezhgrad"
+  },
+  "DeliciousChickenKitezhgrad": {
+    "name": "Delicious Chicken Kitezhgrad"
+  },
+  "SuspiciousCaviarBlini": {
+    "name": "Suspicious Caviar Blini"
+  },
+  "CaviarBlini": {
+    "name": "Caviar Blini"
+  },
+  "DeliciousCaviarBlini": {
+    "name": "Delicious Caviar Blini"
+  },
+  "SuspiciousSolyanka": {
+    "name": "Suspicious Solyanka"
+  },
+  "Solyanka": {
+    "name": "Solyanka"
+  },
+  "DeliciousSolyanka": {
+    "name": "Delicious Solyanka"
+  },
+  "SuspiciousSnowyNocturne": {
+    "name": "Suspicious Snowy Nocturne"
+  },
+  "SnowyNocturne": {
+    "name": "Snowy Nocturne"
+  },
+  "DeliciousSnowyNocturne": {
+    "name": "Delicious Snowy Nocturne"
+  },
+  "EnergyReplenishingMeal": {
+    "name": "\"Energy-Replenishing Meal\""
+  },
+  "EmergencyBarricade": {
+    "name": "\"Emergency Barricade\""
+  },
+  "MityasIceCream": {
+    "name": "Mitya's Ice Cream"
+  },
+  "ValeriysIceCream": {
+    "name": "Valeriy's Ice Cream"
+  },
+  "RoyalRimecurrantIceCream": {
+    "name": "Royal Rimecurrant Ice Cream"
+  },
+  "RoyalMedovik": {
+    "name": "Royal Medovik"
+  },
+  "RoyalSnowrealmOkroshkas": {
+    "name": "Royal Snowrealm Okroshkas"
+  },
+  "RoyalSnowballBloomsAtopSnowfields": {
+    "name": "Royal Snowball Blooms Atop Snowfields"
+  },
+  "RoyalCaviarBlini": {
+    "name": "Royal Caviar Blini"
+  },
   "WingsOfFirstFlight": {
     "name": "Wings of First Flight"
   },
@@ -14113,6 +15277,9 @@
   },
   "WingsOfLeisurelyMoments": {
     "name": "Wings of Leisurely Moments"
+  },
+  "WingsOfStarryWinterfrost": {
+    "name": "Wings of Starry Winterfrost"
   },
   "RadiantSpincrystal1": {
     "name": "Radiant Spincrystal 1"
@@ -14714,6 +15881,96 @@
   "RadiantSpincrystal182": {
     "name": "Radiant Spincrystal 182"
   },
+  "RadiantSpincrystal183": {
+    "name": "Radiant Spincrystal 183"
+  },
+  "RadiantSpincrystal184": {
+    "name": "Radiant Spincrystal 184"
+  },
+  "RadiantSpincrystal185": {
+    "name": "Radiant Spincrystal 185"
+  },
+  "RadiantSpincrystal186": {
+    "name": "Radiant Spincrystal 186"
+  },
+  "RadiantSpincrystal187": {
+    "name": "Radiant Spincrystal 187"
+  },
+  "RadiantSpincrystal188": {
+    "name": "Radiant Spincrystal 188"
+  },
+  "RadiantSpincrystal189": {
+    "name": "Radiant Spincrystal 189"
+  },
+  "RadiantSpincrystal190": {
+    "name": "Radiant Spincrystal 190"
+  },
+  "RadiantSpincrystal191": {
+    "name": "Radiant Spincrystal 191"
+  },
+  "RadiantSpincrystal192": {
+    "name": "Radiant Spincrystal 192"
+  },
+  "RadiantSpincrystal193": {
+    "name": "Radiant Spincrystal 193"
+  },
+  "RadiantSpincrystal194": {
+    "name": "Radiant Spincrystal 194"
+  },
+  "RadiantSpincrystal195": {
+    "name": "Radiant Spincrystal 195"
+  },
+  "RadiantSpincrystal196": {
+    "name": "Radiant Spincrystal 196"
+  },
+  "RadiantSpincrystal197": {
+    "name": "Radiant Spincrystal 197"
+  },
+  "RadiantSpincrystal198": {
+    "name": "Radiant Spincrystal 198"
+  },
+  "RadiantSpincrystal199": {
+    "name": "Radiant Spincrystal 199"
+  },
+  "RadiantSpincrystal200": {
+    "name": "Radiant Spincrystal 200"
+  },
+  "RadiantSpincrystalALetterFromTheWindI": {
+    "name": "Radiant Spincrystal \"A Letter from the Wind: I\""
+  },
+  "RadiantSpincrystalALetterFromTheWindII": {
+    "name": "Radiant Spincrystal \"A Letter from the Wind: II\""
+  },
+  "RadiantSpincrystalALetterFromTheWindIII": {
+    "name": "Radiant Spincrystal \"A Letter from the Wind: III\""
+  },
+  "RadiantSpincrystalALetterFromTheWindIV": {
+    "name": "Radiant Spincrystal \"A Letter from the Wind: IV\""
+  },
+  "RadiantSpincrystal201": {
+    "name": "Radiant Spincrystal 201"
+  },
+  "RadiantSpincrystal202": {
+    "name": "Radiant Spincrystal 202"
+  },
+  "RadiantSpincrystal203": {
+    "name": "Radiant Spincrystal 203"
+  },
+  "RadiantSpincrystal204": {
+    "name": "Radiant Spincrystal 204"
+  },
+  "RadiantSpincrystal205": {
+    "name": "Radiant Spincrystal 205"
+  },
+  "RadiantSpincrystal206": {
+    "name": "Radiant Spincrystal 206"
+  },
+  "RadiantSpincrystal207": {
+    "name": "Radiant Spincrystal 207"
+  },
+  "RadiantSpincrystal208": {
+    "name": "Radiant Spincrystal 208"
+  },
   "LanternFiber": {
     "name": "Lantern Fiber"
   },
@@ -14821,6 +16078,9 @@
   },
   "RefinedHeart": {
     "name": "Refined Heart"
+  },
+  "TeaScentedTassel": {
+    "name": "Tea-Scented Tassel"
   },
   "FalconsDance": {
     "name": "Falcon's Dance"
@@ -14974,6 +16234,9 @@
   },
   "MoongleamSapling": {
     "name": "Moongleam Sapling"
+  },
+  "ScepterOfTheSnowAnglerKing": {
+    "name": "Scepter of the Snow Angler King"
   },
   "GenshinImpactANewWorld": {
     "name": "Genshin Impact: Dunia Baru"
@@ -15797,6 +17060,78 @@
   "TravelNotesHomecoming": {
     "name": "Catatan Perjalanan: Pulang Kampung"
   },
+  "NicoleHeavenlyStairway": {
+    "name": "Nicole: Heavenly Stairway"
+  },
+  "LohenBenevolence": {
+    "name": "Lohen: Benevolence"
+  },
+  "PruneJudgment": {
+    "name": "Prune: Judgment"
+  },
+  "TravelNotesGiftOfSplendor": {
+    "name": "Catatan Perjalanan: Hadiah Kemegahan"
+  },
+  "SandroneTeaBreak": {
+    "name": "Sandrone: Istirahat Minum Teh"
+  },
+  "NodKraiMoonbright": {
+    "name": "Nod-Krai: Cahaya Bulan"
+  },
+  "TravelNotesSunnySummer": {
+    "name": "Catatan Perjalanan: Musim Panas yang Cerah"
+  },
+  "OdetteTheSingularSwan": {
+    "name": "Odette: The Singular Swan"
+  },
+  "AlyoshaSit": {
+    "name": "Alyosha: Sit"
+  },
+  "AchievementResplendence": {
+    "name": "Achievement: Kemegahan"
+  },
+  "SnezhnayaLongNight": {
+    "name": "Snezhnaya: Malam Panjang"
+  },
+  "AchievementTreadingSnow": {
+    "name": "Achievement: Menerobos Salju"
+  },
+  "SnezhnayaFleetingGlimpses": {
+    "name": "Snezhnaya: Sekilas Pandang"
+  },
+  "AchievementEnigmaticCore": {
+    "name": "Achievement: Inti Labirin"
+  },
+  "TravelNotesFrostfarer": {
+    "name": "Catatan Perjalanan: Pengelanaan Beku"
+  },
+  "VesnaRevelry": {
+    "name": "Vesna: Revelry"
+  },
+  "VodyanitsaWhirlpool": {
+    "name": "Vodyanitsa: Whirlpool"
+  },
+  "SnezhnayaFrostfall": {
+    "name": "Snezhnaya: Buih Es"
+  },
+  "TravelNotesMoontrace": {
+    "name": "Catatan Perjalanan: Menyusuri Rembulan"
+  },
+  "MityaScarf": {
+    "name": "Mitya: Scarf"
+  },
+  "ValeriyRank": {
+    "name": "Valeriy: Rank"
+  },
+  "SnezhnayaSnowWings": {
+    "name": "Snezhnaya: Sayap Salju"
+  },
+  "AchievementStillness": {
+    "name": "Achievement: Ketenangan"
+  },
+  "TravelNotesSacredSpirit": {
+    "name": "Catatan Perjalanan: Roh Suci"
+  },
   "EchoDandelionKnight": {
     "name": "Echo: Dandelion Knight"
   },
@@ -15854,6 +17189,24 @@
   "EchoPillarOfFortitude": {
     "name": "Echo: Pillar of Fortitude"
   },
+  "EchoEonsAdrift": {
+    "name": "Echo: Eons Adrift"
+  },
+  "EchoHelmOfTheRadiantRose": {
+    "name": "Echo: Helm of the Radiant Rose"
+  },
+  "EchoChilde": {
+    "name": "Echo: Childe"
+  },
+  "EchoVigilantYaksha": {
+    "name": "Echo: Vigilant Yaksha"
+  },
+  "EchoArdentFlamesForgeTheSoul": {
+    "name": "Echo: Ardent Flames Forge the Soul"
+  },
+  "EchoAstuteAmusement": {
+    "name": "Echo: Astute Amusement"
+  },
   "FaintGlow": {
     "name": "Faint Glow"
   },
@@ -15865,6 +17218,24 @@
   },
   "BrimmingSpiritflow": {
     "name": "Brimming Spiritflow"
+  },
+  "SiegeBreach": {
+    "name": "Penembusan"
+  },
+  "TemperedIron": {
+    "name": "Besi Tempa"
+  },
+  "FirstSnow": {
+    "name": "Salju Pertama"
+  },
+  "CrystallineFrost": {
+    "name": "Embun Beku"
+  },
+  "Snowbound": {
+    "name": "Tertutup Salju"
+  },
+  "Everwinter": {
+    "name": "Musim Dingin Abadi"
   },
   "AnemoculusResonanceStone": {
     "name": "Anemoculus Resonance Stone"
@@ -16202,6 +17573,36 @@
   "LinneasNaturalistArchive": {
     "name": "Linnea's Naturalist Archive"
   },
+  "SandronesPortableTeaTable": {
+    "name": "Sandrone's Portable Tea Table"
+  },
+  "EyeOfGraeae": {
+    "name": "Eye of Graeae"
+  },
+  "WitchsRevelationCase": {
+    "name": "Witch's Revelation Case"
+  },
+  "MAANKamera": {
+    "name": "MAAN-Kamera"
+  },
+  "CryoTreasureCompass": {
+    "name": "Cryo Treasure Compass"
+  },
+  "ConductorOfTheYaho": {
+    "name": "Conductor of the \"Ya-ho\""
+  },
+  "AMiniTrolleyProblem": {
+    "name": "A Mini Trolley Problem"
+  },
+  "PowerFramingKamera": {
+    "name": "Power-Framing Kamera"
+  },
+  "PrimaDonnasSong": {
+    "name": "Prima Donna's Song"
+  },
+  "MityasAccessoryBox": {
+    "name": "Kotak Aksesori Mitya"
+  },
   "InstructionsAnemoculusResonanceStone": {
     "name": "Panduan: Anemoculus Resonance Stone"
   },
@@ -16340,6 +17741,21 @@
   "DiagramProspectorsShovel": {
     "name": "Diagram: Prospector's Shovel"
   },
+  "DiagramEmberwell": {
+    "name": "Diagram: Emberwell"
+  },
+  "DiagramCovenantOfFrostAndSnow": {
+    "name": "Diagram: Covenant of Frost and Snow"
+  },
+  "DiagramBladeOfAtonement": {
+    "name": "Diagram: Blade of Atonement"
+  },
+  "DiagramEchoesOfTheHeart": {
+    "name": "Diagram: Echoes of the Heart"
+  },
+  "DiagramSongOfTheVigil": {
+    "name": "Diagram: Song of the Vigil"
+  },
   "InstructionsDendroculusResonanceStone": {
     "name": "Panduan: Dendroculus Resonance Stone"
   },
@@ -16375,6 +17791,9 @@
   },
   "FormulaRefreshingLakkaBait": {
     "name": "Resep: Refreshing Lakka Bait"
+  },
+  "FormulaGlimmeringBait": {
+    "name": "Resep: Glimmering Bait"
   },
   "SilkenPrint": {
     "name": "Silken Print"
@@ -16444,6 +17863,87 @@
   },
   "ObligingLittleYuegui": {
     "name": "Obliging Little Yuegui"
+  },
+  "ShatanayasFrostsilverMuzzle": {
+    "name": "Shatanaya's Frostsilver: Muzzle"
+  },
+  "ShatanayasFrostsilverAmmoFeed": {
+    "name": "Shatanaya's Frostsilver: Ammo Feed"
+  },
+  "ShatanayasFrostsilverGunstock": {
+    "name": "Shatanaya's Frostsilver: Gunstock"
+  },
+  "ShatanayasFrostsilverSight": {
+    "name": "Shatanaya's Frostsilver: Gunsight"
+  },
+  "BalsagsSunwheelMuzzle": {
+    "name": "Balsag's Sunwheel: Muzzle"
+  },
+  "BalsagsSunwheelAmmoFeed": {
+    "name": "Balsag's Sunwheel: Ammo Feed"
+  },
+  "BalsagsSunwheelGunstock": {
+    "name": "Balsag's Sunwheel: Gunstock"
+  },
+  "BalsagsSunwheelSight": {
+    "name": "Balsag's Sunwheel: Gunsight"
+  },
+  "AshamezsThunderMuzzle": {
+    "name": "Ashamez's Thunder: Muzzle"
+  },
+  "AshamezsThunderAmmoFeed": {
+    "name": "Ashamez's Thunder: Ammo Feed"
+  },
+  "AshamezsThunderGunstock": {
+    "name": "Ashamez's Thunder: Gunstock"
+  },
+  "AshamezsThunderSight": {
+    "name": "Ashamez's Thunder: Gunsight"
+  },
+  "SosrukosFlameMuzzle": {
+    "name": "Sosruko's Flame: Muzzle"
+  },
+  "SosrukosFlameAmmoFeed": {
+    "name": "Sosruko's Flame: Ammo Feed"
+  },
+  "SosrukosFlameGunstock": {
+    "name": "Sosruko's Flame: Gunstock"
+  },
+  "SosrukosFlameGunsight": {
+    "name": "Sosruko's Flame: Gunsight"
+  },
+  "ApsatsMountainHuntGunsight": {
+    "name": "Apsat's Mountain Hunt: Gunsight"
+  },
+  "ApsatsMountainHuntAmplifier": {
+    "name": "Apsat's Mountain Hunt: Amplifier"
+  },
+  "ApsatsMountainHuntCirculator": {
+    "name": "Apsat's Mountain Hunt: Circulator"
+  },
+  "ApsatsMountainHuntAction": {
+    "name": "Apsat's Mountain Hunt: Action"
+  },
+  "ConstructAppearanceJackFrost": {
+    "name": "Tampilan Construct: Jack Frost"
+  },
+  "ConstructAppearancePolyarbear": {
+    "name": "Tampilan Construct: Polyarbear"
+  },
+  "ConstructAppearanceTheBallerina": {
+    "name": "Tampilan Construct: Penari"
+  },
+  "ConstructAppearanceTheHound": {
+    "name": "Tampilan Construct: Anjing Pemburu"
+  },
+  "ConstructAppearanceTheTides": {
+    "name": "Tampilan Construct: Gelombang Pasang"
+  },
+  "ConstructAppearanceSnowman": {
+    "name": "Tampilan Construct: Manusia Salju"
+  },
+  "ConstructAppearanceSnowflake": {
+    "name": "Tampilan Construct: Bunga Salju"
   },
   "UpbeatEncouragement": {
     "name": "Bersuka Ria"
@@ -16787,6 +18287,105 @@
   "MeditativeReading": {
     "name": "Membaca Bermeditasi"
   },
+  "PatrolBreak": {
+    "name": "Istirahat Patroli"
+  },
+  "MasterpieceComplete": {
+    "name": "Penyelesaian Maha Karya"
+  },
+  "ReadyToSprint": {
+    "name": "Siap Berlari"
+  },
+  "InterludeRest": {
+    "name": "Jeda Pertunjukan"
+  },
+  "HarnessTheBlaze": {
+    "name": "Menguasai Bara"
+  },
+  "PerfectRating": {
+    "name": "Nilai Sempurna"
+  },
+  "RhythmMoment": {
+    "name": "Momen Ritme"
+  },
+  "ShareWithYou": {
+    "name": "Berbagi Denganmu"
+  },
+  "HealingTreats": {
+    "name": "Camilan Penyembuh"
+  },
+  "RelaxedReadiness": {
+    "name": "Pose Bersiap yang Santai"
+  },
+  "GracefulDance": {
+    "name": "Tarian Anggun"
+  },
+  "CommandingStance": {
+    "name": "Wibawa Panglima"
+  },
+  "GentleElegance": {
+    "name": "Penampilan Anggun"
+  },
+  "PoisedToStrike": {
+    "name": "Postur Tempur Garang"
+  },
+  "MajesticBearing": {
+    "name": "Sikap Berwibawa"
+  },
+  "LanternUpWeaponsReady": {
+    "name": "Lentera Menyala, Senjata Bersiap"
+  },
+  "CollectYourDelivery": {
+    "name": "Terima Paket"
+  },
+  "ByTheKuuhenkisSide": {
+    "name": "Menemani Kuuhenki"
+  },
+  "HappyDays": {
+    "name": "Momen Ceria"
+  },
+  "KeepingWatchByLanternLight": {
+    "name": "Lentera Penjaga Cahaya"
+  },
+  "ReadyAndRelaxed": {
+    "name": "Pose Bersiap yang Santai"
+  },
+  "ChoreTime": {
+    "name": "Waktunya Mengurus Rumah"
+  },
+  "SavoringTheMeal": {
+    "name": "Menikmati Kuliner"
+  },
+  "ValiantBattleStance": {
+    "name": "Pose Gagah"
+  },
+  "ACelebratoryToast": {
+    "name": "Sulang Perayaan"
+  },
+  "PleaseDigIn": {
+    "name": "Silakan Dimakan"
+  },
+  "EagerlyWaiting": {
+    "name": "Menunggu dengan Penuh Harap"
+  },
+  "HuggingLumi": {
+    "name": "Memeluk Lumi"
+  },
+  "ReadyToGo": {
+    "name": "Siap Berangkat"
+  },
+  "EnjoyingTea": {
+    "name": "Menikmati Teh"
+  },
+  "ExpertGuidance": {
+    "name": "Penjelasan Profesional"
+  },
+  "TimeToWork": {
+    "name": "Waktunya Bekerja"
+  },
+  "ComfortingTheClerk": {
+    "name": "Menenangkan Pegawai Toko"
+  },
   "FantasticalMarvel": {
     "name": "Fantastical Marvel"
   },
@@ -16852,6 +18451,18 @@
   },
   "MysteriousWhiteStar": {
     "name": "Mysterious White Star"
+  },
+  "EclipsingFlame": {
+    "name": "Eclipsing Flame"
+  },
+  "DemonSlayingGale": {
+    "name": "Demon-Slaying Gale"
+  },
+  "DovefeatherMoondew": {
+    "name": "Dovefeather Moondew"
+  },
+  "FloatingLotusListeningSpring": {
+    "name": "Floating Lotus, Listening Spring"
   },
   "VigorousYapping": {
     "name": "Celotehan Bersemangat"
@@ -16963,6 +18574,18 @@
   },
   "ConsecratedFangedBeast": {
     "name": "Consecrated Fanged Beast"
+  },
+  "ExperimentalFieldGenerator": {
+    "name": "Experimental Field Generator"
+  },
+  "WaywardHermeticSpiritspeaker": {
+    "name": "Wayward Hermetic Spiritspeaker"
+  },
+  "BlackSerpentKnightWindcutter": {
+    "name": "Black Serpent Knight: Windcutter"
+  },
+  "HydroHypostasis": {
+    "name": "Hydro Hypostasis"
   },
   "UndividedHeart": {
     "name": "Undivided Heart"
@@ -17372,6 +18995,69 @@
   "WitheredReedsEclipseTheSun": {
     "name": "Withered Reeds Eclipse the Sun"
   },
+  "PartTheVeilOfSnow": {
+    "name": "Part the Veil of Snow"
+  },
+  "OLipsWeaveMeSongsAndPsalms": {
+    "name": "\"O Lips, Weave Me Songs and Psalms\""
+  },
+  "GravityField": {
+    "name": "Gravity Field"
+  },
+  "VictoryFlowsFromTheTurningOfTides": {
+    "name": "Victory Flows from the Turning of Tides"
+  },
+  "FlowOfForms": {
+    "name": "Flow of Forms"
+  },
+  "OnceTheLoneWindThatKeptTheDarkCalamityAtBay": {
+    "name": "\"Once, the Lone Wind That Kept the Dark Calamity at Bay...\""
+  },
+  "AdamahsRedemption": {
+    "name": "Adamah's Redemption"
+  },
+  "BackstreetGuile": {
+    "name": "Backstreet Guile"
+  },
+  "TreacherousTorrent": {
+    "name": "Treacherous Torrent"
+  },
+  "GenesisOfStarsigns": {
+    "name": "Genesis of Starsigns"
+  },
+  "SparkborneMagic": {
+    "name": "Sparkborne Magic"
+  },
+  "PhantasmalNocturne": {
+    "name": "Phantasmal Nocturne"
+  },
+  "TemporalWindsEulogy": {
+    "name": "Temporal Wind's Eulogy"
+  },
+  "RadianceOverBlossomsAndPeaks": {
+    "name": "Radiance Over Blossoms and Peaks"
+  },
+  "SurgeOfLightning": {
+    "name": "Surge of Lightning"
+  },
+  "SevenfoldTransmutation": {
+    "name": "Sevenfold Transmutation"
+  },
+  "BookOfBlindingLight": {
+    "name": "Book of Blinding Light"
+  },
+  "ElkWithFangedAntlers": {
+    "name": "Elk With Fanged Antlers"
+  },
+  "OdeToAscension": {
+    "name": "Ode to Ascension"
+  },
+  "ForNoneMayTakeFromUsOurFreedomOfSong": {
+    "name": "\"For None May Take From Us Our Freedom of Song\""
+  },
+  "DawnsReturn": {
+    "name": "Dawn's Return"
+  },
   "MagicGuide": {
     "name": "Magic Guide"
   },
@@ -17717,6 +19403,15 @@
   "Blubberbeast": {
     "name": "Blubberbeast"
   },
+  "GladiatorsFinale": {
+    "name": "Gladiator's Finale"
+  },
+  "RecollectionOfDaysPast": {
+    "name": "Recollection of Days Past"
+  },
+  "SongOfDaysPast": {
+    "name": "Song of Days Past"
+  },
   "LiyueHarborWharf": {
     "name": "Liyue Harbor Wharf"
   },
@@ -17938,6 +19633,33 @@
   },
   "ElementalTransfigurationLavaBlessing": {
     "name": "Elemental Transfiguration: Lava Blessing"
+  },
+  "Netochka": {
+    "name": "Netochka"
+  },
+  "ElementalTransfigurationRimegrassBlessing": {
+    "name": "Elemental Transfiguration: Rimegrass Blessing"
+  },
+  "ElementalTransfigurationStormgaleBlessing": {
+    "name": "Elemental Transfiguration: Stormgale Blessing"
+  },
+  "NightmareOmen": {
+    "name": "Nightmare Omen"
+  },
+  "ElementalTransfigurationAquabreezeBlessing": {
+    "name": "Elemental Transfiguration: Aquabreeze Blessing"
+  },
+  "ElementalTransfigurationThunderbloomBlessing": {
+    "name": "Elemental Transfiguration: Thunderbloom Blessing"
+  },
+  "ElementalTransfigurationOverloadBlessing": {
+    "name": "Elemental Transfiguration: Overload Blessing"
+  },
+  "Zeitlind": {
+    "name": "Zeitlind"
+  },
+  "ElementalTransfigurationBurningBlessing": {
+    "name": "Elemental Transfiguration: Burning Blessing"
   },
   "ElementalResonanceWovenIce": {
     "name": "Resonansi Elemental: Woven Ice"
@@ -18194,6 +19916,27 @@
   "CleaningTime": {
     "name": "Cleaning Time"
   },
+  "TheOtherSideOfTheFrostmoon": {
+    "name": "The Other Side of the Frostmoon"
+  },
+  "LilFungisFunTasticFiesta": {
+    "name": "Lil' Fungi's Fun-Tastic Fiesta"
+  },
+  "ThePowerOfResearch": {
+    "name": "The Power of Research"
+  },
+  "WitchsHomework": {
+    "name": "Witch's Homework"
+  },
+  "FeastingInASharedToast": {
+    "name": "Feasting in a Shared Toast"
+  },
+  "ReturnOfTheThreeMoons": {
+    "name": "Return of the Three Moons"
+  },
+  "StreamingSong": {
+    "name": "Streaming Song"
+  },
   "Origin": {
     "name": "Origin"
   },
@@ -18274,6 +20017,9 @@
   },
   "NodKrai": {
     "name": "Nod-Krai"
+  },
+  "Snezhnaya": {
+    "name": "Snezhnaya"
   },
   "BeginnerPlayerBadge": {
     "name": "Lencana Pemain Pemula"
@@ -18371,6 +20117,12 @@
   "RainlitBambooReverie": {
     "name": "Rainlit Bamboo Reverie"
   },
+  "WhispersOfStarsAndSmoke": {
+    "name": "Whispers of Stars and Smoke"
+  },
+  "HurlockVariations": {
+    "name": "Hurlock Variations"
+  },
   "RadiantPhantasm": {
     "name": "Radiant Phantasm"
   },
@@ -18383,11 +20135,23 @@
   "SerpentDevourerSublimation": {
     "name": "Serpent Devourer - Sublimation"
   },
+  "GoldenBoughOfNemorensis": {
+    "name": "Golden Bough of Nemorensis"
+  },
+  "GoldenBoughOfNemorensisSublimation": {
+    "name": "Golden Bough of Nemorensis - Sublimation"
+  },
   "ArdentStorm": {
     "name": "Ardent Storm"
   },
   "ArdentStormSublimation": {
     "name": "Ardent Storm - Sublimation"
+  },
+  "SilverRadianceOfGradlon": {
+    "name": "Silver Radiance of Gradlon"
+  },
+  "SilverRadianceOfGradlonSublimation": {
+    "name": "Silver Radiance of Gradlon - Sublimation"
   },
   "ShatteredMoon": {
     "name": "Shattered Moon"
@@ -18395,11 +20159,23 @@
   "ShatteredMoonSublimation": {
     "name": "Shattered Moon - Sublimation"
   },
+  "StarlightOfFylkir": {
+    "name": "Starlight of Fylkir"
+  },
+  "StarlightOfFylkirSublimation": {
+    "name": "Starlight of Fylkir - Sublimation"
+  },
   "HallowedFetters": {
     "name": "Hallowed Fetters"
   },
   "HallowedFettersSublimation": {
     "name": "Hallowed Fetters - Sublimation"
+  },
+  "DawnstarOfShahar": {
+    "name": "Dawnstar of Shahar"
+  },
+  "DawnstarOfShaharSublimation": {
+    "name": "Dawnstar of Shahar - Sublimation"
   },
   "Starpiercer": {
     "name": "Starpiercer"
@@ -18407,11 +20183,26 @@
   "StarpiercerSublimation": {
     "name": "Starpiercer - Sublimation"
   },
+  "Yayu": {
+    "name": "Yayu"
+  },
+  "YayuSublimation": {
+    "name": "Yayu - Sublimation"
+  },
   "PhantasmalGiftStarOmen": {
     "name": "Phantasmal Gift: Star Omen"
   },
+  "SuperAwesomeMagicKey": {
+    "name": "Super Awesome Magic Key"
+  },
+  "ATouchOfFrostInScorchingSummer": {
+    "name": "A Touch of Frost in Scorching Summer!"
+  },
   "UnbreakableDurandarte": {
     "name": "Unbreakable: Durandarte"
+  },
+  "ExaiphanesBlade": {
+    "name": "Exaiphanes Blade"
   },
   "AdventurerCamp": {
     "name": "Kemah Petualang"
@@ -18719,6 +20510,9 @@
   "PreBattleRespite": {
     "name": "Istirahat Sebelum Pertempuran"
   },
+  "ATeaPartyAtLeisure": {
+    "name": "Pesta Teh di Waktu Luang"
+  },
   "WildernessOfTheFarNorth": {
     "name": "Hutan Belantara di Ujung Utara"
   },
@@ -19007,6 +20801,30 @@
   "CityStreetLampLowLanternlight": {
     "name": "Lampu Jalan Kota: Pencahayaan Rendah"
   },
+  "MovableSmallSpotlight": {
+    "name": "Lampu Sorot Kecil yang Dapat Dipindahkan"
+  },
+  "StandingStreetLampBeaconInTheMistyNight": {
+    "name": "Lampu Jalan Berdiri: Mercusuar di Malam Berkabut"
+  },
+  "ChirpingAboutAsBirdsDo": {
+    "name": "Saling Berkicau Seperti Burung-Burung"
+  },
+  "MoonlitSplendorAlongEveryWay": {
+    "name": "Keindahan Cahaya Bulan di Setiap Jalan"
+  },
+  "BrightProspectsBrighterProfits": {
+    "name": "Prospek Cerah Cuan Berlimpah"
+  },
+  "DreamsInTheDancingLight": {
+    "name": "Mimpi yang Disinari Cahaya"
+  },
+  "NightWindsRoamWithEveningStars": {
+    "name": "Angin Malam Berkelana Bersama Bintang"
+  },
+  "FactoryFloorLampReliableIllumination": {
+    "name": "Lampu Lantai Pabrik: Cahaya yang Stabil"
+  },
   "EfflorescentIllumination": {
     "name": "Iluminasi Berbunga"
   },
@@ -19093,6 +20911,12 @@
   },
   "HotelWardrobeExtraRoom": {
     "name": "Lemari Pakaian Hotel: Ruang Tambahan"
+  },
+  "OpeningBusinessHours": {
+    "name": "Hari Buka Usaha"
+  },
+  "IndoorStandingCabinetTheSteepledLittleHouse": {
+    "name": "Lemari Dalam Ruangan: Bangunan Beratap Runcing"
   },
   "TwoTierLibraryBookshelf": {
     "name": "Rak Buku Perpustakaan 2 Lapis"
@@ -19286,6 +21110,12 @@
   "FrostMoonRoundTableASoftBlueSky": {
     "name": "Meja Bundar Bulan Embun: Langit Biru yang Lembut"
   },
+  "TeaPartyDiningTableThePerfectGathering": {
+    "name": "Meja Makan Pesta Teh: Tempat Berkumpul yang Sempurna"
+  },
+  "CandlePerchTallSquareTable": {
+    "name": "Meja Kaki Tinggi \"Pemegang Lilin\""
+  },
   "BreezeBlessedBed": {
     "name": "Ranjang Sesejuk Angin"
   },
@@ -19327,6 +21157,9 @@
   },
   "FrostMoonStoneBedFreshCool": {
     "name": "Ranjang Batu Bulan Embun: Segar dan Sejuk"
+  },
+  "SweetUntroubledSlumber": {
+    "name": "Tidur Nyenyak Tanpa Cemas"
   },
   "PineReceptionCounter": {
     "name": "Konter Penerima Tamu dari Kayu Pinus"
@@ -19453,6 +21286,15 @@
   },
   "PedunculateOakWoodMoonrestBackedChair": {
     "name": "Kursi Sandar \"Bulan Bantal\" Kayu Pedunculate Oak"
+  },
+  "TeaPartyChairCrimsonAndGold": {
+    "name": "Kursi Pesta Teh: Merah Tua dan Emas"
+  },
+  "AQuietSighOnASnowboundNight": {
+    "name": "Menghela Napas di Malam Bersalju"
+  },
+  "IndoorSeatClashingColors": {
+    "name": "Kursi Dalam Ruangan: Seni Beradu Warna"
   },
   "NorthernStoneHearth": {
     "name": "Perapian Batu Northland"
@@ -19724,6 +21566,18 @@
   "FluffyLittleRug": {
     "name": "Karpet Kecil Lembut"
   },
+  "TeaPartyCarpetSoftToTheTouch": {
+    "name": "Karpet Pesta Teh: Tekstur Lembut"
+  },
+  "IndoorRugFrostbloomBeneathTheIce": {
+    "name": "Karpet Dalam Ruangan: Bunga Es"
+  },
+  "IndoorRugWarmth": {
+    "name": "Karpet Dalam Ruangan: Warna Hangat"
+  },
+  "TracesAlongTheEdges": {
+    "name": "Jejak di Sepanjang Tepian"
+  },
   "VibrantPotBornInFlames": {
     "name": "Pot Berwarna-Warni: \"Lahir dari Api\""
   },
@@ -19741,6 +21595,12 @@
   },
   "HeroicWarcry": {
     "name": "Teriakan Sang Pahlawan"
+  },
+  "TallCappedSentinel": {
+    "name": "Prajurit Topi Tinggi"
+  },
+  "RockPaperScissorsCompanion": {
+    "name": "Teman Bermain Gunting-Batu-Kertas"
   },
   "TrustyPortableLamp": {
     "name": "Lentera yang Tidak Pernah Padam"
@@ -19795,6 +21655,12 @@
   },
   "TwistyMushroom": {
     "name": "Jamur Berliku"
+  },
+  "ForWhomItShines": {
+    "name": "Demi Siapa Kilaumu"
+  },
+  "IndoorTableLampSoftLight": {
+    "name": "Lampu Meja Dalam Ruangan: Cahaya Lembut"
   },
   "FlowerArrangementBabyBlueTranquility": {
     "name": "Karangan Bunga: Biru yang Tenang"
@@ -19961,6 +21827,15 @@
   "FlowerShapedMachineComponent": {
     "name": "\"Komponen Mesin Berbentuk Bunga\""
   },
+  "TeaPartyCartDessertTime": {
+    "name": "Gerobak Pesta Teh: Waktunya Hidangan Penutup"
+  },
+  "RoundAndRoundTheLittleFishGo": {
+    "name": "Ikan Berputar-putar"
+  },
+  "WindandSnowpiercer": {
+    "name": "Melintasi Badai Salju"
+  },
   "TeahouseToolMinisculeMissesMakeAMile": {
     "name": "Peralatan Kedai Teh: Tak Seringan Debu"
   },
@@ -20003,6 +21878,18 @@
   "FrostMoonSmallTableAromaOfFreshFruit": {
     "name": "Meja Kecil Bulan Embun: Aroma Buah Segar"
   },
+  "TeaPartyCupRefreshingFlavor": {
+    "name": "Cangkir Pesta Teh: Rasa yang Menyegarkan"
+  },
+  "TeaTimeEtiquette": {
+    "name": "Etika Minum Teh"
+  },
+  "FaintSwayingGold": {
+    "name": "Kuning Samar yang Gemulai"
+  },
+  "SteadyCompanionThroughDreams": {
+    "name": "Mimpi Selalu Menyertai"
+  },
   "RealizationsFromTheLandOfWisdom": {
     "name": "\"Kesadaran dari Tanah Kebijaksanaan\""
   },
@@ -20035,6 +21922,12 @@
   },
   "DecorativePottedPlantBuddingFragrance": {
     "name": "Pohon Bonsai Pemandangan: Keharuman yang Mekar"
+  },
+  "PottedBouquetElegantBlackthorn": {
+    "name": "Merangkai Bunga: Semak Duri Elegan"
+  },
+  "DecorativeFlowerbedBrightcoreBlossoms": {
+    "name": "Hamparan Bunga Hias: Kelopak Bersinar"
   },
   "LandscapePaintingCountryHome": {
     "name": "Lukisan Pemandangan: Kampung Halaman"
@@ -20155,6 +22048,15 @@
   },
   "LingeringMoment": {
     "name": "Momen tak Terlupakan"
+  },
+  "AGoldenWinter": {
+    "name": "Musim Dingin Keemasan"
+  },
+  "TheLoveOneSeeks": {
+    "name": "Cinta Siapakah yang Dicari"
+  },
+  "PureIntention": {
+    "name": "Niat Murni"
   },
   "StrawHut": {
     "name": "Pondok Jerami"
@@ -20398,6 +22300,15 @@
   },
   "NashaStallUnendingSearch": {
     "name": "Kios Nasha: \"Pencarian Tanpa Henti\""
+  },
+  "MarketStallFreshFlavors": {
+    "name": "Kios Pasar: Cita Rasa Segar"
+  },
+  "MarketStallInAHurry": {
+    "name": "Kios Pasar: Menghemat Waktu"
+  },
+  "MarketStallTimeToUnwind": {
+    "name": "Kios Pasar: Waktunya Bersantai"
   },
   "HilichurlOutpostHut": {
     "name": "Pondok Pos Hilichurl"
@@ -20971,6 +22882,39 @@
   },
   "BasePillarUniversalBeacon": {
     "name": "Pilar Markas: Suar Serbaguna"
+  },
+  "LargeWinchandAxleCrane": {
+    "name": "Perangkat Derek Roda Besar"
+  },
+  "TownDwellingCozyWarmth": {
+    "name": "\"Hunian Perkotaan: Rumah yang Hangat dan Nyaman\""
+  },
+  "TheRoundSnowball": {
+    "name": "Bola Salju Bulat"
+  },
+  "WaitingPlatformQuietAnticipation": {
+    "name": "Platform Tunggu: Menanti dalam Keheningan"
+  },
+  "SnezhnayanDwellingWarmTonedPortico": {
+    "name": "Rumah Penduduk Snezhnaya: Beranda Hangat"
+  },
+  "TheRoundOnion": {
+    "name": "Bawang Bulat"
+  },
+  "SnezhnayanDwellingElegantCarvings": {
+    "name": "Rumah Penduduk Snezhnaya: Ukiran Elegan"
+  },
+  "FlowingSweetness": {
+    "name": "Rasa Manis yang Mengalir"
+  },
+  "ConvergingTerrace": {
+    "name": "Teras Pertemuan"
+  },
+  "ShadeBeneathTheBreeze": {
+    "name": "Naungan di Bawah Semilir Angin"
+  },
+  "UnarrangedMeeting": {
+    "name": "Pertemuan Tak Direncanakan"
   },
   "BirdAndBlossomDesignFountain": {
     "name": "Air Mancur Bunga & Burung"
@@ -22046,6 +23990,9 @@
   "LittleCover": {
     "name": "\"Penutup Mini\""
   },
+  "CampBarrierTreatmentArea": {
+    "name": "Penghalang Kemah: Area Perawatan"
+  },
   "BookshelfFreeReading": {
     "name": "Rak Buku: Baca dengan Bebas"
   },
@@ -22069,6 +24016,9 @@
   },
   "SmallStandingGlassDisplayCase": {
     "name": "Pajangan Vertikal Transparan Standar"
+  },
+  "TavernCabinetTheArtOfDisplay": {
+    "name": "Lemari Kedai: Filosofi Pajangan"
   },
   "PoolOfSapphireGrace": {
     "name": "\"Kolam Renungan Awan\""
@@ -22184,6 +24134,30 @@
   "GentleEmbrace": {
     "name": "Pelukan Lembut"
   },
+  "UnusableLegacy": {
+    "name": "Warisan yang Tidak Dapat Digunakan"
+  },
+  "CherishThePresent": {
+    "name": "Hargai Momen Ini"
+  },
+  "AnUnmeltedHome": {
+    "name": "Hunian yang Tidak Mencair"
+  },
+  "OpenWide": {
+    "name": "Buka Mulut Lebar-Lebar!"
+  },
+  "TavernSignboardDailyMenu": {
+    "name": "Papan Nama Kedai: Menu Harian"
+  },
+  "TavernBarrelStoutStorage": {
+    "name": "Tong Kedai: Tersimpan Kokoh"
+  },
+  "SteadySteps": {
+    "name": "Tangga yang Kokoh"
+  },
+  "WarmthWithinTheGrainTrough": {
+    "name": "Kehangatan di Dalam Palung Gandum"
+  },
   "WeatheredBambooFence": {
     "name": "Pagar Bambu Lapuk"
   },
@@ -22277,6 +24251,9 @@
   "TempleOpenworkRailing": {
     "name": "Pagar Berukir Kuil"
   },
+  "FactoryRailingClearDemarcation": {
+    "name": "Pagar Pabrik: Batas yang Jelas"
+  },
   "SmoothWoodenBench": {
     "name": "Bangku Kayu Panjang yang Mulus"
   },
@@ -22342,6 +24319,18 @@
   },
   "EchoesOfSilence": {
     "name": "Gema Keheningan"
+  },
+  "StationBenchReadingBetweenTrains": {
+    "name": "Bangku Stasiun: Membaca di Saat Menunggu"
+  },
+  "TheLingeringWarmthOfTheWait": {
+    "name": "Kehangatan dari Penantian"
+  },
+  "TavernStoolSteadyLanding": {
+    "name": "Bangku Kedai: Pendaratan Mulus"
+  },
+  "StableSupport": {
+    "name": "Penyangga yang Kokoh"
   },
   "TwoStoryHilichurlSentryTower": {
     "name": "Menara Penjaga 2 Lapis Hilichurl"
@@ -22435,6 +24424,12 @@
   },
   "WarmAndCozy": {
     "name": "Hangat dan Nyaman"
+  },
+  "UselessAdvice": {
+    "name": "Saran yang Tidak Berguna"
+  },
+  "DrapedSatin": {
+    "name": "Satin yang Menjuntai"
   },
   "WineShopDisplayCounterToYourHeartsContent": {
     "name": "Rak Toko Anggur: Sepuas Hati"
@@ -22601,6 +24596,51 @@
   "BloomingSplendor": {
     "name": "Kumpulan Warna-Warni"
   },
+  "NashaStallDeepRootedTraditions": {
+    "name": "Kios Nasha: Tradisi yang Mengakar Kuat"
+  },
+  "VesselOfThePast": {
+    "name": "Wadah Masa Lalu"
+  },
+  "LargeCargoCrateReliableSupport": {
+    "name": "Peti Kargo Besar: Jaminan Stabil"
+  },
+  "MediumCargoCrateBasicSupplies": {
+    "name": "Peti Kargo Sedang: Perlengkapan Dasar"
+  },
+  "MediumMetalScrapBarrel": {
+    "name": "Tong Sampah Besi Sedang"
+  },
+  "SignallessTower": {
+    "name": "Menara Tanpa Sinyal"
+  },
+  "BasicTransportSled": {
+    "name": "Kereta Luncur Pengangkut Sederhana"
+  },
+  "BasicTentANapBeneathTheSnow": {
+    "name": "Tenda Sederhana: Istirahat di Bawah Salju"
+  },
+  "SturdyAsSolidIce": {
+    "name": "Sekokoh Es Beku"
+  },
+  "PortableSmallHeatingDevice": {
+    "name": "Pemanas Portabel Mini"
+  },
+  "PrimeIceOreNeatlyArrayed": {
+    "name": "Bijih Prime Ice: Tersusun Rapi"
+  },
+  "SmallGaugePanelControlConsole": {
+    "name": "Konsol \"Panel Pengukur\" Kecil"
+  },
+  "MeasureOfTheFlow": {
+    "name": "Ukuran Aliran"
+  },
+  "WatchfulFieldkeeper": {
+    "name": "Penjaga Ladang yang Waspada"
+  },
+  "TavernCounterArcOfEncounters": {
+    "name": "Meja Bar Kedai: Lengkungan Perjumpaan"
+  },
   "SirCapyOfTheLongIncisors": {
     "name": "\"Kesatria Kapi Bertaring Panjang\""
   },
@@ -22630,5 +24670,20 @@
   },
   "AllFangsAndSnarls": {
     "name": "Taring Tajam Melolong"
+  },
+  "MiniatureStonecraft": {
+    "name": "Kerajinan Batu Miniatur"
+  },
+  "InfiniteRecursionFormula": {
+    "name": "Rumus Rekursi Tak Terhingga"
+  },
+  "MoonEnvoyOfSilverRadiance": {
+    "name": "Utusan Bulan Cahaya Perak"
+  },
+  "DancingBeneathSilverWhiteWings": {
+    "name": "Menari di Bawah Sayap Putih Perak"
+  },
+  "WhereFishSwimAndWatersSing": {
+    "name": "Tempat Ikan Berenang dan Air Bernyanyi"
   }
 }

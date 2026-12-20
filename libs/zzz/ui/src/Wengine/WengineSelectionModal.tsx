@@ -8,13 +8,13 @@ import {
 import { catTotal } from '@genshin-optimizer/common/util'
 import {
   rarityDefIcon,
-  specialityDefIcon,
+  specialtyDefIcon,
   wengineAsset,
 } from '@genshin-optimizer/zzz/assets'
-import type { SpecialityKey, WengineKey } from '@genshin-optimizer/zzz/consts'
+import type { SpecialtyKey, WengineKey } from '@genshin-optimizer/zzz/consts'
 import {
   allRaritykeys,
-  allSpecialityKeys,
+  allSpecialtyKeys,
   allWengineKeys,
   allWengineRarityKeys,
 } from '@genshin-optimizer/zzz/consts'
@@ -41,7 +41,7 @@ type WengineSelectionModalProps = {
   show: boolean
   onHide: () => void
   onSelect: (wKey: WengineKey) => void
-  wengineTypeFilter?: SpecialityKey | ''
+  wengineTypeFilter?: SpecialtyKey | ''
 }
 
 export function WengineSelectionModal({
@@ -51,8 +51,8 @@ export function WengineSelectionModal({
   wengineTypeFilter,
 }: WengineSelectionModalProps) {
   const { t } = useTranslation(['page_wengine'])
-  const [wengineFilter, setWenginefilter] = useState<SpecialityKey[]>(
-    wengineTypeFilter ? [wengineTypeFilter] : [...allSpecialityKeys]
+  const [wengineFilter, setWenginefilter] = useState<SpecialtyKey[]>(
+    wengineTypeFilter ? [wengineTypeFilter] : [...allSpecialtyKeys]
   )
   if (usePrev(wengineTypeFilter) !== wengineTypeFilter && wengineTypeFilter)
     setWenginefilter([wengineTypeFilter])
@@ -88,7 +88,7 @@ export function WengineSelectionModal({
 
   const wengineTotals = useMemo(
     () =>
-      catTotal(allSpecialityKeys, (ct) =>
+      catTotal(allSpecialtyKeys, (ct) =>
         allWengineKeys.forEach((wk) => {
           const wtk = getWengineStat(wk).type
           if (wk) {
@@ -140,8 +140,10 @@ export function WengineSelectionModal({
             }
             label={t('wengineName')}
             sx={{ height: '100%' }}
-            InputProps={{
-              sx: { height: '100%' },
+            slotProps={{
+              input: {
+                sx: { height: '100%' },
+              },
             }}
           />
           <IconButton onClick={onHide} sx={{ ml: 'auto' }}>
@@ -154,7 +156,13 @@ export function WengineSelectionModal({
             {wengineIdList.map((wengineKey) => {
               const wengineStat = getWengineStat(wengineKey)
               return (
-                <Grid item key={wengineKey} lg={3} md={4}>
+                <Grid
+                  key={wengineKey}
+                  size={{
+                    lg: 3,
+                    md: 4,
+                  }}
+                >
                   <CardThemed bgt="light" sx={{ height: '100%' }}>
                     <CardActionArea
                       onClick={() => {
@@ -178,7 +186,7 @@ export function WengineSelectionModal({
                         >
                           <ImgIcon
                             size={1.5}
-                            src={specialityDefIcon(wengineStat.type)}
+                            src={specialtyDefIcon(wengineStat.type)}
                           />
                           <ImgIcon
                             size={1.5}

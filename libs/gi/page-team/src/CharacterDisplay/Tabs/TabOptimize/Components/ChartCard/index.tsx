@@ -95,8 +95,8 @@ export default function ChartCard({
     generatedBuildListId ?? ''
   ) ?? { builds: [] as GeneratedBuild[] }
 
-  const [sliderLow, setSliderLow] = useState(-Infinity)
-  const [sliderHigh, setSliderHigh] = useState(Infinity)
+  const [sliderLow, setSliderLow] = useState(Number.NEGATIVE_INFINITY)
+  const [sliderHigh, setSliderHigh] = useState(Number.POSITIVE_INFINITY)
   const setSlider = useCallback(
     (_e: unknown, value: number | number[]) => {
       if (typeof value === 'number') throw new TypeError()
@@ -109,14 +109,14 @@ export default function ChartCard({
   )
   // Reset the slider when chartData changes
   if (usePrev(chartData) !== chartData) {
-    setSliderLow(-Infinity)
-    setSliderHigh(Infinity)
+    setSliderLow(Number.NEGATIVE_INFINITY)
+    setSliderHigh(Number.POSITIVE_INFINITY)
   }
 
   const { displayData, downloadData, sliderMin, sliderMax } = useMemo(() => {
     if (!chartData) return { displayData: null, downloadData: null }
-    let sliderMin = Infinity
-    let sliderMax = -Infinity
+    let sliderMin = Number.POSITIVE_INFINITY
+    let sliderMax = Number.NEGATIVE_INFINITY
     const currentBuild = allArtifactSlotKeys.map(
       (slotKey) => data?.get(input.art[slotKey].id).value ?? ''
     )
@@ -225,11 +225,17 @@ export default function ChartCard({
   return (
     <CardThemed bgt="light">
       <CardContent>
-        <Grid container spacing={1} alignItems="center">
-          <Grid item>
+        <Grid
+          container
+          spacing={1}
+          sx={{
+            alignItems: 'center',
+          }}
+        >
+          <Grid>
             <Typography>{t('tcGraph.vs')}</Typography>
           </Grid>
-          <Grid item>
+          <Grid>
             <BootstrapTooltip
               placement="top"
               title={
@@ -251,7 +257,7 @@ export default function ChartCard({
               </span>
             </BootstrapTooltip>
           </Grid>
-          <Grid item>
+          <Grid>
             <BootstrapTooltip
               title={!plotBase ? '' : t('ui:reset')}
               placement="top"
@@ -267,14 +273,18 @@ export default function ChartCard({
               </span>
             </BootstrapTooltip>
           </Grid>
-          <Grid item flexGrow={1}>
+          <Grid
+            sx={{
+              flexGrow: 1,
+            }}
+          >
             <InfoTooltip
               placement="top"
               title={t('page_character_optimize:tcGraph.desc')}
             />
           </Grid>
           {!!downloadData && (
-            <Grid item>
+            <Grid>
               <Button
                 size="small"
                 startIcon={showMin ? <CheckBox /> : <CheckBoxOutlineBlank />}
@@ -286,7 +296,7 @@ export default function ChartCard({
             </Grid>
           )}
           {!!downloadData && (
-            <Grid item>
+            <Grid>
               <Button
                 size="small"
                 color="info"
@@ -376,7 +386,7 @@ function Chart({
   )
   const chartOnClick = useCallback(
     (props) => {
-      if (props && props.chartX && props.chartY)
+      if (props?.chartX && props.chartY)
         setSelectedPoint(
           getNearestPoint(props.chartX, props.chartY, 20, displayData)
         )
@@ -580,7 +590,7 @@ function getLabelFromNode(info: InfoExtra & Info, t: TFunction) {
   ) {
     let formattedInfo = ''
     if (typeof nodeInfo === 'string') formattedInfo = nodeInfo
-    else if (nodeInfo && nodeInfo.props?.key18) {
+    else if (nodeInfo?.props?.key18) {
       formattedInfo =
         // Pass in data such as namespace, values, etc... through second parameter.
         `${t(`${nodeInfo.props.key18}`, { ns: nodeInfo.props.ns, ...nodeInfo.props.values })}`

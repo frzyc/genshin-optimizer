@@ -217,20 +217,22 @@ function StatFilterItem({
               iconProps={{ color: KeyMap.getVariant(sKey) }}
             />
           )}
-          ListboxProps={{
-            style: {
-              display: 'grid',
-              gridTemplateColumns: isOneCol
-                ? '100%'
-                : isThreeCol
-                  ? '33% 33% 33%'
-                  : '50% 50%',
+          slotProps={{
+            listbox: {
+              style: {
+                display: 'grid',
+                gridTemplateColumns: isOneCol
+                  ? '100%'
+                  : isThreeCol
+                    ? '33% 33% 33%'
+                    : '50% 50%',
+              },
             },
           }}
           // This needs to be done with `style` prop, not `sx` prop, or it doesn't work
-          PopperComponent={(props) => (
-            <Popper {...props} style={{ width: '60%' }} />
-          )}
+          slots={{
+            popper: (props) => <Popper {...props} style={{ width: '60%' }} />,
+          }}
           sx={{ flexGrow: 1, flexBasis: 150 }}
           textFieldProps={{
             sx: { '& .MuiInputBase-root': { borderRadius: '4px 0 0 4px' } },
@@ -250,24 +252,26 @@ function StatFilterItem({
           onChange={onValueChange}
           placeholder="Stat Value"
           size="small"
-          inputProps={{ sx: { textAlign: 'right' } }}
-          InputProps={{
-            sx: {
-              borderTopLeftRadius: 0,
-              borderBottomLeftRadius: 0,
+          slotProps={{
+            htmlInput: { sx: { textAlign: 'right' } },
+            input: {
+              sx: {
+                borderTopLeftRadius: 0,
+                borderBottomLeftRadius: 0,
+              },
+              endAdornment: (
+                <InputAdornment position="end" sx={{ ml: 0 }}>
+                  {statKey ? getUnitStr(statKey) : undefined}{' '}
+                  <IconButton
+                    aria-label="Delete Stat Constraint"
+                    onClick={onDeleteKey}
+                    edge="end"
+                  >
+                    <DeleteForeverIcon fontSize="small" />
+                  </IconButton>
+                </InputAdornment>
+              ),
             },
-            endAdornment: (
-              <InputAdornment position="end" sx={{ ml: 0 }}>
-                {statKey ? getUnitStr(statKey) : undefined}{' '}
-                <IconButton
-                  aria-label="Delete Stat Constraint"
-                  onClick={onDeleteKey}
-                  edge="end"
-                >
-                  <DeleteForeverIcon fontSize="small" />
-                </IconButton>
-              </InputAdornment>
-            ),
           }}
         />
       )}
@@ -333,6 +337,14 @@ const inputPremodKeyToGroupMap: Record<InputPremodKey, GroupKey> = {
   lunarcrystallize_baseDmg_: 'reaction_dmg_bonus',
   lunarcrystallize_specialDmg_: 'reaction_dmg_bonus',
   lunarcrystallize_dmg_: 'reaction_dmg_bonus',
+  stellarconduct_baseDmg_: 'reaction_dmg_bonus',
+  stellarconduct_specialDmg_: 'reaction_dmg_bonus',
+  stellarconduct_dmg_: 'reaction_dmg_bonus',
+  stellarconduct_mult_: 'reaction_dmg_bonus',
+  stellarswirl_baseDmg_: 'reaction_dmg_bonus',
+  stellarswirl_specialDmg_: 'reaction_dmg_bonus',
+  stellarswirl_dmg_: 'reaction_dmg_bonus',
+  stellarswirl_mult_: 'reaction_dmg_bonus',
   vaporize_dmg_: 'reaction_dmg_bonus',
   melt_dmg_: 'reaction_dmg_bonus',
   spread_dmg_: 'reaction_dmg_bonus',
@@ -436,6 +448,17 @@ const inputPremodKeyToGroupMap: Record<InputPremodKey, GroupKey> = {
   lunarcrystallize_dmgInc: 'elem_dmgInc',
   lunarcrystallize_directDmgInc: 'elem_dmgInc',
   lunarcrystallize_reactionDmgInc: 'elem_dmgInc',
+  stellarconduct_critRate_: 'reaction_crit',
+  stellarconduct_critDMG_: 'reaction_crit',
+  stellarconduct_electro_critDMG_: 'elem_crit',
+  stellarconduct_dmgInc: 'elem_dmgInc',
+  stellarconduct_directDmgInc: 'elem_dmgInc',
+  stellarconduct_reactionDmgInc: 'elem_dmgInc',
+  stellarswirl_critRate_: 'reaction_crit',
+  stellarswirl_critDMG_: 'reaction_crit',
+  stellarswirl_dmgInc: 'elem_dmgInc',
+  stellarswirl_directDmgInc: 'elem_dmgInc',
+  stellarswirl_reactionDmgInc: 'elem_dmgInc',
   swirl_critRate_: 'reaction_crit',
   swirl_critDMG_: 'reaction_crit',
   swirl_dmgInc: 'elem_dmgInc',

@@ -9,8 +9,8 @@ import { imgAssets } from '@genshin-optimizer/gi/assets'
 import type { CharacterKey } from '@genshin-optimizer/gi/consts'
 import { getCharLevelString } from '@genshin-optimizer/gi/consts'
 import {
-  useCharMeta,
   useCharacter,
+  useCharMeta,
   useDBMeta,
 } from '@genshin-optimizer/gi/db-ui'
 import { getCharStat } from '@genshin-optimizer/gi/stats'
@@ -82,15 +82,19 @@ export function CharacterCardPico({
           wrapper={actionWrapperFunc}
         >
           <Box
-            display="flex"
             className={`grad-${getCharStat(characterKey).rarity}star`}
+            sx={{
+              display: 'flex',
+            }}
           >
             <Box
               component="img"
               src={iconAsset(characterKey, gender, silly)}
-              maxWidth="100%"
-              maxHeight="100%"
               draggable={false}
+              sx={{
+                maxWidth: '100%',
+                maxHeight: '100%',
+              }}
             />
           </Box>
           {character && (

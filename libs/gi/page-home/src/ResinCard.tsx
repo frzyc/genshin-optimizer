@@ -53,10 +53,11 @@ export default function ResinCard() {
       )
     database.displayTool.set({
       resin: newResin,
-      resinDate: new Date().getTime(),
+      resinDate: Date.now(),
     })
   }
 
+  // biome-ignore lint/correctness/useExhaustiveDependencies: Don't need all the deps
   useEffect(() => {
     if (resin < RESIN_MAX) {
       const now = Date.now()
@@ -75,7 +76,6 @@ export default function ResinCard() {
         )
     }
     return () => resinIncrement.current && clearTimeout(resinIncrement.current)
-    // eslint-disable-next-line
   }, [database])
 
   return (
@@ -91,7 +91,12 @@ export default function ResinCard() {
       <Divider />
       <CardContent>
         <CardThemed bgt="light">
-          <CardActionArea sx={{ p: 2 }} component={RouterLink} to="/tools">
+          <CardActionArea
+            sx={{ p: 2 }}
+            component={RouterLink}
+            nativeButton={false}
+            to="/tools"
+          >
             <Typography variant="h2" sx={{ textAlign: 'center' }}>
               <ImgIcon src={imgAssets.resin.fragile} />
               <span>

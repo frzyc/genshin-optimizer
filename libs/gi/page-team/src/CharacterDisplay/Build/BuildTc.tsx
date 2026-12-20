@@ -14,6 +14,7 @@ import {
   TeamCharacterContext,
   useBuildTc,
   useDatabase,
+  useTeamChar,
 } from '@genshin-optimizer/gi/db-ui'
 import { getWeaponSheet } from '@genshin-optimizer/gi/sheets'
 import { SlotIcon } from '@genshin-optimizer/gi/svgicons'
@@ -52,7 +53,8 @@ export default function BuildTc({
   const { teamId, teamCharId } = useContext(TeamCharacterContext)
   const database = useDatabase()
   const buildTc = useBuildTc(buildTcId)!
-  const { name, description } = buildTc
+  const { name, description, srcTeamCharId } = buildTc
+  const source = useTeamChar(srcTeamCharId ?? '')?.name
   const onActive = useMemo(() => {
     if (active) return undefined
     return () => {
@@ -68,7 +70,7 @@ export default function BuildTc({
     database.buildTcs.remove(buildTcId)
   }
   const onDupe = () =>
-    database.teamChars.newBuildTc(teamCharId, {
+    database.buildTcs.new({
       ...structuredClone(buildTc),
       name: t('buildTcCard.copy.nameTc', { name }),
     })
@@ -84,6 +86,7 @@ export default function BuildTc({
       <BuildCard
         name={name}
         description={description}
+        source={source}
         active={active}
         onActive={onActive}
         onEdit={onOpen}
@@ -139,9 +142,8 @@ function TcEquip({ buildTcId }: { buildTcId: string }) {
         columns={{ xs: 2, sm: 2, md: 2, lg: 2, xl: 2 }}
       >
         <Grid
-          item
-          xs={1}
           sx={{ display: 'flex', flexDirection: 'column', gap: 1 }}
+          size={1}
         >
           <CardThemed sx={{ height: '100%', maxHeight: '8em' }}>
             <WeaponCardNanoObj
@@ -177,7 +179,7 @@ function TcEquip({ buildTcId }: { buildTcId: string }) {
           )}
         </Grid>
 
-        <Grid item xs={1}>
+        <Grid size={1}>
           <CardThemed
             sx={{
               flexGrow: 1,
@@ -202,7 +204,7 @@ function TcEquip({ buildTcId }: { buildTcId: string }) {
           </CardThemed>
         </Grid>
         {[substatsArr1, substatsArr2].map((arr, i) => (
-          <Grid item xs={1} key={i}>
+          <Grid key={i} size={1}>
             <CardThemed sx={{ flexGrow: 1, height: '100%' }}>
               <Box
                 sx={{

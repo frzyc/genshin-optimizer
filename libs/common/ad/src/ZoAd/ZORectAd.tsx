@@ -2,8 +2,9 @@ import { Link } from '@mui/material'
 import { Box } from '@mui/system'
 import type { ReactNode } from 'react'
 import type { AdDims } from '../type'
-import { ZO_LINK, isZOURL } from '../urlUtil'
+import { isZOURL, ZO_LINK } from '../urlUtil'
 import zo_rect_chat from './zo_rect_chat.png'
+
 function ZORectAd({ children }: { children: ReactNode }) {
   return (
     <Box
@@ -26,11 +27,13 @@ function ZORectAd({ children }: { children: ReactNode }) {
       <Box
         component="img"
         src={zo_rect_chat}
-        maxWidth="100%"
-        maxHeight="100%"
-        width="100%"
-        height="100%"
-        sx={{ objectFit: 'contain' }}
+        sx={{
+          maxWidth: '100%',
+          maxHeight: '100%',
+          width: '100%',
+          height: '100%',
+          objectFit: 'contain',
+        }}
       />
     </Box>
   )

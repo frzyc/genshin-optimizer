@@ -13,13 +13,13 @@ import {
   handleMultiSelect,
   sortFunction,
 } from '@genshin-optimizer/common/util'
-import { specialityDefIcon } from '@genshin-optimizer/zzz/assets'
+import { specialtyDefIcon } from '@genshin-optimizer/zzz/assets'
 import type {
   Raritykey,
-  SpecialityKey,
+  SpecialtyKey,
   WengineKey,
 } from '@genshin-optimizer/zzz/consts'
-import { allRaritykeys, allSpecialityKeys } from '@genshin-optimizer/zzz/consts'
+import { allRaritykeys, allSpecialtyKeys } from '@genshin-optimizer/zzz/consts'
 import { initialWengine } from '@genshin-optimizer/zzz/db'
 import { useDatabaseContext } from '@genshin-optimizer/zzz/db-ui'
 import AddIcon from '@mui/icons-material/Add'
@@ -59,7 +59,7 @@ import {
 
 const numToShowMap = { xs: 2 * 3, sm: 2 * 3, md: 3 * 3, lg: 4 * 3, xl: 4 * 3 }
 const rarityHandler = handleMultiSelect([...allRaritykeys])
-const wengineTypeHandler = handleMultiSelect([...allSpecialityKeys])
+const wengineTypeHandler = handleMultiSelect([...allSpecialtyKeys])
 
 export function WengineSwapModal({
   wengineId,
@@ -70,7 +70,7 @@ export function WengineSwapModal({
 }: {
   wengineId: string
   onChangeId: (id: string) => void
-  wengineTypeKey: SpecialityKey
+  wengineTypeKey: SpecialtyKey
   show: boolean
   onClose: () => void
 }) {
@@ -90,16 +90,14 @@ export function WengineSwapModal({
   const brPt = useMediaQueryUp()
 
   const [rarity, setRarity] = useState<Raritykey[]>(['S', 'A', 'B'])
-  const [speciality, setWengineType] = useState<SpecialityKey[]>([
-    wengineTypeKey,
-  ])
+  const [specialty, setWengineType] = useState<SpecialtyKey[]>([wengineTypeKey])
   const [searchTerm, setSearchTerm] = useState('')
   const deferredSearchTerm = useDeferredValue(searchTerm)
 
   const allWengines = useDataManagerValues(database.wengines)
   const wengineIds = useMemo(() => {
     const filterFunc = filterFunction(
-      { speciality, rarity, name: deferredSearchTerm },
+      { specialty, rarity, name: deferredSearchTerm },
       wengineFilterConfigs()
     )
     const sortFunc = sortFunction(
@@ -118,7 +116,7 @@ export function WengineSwapModal({
     }
     return wengineIds
   }, [
-    speciality,
+    specialty,
     rarity,
     deferredSearchTerm,
     allWengines,
@@ -174,9 +172,15 @@ export function WengineSwapModal({
         <CardThemed>
           <CardHeader
             title={
-              <Typography variant="h6" display="flex" gap={1}>
+              <Typography
+                variant="h6"
+                sx={{
+                  display: 'flex',
+                  gap: 1,
+                }}
+              >
                 {wengineTypeKey ? (
-                  <ImgIcon src={specialityDefIcon(wengineTypeKey)} />
+                  <ImgIcon src={specialtyDefIcon(wengineTypeKey)} />
                 ) : null}
                 <span>{t('page_characters:tabEquip.swapWengine')}</span>
               </Typography>
@@ -192,29 +196,25 @@ export function WengineSwapModal({
             sx={{ display: 'flex', flexDirection: 'column', gap: 1 }}
           >
             <Grid container spacing={1}>
-              <Grid item>
+              <Grid>
                 <SolidToggleButtonGroup
                   sx={{ height: '100%' }}
-                  value={speciality}
+                  value={specialty}
                 >
-                  {allSpecialityKeys.map((sk) => (
+                  {allSpecialtyKeys.map((sk) => (
                     <ToggleButton
                       key={sk}
                       value={sk}
                       onClick={() =>
-                        setWengineType(wengineTypeHandler(speciality, sk))
+                        setWengineType(wengineTypeHandler(specialty, sk))
                       }
                     >
-                      <ImgIcon
-                        src={specialityDefIcon(sk)}
-                        size={2}
-                        sideMargin
-                      />
+                      <ImgIcon src={specialtyDefIcon(sk)} size={2} sideMargin />
                     </ToggleButton>
                   ))}
                 </SolidToggleButtonGroup>
               </Grid>
-              <Grid item>
+              <Grid>
                 <SolidToggleButtonGroup
                   sx={{ height: '100%' }}
                   value={rarity}
@@ -228,14 +228,22 @@ export function WengineSwapModal({
                         setRarity(rarityHandler(rarity, rarityKey))
                       }
                     >
-                      <Box display="flex">
+                      <Box
+                        sx={{
+                          display: 'flex',
+                        }}
+                      >
                         <strong>{rarityKey}</strong>
                       </Box>
                     </ToggleButton>
                   ))}
                 </SolidToggleButtonGroup>
               </Grid>
-              <Grid item flexGrow={1}>
+              <Grid
+                sx={{
+                  flexGrow: 1,
+                }}
+              >
                 <TextField
                   autoFocus
                   size="small"
@@ -245,17 +253,21 @@ export function WengineSwapModal({
                   }
                   label={t('page_wengine:wengineName')}
                   sx={{ height: '100%' }}
-                  InputProps={{
-                    sx: { height: '100%' },
+                  slotProps={{
+                    input: {
+                      sx: { height: '100%' },
+                    },
                   }}
                 />
               </Grid>
             </Grid>
             <Box
-              display="flex"
-              justifyContent="space-between"
-              alignItems="center"
-              flexWrap="wrap"
+              sx={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'center',
+                flexWrap: 'wrap',
+              }}
             >
               <ShowingAndSortOptionSelect showingTextProps={showingTextProps} />
             </Box>
@@ -267,7 +279,11 @@ export function WengineSwapModal({
             >
               {t('page_wengine:addWengine')}
             </Button>
-            <Box mt={1}>
+            <Box
+              sx={{
+                mt: 1,
+              }}
+            >
               <Suspense
                 fallback={
                   <Skeleton variant="rectangular" width="100%" height={1000} />
@@ -276,7 +292,14 @@ export function WengineSwapModal({
                 <Grid container spacing={1}>
                   {/* only show "unequip" when a wengine is equipped */}
                   {wengineId && (
-                    <Grid item xs={6} sm={6} md={4} lg={3}>
+                    <Grid
+                      size={{
+                        xs: 6,
+                        sm: 6,
+                        md: 4,
+                        lg: 3,
+                      }}
+                    >
                       <CardThemed
                         bgt="light"
                         sx={{ width: '100%', height: '100%' }}
@@ -309,12 +332,7 @@ export function WengineSwapModal({
                   )}
                   {wengineIdsToShow.map((id) => (
                     <Grid
-                      item
                       key={id}
-                      xs={6}
-                      sm={6}
-                      md={4}
-                      lg={3}
                       sx={(theme) => ({
                         ...(wengineId === id && {
                           '> .MuiCard-root': {
@@ -324,6 +342,12 @@ export function WengineSwapModal({
                           },
                         }),
                       })}
+                      size={{
+                        xs: 6,
+                        sm: 6,
+                        md: 4,
+                        lg: 3,
+                      }}
                     >
                       <WengineCard
                         key={id}

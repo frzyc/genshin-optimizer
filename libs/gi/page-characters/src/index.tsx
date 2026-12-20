@@ -34,13 +34,13 @@ import {
   CharacterEditor,
   CharacterRarityToggle,
   CharacterSingleSelectionModal,
-  ElementToggle,
-  SillyContext,
-  WeaponToggle,
   characterFilterConfigs,
   characterSortConfigs,
   characterSortMap,
+  ElementToggle,
+  SillyContext,
   useCharSelectionCallback,
+  WeaponToggle,
 } from '@genshin-optimizer/gi/ui'
 import AddIcon from '@mui/icons-material/Add'
 import {
@@ -62,6 +62,7 @@ import {
 import ReactGA from 'react-ga4'
 import { useTranslation } from 'react-i18next'
 import { useMatch, useNavigate } from 'react-router-dom'
+
 const columns = { xs: 1, sm: 2, md: 3, lg: 4, xl: 4 }
 const numToShowMap = { xs: 5, sm: 8, md: 9, lg: 12, xl: 12 }
 const sortKeys = Object.keys(characterSortMap)
@@ -213,7 +214,13 @@ export default function PageCharacter() {
   }
 
   return (
-    <Box display="flex" flexDirection="column" gap={1}>
+    <Box
+      sx={{
+        display: 'flex',
+        flexDirection: 'column',
+        gap: 1,
+      }}
+    >
       {characterKey && (
         <CharacterEditor
           characterKey={characterKey}
@@ -231,7 +238,7 @@ export default function PageCharacter() {
       <CardThemed>
         <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 1 }}>
           <Grid container spacing={1}>
-            <Grid item>
+            <Grid>
               <WeaponToggle
                 sx={{ height: '100%' }}
                 onChange={(weaponType) =>
@@ -242,7 +249,7 @@ export default function PageCharacter() {
                 size="small"
               />
             </Grid>
-            <Grid item>
+            <Grid>
               <ElementToggle
                 sx={{ height: '100%' }}
                 onChange={(element) =>
@@ -253,7 +260,7 @@ export default function PageCharacter() {
                 size="small"
               />
             </Grid>
-            <Grid item>
+            <Grid>
               <CharacterRarityToggle
                 sx={{ height: '100%' }}
                 onChange={(rarity) => database.displayCharacter.set({ rarity })}
@@ -262,8 +269,12 @@ export default function PageCharacter() {
                 size="small"
               />
             </Grid>
-            <Grid item flexGrow={1} />
-            <Grid item>
+            <Grid
+              sx={{
+                flexGrow: 1,
+              }}
+            />
+            <Grid>
               <TextField
                 autoFocus
                 value={searchTerm}
@@ -273,17 +284,21 @@ export default function PageCharacter() {
                 label={t('characterName')}
                 size="small"
                 sx={{ height: '100%' }}
-                InputProps={{
-                  sx: { height: '100%' },
+                slotProps={{
+                  input: {
+                    sx: { height: '100%' },
+                  },
                 }}
               />
             </Grid>
           </Grid>
           <Box
-            display="flex"
-            justifyContent="space-between"
-            alignItems="center"
-            flexWrap="wrap"
+            sx={{
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              flexWrap: 'wrap',
+            }}
           >
             <ShowingAndSortOptionSelect
               showingTextProps={showingTextProps}
@@ -310,7 +325,7 @@ export default function PageCharacter() {
       >
         <Grid container spacing={1} columns={columns}>
           {charKeysToShow.map((charKey) => (
-            <Grid item key={charKey} xs={1}>
+            <Grid key={charKey} size={1}>
               <CharacterCard
                 characterKey={charKey}
                 onClick={() => navigate(`${charKey}`)}

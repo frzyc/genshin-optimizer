@@ -9,6 +9,8 @@ import Ben from './Ben'
 import Billy from './Billy'
 import Burnice from './Burnice'
 import Caesar from './Caesar'
+import Cissia from './Cissia'
+import Claret from './Claret'
 import Corin from './Corin'
 import Dialyn from './Dialyn'
 import Ellen from './Ellen'
@@ -25,21 +27,32 @@ import Lucy from './Lucy'
 import Lycaon from './Lycaon'
 import Manato from './Manato'
 import Miyabi from './Miyabi'
+import NangongYu from './NangongYu'
 import Nekomata from './Nekomata'
 import Nicole from './Nicole'
+import Norma from './Norma'
 import OrphieMagus from './OrphieMagus'
 import PanYinhu from './PanYinhu'
+import Phoenix from './Phoenix'
 import Piper from './Piper'
+import Promeia from './Promeia'
 import Pulchra from './Pulchra'
+import Pyrois from './Pyrois'
 import Qingyi from './Qingyi'
+import Remielle from './Remielle'
 import Rina from './Rina'
+import Roxy from './Roxy'
 import Seed from './Seed'
 import Seth from './Seth'
+import Severian from './Severian'
+import Sigrid from './Sigrid'
 import Soldier0Anby from './Soldier0Anby'
 import Soldier11 from './Soldier11'
 import Soukaku from './Soukaku'
+import StarlightBilly from './StarlightBilly'
 import Sunna from './Sunna'
 import Trigger from './Trigger'
+import Velina from './Velina'
 import Vivian from './Vivian'
 import Yanagi from './Yanagi'
 import YeShunguang from './YeShunguang'
@@ -60,6 +73,8 @@ const data = {
   Billy,
   Burnice,
   Caesar,
+  Cissia,
+  Claret,
   Corin,
   Dialyn,
   Ellen,
@@ -76,21 +91,32 @@ const data = {
   Lycaon,
   Manato,
   Miyabi,
+  NangongYu,
   Nekomata,
   Nicole,
+  Norma,
   OrphieMagus,
   PanYinhu,
+  Phoenix,
   Piper,
+  Promeia,
   Pulchra,
+  Pyrois,
   Qingyi,
+  Remielle,
   Rina,
+  Roxy,
   Seed,
   Seth,
+  Severian,
+  Sigrid,
   Soldier0Anby,
   Soldier11,
   Soukaku,
+  StarlightBilly,
   Sunna,
   Trigger,
+  Velina,
   Vivian,
   Yanagi,
   YeShunguang,

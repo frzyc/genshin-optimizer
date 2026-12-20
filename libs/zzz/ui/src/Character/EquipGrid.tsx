@@ -1,12 +1,13 @@
 import { objKeyMap, objMap } from '@genshin-optimizer/common/util'
 import { allDiscSlotKeys } from '@genshin-optimizer/zzz/consts'
-import { type DiscIds } from '@genshin-optimizer/zzz/db'
+import type { DiscIds } from '@genshin-optimizer/zzz/db'
 import { useDiscs, useWengine } from '@genshin-optimizer/zzz/db-ui'
 import { Grid } from '@mui/material'
 import { Stack } from '@mui/system'
 import { useMemo } from 'react'
 import { CompactDiscCard, DiscSetCardCompact } from '../Disc'
 import { CompactWengineCard } from '../Wengine'
+
 const emptyDiscs = objKeyMap(allDiscSlotKeys, () => undefined)
 const DEFAULT_COLUMNS = { xs: 1, sm: 1, md: 2, lg: 3, xl: 4 } as const
 export function EquipGrid({
@@ -28,18 +29,18 @@ export function EquipGrid({
   )
   return (
     <Grid container spacing={1} columns={columns}>
-      <Grid item xs={1} key={wengine?.id}>
+      <Grid key={wengine?.id} size={1}>
         <Stack spacing={1}>
           <CompactWengineCard wengineId={wengine?.id} onClick={onClick} />
           <DiscSetCardCompact discs={discs} />
         </Stack>
       </Grid>
 
-      <Grid item {...discColumns}>
+      <Grid>
         <Grid container spacing={1} columns={discColumns}>
           {!!discs &&
             Object.entries(discs).map(([slotKey, disc]) => (
-              <Grid item xs={1} key={disc?.id || slotKey}>
+              <Grid key={disc?.id || slotKey} size={1}>
                 <CompactDiscCard
                   disc={disc}
                   slotKey={slotKey}

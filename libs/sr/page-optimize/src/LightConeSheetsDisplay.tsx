@@ -1,6 +1,6 @@
 import type { LightConeKey } from '@genshin-optimizer/sr/consts'
 import { isLightConeKey } from '@genshin-optimizer/sr/consts'
-import { useCharOpt, useCharacterContext } from '@genshin-optimizer/sr/db-ui'
+import { useCharacterContext, useCharOpt } from '@genshin-optimizer/sr/db-ui'
 import { LightConeSheetDisplay } from '@genshin-optimizer/sr/formula-ui'
 import { LightConeAutocomplete } from '@genshin-optimizer/sr/ui'
 import { Box, Grid, Stack } from '@mui/material'
@@ -26,7 +26,7 @@ export function LightConeSheetsDisplay() {
       <Box>
         <Grid container columns={3} spacing={1}>
           {lcList.map((setKey) => (
-            <Grid item xs={1} key={setKey}>
+            <Grid key={setKey} size={1}>
               <LightConeSheetDisplay lcKey={setKey} />
             </Grid>
           ))}

@@ -5,7 +5,7 @@ import {
   TextFieldLazy,
 } from '@genshin-optimizer/common/ui'
 import { crawlObject, getUnitStr } from '@genshin-optimizer/common/util'
-import type { LoadoutDatum, TeamCharacter } from '@genshin-optimizer/gi/db'
+import type { TeamCharacter } from '@genshin-optimizer/gi/db'
 import {
   useDatabase,
   useOptConfig,
@@ -37,12 +37,10 @@ import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 import { OptimizationIcon } from '../../../consts'
+import { useAddTeamForLoadout } from '../../../hooks'
 import { DocumentDisplay } from '../../DocumentDisplay'
-import { BuildInfoAlert, TCBuildInfoAlert } from '../../build'
 import { LoadoutInfoAlert } from '../../loadout'
 import { TeamCard, TeamInfoAlert } from '../../team'
-import { BuildRealSimplified } from './BuildRealSimplified'
-import { BuildTcSimplified } from './BuildTcSimplified'
 import { OptimizationTargetDisplay } from './OptimizationTargetDisplay'
 import { RemoveLoadout } from './RemoveLoadout'
 
@@ -59,14 +57,12 @@ export function LoadoutEditor({
 }) {
   const { t } = useTranslation('loadout')
   const [showRemoval, onShowRemoval, onHideRemoval] = useBoolState()
+  const onAddTeam = useAddTeamForLoadout()
   const navigate = useNavigate()
   const database = useDatabase()
   const {
-    key: characterKey,
     name,
     description,
-    buildIds,
-    buildTcIds,
     customMultiTargets,
     bonusStats,
     optConfigId,
@@ -81,13 +77,6 @@ export function LoadoutEditor({
     const newTeamCharId = database.teamChars.duplicate(teamCharId)
     if (!newTeamCharId) return
     onHide()
-  }
-  const onAddTeam = (teamCharId: string) => {
-    const teamId = database.teams.new()
-    database.teams.set(teamId, (team) => {
-      team.loadoutData[0] = { teamCharId } as LoadoutDatum
-    })
-    navigate(`/teams/${teamId}`)
   }
   const conditionalCount = useMemo(() => {
     let count = 0
@@ -108,7 +97,13 @@ export function LoadoutEditor({
       <CardThemed>
         <CardHeader
           title={
-            <Box display="flex" gap={1} alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                gap: 1,
+                alignItems: 'center',
+              }}
+            >
               <PersonIcon />
               <strong>{name}</strong>
             </Box>
@@ -141,7 +136,7 @@ export function LoadoutEditor({
           />
           <Box>
             <Grid container columns={{ xs: 1, md: 2 }} spacing={2}>
-              <Grid item xs={1}>
+              <Grid size={1}>
                 <Button
                   color="info"
                   onClick={() => onDup()}
@@ -151,7 +146,7 @@ export function LoadoutEditor({
                   {t('loadoutEditor.dupBtn')}
                 </Button>
               </Grid>
-              <Grid item xs={1}>
+              <Grid size={1}>
                 <RemoveLoadout
                   show={showRemoval}
                   onHide={onHideRemoval}
@@ -175,12 +170,12 @@ export function LoadoutEditor({
           <Box>
             <Grid container columns={{ xs: 1, md: 2 }} spacing={2}>
               {!!Object.keys(bonusStats).length && (
-                <Grid item xs={1}>
+                <Grid size={1}>
                   <BonusStatsCard bonusStats={bonusStats} />
                 </Grid>
               )}
               {!!optimizationTarget && (
-                <Grid item xs={1}>
+                <Grid size={1}>
                   <CardThemed bgt="light">
                     <CardHeader
                       title={
@@ -212,11 +207,11 @@ export function LoadoutEditor({
                 </Grid>
               )}
               {!!customMultiTargets.length && (
-                <Grid item xs={1}>
+                <Grid size={1}>
                   <MultiTargetCard customMultiTargets={customMultiTargets} />
                 </Grid>
               )}
-              <Grid item xs={1}>
+              <Grid size={1}>
                 <CardThemed bgt="light">
                   <CardContent>
                     <Typography variant="h6">
@@ -234,42 +229,6 @@ export function LoadoutEditor({
           title={
             <Box sx={{ display: 'flex', gap: 1, alignItems: 'center' }}>
               <CheckroomIcon />
-              <span>{t('loadoutEditor.builds')}</span>
-            </Box>
-          }
-        />
-        <Divider />
-        <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
-          <BuildInfoAlert />
-          <Box>
-            <Grid container columns={{ xs: 1, md: 2 }} spacing={2}>
-              {buildIds.map((id) => (
-                <Grid item xs={1} key={id}>
-                  <BuildRealSimplified
-                    buildId={id}
-                    characterKey={characterKey}
-                  />
-                </Grid>
-              ))}
-            </Grid>
-          </Box>
-
-          <TCBuildInfoAlert />
-          <Box>
-            <Grid container columns={{ xs: 1, md: 2 }} spacing={2}>
-              {buildTcIds.map((id) => (
-                <Grid item xs={1} key={id}>
-                  <BuildTcSimplified buildTcId={id} />
-                </Grid>
-              ))}
-            </Grid>
-          </Box>
-        </CardContent>
-        <Divider />
-        <CardHeader
-          title={
-            <Box sx={{ display: 'flex', gap: 1, alignItems: 'center' }}>
-              <CheckroomIcon />
               <span>{t('loadoutEditor.teams')}</span>
             </Box>
           }
@@ -279,7 +238,7 @@ export function LoadoutEditor({
           <TeamInfoAlert />
           <Grid container columns={{ xs: 1, md: 2 }} spacing={2}>
             {teamIds.map((teamId) => (
-              <Grid item xs={1} key={teamId}>
+              <Grid key={teamId} size={1}>
                 <TeamCard
                   bgt="light"
                   teamId={teamId}
@@ -289,7 +248,7 @@ export function LoadoutEditor({
                 />
               </Grid>
             ))}
-            <Grid item xs={1}>
+            <Grid size={1}>
               <Button
                 fullWidth
                 sx={{ height: '100%', backgroundColor: 'contentLight.main' }}
@@ -329,7 +288,9 @@ function BonusStatsCard({
             <span>{t('loadoutEditor.bonusStats')}</span>
           </Box>
         }
-        titleTypographyProps={{ variant: 'h6' }}
+        slotProps={{
+          title: { variant: 'h6' },
+        }}
       />
 
       <DocumentDisplay
@@ -368,7 +329,9 @@ function MultiTargetCard({
             <span>{t('loadoutEditor.mltTargets')}</span>
           </Box>
         }
-        titleTypographyProps={{ variant: 'h6' }}
+        slotProps={{
+          title: { variant: 'h6' },
+        }}
       />
 
       <DocumentDisplay

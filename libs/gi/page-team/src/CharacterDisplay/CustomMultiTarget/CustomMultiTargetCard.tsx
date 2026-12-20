@@ -67,11 +67,16 @@ export default function CustomMultiTargetCard({
     setTargetProp(target)
   }, [onHide, setTargetProp, target])
 
+  /**
+   * Appends a new custom target (optionally with `multi` variants) and
+   * selects it, so the newly added target is immediately shown for editing.
+   */
   const addTarget = useCallback(
     (t: string[], multi?: number) => {
       const target_ = { ...target }
       target_.targets = [...target_.targets, initCustomTarget(t, multi)]
       setTarget(target_)
+      setSelectedTarget(target_.targets.length - 1)
     },
     [target, setTarget]
   )
@@ -154,7 +159,13 @@ export default function CustomMultiTargetCard({
         <CardActionArea onClick={onShow}>
           <CardHeader
             title={
-              <Box display="flex" gap={1} alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  gap: 1,
+                  alignItems: 'center',
+                }}
+              >
                 <Chip
                   sx={{ minWidth: '8em' }}
                   color={target.targets.length ? 'success' : undefined}
@@ -214,7 +225,7 @@ export default function CustomMultiTargetCard({
                         try {
                           JSON.parse(description)
                           return true
-                        } catch (e) {
+                        } catch (_e) {
                           return false
                         }
                       })()
@@ -229,7 +240,12 @@ export default function CustomMultiTargetCard({
               minRows={2}
             />
 
-            <Box display="flex" gap={2}>
+            <Box
+              sx={{
+                display: 'flex',
+                gap: 2,
+              }}
+            >
               <Button
                 onClick={onDup}
                 color="info"

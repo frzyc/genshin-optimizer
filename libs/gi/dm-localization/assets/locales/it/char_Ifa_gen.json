@@ -16,7 +16,7 @@
       },
       "plunging": {
         "0": "<strong>Attacco in picchiata</strong>",
-        "1": "Si scaglia contro il suolo da mezz'aria, infliggendo DAN agli avversari lungo la traiettoria. Infligge <anemo>DAN da Anemo ad area</anemo> all'impatto."
+        "1": "Si scaglia contro il suolo da mezz'aria, infliggendo DAN agli avversari lungo la traiettoria. Infligge <anemo>DAN da Anemo ad area</anemo> all'impatto col suolo."
       }
     },
     "skillParams": {
@@ -35,7 +35,11 @@
       "12": "",
       "13": "",
       "14": "",
-      "15": ""
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
     }
   },
   "skill": {
@@ -62,7 +66,11 @@
       "12": "",
       "13": "",
       "14": "",
-      "15": ""
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
     }
   },
   "burst": {
@@ -87,13 +95,17 @@
       "12": "",
       "13": "",
       "14": "",
-      "15": ""
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
     }
   },
   "passive1": {
     "name": "Visione del medico di campo",
     "description": {
-      "0": "Quando Ifa è nello stato di Grazia dell'Anima della Notte, ogni punto Anima della Notte posseduto dall'intero gruppo gli conferisce 1 punto di <tooltip ns=tooltips_gen baseKey18=11130002 values=[\"150\",\"0.015\"]><strong>Fondamentali di soccorso</strong></tooltip>. Ogni punto aumenta i DAN da Turbinio, Electrocarica e Carica lunare inflitti dai membri vicini del gruppo."
+      "0": "Quando Ifa è nello stato di Grazia dell'Anima della Notte, ogni punto Anima della Notte posseduto attualmente dall'intero gruppo gli conferisce 1 punto di <tooltip ns=tooltips_gen baseKey18=11130002 values=[\"150\",\"0.015\"]><strong>Fondamentali di soccorso</strong></tooltip>. Ogni punto aumenta i DAN da Turbinio, Turbinio astrale, Electrocarica e Carica lunare inflitti dai membri vicini del gruppo."
     }
   },
   "passive2": {

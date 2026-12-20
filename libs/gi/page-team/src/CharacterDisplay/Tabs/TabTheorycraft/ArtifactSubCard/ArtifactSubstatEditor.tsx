@@ -5,7 +5,7 @@ import {
   NumberInputLazy,
 } from '@genshin-optimizer/common/ui'
 import { clamp, getUnitStr } from '@genshin-optimizer/common/util'
-import { type SubstatKey, artMaxLevel } from '@genshin-optimizer/gi/consts'
+import { artMaxLevel, type SubstatKey } from '@genshin-optimizer/gi/consts'
 import { KeyMap } from '@genshin-optimizer/gi/keymap'
 import { StatIcon } from '@genshin-optimizer/gi/svgicons'
 import { artDisplayValue, getSubstatValue } from '@genshin-optimizer/gi/util'
@@ -90,29 +90,38 @@ export function ArtifactSubstatEditor({
   return (
     <Stack spacing={0.5}>
       <Box
-        display="flex"
-        gap={1}
-        justifyContent="space-between"
-        alignItems="center"
+        sx={{
+          display: 'flex',
+          gap: 1,
+          justifyContent: 'space-between',
+          alignItems: 'center',
+        }}
       >
         <NumberInputLazy
           color={displayValue ? 'success' : 'primary'}
           float={getUnitStr(statKey) === '%'}
-          value={parseFloat(displayValue.toFixed(2))}
+          value={Number.parseFloat(displayValue.toFixed(2))}
           onChange={(v) => v !== undefined && setValue(v)}
           size="small"
-          inputProps={{
-            sx: {
-              width: '4em',
-              textAlign: 'right',
+          slotProps={{
+            htmlInput: {
+              sx: {
+                width: '4em',
+                textAlign: 'right',
+              },
+              min: 0,
+              max: 9999,
             },
-            min: 0,
-            max: 9999,
-          }}
-          InputProps={{
-            endAdornment: getUnitStr(statKey) || (
-              <Box width="0.8em" component="span" />
-            ),
+            input: {
+              endAdornment: getUnitStr(statKey) || (
+                <Box
+                  component="span"
+                  sx={{
+                    width: '0.8em',
+                  }}
+                />
+              ),
+            },
           }}
           focused
         />
@@ -134,36 +143,38 @@ export function ArtifactSubstatEditor({
         <NumberInputLazy
           color={value ? (invalid ? 'warning' : 'success') : 'primary'}
           float
-          value={parseFloat(rolls.toFixed(2))}
+          value={Number.parseFloat(rolls.toFixed(2))}
           onChange={(v) => v !== undefined && setValue(v * substatValue)}
           size="small"
-          inputProps={{
-            sx: {
-              width: '2em',
-              textAlign: 'right',
+          slotProps={{
+            htmlInput: {
+              sx: {
+                width: '2em',
+                textAlign: 'right',
+              },
+              min: 0,
+              max: 99, // 3 digits aren't visible
             },
-            min: 0,
-            max: 99, // 3 digits aren't visible
-          }}
-          InputProps={{
-            startAdornment: (
-              <InputAdornment position="start">
-                <Box
-                  sx={{
-                    whiteSpace: 'nowrap',
-                    width: '3em',
-                    display: 'flex',
-                    justifyContent: 'space-between',
-                  }}
-                >
-                  <span>
-                    {artDisplayValue(substatValue, unit)}
-                    {unit}
-                  </span>
-                  <span>x</span>
-                </Box>
-              </InputAdornment>
-            ),
+            input: {
+              startAdornment: (
+                <InputAdornment position="start">
+                  <Box
+                    sx={{
+                      whiteSpace: 'nowrap',
+                      width: '3em',
+                      display: 'flex',
+                      justifyContent: 'space-between',
+                    }}
+                  >
+                    <span>
+                      {artDisplayValue(substatValue, unit)}
+                      {unit}
+                    </span>
+                    <span>x</span>
+                  </Box>
+                </InputAdornment>
+              ),
+            },
           }}
           focused
         />
@@ -175,8 +186,8 @@ export function ArtifactSubstatEditor({
                 <Typography>
                   {t(
                     numMains
-                      ? `tabTheorycraft.maxRollsMain`
-                      : `tabTheorycraft.maxRolls`,
+                      ? 'tabTheorycraft.maxRollsMain'
+                      : 'tabTheorycraft.maxRolls',
                     { value: maxRolls }
                   )}
                 </Typography>
@@ -189,10 +200,12 @@ export function ArtifactSubstatEditor({
         </CardThemed>
       </Box>
       <Box
-        display="flex"
-        gap={1}
-        justifyContent="space-between"
-        alignItems="center"
+        sx={{
+          display: 'flex',
+          gap: 1,
+          justifyContent: 'space-between',
+          alignItems: 'center',
+        }}
       >
         <CardThemed
           sx={{
@@ -213,8 +226,8 @@ export function ArtifactSubstatEditor({
             step={1}
             marks
             valueLabelDisplay="auto"
-            onChange={(e, v) => setRolls(v as number)}
-            onChangeCommitted={(e, v) => setRValue(v as number)}
+            onChange={(_e, v) => setRolls(v as number)}
+            onChangeCommitted={(_e, v) => setRValue(v as number)}
             disabled={disabled}
           />
         </CardThemed>
@@ -231,17 +244,19 @@ export function ArtifactSubstatEditor({
                 : 'success'
           }
           focused
-          inputProps={{
-            sx: { width: '2ch' },
-            min: 0,
-            max: 99, // 3 digits aren't visible
-          }}
-          InputProps={{
-            startAdornment: (
-              <InputAdornment position="start">
-                {t('tabTheorycraft.substat.max')}
-              </InputAdornment>
-            ),
+          slotProps={{
+            htmlInput: {
+              sx: { width: '2ch' },
+              min: 0,
+              max: 99, // 3 digits aren't visible
+            },
+            input: {
+              startAdornment: (
+                <InputAdornment position="start">
+                  {t('tabTheorycraft.substat.max')}
+                </InputAdornment>
+              ),
+            },
           }}
         />
       </Box>

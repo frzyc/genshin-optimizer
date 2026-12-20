@@ -1,20 +1,22 @@
 import { CardThemed, useScrollRef } from '@genshin-optimizer/common/ui'
 import { shouldShowDevComponents } from '@genshin-optimizer/common/util'
 import { DebugListingsDisplay } from '@genshin-optimizer/game-opt/formula-ui'
-import { type CharacterKey } from '@genshin-optimizer/zzz/consts'
+import type { CharacterKey } from '@genshin-optimizer/zzz/consts'
+import { getMainCharacterOptConfigId } from '@genshin-optimizer/zzz/db'
 import {
   OptConfigProvider,
-  useCharOpt,
   useCharacterContext,
   useDiscSets,
   useDiscs,
+  useTeam,
   useWengine,
 } from '@genshin-optimizer/zzz/db-ui'
 import { own } from '@genshin-optimizer/zzz/formula'
 import {
-  CharStatsDisplay,
   CharacterEditor,
+  CharStatsDisplay,
   DiscSheetDisplay,
+  OptTargetTagRowSxProvider,
   WengineSheetDisplay,
 } from '@genshin-optimizer/zzz/formula-ui'
 import { CharacterCard, StatHighlightContext } from '@genshin-optimizer/zzz/ui'
@@ -40,22 +42,17 @@ import { useTranslation } from 'react-i18next'
 import { AnomalySection } from './Anomaly'
 import { BonusStatsSection } from './BonusStats'
 import { CharSheetSection } from './CharSheetsDisplay'
+import { TeamHeaderHeightContext } from './context/TeamHeaderHeightContext'
 import { EnemyStatsSection } from './EnemyStats'
 import Optimize from './Optimize'
 import { EquippedGrid } from './Optimize/EquippedGrid'
 import GeneratedBuildsDisplay from './Optimize/GeneratedBuildsDisplay'
 import { TeammatesSection } from './Teammates'
-import { TeamHeaderHeightContext } from './context/TeamHeaderHeightContext'
 
 const BOT_PX = 0
 const SECTION_SPACING_PX = 33
 const SectionNumContext = createContext(0)
 export function CharacterOptDisplay() {
-  const [statHighlight, setStatHighlight] = useState('')
-  const statHLContextObj = useMemo(
-    () => ({ statHighlight, setStatHighlight }),
-    [statHighlight, setStatHighlight]
-  )
   const sections: Array<[key: string, content: ReactNode]> = useMemo(() => {
     return [
       ['char', <CharacterSection key="char" />],
@@ -65,9 +62,13 @@ export function CharacterOptDisplay() {
   }, [])
 
   return (
-    <StatHighlightContext.Provider value={statHLContextObj}>
+    <OptTargetTagRowSxProvider>
       <SectionNumContext.Provider value={sections.length}>
-        <Stack gap={1}>
+        <Stack
+          sx={{
+            gap: 1,
+          }}
+        >
           {sections.map(([key, content], i) => (
             <Section key={key} title={key} index={i} zIndex={100}>
               {content}
@@ -75,7 +76,7 @@ export function CharacterOptDisplay() {
           ))}
         </Stack>
       </SectionNumContext.Provider>
-    </StatHighlightContext.Provider>
+    </OptTargetTagRowSxProvider>
   )
 }
 function Section({
@@ -131,6 +132,11 @@ function CharacterSection() {
   const [editorKey, setCharacterKey] = useState<CharacterKey | undefined>(
     undefined
   )
+  const [statHighlight, setStatHighlight] = useState('')
+  const statHLContextObj = useMemo(
+    () => ({ statHighlight, setStatHighlight }),
+    [statHighlight, setStatHighlight]
+  )
   const onClick = useCallback(() => {
     character?.key && setCharacterKey(character.key)
   }, [character])
@@ -141,14 +147,7 @@ function CharacterSection() {
         ['eq', <EquippedGrid key={'eq'} onClick={onClick} />],
         ['Conditionals', <EquippedConditionals key={'conditionals'} />],
         ['bonusStats', <BonusStatsSection key={'bonusStats'} />],
-        ...(shouldShowDevComponents
-          ? [
-              ['teammates', <TeammatesSection key={'teammates'} />] as [
-                key: string,
-                content: ReactNode,
-              ],
-            ]
-          : []),
+        ['teammates', <TeammatesSection key={'teammates'} />],
         ['enemyStats', <EnemyStatsSection key={'enemyStats'} />],
         ['anomaly', <AnomalySection key={'anomaly'} />],
         ...(characterKey === 'Yixuan' ||
@@ -167,7 +166,7 @@ function CharacterSection() {
   const isNotXs = useMediaQuery(theme.breakpoints.up('sm'))
 
   return (
-    <>
+    <StatHighlightContext.Provider value={statHLContextObj}>
       <CharacterEditor
         characterKey={editorKey}
         onClose={() => setCharacterKey(undefined)}
@@ -188,15 +187,16 @@ function CharacterSection() {
               sx={{ flexWrap: 'wrap', overflow: 'visible' }}
             >
               <Grid
-                item
-                xs={12}
-                sm={7}
-                md={5}
-                lg={4}
-                xl={3}
                 sx={{
                   height: isNotXs ? '100%' : undefined,
                   overflow: 'visible',
+                }}
+                size={{
+                  xs: 12,
+                  sm: 7,
+                  md: 5,
+                  lg: 4,
+                  xl: 3,
                 }}
               >
                 <Stack
@@ -225,7 +225,15 @@ function CharacterSection() {
                   </Box>
                 </Stack>
               </Grid>
-              <Grid item xs={12} sm={5} md={7} lg={8} xl={9}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 5,
+                  md: 7,
+                  lg: 8,
+                  xl: 9,
+                }}
+              >
                 <Stack spacing={1.5}>
                   {characterInfoSections.map(([key, content], i) => (
                     <Section
@@ -246,12 +254,14 @@ function CharacterSection() {
             </Grid>
           </CardContent>
         </CardThemed>
-        <DebugListingsDisplay
-          formulasRead={own.listing.formulas}
-          buffsRead={own.listing.buffs}
-        />
+        {shouldShowDevComponents && (
+          <DebugListingsDisplay
+            formulasRead={own.listing.formulas}
+            buffsRead={own.listing.buffs}
+          />
+        )}
       </Stack>
-    </>
+    </StatHighlightContext.Provider>
   )
 }
 
@@ -260,7 +270,8 @@ function OptimizeSection() {
 }
 function BuildsSection() {
   const { key: characterKey } = useCharacterContext()!
-  const { optConfigId } = useCharOpt(characterKey)!
+  const team = useTeam(characterKey)!
+  const optConfigId = getMainCharacterOptConfigId(team)
   if (!optConfigId) return null
   return (
     <OptConfigProvider optConfigId={optConfigId}>
@@ -278,12 +289,12 @@ function EquippedConditionals() {
     <Box>
       <Grid container spacing={1} columns={{ xs: 1, sm: 1, md: 2, lg: 3 }}>
         {wengine && (
-          <Grid item xs={1}>
+          <Grid size={1}>
             <WengineSheetDisplay wengine={wengine} />
           </Grid>
         )}
         {Object.entries(sets).map(([setKey, count]) => (
-          <Grid item key={setKey} xs={1}>
+          <Grid key={setKey} size={1}>
             <DiscSheetDisplay
               setKey={setKey}
               fade2={count < 2}

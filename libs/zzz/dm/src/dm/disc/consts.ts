@@ -24,4 +24,10 @@ export const DiscIdMap = {
   '33400': 'MoonlightLullaby',
   '33500': 'WhiteWaterBallad',
   '33600': 'ShiningAria',
+  '33700': 'BunnyInWonderland',
+  '33800': 'NotesFromTheChained',
+  '33900': 'WutheringSalon',
+  '34000': 'TheSkyAblaze',
+  '34100': 'FeatheredFate',
+  '34200': 'ThornedRose',
 } as const

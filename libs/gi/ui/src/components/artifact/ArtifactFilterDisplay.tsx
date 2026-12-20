@@ -36,8 +36,8 @@ import Stack from '@mui/system/Stack'
 import { Suspense, useMemo } from 'react'
 import { Trans, useTranslation } from 'react-i18next'
 import { ExcludeIcon, OptimizationIcon } from '../../consts'
-import { SubstatMultiAutocomplete } from '../SubstatMultiAutocomplete'
 import { LocationFilterMultiAutocomplete } from '../character/LocationFilterMultiAutocomplete'
+import { SubstatMultiAutocomplete } from '../SubstatMultiAutocomplete'
 import { ArtifactSlotToggle } from '../toggles'
 import { ArtifactLevelSlider } from './ArtifactLevelSlider'
 import { ArtifactMainStatMultiAutocomplete } from './ArtifactMainStatMultiAutocomplete'
@@ -171,7 +171,16 @@ export function ArtifactFilterDisplay({
     <Box>
       <Grid container spacing={1}>
         {/* left */}
-        <Grid item xs={12} md={6} display="flex" flexDirection="column">
+        <Grid
+          size={{
+            xs: 12,
+            md: 6,
+          }}
+          sx={{
+            display: 'flex',
+            flexDirection: 'column',
+          }}
+        >
           {/* General */}
           <Trans t={t} i18nKey="subheadings.general" />
           <Stack spacing={1}>
@@ -220,7 +229,13 @@ export function ArtifactFilterDisplay({
                     })
                   }
                 >
-                  <Box whiteSpace="nowrap">{t('sub', { count: line })}</Box>
+                  <Box
+                    sx={{
+                      whiteSpace: 'nowrap',
+                    }}
+                  >
+                    {t('sub', { count: line })}
+                  </Box>
                   <Chip label={linesTotal[line]} size="small" />
                 </ToggleButton>
               ))}
@@ -233,7 +248,12 @@ export function ArtifactFilterDisplay({
               value={slotKeys}
             />
           </Stack>
-          <Stack spacing={1.5} pt={1.5}>
+          <Stack
+            spacing={1.5}
+            sx={{
+              pt: 1.5,
+            }}
+          >
             {/* Artifact set dropdown */}
             <ArtifactSetMultiAutocomplete
               totals={setTotal}
@@ -252,6 +272,7 @@ export function ArtifactFilterDisplay({
             />
             {/* Sub stat dropdown */}
             <SubstatMultiAutocomplete
+              fullWidth
               totals={subStatTotal}
               substatKeys={substats}
               setSubstatKeys={(substats) => filterOptionDispatch({ substats })}
@@ -260,7 +281,17 @@ export function ArtifactFilterDisplay({
           </Stack>
         </Grid>
         {/* right */}
-        <Grid item xs={12} md={6} display="flex" flexDirection="column" gap={1}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6,
+          }}
+          sx={{
+            display: 'flex',
+            flexDirection: 'column',
+            gap: 1,
+          }}
+        >
           {/* Inventory */}
           <Box>
             <Trans t={t} i18nKey="subheadings.inventory" />
@@ -341,7 +372,12 @@ export function ArtifactFilterDisplay({
                 />
               </Button>
             </Stack>
-            <Stack spacing={1.5} pt={1.5}>
+            <Stack
+              spacing={1.5}
+              sx={{
+                pt: 1.5,
+              }}
+            >
               {/* Filter characters */}
               <Suspense fallback={null}>
                 <BootstrapTooltip

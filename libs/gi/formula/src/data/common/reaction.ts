@@ -21,7 +21,7 @@ import type { TagMapNodeEntries } from '../util'
 import { own, ownBuff, percent } from '../util'
 
 const transLvlMultis = [
-  NaN, // lvl 0
+  Number.NaN, // lvl 0
   17.165606,
   18.535048,
   19.904854,
@@ -115,7 +115,7 @@ const transLvlMultis = [
 ]
 // PlayerShieldLevelCo
 const cryLvlMultis = [
-  NaN, // lvl 0
+  Number.NaN, // lvl 0
   91.1791,
   98.707664,
   106.23622,
@@ -302,6 +302,18 @@ const transInfo: Record<TransformativeReactionKey, TransInfo> = {
     triggeredBy: ['geo', 'hydro'],
     variants: ['geo'],
   },
+  stellarconduct: {
+    multi: 0,
+    canCrit: true,
+    triggeredBy: ['electro', 'cryo'],
+    variants: ['electro', 'cryo'],
+  },
+  stellarswirl: {
+    multi: 0.75,
+    canCrit: true,
+    triggeredBy: ['anemo', 'cryo'],
+    variants: ['anemo', 'cryo'],
+  },
 }
 const transTriggerByEle = Object.fromEntries(
   allElementWithPhyKeys.map((ele) => [ele, new Set()])
@@ -351,7 +363,7 @@ const data: TagMapNodeEntries = [
   ),
   ownBuff.trans.critMulti.add(
     lookup(own.common.critMode, {
-      crit: sum(1, own.trans.cappedCritRate_),
+      crit: sum(1, own.trans.critDMG_),
       nonCrit: 1,
       avg: sum(1, prod(own.trans.cappedCritRate_, own.trans.critDMG_)),
     })

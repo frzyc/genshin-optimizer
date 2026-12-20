@@ -1,6 +1,7 @@
 import {
   custom,
   lookup,
+  min,
   prod,
   subscript,
   sum,
@@ -16,29 +17,54 @@ import {
   priorityTable,
 } from '../util'
 
+/** Higher index wins (`infusionIndex.max`). Tiers match WR `stringPrio`:
+ * overridableSelf < team < nonOverridableSelf. Element order inside a tier is
+ * stable but unused when only one infusion is on. */
 export const infusionPrio = {
-  nonOverridable: { hydro: 5, pyro: 6 },
-  team: { hydro: 3, pyro: 4 },
-  overridable: { physical: 0, hydro: 1, pyro: 2 },
+  overridable: {
+    physical: 0,
+    hydro: 1,
+    pyro: 2,
+    cryo: 3,
+    electro: 4,
+    anemo: 5,
+    dendro: 6,
+    geo: 7,
+  },
+  team: {
+    hydro: 8,
+    pyro: 9,
+    cryo: 10,
+    electro: 11,
+    anemo: 12,
+    dendro: 13,
+  },
+  nonOverridable: {
+    hydro: 14,
+    pyro: 15,
+    geo: 16,
+    cryo: 17,
+    electro: 18,
+    anemo: 19,
+    dendro: 20,
+  },
 }
 const infusionTable = priorityTable(infusionPrio),
   preRes = enemy.common.preRes
 
 const data: TagMapNodeEntries = [
   enemyDebuff.common.postRes.add(custom('res', preRes)),
-  ownBuff.dmg.inDmg.add(
-    prod(
-      sumfrac(
-        sum(own.char.lvl, 100),
-        prod(
-          sum(enemy.common.lvl, 100),
-          sum(percent(1), prod(-1, enemy.common.defRed_)), // TODO: Cap
-          sum(percent(1), prod(-1, enemy.common.defIgn)) // TODO: Cap
-        )
-      ),
-      enemy.common.postRes
+  ownBuff.dmg.def_mult_.add(
+    sumfrac(
+      sum(own.char.lvl, 100),
+      prod(
+        sum(enemy.common.lvl, 100),
+        sum(percent(1), prod(-1, min(enemy.common.defRed_, percent(0.9)))),
+        sum(percent(1), prod(-1, enemy.common.defIgn))
+      )
     )
   ),
+  ownBuff.dmg.inDmg.add(prod(own.dmg.def_mult_, enemy.common.postRes)),
   ownBuff.dmg.out.add(
     prod(
       own.reaction.ampMulti,
@@ -48,7 +74,7 @@ const data: TagMapNodeEntries = [
   ),
   ownBuff.dmg.critMulti.add(
     lookup(own.common.critMode, {
-      crit: sum(1, own.common.cappedCritRate_),
+      crit: sum(1, own.final.critDMG_),
       nonCrit: 1,
       avg: sum(1, prod(own.common.cappedCritRate_, own.final.critDMG_)),
     })

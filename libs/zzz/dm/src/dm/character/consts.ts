@@ -3,7 +3,7 @@ import type {
   CharacterRarityKey,
   FactionKey,
   SkillKey,
-  SpecialityKey,
+  SpecialtyKey,
   StatKey,
 } from '@genshin-optimizer/zzz/consts'
 
@@ -58,6 +58,19 @@ export const characterIdMap = {
   '1481': 'Dialyn',
   '1491': 'Sunna',
   '1501': 'Aria',
+  '1511': 'NangongYu',
+  '1521': 'Cissia',
+  '1531': 'StarlightBilly',
+  '1541': 'Promeia',
+  '1551': 'Pyrois',
+  '1561': 'Velina',
+  '1571': 'Norma',
+  '1581': 'Remielle',
+  '1591': 'Sigrid',
+  '1611': 'Claret',
+  '1621': 'Roxy',
+  '1631': 'Severian',
+  '1641': 'Phoenix',
 } as const
 
 export const attributeMap: Record<number, AttributeKey> = {
@@ -66,14 +79,17 @@ export const attributeMap: Record<number, AttributeKey> = {
   202: 'ice',
   203: 'electric',
   205: 'ether',
+  204: 'wind',
+  300: 'lumiflux',
 } as const
-export const specialityMap: Record<number, SpecialityKey> = {
+export const specialtyMap: Record<number, SpecialtyKey> = {
   1: 'attack',
   2: 'stun',
   3: 'anomaly',
   4: 'support',
   5: 'defense',
   6: 'rupture',
+  7: 'armorer',
 } as const
 export const factionMap: Record<number, FactionKey> = {
   0: 'RandomPlay',
@@ -89,6 +105,10 @@ export const factionMap: Record<number, FactionKey> = {
   10: 'YunkuiSummit',
   11: 'SpookShack',
   12: 'KrampusComplianceAuthority',
+  13: 'AngelsOfDelusion',
+  15: 'Phaethon',
+  16: 'RoscaeliferExternalStrategyDepartment',
+  17: 'CovenantOfDayat',
 }
 
 export const characterRarityMap: Record<number, CharacterRarityKey> = {

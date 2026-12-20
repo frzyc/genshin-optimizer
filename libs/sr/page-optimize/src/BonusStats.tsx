@@ -7,8 +7,8 @@ import {
 import type { ElementalTypeKey, StatKey } from '@genshin-optimizer/sr/consts'
 import { allElementalTypeKeys } from '@genshin-optimizer/sr/consts'
 import {
-  useCharOpt,
   useCharacterContext,
+  useCharOpt,
   useDatabaseContext,
 } from '@genshin-optimizer/sr/db-ui'
 import type { Member, Tag } from '@genshin-optimizer/sr/formula'
@@ -146,20 +146,22 @@ function BonusStatDisplay({
           onChange={setValue}
           placeholder="Stat Value"
           size="small"
-          inputProps={{ sx: { textAlign: 'right' } }}
-          InputProps={{
-            endAdornment: (
-              <InputAdornment position="end" sx={{ ml: 0 }}>
-                {isPercent ? '%' : undefined}{' '}
-                <IconButton
-                  aria-label="Delete Bonus Stat"
-                  onClick={onDelete}
-                  edge="end"
-                >
-                  <DeleteForever fontSize="small" />
-                </IconButton>
-              </InputAdornment>
-            ),
+          slotProps={{
+            htmlInput: { sx: { textAlign: 'right' } },
+            input: {
+              endAdornment: (
+                <InputAdornment position="end" sx={{ ml: 0 }}>
+                  {isPercent ? '%' : undefined}{' '}
+                  <IconButton
+                    aria-label="Delete Bonus Stat"
+                    onClick={onDelete}
+                    edge="end"
+                  >
+                    <DeleteForever fontSize="small" />
+                  </IconButton>
+                </InputAdornment>
+              ),
+            },
           }}
         />
       </CardContent>

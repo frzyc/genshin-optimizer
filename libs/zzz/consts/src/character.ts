@@ -10,6 +10,8 @@ export const allCharacterKeys = [
   'Billy',
   'Burnice',
   'Caesar',
+  'Cissia',
+  'Claret',
   'Corin',
   'Dialyn',
   'Ellen',
@@ -26,21 +28,32 @@ export const allCharacterKeys = [
   'Lycaon',
   'Manato',
   'Miyabi',
+  'NangongYu',
   'Nekomata',
   'Nicole',
+  'Norma',
   'OrphieMagus',
   'PanYinhu',
+  'Phoenix',
   'Piper',
+  'Promeia',
   'Pulchra',
+  'Pyrois',
   'Qingyi',
+  'Remielle',
   'Rina',
+  'Roxy',
   'Seed',
   'Seth',
+  'Severian',
+  'Sigrid',
   'Soldier0Anby',
   'Soldier11',
   'Soukaku',
+  'StarlightBilly',
   'Sunna',
   'Trigger',
+  'Velina',
   'Vivian',
   'Yanagi',
   'YeShunguang',
@@ -55,15 +68,16 @@ export type CharacterKey = (typeof allCharacterKeys)[number]
 export const allLocationKeys = [...allCharacterKeys, ''] as const
 export type LocationKey = (typeof allLocationKeys)[number]
 
-export const allSpecialityKeys = [
+export const allSpecialtyKeys = [
   'attack',
   'stun',
   'anomaly',
   'support',
   'defense',
   'rupture',
+  'armorer',
 ] as const
-export type SpecialityKey = (typeof allSpecialityKeys)[number]
+export type SpecialtyKey = (typeof allSpecialtyKeys)[number]
 
 export const allFactionKeys = [
   'RandomPlay',
@@ -79,6 +93,10 @@ export const allFactionKeys = [
   'YunkuiSummit',
   'SpookShack',
   'KrampusComplianceAuthority',
+  'AngelsOfDelusion',
+  'RoscaeliferExternalStrategyDepartment',
+  'Phaethon',
+  'CovenantOfDayat',
 ] as const
 export type FactionKey = (typeof allFactionKeys)[number]
 

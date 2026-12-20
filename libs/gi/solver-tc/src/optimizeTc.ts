@@ -24,6 +24,7 @@ export interface CountResult {
 
 export interface FinalizeResult {
   resultType: 'finalize'
+  found: boolean // whether any substat distribution satisfied every constraint
   maxBuffer: Partial<Record<SubstatKey, number>>
   maxBufferRolls: Partial<Record<SubstatKey, number>>
   distributed: number
@@ -45,7 +46,7 @@ export function getMinSubAndOtherRolls(charTC: BuildTc) {
       substats: { stats: substats, type: substatsType, rarity },
     },
   } = charTC
-  const existingRolls = objMap(substats, (v, k) =>
+  const existingRolls = objMap(substats, (_v, k) =>
     Math.ceil(substats[k] / getSubstatValue(k, rarity, substatsType))
   )
   const mainStatsCount = getMainStatsCount(slots)
@@ -95,11 +96,11 @@ export function optimizeTcUsingNodes(
     allSubstatKeys.includes(k as SubstatKey)
   )
 
-  const existingRolls = objMap(substats, (v, k) =>
+  const existingRolls = objMap(substats, (_v, k) =>
     Math.ceil(substats[k] / getSubstatValue(k, rarity, substatsType))
   )
   const maxSubsAssignable = objMap(maxSubstats, (v, k) => v - existingRolls[k])
-  let max = -Infinity
+  let max = Number.NEGATIVE_INFINITY
   const buffer: Record<string, number> = {} //Object.fromEntries([...subs].map((x) => [x, 0]))
   const bufferRolls: Partial<Record<SubstatKey | 'other', number>> = {
     other: 0,
@@ -196,6 +197,8 @@ export function optimizeTcUsingNodes(
   )
   callback({
     resultType: 'finalize',
+    // `max` is only updated by a distribution that passed every check
+    found: max !== Number.NEGATIVE_INFINITY,
     distributed,
     maxBufferRolls,
     maxBuffer,

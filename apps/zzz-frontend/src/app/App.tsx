@@ -18,19 +18,44 @@ import {
   StyledEngineProvider,
   ThemeProvider,
 } from '@mui/material'
-import { Suspense, lazy } from 'react'
+import type { ComponentType } from 'react'
+import { lazy, Suspense } from 'react'
 import { HashRouter, Route, Routes } from 'react-router-dom'
 import '../styles.scss'
 import { ZOAdWrapper } from '@genshin-optimizer/zzz/ui'
 import Footer from './Footer'
 import Header from './Header'
-const PageDiscs = lazy(() => import('@genshin-optimizer/zzz/page-discs'))
-const PageOptimize = lazy(() => import('@genshin-optimizer/zzz/page-optimize'))
-const PageCharacters = lazy(
-  () => import('@genshin-optimizer/zzz/page-characters')
+
+const PageDiscs = lazy(
+  () =>
+    import('@genshin-optimizer/zzz/page-discs') as unknown as Promise<{
+      default: ComponentType<any>
+    }>
 )
-const PageWengines = lazy(() => import('@genshin-optimizer/zzz/page-wengines'))
-const PageSettings = lazy(() => import('@genshin-optimizer/zzz/page-settings'))
+const PageOptimize = lazy(
+  () =>
+    import('@genshin-optimizer/zzz/page-optimize') as unknown as Promise<{
+      default: ComponentType<any>
+    }>
+)
+const PageCharacters = lazy(
+  () =>
+    import('@genshin-optimizer/zzz/page-characters') as unknown as Promise<{
+      default: ComponentType<any>
+    }>
+)
+const PageWengines = lazy(
+  () =>
+    import('@genshin-optimizer/zzz/page-wengines') as unknown as Promise<{
+      default: ComponentType<any>
+    }>
+)
+const PageSettings = lazy(
+  () =>
+    import('@genshin-optimizer/zzz/page-settings') as unknown as Promise<{
+      default: ComponentType<any>
+    }>
+)
 
 // Enable debug mode for Pando calcs
 setDebugMode(isDev)
@@ -59,20 +84,24 @@ function Content() {
   const adWidth = width - (theme.breakpoints.values.xl + 10) //account for the "full width" of container
   return (
     <Box
-      display="flex"
-      flexDirection="column"
-      minHeight="100vh"
-      position="relative"
+      sx={{
+        display: 'flex',
+        flexDirection: 'column',
+        minHeight: '100vh',
+        position: 'relative',
+      }}
     >
       <Header anchor="back-to-top-anchor" />
       {/* Top banner ad */}
       <AdBanner width={width} dataAdSlot="4434533013" Ad={ZOAdWrapper} />
       {/* Main content */}
       <Box
-        display="flex"
         ref={ref}
-        justifyContent="center"
-        alignItems="flex-start"
+        sx={{
+          display: 'flex',
+          justifyContent: 'center',
+          alignItems: 'flex-start',
+        }}
       >
         {/* left Rail ad */}
         <AdRailSticky
@@ -110,7 +139,11 @@ function Content() {
       </Box>
 
       {/* make sure footer is always at bottom */}
-      <Box flexGrow={1} />
+      <Box
+        sx={{
+          flexGrow: 1,
+        }}
+      />
 
       {/* Footer Ad */}
       <AdBanner width={width} dataAdSlot="3150205650" Ad={ZOAdWrapper} />

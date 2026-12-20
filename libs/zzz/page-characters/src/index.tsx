@@ -19,30 +19,30 @@ import {
   allAttributeKeys,
   allCharacterKeys,
   allCharacterRarityKeys,
-  allSpecialityKeys,
+  allSpecialtyKeys,
 } from '@genshin-optimizer/zzz/consts'
 import {
-  useCharOpt,
   useCharacter,
   useDatabaseContext,
+  useTeam,
 } from '@genshin-optimizer/zzz/db-ui'
 import type { Tag } from '@genshin-optimizer/zzz/formula'
 import {
-  CharCalcProvider,
   CharacterEditor,
+  CharCalcProvider,
 } from '@genshin-optimizer/zzz/formula-ui'
 import { getCharStat } from '@genshin-optimizer/zzz/stats'
 import type { CharacterSortKey } from '@genshin-optimizer/zzz/ui'
 import {
-  CharSpecialtyToggle,
   CharacterCard,
   CharacterRarityToggle,
   CharacterSingleSelectionModal,
-  ElementToggle,
-  StatHighlightContext,
+  CharSpecialtyToggle,
   characterFilterConfigs,
   characterSortConfigs,
   characterSortMap,
+  ElementToggle,
+  StatHighlightContext,
 } from '@genshin-optimizer/zzz/ui'
 import AddIcon from '@mui/icons-material/Add'
 import {
@@ -96,14 +96,14 @@ export default function PageCharacter() {
     return characterKeyRaw as CharacterKey
   }, [characterKeyRaw, navigate])
   const character = useCharacter(characterKey ?? undefined)
-  const charOpt =
-    useCharOpt(characterKey ?? undefined) ??
-    (characterKey && database.charOpts.getOrCreate(characterKey))
+  const team =
+    useTeam(characterKey ?? undefined) ??
+    (characterKey && database.teams.getOrCreate(characterKey))
   const tag = useMemo<Tag>(
     () => ({
       src: characterKey,
       dst: characterKey,
-      preset: `preset0`,
+      preset: 'preset0',
     }),
     [characterKey]
   )
@@ -148,7 +148,7 @@ export default function PageCharacter() {
 
   const charSpecialtyTotals = useMemo(
     () =>
-      catTotal(allSpecialityKeys, (sk) =>
+      catTotal(allSpecialtyKeys, (sk) =>
         database.chars.entries.forEach(([id, char]) => {
           const specialty = getCharStat(char.key).specialty
           sk[specialty].total++
@@ -217,13 +217,19 @@ export default function PageCharacter() {
       database.displayCharacter.set({ ascending }),
   }
   return (
-    <Box display="flex" flexDirection="column" gap={2}>
-      {characterKey && character && charOpt && (
+    <Box
+      sx={{
+        display: 'flex',
+        flexDirection: 'column',
+        gap: 2,
+      }}
+    >
+      {characterKey && character && team && (
         <TagContext.Provider value={tag}>
           <StatHighlightContext.Provider value={statHLContextObj}>
             <CharCalcProvider
               character={character}
-              charOpt={charOpt}
+              team={team}
               wengineId={character.equippedWengine}
               discIds={character.equippedDiscs}
             >
@@ -246,7 +252,7 @@ export default function PageCharacter() {
       <CardThemed>
         <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 1 }}>
           <Grid container spacing={1}>
-            <Grid item>
+            <Grid>
               <CharSpecialtyToggle
                 sx={{ height: '100%' }}
                 onChange={(specialtyType) =>
@@ -255,9 +261,9 @@ export default function PageCharacter() {
                 value={specialtyType}
                 totals={charSpecialtyTotals}
                 size="small"
-              ></CharSpecialtyToggle>
+              />
             </Grid>
-            <Grid item>
+            <Grid>
               <ElementToggle
                 sx={{ height: '100%' }}
                 onChange={(attribute) =>
@@ -268,7 +274,7 @@ export default function PageCharacter() {
                 size="small"
               />
             </Grid>
-            <Grid item>
+            <Grid>
               <CharacterRarityToggle
                 sx={{ height: '100%' }}
                 onChange={(rarity) => database.displayCharacter.set({ rarity })}
@@ -277,8 +283,12 @@ export default function PageCharacter() {
                 size="small"
               />
             </Grid>
-            <Grid item flexGrow={1} />
-            <Grid item>
+            <Grid
+              sx={{
+                flexGrow: 1,
+              }}
+            />
+            <Grid>
               <TextField
                 autoFocus
                 value={searchTerm}
@@ -288,17 +298,21 @@ export default function PageCharacter() {
                 label={t('characterName')}
                 size="small"
                 sx={{ height: '100%' }}
-                InputProps={{
-                  sx: { height: '100%' },
+                slotProps={{
+                  input: {
+                    sx: { height: '100%' },
+                  },
                 }}
               />
             </Grid>
           </Grid>
           <Box
-            display="flex"
-            justifyContent="space-between"
-            alignItems="center"
-            flexWrap="wrap"
+            sx={{
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              flexWrap: 'wrap',
+            }}
           >
             <ShowingAndSortOptionSelect
               showingTextProps={showingTextProps}
@@ -325,7 +339,7 @@ export default function PageCharacter() {
       >
         <Grid container spacing={2} columns={columns}>
           {charKeysToShow.map((charKey) => (
-            <Grid item key={charKey} xs={1}>
+            <Grid key={charKey} size={1}>
               <CharacterCard
                 characterKey={charKey}
                 onClick={() => navigate(`${charKey}`)}

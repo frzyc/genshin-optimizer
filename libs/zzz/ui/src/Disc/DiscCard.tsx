@@ -32,7 +32,7 @@ import {
 } from '@mui/material'
 import type { Theme } from '@mui/system'
 import type { ReactNode } from 'react'
-import { Suspense, memo, useCallback } from 'react'
+import { memo, Suspense, useCallback } from 'react'
 import { useTranslation } from 'react-i18next'
 import { StatDisplay } from '../Character'
 import { LocationAutocomplete } from '../Character/LocationAutocomplete'
@@ -51,7 +51,7 @@ export const DiscCard = memo(function DiscCard({
 }) {
   const { database } = useDatabaseContext()
   const disc = useDisc(discId)
-  const onEditCB = useCallback(() => onEdit && onEdit(discId), [discId, onEdit])
+  const onEditCB = useCallback(() => onEdit?.(discId), [discId, onEdit])
   const onDelete = useCallback(() => {
     database.discs.remove(discId)
   }, [database.discs, discId])
@@ -191,9 +191,11 @@ export function DiscCardObj({
                         noWrap
                         variant="subtitle1"
                         align="center"
-                        fontWeight="bold"
-                        maxWidth={'100%'}
                         onClick={onShow}
+                        sx={{
+                          fontWeight: 'bold',
+                          maxWidth: '100%',
+                        }}
                       >
                         [{slotKey}] <DiscSetName setKey={setKey} />
                       </Typography>
@@ -222,7 +224,7 @@ export function DiscCardObj({
                       justifyContent: 'center',
                       overflow: 'hidden',
                       borderRadius: '50%',
-                      border: `2px solid black`,
+                      border: '2px solid black',
                     }}
                   >
                     <Box
@@ -262,11 +264,13 @@ export function DiscCardObj({
             </CardThemed>
             <Stack spacing={1} sx={{ pt: 1 }}>
               <Box
-                display="flex"
-                gap={1}
-                alignItems="center"
-                width={'100%'}
-                color={`${rarityColor[rarity]}.main`}
+                sx={{
+                  display: 'flex',
+                  gap: 1,
+                  alignItems: 'center',
+                  width: '100%',
+                  color: `${rarityColor[rarity]}.main`,
+                }}
               >
                 <Typography
                   variant="subtitle1"
@@ -302,7 +306,11 @@ export function DiscCardObj({
           </CardContent>
         </ConditionalWrapper>
 
-        <Box flexGrow={1} />
+        <Box
+          sx={{
+            flexGrow: 1,
+          }}
+        />
         <Box
           sx={{
             p: 1,
@@ -320,11 +328,13 @@ export function DiscCardObj({
             )}
           </Box>
           <Box
-            display="flex"
-            gap={1}
-            alignItems="stretch"
-            height="100%"
-            sx={{ '& .MuiButton-root': { minWidth: 0, height: '100%' } }}
+            sx={{
+              display: 'flex',
+              gap: 1,
+              alignItems: 'stretch',
+              height: '100%',
+              '& .MuiButton-root': { minWidth: 0, height: '100%' },
+            }}
           >
             {!!onEdit && (
               <BootstrapTooltip

@@ -1,12 +1,18 @@
-import { AdResponsive } from '@genshin-optimizer/common/ad'
+import {
+  AdResponsive,
+  ZO_LOOTBAR_LINK,
+  zo_lootbar_banner,
+} from '@genshin-optimizer/common/ad'
 import { CardThemed } from '@genshin-optimizer/common/ui'
 import { ZCard, ZOAdWrapper } from '@genshin-optimizer/zzz/ui'
 import DescriptionIcon from '@mui/icons-material/Description'
 import {
   Box,
+  CardActionArea,
   CardContent,
   CardHeader,
   Grid,
+  Link,
   Typography,
   useMediaQuery,
   useTheme,
@@ -29,24 +35,27 @@ export default function PageHome() {
       <Box sx={{ my: 1 }}>
         <Grid container spacing={2}>
           <Grid
-            item
-            xs={12}
-            lg={7}
-            xl={8}
             sx={{ display: 'flex', flexDirection: 'column', gap: 2 }}
+            size={{
+              xs: 12,
+              lg: 7,
+              xl: 8,
+            }}
           >
             <IntroCard />
+            <LootbarCard />
             <Roadmap />
             <ZCard>
               <PatchNotesCard />
             </ZCard>
           </Grid>
           <Grid
-            item
-            xs={12}
-            lg={5}
-            xl={4}
             sx={{ display: 'flex', flexDirection: 'column', gap: 2 }}
+            size={{
+              xs: 12,
+              lg: 5,
+              xl: 4,
+            }}
           >
             <QuickLinksCard />
             <TeamCard />
@@ -58,8 +67,16 @@ export default function PageHome() {
   // separate layout for vertical
   else
     return (
-      <Box my={1} display="flex" flexDirection="column" gap={1}>
+      <Box
+        sx={{
+          my: 1,
+          display: 'flex',
+          flexDirection: 'column',
+          gap: 1,
+        }}
+      >
         <IntroCard />
+        <LootbarCard />
         <QuickLinksCard />
         <TeamCard />
         <Roadmap />
@@ -82,7 +99,7 @@ function PatchNotesCard() {
         const release = JSON.parse(data)
         setState({ isLoaded: true, text: release.body })
       })
-      .catch((err) => console.log('Error: ' + err.message))
+      .catch((err) => console.log(`Error: ${err.message}`))
   }, [])
 
   return (
@@ -98,11 +115,31 @@ function PatchNotesCard() {
       />
       <CardContent>
         {isLoaded ? (
-          <ReactMarkdown children={text} remarkPlugins={[remarkGfm]} />
+          <ReactMarkdown remarkPlugins={[remarkGfm]}>{text}</ReactMarkdown>
         ) : (
           'Loading...'
         )}
       </CardContent>
     </CardThemed>
+  )
+}
+function LootbarCard() {
+  return (
+    <ZCard>
+      <CardActionArea
+        LinkComponent={Link}
+        href={ZO_LOOTBAR_LINK}
+        target="_blank"
+        sx={{ margin: 'auto' }}
+        aria-label="Visit Lootbar.gg for Zenless Zone Zero top-ups"
+      >
+        <Box
+          component="img"
+          alt="Lootbar.gg Banner"
+          src={zo_lootbar_banner}
+          sx={{ width: '100%', height: 'auto', marginBottom: '-7px' }}
+        />
+      </CardActionArea>
+    </ZCard>
   )
 }

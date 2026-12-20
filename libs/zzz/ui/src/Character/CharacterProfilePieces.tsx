@@ -3,12 +3,12 @@ import { range } from '@genshin-optimizer/common/util'
 import {
   characterAsset,
   rarityDefIcon,
-  specialityDefIcon,
+  specialtyDefIcon,
 } from '@genshin-optimizer/zzz/assets'
 import {
   type CharacterKey,
-  type MilestoneKey,
   getLevelString,
+  type MilestoneKey,
 } from '@genshin-optimizer/zzz/consts'
 import type { ICachedCharacter } from '@genshin-optimizer/zzz/db'
 import { getCharStat } from '@genshin-optimizer/zzz/stats'
@@ -156,9 +156,11 @@ function CoverArea({
       <Box
         src={characterAsset(characterKey, 'full')}
         component="img"
-        width="100%"
-        height="auto"
-      ></Box>
+        sx={{
+          width: '100%',
+          height: 'auto',
+        }}
+      />
     </Box>
   )
 }
@@ -178,7 +180,7 @@ function CharChip({ characterKey }: { characterKey: CharacterKey }) {
           <Box sx={{ whiteSpace: 'normal', textAlign: 'center' }}>
             <CharacterName characterKey={characterKey} />
           </Box>
-          <ImgIcon size={1.5} src={specialityDefIcon(specialty)} />
+          <ImgIcon size={1.5} src={specialtyDefIcon(specialty)} />
         </Typography>
       }
     />

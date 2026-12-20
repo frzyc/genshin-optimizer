@@ -5,12 +5,19 @@ import {
   StarsDisplay,
 } from '@genshin-optimizer/common/ui'
 import { weaponAsset } from '@genshin-optimizer/gi/assets'
-import type {
-  CharacterKey,
-  LocationCharacterKey,
+import {
+  type CharacterKey,
+  type LocationCharacterKey,
+  maxLevel,
+  maxLevelLow,
+  weaponMaxAscension,
 } from '@genshin-optimizer/gi/consts'
 import type { ICachedWeapon } from '@genshin-optimizer/gi/db'
-import { useDatabase, useWeapon } from '@genshin-optimizer/gi/db-ui'
+import {
+  CharacterContext,
+  useDatabase,
+  useWeapon,
+} from '@genshin-optimizer/gi/db-ui'
 import { getWeaponSheet } from '@genshin-optimizer/gi/sheets'
 import {
   getCharStat,
@@ -35,10 +42,11 @@ import {
 } from '@mui/material'
 import { useCallback, useContext, useMemo } from 'react'
 import { DataContext } from '../../context'
+import { useTeamData } from '../../hooks'
+import { LocationAutocomplete } from '../character'
 import { DocumentDisplay } from '../DocumentDisplay'
 import { FieldDisplayList, NodeFieldDisplay } from '../FieldDisplay'
 import { RefinementDropdown } from '../RefinementDropdown'
-import { LocationAutocomplete } from '../character'
 import { WeaponLevelSelect } from './WeaponLevelSelect'
 import { WeaponSelectionModal } from './WeaponSelectionModal'
 import {
@@ -60,7 +68,8 @@ export function WeaponEditor({
   onClose,
   extraButtons,
 }: WeaponStatsEditorCardProps) {
-  const { data } = useContext(DataContext)
+  const { teamData } = useContext(DataContext)
+  const { character } = useContext(CharacterContext)
 
   const database = useDatabase()
   const weapon = useWeapon(propWeaponId)
@@ -104,6 +113,9 @@ export function WeaponEditor({
     [weaponSheet, weapon]
   )
 
+  const newTeamData = useTeamData(0, undefined, weapon)
+  const newData = character && newTeamData?.[character.key]?.target
+
   return (
     <ModalWrapper
       open={!!propWeaponId}
@@ -115,7 +127,23 @@ export function WeaponEditor({
           ascension={ascension}
           show={showModal}
           onHide={onHideModal}
-          onSelect={(k) => weaponDispatch({ key: k })}
+          onSelect={(newKey) => {
+            // If changing from 1* or 2* max level to a 3*+ weapon, convert the max level accordingly
+            const lowStarWepAtMaxLevelChangingToHighStarWep =
+              key &&
+              !weaponHasRefinement(key) &&
+              level === maxLevelLow &&
+              weaponHasRefinement(newKey)
+            weaponDispatch({
+              key: newKey,
+              level: lowStarWepAtMaxLevelChangingToHighStarWep
+                ? maxLevel
+                : level,
+              ascension: lowStarWepAtMaxLevelChangingToHighStarWep
+                ? weaponMaxAscension[5]
+                : ascension,
+            })
+          }}
           // can only swap to a weapon of the same type
           weaponTypeFilter={weaponType}
         />
@@ -123,9 +151,19 @@ export function WeaponEditor({
           {weaponStat && weaponUIData && (
             <Grid container spacing={1.5}>
               {/* Left column */}
-              <Grid item xs={12} sm={3}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 3,
+                }}
+              >
                 <Grid container spacing={1.5}>
-                  <Grid item xs={6} sm={12}>
+                  <Grid
+                    size={{
+                      xs: 6,
+                      sm: 12,
+                    }}
+                  >
                     <Box sx={{ position: 'relative', display: 'flex' }}>
                       <Box
                         component="img"
@@ -154,7 +192,12 @@ export function WeaponEditor({
                       </IconButton>
                     </Box>
                   </Grid>
-                  <Grid item xs={6} sm={12}>
+                  <Grid
+                    size={{
+                      xs: 6,
+                      sm: 12,
+                    }}
+                  >
                     <Typography>
                       <small>{key && <WeaponDesc weaponKey={key} />}</small>
                     </Typography>
@@ -163,12 +206,19 @@ export function WeaponEditor({
               </Grid>
               {/* right column */}
               <Grid
-                item
-                xs={12}
-                sm={9}
                 sx={{ display: 'flex', flexDirection: 'column', gap: 1 }}
+                size={{
+                  xs: 12,
+                  sm: 9,
+                }}
               >
-                <Box display="flex" gap={1} flexWrap="wrap">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    gap: 1,
+                    flexWrap: 'wrap',
+                  }}
+                >
                   <ButtonGroup>
                     <Button color="info" onClick={onShowModal}>
                       {(key && <WeaponName weaponKey={key} />) ||
@@ -188,7 +238,13 @@ export function WeaponEditor({
                     </IconButton>
                   )}
                 </Box>
-                <Box display="flex" gap={1} flexWrap="wrap">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    gap: 1,
+                    flexWrap: 'wrap',
+                  }}
+                >
                   {key && (
                     <WeaponLevelSelect
                       level={level}
@@ -215,11 +271,19 @@ export function WeaponEditor({
                     />
                   )}
                 </Typography>
-                <Box display="flex" flexDirection="column" gap={1}>
+                <Box
+                  sx={{
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: 1,
+                  }}
+                >
                   <CardThemed>
                     <CardHeader
                       title={'Main Stats'}
-                      titleTypographyProps={{ variant: 'subtitle2' }}
+                      slotProps={{
+                        title: { variant: 'subtitle2' },
+                      }}
                     />
                     <Divider />
                     <FieldDisplayList>
@@ -240,8 +304,10 @@ export function WeaponEditor({
                       })}
                     </FieldDisplayList>
                   </CardThemed>
-                  {data && weaponSheet?.document && (
-                    <DocumentDisplay sections={weaponSheet.document} />
+                  {newData && weaponSheet?.document && (
+                    <DataContext.Provider value={{ data: newData, teamData }}>
+                      <DocumentDisplay sections={weaponSheet.document} />
+                    </DataContext.Provider>
                   )}
                 </Box>
               </Grid>
@@ -251,7 +317,11 @@ export function WeaponEditor({
         {footer && id && (
           <CardContent sx={{ py: 1 }}>
             <Grid container spacing={1}>
-              <Grid item flexGrow={1}>
+              <Grid
+                sx={{
+                  flexGrow: 1,
+                }}
+              >
                 <LocationAutocomplete
                   location={location}
                   setLocation={setLocation}

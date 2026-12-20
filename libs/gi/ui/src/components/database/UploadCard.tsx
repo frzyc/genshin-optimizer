@@ -18,9 +18,9 @@ import {
   CardContent,
   Divider,
   Grid,
+  styled,
   Tooltip,
   Typography,
-  styled,
 } from '@mui/material'
 import type { ChangeEventHandler, DragEventHandler } from 'react'
 import { useCallback, useContext, useMemo, useState } from 'react'
@@ -43,7 +43,8 @@ export function UploadCard({
   const [data, setdata] = useState('')
   const [filename, setfilename] = useState('')
   const [errorMsg, setErrorMsg] = useState('') // TODO localize error msg
-  const [keepNotInImport, setKeepNotInImport] = useState(false)
+  const [keepWepArtiNotInImport, setKeepWepArtiNotInImport] = useState(false)
+  const [keepCharNotInImport, setKeepCharNotInImport] = useState(true)
   const [ignoreDups, setIgnoreDups] = useState(false)
   const { importResult, importedDatabase } =
     useMemo(() => {
@@ -55,7 +56,7 @@ export function UploadCard({
           setErrorMsg('uploadCard.error.jsonParse')
           return undefined
         }
-      } catch (e) {
+      } catch (_e) {
         setErrorMsg('uploadCard.error.jsonParse')
         return undefined
       }
@@ -70,7 +71,8 @@ export function UploadCard({
         )
         const importResult = importedDatabase.importGOOD(
           parsed,
-          keepNotInImport,
+          keepWepArtiNotInImport,
+          keepCharNotInImport,
           ignoreDups
         )
         if (!importResult) {
@@ -82,7 +84,14 @@ export function UploadCard({
       }
       setErrorMsg('uploadCard.error.unknown')
       return undefined
-    }, [data, database, keepNotInImport, ignoreDups, index]) ?? {}
+    }, [
+      data,
+      database,
+      keepWepArtiNotInImport,
+      keepCharNotInImport,
+      ignoreDups,
+      index,
+    ]) ?? {}
   const reset = () => {
     setdata('')
     setfilename('')
@@ -116,7 +125,7 @@ export function UploadCard({
       </CardContent>
       <CardContent>
         <Grid container spacing={2} sx={{ mb: 1 }}>
-          <Grid item>
+          <Grid>
             <label htmlFor="icon-button-file">
               <InvisInput
                 accept=".json"
@@ -124,12 +133,21 @@ export function UploadCard({
                 type="file"
                 onChange={onUpload}
               />
-              <Button component="span" color="info" startIcon={<FileOpen />}>
+              <Button
+                component="span"
+                nativeButton={false}
+                color="info"
+                startIcon={<FileOpen />}
+              >
                 {t('uploadCard.buttons.open')}
               </Button>
             </label>
           </Grid>
-          <Grid item flexGrow={1}>
+          <Grid
+            sx={{
+              flexGrow: 1,
+            }}
+          >
             <CardThemed sx={{ px: 2, py: 1 }}>
               <Typography>
                 {filename ? (
@@ -173,9 +191,9 @@ export function UploadCard({
           <Tooltip
             title={
               <Typography>
-                {keepNotInImport
-                  ? t('uploadCard.tooltip.keepNotInImport')
-                  : t('uploadCard.tooltip.delNotInImport')}
+                {keepWepArtiNotInImport
+                  ? t('uploadCard.tooltip.keepWepArtiNotInImport')
+                  : t('uploadCard.tooltip.delWepArtiNotInImport')}
               </Typography>
             }
             placement="top"
@@ -185,13 +203,44 @@ export function UploadCard({
               <Button
                 fullWidth
                 disabled={!data}
-                color={keepNotInImport ? 'primary' : 'success'}
-                onClick={() => setKeepNotInImport(!keepNotInImport)}
+                color={keepWepArtiNotInImport ? 'primary' : 'success'}
+                onClick={() =>
+                  setKeepWepArtiNotInImport(!keepWepArtiNotInImport)
+                }
                 startIcon={
-                  keepNotInImport ? <CheckBoxOutlineBlank /> : <CheckBox />
+                  keepWepArtiNotInImport ? (
+                    <CheckBoxOutlineBlank />
+                  ) : (
+                    <CheckBox />
+                  )
                 }
               >
-                {t('uploadCard.buttons.delNotInImport')}
+                {t('uploadCard.buttons.delWepArtiNotInImport')}
+              </Button>
+            </Box>
+          </Tooltip>
+          <Tooltip
+            title={
+              <Typography>
+                {keepCharNotInImport
+                  ? t('uploadCard.tooltip.keepCharNotInImport')
+                  : t('uploadCard.tooltip.delCharNotInImport')}
+              </Typography>
+            }
+            placement="top"
+            arrow
+          >
+            <Box sx={{ flexGrow: 1, flexBasis: '10em' }}>
+              <Button
+                fullWidth
+                disabled={!data}
+                color={keepCharNotInImport ? 'primary' : 'success'}
+                onClick={() => setKeepCharNotInImport(!keepCharNotInImport)}
+                startIcon={
+                  keepCharNotInImport ? <CheckBoxOutlineBlank /> : <CheckBox />
+                }
+              >
+                {t('uploadCard.buttons.delCharNotInImport')}
               </Button>
             </Box>
           </Tooltip>
@@ -257,22 +306,34 @@ function GOODUploadInfo({
       <Divider />
       <CardContent>
         <Grid container spacing={2}>
-          <Grid container item spacing={2}>
-            <Grid item flexGrow={1}>
+          <Grid container spacing={2}>
+            <Grid
+              sx={{
+                flexGrow: 1,
+              }}
+            >
               <MergeResult
                 result={artifacts}
                 dbTotal={importedDatabase.arts.values.length}
                 type="arts"
               />
             </Grid>
-            <Grid item flexGrow={1}>
+            <Grid
+              sx={{
+                flexGrow: 1,
+              }}
+            >
               <MergeResult
                 result={weapons}
                 dbTotal={importedDatabase.weapons.values.length}
                 type="weapons"
               />
             </Grid>
-            <Grid item flexGrow={1}>
+            <Grid
+              sx={{
+                flexGrow: 1,
+              }}
+            >
               <MergeResult
                 result={characters}
                 dbTotal={importedDatabase.chars.values.length}
@@ -280,29 +341,45 @@ function GOODUploadInfo({
               />
             </Grid>
           </Grid>
-          <Grid container item spacing={2}>
-            <Grid item flexGrow={1}>
+          <Grid container spacing={2}>
+            <Grid
+              sx={{
+                flexGrow: 1,
+              }}
+            >
               <MergeResult
                 result={teams}
                 dbTotal={importedDatabase.teams.values.length}
                 type="teams"
               />
             </Grid>
-            <Grid item flexGrow={1}>
+            <Grid
+              sx={{
+                flexGrow: 1,
+              }}
+            >
               <MergeResult
                 result={teamChars}
                 dbTotal={importedDatabase.teamChars.values.length}
                 type="loadouts"
               />
             </Grid>
-            <Grid item flexGrow={1}>
+            <Grid
+              sx={{
+                flexGrow: 1,
+              }}
+            >
               <MergeResult
                 result={builds}
                 dbTotal={importedDatabase.builds.entries.length}
                 type="builds"
               />
             </Grid>
-            <Grid item flexGrow={1}>
+            <Grid
+              sx={{
+                flexGrow: 1,
+              }}
+            >
               <MergeResult
                 result={buildTcs}
                 dbTotal={importedDatabase.buildTcs.entries.length}
@@ -355,7 +432,11 @@ function MergeResult({
         )}
         {/* <Typography><Trans t={t} i18nKey="count.updated" /> <strong>{result.update.length}</strong></Typography> */}
         {'remove' in result && !!result.remove.length && (
-          <Typography color="warning.main">
+          <Typography
+            sx={{
+              color: 'warning.main',
+            }}
+          >
             <Trans t={t} i18nKey="count.removed" />{' '}
             <strong>{result.remove.length}</strong>
           </Typography>
@@ -377,7 +458,11 @@ function MergeResult({
         </Typography>
         {'invalid' in result && !!result.invalid?.length && (
           <div>
-            <Typography color="error.main">
+            <Typography
+              sx={{
+                color: 'error.main',
+              }}
+            >
               <Trans t={t} i18nKey="count.invalid" />{' '}
               <strong>{result.invalid.length}</strong> / {total}
             </Typography>

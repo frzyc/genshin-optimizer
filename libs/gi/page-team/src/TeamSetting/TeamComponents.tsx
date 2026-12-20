@@ -17,9 +17,9 @@ import {
 } from '@genshin-optimizer/gi/db-ui'
 import type { CharacterSheet } from '@genshin-optimizer/gi/sheets'
 import {
-  MoonsignConditionalSection,
   dataSetEffects,
   getArtSheet,
+  MoonsignConditionalSection,
 } from '@genshin-optimizer/gi/sheets'
 import { getCharEle, getCharStat } from '@genshin-optimizer/gi/stats'
 import type { dataContextObj } from '@genshin-optimizer/gi/ui'
@@ -179,6 +179,7 @@ export function TeammateDisplay({
             >
               <CardActionArea
                 component={Link}
+                nativeButton={false}
                 to={`${characterKey}`}
                 onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
               >

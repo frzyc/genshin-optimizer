@@ -24,7 +24,7 @@ import {
   artSlotMainKeys,
 } from '@genshin-optimizer/gi/consts'
 import type { ICachedArtifact } from '@genshin-optimizer/gi/db'
-import { cachedArtifact, validateArtifact } from '@genshin-optimizer/gi/db'
+import { cachedArtifact } from '@genshin-optimizer/gi/db'
 import { useDatabase } from '@genshin-optimizer/gi/db-ui'
 import type { IArtifact, ISubstat } from '@genshin-optimizer/gi/good'
 import { getArtSetStat } from '@genshin-optimizer/gi/stats'
@@ -61,8 +61,8 @@ import {
   MenuItem,
   Skeleton,
   Stack,
-  Typography,
   styled,
+  Typography,
   useMediaQuery,
   useTheme,
 } from '@mui/material'
@@ -88,134 +88,13 @@ import {
   ArtifactStatWithUnit,
 } from '../ArtifactStatKeyDisplay'
 import { ArtifactSetSlotName } from '../ArtifactTrans'
+import { artifactReducer } from './ArtifactReducer'
 import { textsFromImage } from './ScanningUtil'
 import { SubstatEfficiencyDisplayCard } from './SubstatEfficiencyDisplayCard'
 import { SubstatInput } from './SubstatInput'
 import { UploadExplainationModal } from './UploadExplainationModal'
 
 const allSubstatFilter = new Set(allSubstatKeys)
-type ResetMessage = { type: 'reset' }
-type SubstatMessage = { type: 'substat'; index: number; substat: ISubstat }
-type UnactivatedSubstatMessage = {
-  type: 'unactivatedSubstat'
-  index: number
-  substat: ISubstat
-}
-type OverwriteMessage = { type: 'overwrite'; artifact: IArtifact }
-type UpdateMessage = { type: 'update'; artifact: Partial<IArtifact> }
-type Message =
-  | ResetMessage
-  | SubstatMessage
-  | OverwriteMessage
-  | UpdateMessage
-  | UnactivatedSubstatMessage
-function artifactReducer(
-  state: IArtifact | undefined,
-  action: Message
-): IArtifact | undefined {
-  const handle = () => {
-    switch (action.type) {
-      case 'reset':
-        return undefined
-      case 'substat': {
-        const { index, substat } = action
-        const oldIndex = substat.key
-          ? state!.substats.findIndex((current) => current.key === substat.key)
-          : -1
-
-        if (oldIndex === -1 || oldIndex === index)
-          state!.substats[index] = substat
-        // Already in used, swap the items instead
-        else
-          [state!.substats[index], state!.substats[oldIndex]] = [
-            state!.substats[oldIndex],
-            state!.substats[index],
-          ]
-
-        // Reset unactivated substat data if it exists
-        if (
-          state!.unactivatedSubstats?.length &&
-          state!.unactivatedSubstats[0].key
-        ) {
-          state!.unactivatedSubstats = []
-        }
-        return { ...state! }
-      }
-      case 'unactivatedSubstat': {
-        if (!state?.unactivatedSubstats) {
-          return { ...state! }
-        }
-
-        const { index, substat } = action
-        const findSubstatIndex = (
-          substats: typeof state.substats,
-          key: string
-        ) => substats.findIndex((current) => current.key === key)
-        const oldActivatedIndex = substat.key
-          ? findSubstatIndex(state.substats, substat.key)
-          : -1
-        const unactivatedIndex = substat.key
-          ? findSubstatIndex(state.unactivatedSubstats, substat.key)
-          : -1
-        const oldUnactivatedIndex =
-          unactivatedIndex !== -1 ? unactivatedIndex + 3 : -1
-        const activeSubstat = state.substats[3].key
-          ? state.substats[3]
-          : substat
-
-        // Allow swapping of substats between unactivated and activated
-        if (index === 3) {
-          // check if unactivated stat needs to swap with activated stat
-          if (oldUnactivatedIndex === -1 || oldUnactivatedIndex === index) {
-            if (
-              oldActivatedIndex !== -1 &&
-              oldUnactivatedIndex !== oldActivatedIndex
-            ) {
-              const tempStat = state!.unactivatedSubstats[0]
-              state!.unactivatedSubstats[0] = state!.substats[oldActivatedIndex]
-              state!.substats[oldActivatedIndex] = tempStat
-            } else {
-              state!.unactivatedSubstats[0] = activeSubstat
-            }
-          }
-        } else {
-          // check if activated stat needs to swap with unactivated stat
-          if (oldActivatedIndex === -1 || oldActivatedIndex === index) {
-            if (
-              oldUnactivatedIndex !== -1 &&
-              oldUnactivatedIndex !== oldActivatedIndex
-            ) {
-              const tempStat = state!.substats[index]
-              state!.substats[index] = state!.unactivatedSubstats[0]
-              state!.unactivatedSubstats[0] = tempStat
-            } else {
-              state!.substats[index] = activeSubstat
-            }
-          } else {
-            // swap between activated stats
-            const tempStat = state!.substats[index]
-            state!.substats[index] = state!.substats[oldActivatedIndex]
-            state!.substats[oldActivatedIndex] = tempStat
-          }
-        }
-
-        // Reset activated substat
-        if (state.substats[3].key) {
-          state.substats[3] = { key: '', value: 0 }
-        }
-
-        return { ...state! }
-      }
-      case 'overwrite':
-        return action.artifact
-      case 'update':
-        return { ...state!, ...action.artifact }
-    }
-  }
-  const art = handle()
-  if (!art) return art
-  return validateArtifact(art, true)
-}
 
 const InputInvis = styled('input')({
   display: 'none',
@@ -254,7 +133,6 @@ export function ArtifactEditor({
   )
   const queue = queueRef.current
   const { t } = useTranslation('artifact')
-  const [isUnactivatedSubstat, setIsUnactivatedSubstat] = useState(false)
 
   const database = useDatabase()
 
@@ -329,7 +207,6 @@ export function ArtifactEditor({
   const artStat = artifact && getArtSetStat(artifact.setKey)
   const reset = useCallback(() => {
     cancelEdit?.()
-    setIsUnactivatedSubstat(false)
     artifactDispatch({ type: 'reset' })
     setScannedData(undefined)
   }, [cancelEdit, artifactDispatch])
@@ -391,6 +268,12 @@ export function ArtifactEditor({
     (index: number, substat: ISubstat, isUnactivatedSubstat: boolean) => {
       const type = isUnactivatedSubstat ? 'unactivatedSubstat' : 'substat'
       artifactDispatch({ type: type, index, substat })
+    },
+    [artifactDispatch]
+  )
+  const setInitialSubstatValue = useCallback(
+    (index: number, value?: number) => {
+      artifactDispatch({ type: 'initialValue', index, value })
     },
     [artifactDispatch]
   )
@@ -515,19 +398,8 @@ export function ArtifactEditor({
     substat: ISubstat,
     isChecked: boolean
   ) => {
-    setIsUnactivatedSubstat(isChecked)
     setSubstat(index, substat, isChecked)
   }
-
-  useEffect(() => {
-    if (level >= 4) {
-      setIsUnactivatedSubstat(false)
-    }
-
-    if (artifactIdToEdit && artifact?.unactivatedSubstats?.[0]?.key) {
-      setIsUnactivatedSubstat(true)
-    }
-  }, [artifact?.unactivatedSubstats, artifactIdToEdit, level])
 
   const removeId = (artifactIdToEdit !== 'new' && artifactIdToEdit) || old?.id
   return (
@@ -552,7 +424,14 @@ export function ArtifactEditor({
         <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 1 }}>
           <Grid container spacing={1} columns={{ xs: 1, md: 2 }}>
             {/* Left column */}
-            <Grid item xs={1} display="flex" flexDirection="column" gap={1}>
+            <Grid
+              size={1}
+              sx={{
+                display: 'flex',
+                flexDirection: 'column',
+                gap: 1,
+              }}
+            >
               {/* set & rarity */}
               <Box sx={{ display: 'flex', gap: 1 }}>
                 {/* Artifact Set */}
@@ -575,7 +454,12 @@ export function ArtifactEditor({
               </Box>
 
               {/* level */}
-              <Box component="div" display="flex">
+              <Box
+                component="div"
+                sx={{
+                  display: 'flex',
+                }}
+              >
                 <CustomNumberTextField
                   id="filled-basic"
                   label={t('editor.level')}
@@ -618,7 +502,12 @@ export function ArtifactEditor({
               </Box>
 
               {/* slot */}
-              <Box component="div" display="flex">
+              <Box
+                component="div"
+                sx={{
+                  display: 'flex',
+                }}
+              >
                 <ArtifactSlotDropdown
                   disabled={
                     disableEditSlot ||
@@ -632,7 +521,11 @@ export function ArtifactEditor({
                 />
                 <CardThemed bgt="light" sx={{ p: 1, ml: 1, flexGrow: 1 }}>
                   <Suspense fallback={<Skeleton width="60%" />}>
-                    <Typography color="text.secondary">
+                    <Typography
+                      sx={{
+                        color: 'text.secondary',
+                      }}
+                    >
                       {artifact ? (
                         <span>
                           <ImgIcon
@@ -658,9 +551,11 @@ export function ArtifactEditor({
               {/* main stat */}
               <Box
                 component="div"
-                display="flex"
-                gap={1}
                 data-testid="main-stat"
+                sx={{
+                  display: 'flex',
+                  gap: 1,
+                }}
               >
                 <DropdownButton
                   startIcon={
@@ -692,7 +587,11 @@ export function ArtifactEditor({
                   ))}
                 </DropdownButton>
                 <CardThemed bgt="light" sx={{ p: 1, flexGrow: 1 }}>
-                  <Typography color="text.secondary">
+                  <Typography
+                    sx={{
+                      color: 'text.secondary',
+                    }}
+                  >
                     {artifact
                       ? getMainStatDisplayStr(
                           artifact.mainStatKey,
@@ -738,8 +637,18 @@ export function ArtifactEditor({
                   >
                     {/* TODO: artifactDispatch not overwrite */}
                     <Suspense fallback={<Skeleton width="100%" height="100" />}>
-                      <Grid container spacing={1} alignItems="center">
-                        <Grid item flexGrow={1}>
+                      <Grid
+                        container
+                        spacing={1}
+                        sx={{
+                          alignItems: 'center',
+                        }}
+                      >
+                        <Grid
+                          sx={{
+                            flexGrow: 1,
+                          }}
+                        >
                           <label htmlFor="contained-button-file">
                             <InputInvis
                               accept="image/*"
@@ -750,6 +659,7 @@ export function ArtifactEditor({
                             />
                             <Button
                               component="span"
+                              nativeButton={false}
                               startIcon={<PhotoCamera />}
                             >
                               {t('editor.uploadBtn')}
@@ -759,11 +669,11 @@ export function ArtifactEditor({
                           </label>
                         </Grid>
                         {shouldShowDevComponents && debugImgs && (
-                          <Grid item>
+                          <Grid>
                             <DebugModal imgs={debugImgs} />
                           </Grid>
                         )}
-                        <Grid item>
+                        <Grid>
                           <Button
                             color="info"
                             sx={{ px: 2, minWidth: 0 }}
@@ -775,17 +685,24 @@ export function ArtifactEditor({
                       </Grid>
 
                       {imageURL && (
-                        <Box display="flex" justifyContent="center">
+                        <Box
+                          sx={{
+                            display: 'flex',
+                            justifyContent: 'center',
+                          }}
+                        >
                           <Box
                             component="img"
                             src={imageURL}
-                            width="100%"
-                            maxWidth={350}
-                            height="auto"
                             alt={
                               fileName ||
                               'Screenshot to parse for artifact values'
                             }
+                            sx={{
+                              width: '100%',
+                              maxWidth: 350,
+                              height: 'auto',
+                            }}
                           />
                         </Box>
                       )}
@@ -800,7 +717,12 @@ export function ArtifactEditor({
                       )}
                       {!!queueTotal && (
                         <CardThemed sx={{ pl: 2 }}>
-                          <Box display="flex" alignItems="center">
+                          <Box
+                            sx={{
+                              display: 'flex',
+                              alignItems: 'center',
+                            }}
+                          >
                             {!!scanningNum && <CircularProgress size="1em" />}
                             <Typography sx={{ flexGrow: 1, ml: 1 }}>
                               <span>
@@ -826,7 +748,14 @@ export function ArtifactEditor({
               )}
             </Grid>
             {/* Right column */}
-            <Grid item xs={1} display="flex" flexDirection="column" gap={1}>
+            <Grid
+              size={1}
+              sx={{
+                display: 'flex',
+                flexDirection: 'column',
+                gap: 1,
+              }}
+            >
               {/* substat selections */}
               {[0, 1, 2, 3].map((index) => (
                 <SubstatInput
@@ -834,8 +763,8 @@ export function ArtifactEditor({
                   index={index}
                   artifact={cArtifact}
                   setSubstat={setSubstat}
+                  setInitialSubstatValue={setInitialSubstatValue}
                   onChange={handleChange}
-                  isUnactivatedSubstat={isUnactivatedSubstat}
                 />
               ))}
               {texts && (
@@ -860,13 +789,21 @@ export function ArtifactEditor({
           {/* Duplicate/Updated/Edit UI */}
           {old && (
             <Grid container sx={{ justifyContent: 'space-around' }} spacing={1}>
-              <Grid item xs={12} md={5.5} lg={4}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 5.5,
+                  lg: 4,
+                }}
+              >
                 <CardThemed bgt="light">
                   <Typography
-                    sx={{ textAlign: 'center' }}
-                    py={1}
                     variant="h6"
-                    color="text.secondary"
+                    sx={{
+                      py: 1,
+                      color: 'text.secondary',
+                      textAlign: 'center',
+                    }}
                   >
                     {oldType !== 'edit'
                       ? oldType === 'duplicate'
@@ -879,24 +816,35 @@ export function ArtifactEditor({
               </Grid>
               {grmd && (
                 <Grid
-                  item
-                  md={1}
-                  display="flex"
-                  alignItems="center"
-                  justifyContent="center"
+                  size={{
+                    md: 1,
+                  }}
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                  }}
                 >
                   <CardThemed bgt="light" sx={{ display: 'flex' }}>
                     <ChevronRight sx={{ fontSize: 40 }} />
                   </CardThemed>
                 </Grid>
               )}
-              <Grid item xs={12} md={5.5} lg={4}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 5.5,
+                  lg: 4,
+                }}
+              >
                 <CardThemed bgt="light">
                   <Typography
-                    sx={{ textAlign: 'center' }}
-                    py={1}
                     variant="h6"
-                    color="text.secondary"
+                    sx={{
+                      py: 1,
+                      color: 'text.secondary',
+                      textAlign: 'center',
+                    }}
                   >
                     {t('editor.preview')}
                   </Typography>
@@ -915,7 +863,12 @@ export function ArtifactEditor({
             </Alert>
           )}
           {/* Buttons */}
-          <Box display="flex" gap={2}>
+          <Box
+            sx={{
+              display: 'flex',
+              gap: 2,
+            }}
+          >
             {oldType === 'edit' ? (
               <Button
                 startIcon={<Add />}
@@ -1026,7 +979,13 @@ function DebugModal({ imgs }: { imgs: Record<string, string> }) {
               {Object.entries(imgs).map(([key, url]) => (
                 <Box key={key}>
                   <Typography>{key}</Typography>
-                  <Box component="img" src={url} maxWidth="100%" />
+                  <Box
+                    component="img"
+                    src={url}
+                    sx={{
+                      maxWidth: '100%',
+                    }}
+                  />
                 </Box>
               ))}
             </Stack>

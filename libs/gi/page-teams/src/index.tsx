@@ -15,7 +15,10 @@ import {
 } from '@genshin-optimizer/common/ui'
 import { filterFunction, sortFunction } from '@genshin-optimizer/common/util'
 import type { TeamSortKey } from '@genshin-optimizer/gi/db'
-import { teamSortKeys } from '@genshin-optimizer/gi/db'
+import {
+  teamSortKeys,
+  validateCustomMultiTarget,
+} from '@genshin-optimizer/gi/db'
 import { useDatabase } from '@genshin-optimizer/gi/db-ui'
 import { CharacterMultiAutocomplete, TeamCard } from '@genshin-optimizer/gi/ui'
 import AddIcon from '@mui/icons-material/Add'
@@ -71,11 +74,15 @@ export default function PageTeams() {
   const importData = () => {
     try {
       const dataObj = JSON.parse(data)
+      if (validateCustomMultiTarget(dataObj)) {
+        window.alert(t('importForm.error.multiOpt'))
+        return
+      }
       if (!database.teams.import(dataObj))
         window.alert(t('importForm.error.verifi'))
       onHideImport()
     } catch (e) {
-      window.alert(t('importForm.error.import') + `\n${e}`)
+      window.alert(`${t('importForm.error.import')}\n${e}`)
 
       return
     }
@@ -144,10 +151,22 @@ export default function PageTeams() {
   }
 
   return (
-    <Box display="flex" flexDirection="column" gap={1}>
+    <Box
+      sx={{
+        display: 'flex',
+        flexDirection: 'column',
+        gap: 1,
+      }}
+    >
       <CardThemed>
         <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 1 }}>
-          <Box display="flex" gap={1} alignItems="stretch">
+          <Box
+            sx={{
+              display: 'flex',
+              gap: 1,
+              alignItems: 'stretch',
+            }}
+          >
             <CharacterMultiAutocomplete
               teamIds={filteredTeamIds}
               charKeys={charKeys}
@@ -163,16 +182,20 @@ export default function PageTeams() {
               label={t('searchLabel.team')}
               // size="small"
               sx={{ height: '100%', flexGrow: 1 }}
-              InputProps={{
-                sx: { height: '100%' },
+              slotProps={{
+                input: {
+                  sx: { height: '100%' },
+                },
               }}
             />
           </Box>
           <Box
-            display="flex"
-            justifyContent="space-between"
-            alignItems="center"
-            flexWrap="wrap"
+            sx={{
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              flexWrap: 'wrap',
+            }}
           >
             <ShowingAndSortOptionSelect
               showingTextProps={showingTextProps}
@@ -232,7 +255,7 @@ export default function PageTeams() {
       >
         <Grid container spacing={2} columns={columns}>
           {TeamIdsToShow.map((tid) => (
-            <Grid item xs={1} key={tid}>
+            <Grid key={tid} size={1}>
               <Suspense
                 fallback={
                   <Skeleton variant="rectangular" width="100%" height={150} />

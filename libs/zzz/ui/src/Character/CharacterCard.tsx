@@ -2,12 +2,12 @@ import { ConditionalWrapper, ImgIcon } from '@genshin-optimizer/common/ui'
 import {
   commonDefIcon,
   rarityDefIcon,
-  specialityDefIcon,
+  specialtyDefIcon,
 } from '@genshin-optimizer/zzz/assets'
 import {
+  allSkillKeys,
   type CharacterKey,
   type MilestoneKey,
-  allSkillKeys,
   milestoneMaxLevel,
 } from '@genshin-optimizer/zzz/consts'
 import { useCharacter } from '@genshin-optimizer/zzz/db-ui'
@@ -15,7 +15,7 @@ import type { CharacterDatum } from '@genshin-optimizer/zzz/stats'
 import { getCharStat } from '@genshin-optimizer/zzz/stats'
 import { ElementIcon } from '@genshin-optimizer/zzz/svgicons'
 import { Badge, CardActionArea, Typography } from '@mui/material'
-import type { Variant } from '@mui/material/styles/createTypography'
+import type { TypographyVariant as Variant } from '@mui/material/styles'
 import { Box } from '@mui/system'
 import type { ReactNode } from 'react'
 import { useCallback } from 'react'
@@ -146,11 +146,13 @@ function CharImage({
       <Box
         src={`${CHARACTER_IMAGE_URL_BASE}${id}.png`}
         component="img"
-        width={charCardConfig.charImgWidth}
-        height="auto"
-        position="relative"
-        zIndex="2"
-      ></Box>
+        sx={{
+          width: charCardConfig.charImgWidth,
+          height: 'auto',
+          position: 'relative',
+          zIndex: '2',
+        }}
+      />
     </Box>
   )
 }
@@ -188,8 +190,8 @@ function CharInformation({
         }}
       >
         <Box
-          gap={1}
           sx={{
+            gap: 1,
             display: 'flex',
             alignItems: 'center',
           }}
@@ -220,7 +222,7 @@ function CharInformation({
           />
           <ImgIcon
             size={charCardConfig.iconsSize}
-            src={specialityDefIcon(specialty)}
+            src={specialtyDefIcon(specialty)}
           />
           {!charCardConfig.isEditing ? (
             <Typography
@@ -268,8 +270,8 @@ function CharInformation({
               </Typography>
             </Box>
             <Box
-              gap={1.5}
               sx={{
+                gap: 1.5,
                 display: 'flex',
                 alignItems: 'center',
               }}

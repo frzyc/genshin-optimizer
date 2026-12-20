@@ -8,7 +8,7 @@ import {
 import { bulkCatTotal, handleMultiSelect } from '@genshin-optimizer/common/util'
 import {
   allLocationKeys,
-  allSpecialityKeys,
+  allSpecialtyKeys,
   allWengineRarityKeys,
 } from '@genshin-optimizer/zzz/consts'
 import { useDatabaseContext } from '@genshin-optimizer/zzz/db-ui'
@@ -54,7 +54,7 @@ export default function WengineFilter({
   const { database } = useDatabaseContext()
   const state = useDataEntryBase(database.displayWengine)
 
-  const { speciality, rarity, locked, showEquipped, showInventory, locations } =
+  const { specialty, rarity, locked, showEquipped, showInventory, locations } =
     state
 
   const {
@@ -68,7 +68,7 @@ export default function WengineFilter({
       lockedTotal: ['locked', 'unlocked'],
       equippedTotal: ['equipped', 'unequipped'],
       locationTotal: [...allLocationKeys, ''],
-      wengineTotals: [...allSpecialityKeys],
+      wengineTotals: [...allSpecialtyKeys],
       wengineRarityTotals: [...allWengineRarityKeys],
     } as const
     return bulkCatTotal(catKeys, (ctMap) =>
@@ -76,18 +76,18 @@ export default function WengineFilter({
         const location = wengine.location
         const lock = wengine.lock ? 'locked' : 'unlocked'
         const equipped = location ? 'equipped' : 'unequipped'
-        const speciality = getWengineStat(wengine.key).type
+        const specialty = getWengineStat(wengine.key).type
         const rarity = getWengineStat(wengine.key).rarity
         ctMap['lockedTotal'][lock].total++
         ctMap['equippedTotal'][equipped].total++
         ctMap['locationTotal'][location].total++
-        ctMap['wengineTotals'][speciality].total++
+        ctMap['wengineTotals'][specialty].total++
         if (rarity) ctMap['wengineRarityTotals'][rarity].total++
         if (wengineIds.includes(id)) {
           ctMap['lockedTotal'][lock].current++
           ctMap['equippedTotal'][equipped].current++
           ctMap['locationTotal'][location].current++
-          ctMap['wengineTotals'][speciality].current++
+          ctMap['wengineTotals'][specialty].current++
           if (rarity) ctMap['wengineRarityTotals'][rarity].current++
         }
       })
@@ -98,21 +98,22 @@ export default function WengineFilter({
     <CardThemed>
       <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 1 }}>
         <Grid container>
-          <Grid item>
+          <Grid>
             <Typography variant="h6">{t('wengineFilterTitle')}</Typography>
           </Grid>
           <Grid
-            item
-            flexGrow={1}
-            display="flex"
-            justifyContent="center"
-            alignItems="center"
+            sx={{
+              flexGrow: 1,
+              display: 'flex',
+              justifyContent: 'center',
+              alignItems: 'center',
+            }}
           >
             <Typography>
               <strong>{numShowing}</strong> / {total}
             </Typography>
           </Grid>
-          <Grid item>
+          <Grid>
             <Button
               size="small"
               color="error"
@@ -125,17 +126,26 @@ export default function WengineFilter({
         </Grid>
         <Box>
           <Grid container spacing={1}>
-            <Grid item xs={12} md={6} display="flex" flexDirection="column">
+            <Grid
+              size={{
+                xs: 12,
+                md: 6,
+              }}
+              sx={{
+                display: 'flex',
+                flexDirection: 'column',
+              }}
+            >
               <Trans t={t} i18nKey="subheadings.general" />
               <Stack spacing={1}>
                 <Divider sx={{ bgcolor: theme.palette.contentNormal.light }} />
 
                 <WengineToggle
                   fullWidth
-                  onChange={(speciality) =>
-                    database.displayWengine.set({ speciality })
+                  onChange={(specialty) =>
+                    database.displayWengine.set({ specialty })
                   }
-                  value={speciality}
+                  value={specialty}
                   totals={wengineTotals}
                   size="small"
                 />
@@ -150,12 +160,15 @@ export default function WengineFilter({
               </Stack>
             </Grid>
             <Grid
-              item
-              xs={12}
-              md={6}
-              display="flex"
-              flexDirection="column"
-              gap={1}
+              size={{
+                xs: 12,
+                md: 6,
+              }}
+              sx={{
+                display: 'flex',
+                flexDirection: 'column',
+                gap: 1,
+              }}
             >
               <Box>
                 <Trans t={t} i18nKey="subheadings.inventory" />
@@ -217,7 +230,12 @@ export default function WengineFilter({
                     />
                   </Button>
                 </Stack>
-                <Stack spacing={1.5} pt={1.5}>
+                <Stack
+                  spacing={1.5}
+                  sx={{
+                    pt: 1.5,
+                  }}
+                >
                   <Suspense fallback={null}>
                     <BootstrapTooltip
                       title={showEquipped ? t('locationsTooltip') : ''}

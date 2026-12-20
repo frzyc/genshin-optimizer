@@ -23,7 +23,7 @@ export default function ResinCounter() {
     database.displayTool.get()
   )
   useEffect(
-    () => database.displayTool.follow((r, s) => setState(s)),
+    () => database.displayTool.follow((_r, s) => setState(s)),
     [database]
   )
   const resinIncrement = useRef(undefined as undefined | NodeJS.Timeout)
@@ -39,10 +39,11 @@ export default function ResinCounter() {
       )
     database.displayTool.set({
       resin: newResin,
-      resinDate: new Date().getTime(),
+      resinDate: Date.now(),
     })
   }
 
+  // biome-ignore lint/correctness/useExhaustiveDependencies: Don't need all deps
   useEffect(() => {
     if (resin < RESIN_MAX) {
       const now = Date.now()
@@ -61,7 +62,6 @@ export default function ResinCounter() {
         )
     }
     return () => resinIncrement.current && clearTimeout(resinIncrement.current)
-    // eslint-disable-next-line
   }, [])
 
   const nextResinDateNum =
@@ -77,7 +77,7 @@ export default function ResinCounter() {
 
   const handleResinChange = (val: string) => {
     const MAX_ORIGINAL_RESIN = 2000
-    const newResin = parseInt(val)
+    const newResin = Number.parseInt(val)
     if (newResin >= 0 && newResin <= MAX_ORIGINAL_RESIN) {
       setResin(newResin)
     }
@@ -86,17 +86,17 @@ export default function ResinCounter() {
   return (
     <CardThemed>
       <Grid container sx={{ px: 2, py: 1 }} spacing={2}>
-        <Grid item>
+        <Grid>
           <ImgIcon src={imgAssets.resin.fragile} size={2} />
         </Grid>
-        <Grid item>
+        <Grid>
           <Typography variant="h6">Resin Counter</Typography>
         </Grid>
       </Grid>
       <Divider />
       <CardContent>
         <Grid container spacing={2}>
-          <Grid item>
+          <Grid>
             <Typography variant="h2">
               <ImgIcon src={imgAssets.resin.fragile} />
               <InputBase
@@ -109,12 +109,17 @@ export default function ResinCounter() {
               <span>/{RESIN_MAX}</span>
             </Typography>
           </Grid>
-          <Grid item flexGrow={1}>
+          <Grid
+            sx={{
+              flexGrow: 1,
+            }}
+          >
             <ButtonGroup fullWidth>
               {RESIN_COUNTER_VALUES.map((rcv) => {
                 if (rcv === 0) {
                   return (
                     <Button
+                      key={rcv}
                       onClick={() => setResin(rcv)}
                       disabled={resin === 0}
                     >
@@ -125,6 +130,7 @@ export default function ResinCounter() {
                 if (rcv === RESIN_MAX) {
                   return (
                     <Button
+                      key={rcv}
                       onClick={() => setResin(RESIN_MAX)}
                       disabled={resin >= RESIN_MAX}
                     >
@@ -135,6 +141,7 @@ export default function ResinCounter() {
                 if (rcv > 0) {
                   return (
                     <Button
+                      key={rcv}
                       onClick={() => setResin(resin + rcv)}
                       disabled={resin >= RESIN_MAX}
                     >
@@ -145,6 +152,7 @@ export default function ResinCounter() {
 
                 return (
                   <Button
+                    key={rcv}
                     onClick={() => setResin(resin + rcv)}
                     disabled={resin < Math.abs(rcv)}
                   >
@@ -169,7 +177,7 @@ export default function ResinCounter() {
               )}
             </Typography>
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Typography variant="caption">
               Because we do not provide a mechanism to synchronize resin time,
               actual resin recharge time might be as much as 8 minutes earlier

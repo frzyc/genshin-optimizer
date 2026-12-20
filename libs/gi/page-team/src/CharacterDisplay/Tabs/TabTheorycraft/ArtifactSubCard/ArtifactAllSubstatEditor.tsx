@@ -84,10 +84,12 @@ export function ArtifactAllSubstatEditor({
 
   return (
     <Box
-      display="flex"
-      gap={1}
-      justifyContent="space-between"
-      alignItems="center"
+      sx={{
+        display: 'flex',
+        gap: 1,
+        justifyContent: 'space-between',
+        alignItems: 'center',
+      }}
     >
       <CardThemed
         sx={{
@@ -108,28 +110,30 @@ export function ArtifactAllSubstatEditor({
           step={1}
           marks
           valueLabelDisplay="auto"
-          onChange={(e, v) => setRolls([v as number])}
-          onChangeCommitted={(e, v) => setRolls([v as number])}
+          onChange={(_e, v) => setRolls([v as number])}
+          onChangeCommitted={(_e, v) => setRolls([v as number])}
           disabled={disabled}
         />
       </CardThemed>
       <NumberInputLazy
-        value={parseFloat((rolls ?? 0).toFixed(2))}
+        value={Number.parseFloat((rolls ?? 0).toFixed(2))}
         float
         onChange={(v) => v !== undefined && setRolls([v])}
         color={rolls && invalid ? 'warning' : 'primary'}
         size="small"
-        inputProps={{
-          sx: { textAlign: 'right', width: '1.5em' },
-          min: 0,
-          max: 99,
-        }}
-        InputProps={{
-          startAdornment: (
-            <Box sx={{ whiteSpace: 'nowrap' }}>
-              {t('tabTheorycraft.all.rolls')}
-            </Box>
-          ),
+        slotProps={{
+          htmlInput: {
+            sx: { textAlign: 'right', width: '1.5em' },
+            min: 0,
+            max: 99,
+          },
+          input: {
+            startAdornment: (
+              <Box sx={{ whiteSpace: 'nowrap' }}>
+                {t('tabTheorycraft.all.rolls')}
+              </Box>
+            ),
+          },
         }}
         focused
       />
@@ -138,17 +142,19 @@ export function ArtifactAllSubstatEditor({
         onChange={(v) => v !== undefined && setMaxSubstat([v])}
         color={(maxSubstat ?? 0) > maxRollsPerSub ? 'warning' : 'primary'}
         size="small"
-        inputProps={{
-          sx: { textAlign: 'right', width: '1.5em' },
-          min: 0,
-          max: 99,
-        }}
-        InputProps={{
-          startAdornment: (
-            <Box sx={{ whiteSpace: 'nowrap' }}>
-              {t('tabTheorycraft.all.max')}
-            </Box>
-          ),
+        slotProps={{
+          htmlInput: {
+            sx: { textAlign: 'right', width: '1.5em' },
+            min: 0,
+            max: 99,
+          },
+          input: {
+            startAdornment: (
+              <Box sx={{ whiteSpace: 'nowrap' }}>
+                {t('tabTheorycraft.all.max')}
+              </Box>
+            ),
+          },
         }}
         focused
       />
