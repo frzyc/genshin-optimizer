@@ -1,5 +1,6 @@
 import {
   cmpGE,
+  max,
   min,
   prod,
   subscript,
@@ -154,7 +155,7 @@ const sheet = register(
         2,
         min(
           prod(
-            sum(own.final.crit_, percent(-dm.ability.crit_threshold_)),
+            max(0, sum(own.final.crit_, percent(-dm.ability.crit_threshold_))),
             percent(dm.ability.aftershock_dazeInc_),
             100
           ),
