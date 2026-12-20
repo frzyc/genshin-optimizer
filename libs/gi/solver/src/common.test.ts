@@ -14,12 +14,7 @@ import {
   threshold,
 } from '@genshin-optimizer/gi/wr'
 import type { ArtifactBuildData, ArtifactsBySlot } from './common'
-import {
-  artSetPerm,
-  exclusionToAllowed,
-  mergePlot,
-  pruneAll,
-} from './common'
+import { artSetPerm, exclusionToAllowed, mergePlot, pruneAll } from './common'
 
 function* allCombinations(
   sets: Record<ArtifactSlotKey, Iterable<ArtifactSetKey>>
