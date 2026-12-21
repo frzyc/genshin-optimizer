@@ -1,13 +1,12 @@
 {
   "purge_dmg_": "Will to Purge DMG Bonus",
-  "formCond": "Attendant Form",
   "form": {
-    "guard": "Maid: Royal Guard",
-    "cleaner": "Maid: Cleaner"
+    "guard": "Will to Protect",
+    "cleaner": "Will to Purge"
   },
   "formDesc": {
-    "guard": "Entered after using Will to Protect",
-    "cleaner": "Entered after using Will to Purge"
+    "guard": "Enter Maid: Royal Guard form",
+    "cleaner": "Enter Maid: Cleaner form"
   },
   "anchorCond": "Storm Anchor is present (opponents nearby)",
   "burst": {
@@ -19,7 +18,7 @@
   "a4StacksCond": "Will to Purge uses in Maid: Cleaner form",
   "c2EdictCond": "Will to Purge used through Cleansing Edict",
   "c2EdictMult": "Will to Purge DMG Mult.",
-  "c2ChorusCond": "Characters have Raise a Chorus stacks",
+  "c2ChorusCond": "Raise a Chorus stack(s) consumed",
   "c6PurgeCritRate_": "Will to Purge CRIT Rate",
   "c6PurgeCritDMG_": "Will to Purge CRIT DMG"
 }

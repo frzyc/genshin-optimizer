@@ -487,11 +487,6 @@ export const data = dataObjForCharacterSheet(key, dmgFormulas, {
   },
 })
 
-const formStates = {
-  guard: ct.ch('form.guard'),
-  cleaner: ct.ch('form.cleaner'),
-}
-
 const sheet: TalentSheet = {
   auto: ct.talentTem('auto', [
     {
@@ -616,14 +611,14 @@ const sheet: TalentSheet = {
       path: condFormPath,
       value: condForm,
       teamBuff: true,
-      name: ct.ch('formCond'),
+      name: st('afterUse.skill'),
       states: {
         guard: {
-          name: formStates.guard,
+          name: ct.ch('form.guard'),
           fields: [{ text: ct.ch('formDesc.guard') }],
         },
         cleaner: {
-          name: formStates.cleaner,
+          name: ct.ch('form.cleaner'),
           fields: [{ text: ct.ch('formDesc.cleaner') }],
         },
       },

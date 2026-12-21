@@ -1,13 +1,10 @@
 import type { WeaponKey } from '@genshin-optimizer/gi/consts'
 import { allStats } from '@genshin-optimizer/gi/stats'
+import type { NumNode } from '@genshin-optimizer/gi/wr'
 import {
-  constant,
   equal,
   infoMut,
   input,
-  lookup,
-  naught,
-  prod,
   subscript,
   sum,
   target,
@@ -30,35 +27,38 @@ const atk_ = infoMut(subscript(input.weapon.refinement, atk_arr), {
   path: 'atk_',
 })
 
-// "Attendant's Measure": `on` is the base effect, `enhanced` is the effect
-// after it has been enhanced by a Stellar-Conduct hit (bonuses are doubled)
+// "Attendant's Measure", enhanced by Stellar-Conduct reactions and DMG
 const [condMeasurePath, condMeasure] = cond(key, 'measure')
-const measureMult = lookup(
-  condMeasure,
-  { on: constant(1), enhanced: constant(2) },
-  naught
-)
+const [condEnhancedPath, condEnhanced] = cond(key, 'enhanced')
+const enhanced = (node: NumNode) =>
+  equal(condMeasure, 'on', equal(condEnhanced, 'on', node))
 
+const stellarconduct_dmg_ = subscript(
+  input.weapon.refinement,
+  stellarconduct_dmg_arr,
+  { unit: '%' }
+)
 const measure_stellarconduct_dmg_disp = infoMut(
-  prod(
-    measureMult,
-    subscript(input.weapon.refinement, stellarconduct_dmg_arr, { unit: '%' })
-  ),
+  equal(condMeasure, 'on', stellarconduct_dmg_),
+  { path: 'stellarconduct_dmg_', isTeamBuff: true }
+)
+const enhanced_stellarconduct_dmg_disp = infoMut(
+  enhanced(stellarconduct_dmg_),
   { path: 'stellarconduct_dmg_', isTeamBuff: true }
 )
 const measure_stellarconduct_dmg_ = equal(
   input.activeCharKey,
   target.charKey,
-  measure_stellarconduct_dmg_disp
+  sum(measure_stellarconduct_dmg_disp, enhanced_stellarconduct_dmg_disp)
 )
-const measure_atk_ = infoMut(
-  equal(condMeasure, 'enhanced', subscript(input.weapon.refinement, atk_arr)),
+const enhanced_atk_ = infoMut(
+  enhanced(subscript(input.weapon.refinement, atk_arr)),
   { path: 'atk_' }
 )
 
 const data = dataObjForWeaponSheet(key, {
   premod: {
-    atk_: sum(atk_, measure_atk_),
+    atk_: sum(atk_, enhanced_atk_),
   },
   teamBuff: {
     premod: {
@@ -82,10 +82,9 @@ const sheet: IWeaponSheet = {
       path: condMeasurePath,
       teamBuff: true,
       header: headerTemplate(key, st('conditional')),
-      name: st('hitOp.electro'),
+      name: trm('measure'),
       states: {
         on: {
-          name: trm('measure'),
           fields: [
             {
               node: measure_stellarconduct_dmg_disp,
@@ -97,19 +96,23 @@ const sheet: IWeaponSheet = {
             },
           ],
         },
-        enhanced: {
-          name: trm('measureEnhanced'),
+      },
+    },
+    {
+      value: condEnhanced,
+      path: condEnhancedPath,
+      teamBuff: true,
+      canShow: equal(condMeasure, 'on', 1),
+      header: headerTemplate(key, st('conditional')),
+      name: st('elementalReaction.stellar.triggerOrHitSc'),
+      states: {
+        on: {
           fields: [
             {
-              node: measure_atk_,
+              node: enhanced_atk_,
             },
             {
-              node: measure_stellarconduct_dmg_disp,
-            },
-            {
-              text: stg('duration'),
-              value: 15,
-              unit: 's',
+              node: enhanced_stellarconduct_dmg_disp,
             },
           ],
         },

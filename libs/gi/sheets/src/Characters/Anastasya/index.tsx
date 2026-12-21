@@ -12,9 +12,7 @@ import {
   greaterEq,
   infoMut,
   input,
-  lookup,
   min,
-  naught,
   one,
   percent,
   prod,
@@ -164,13 +162,17 @@ const isRadianceScOrNotRadiance = any(
 
 // Elemental Skill: Blessing of Love (tap) or Blessing of Honor (hold)
 const [condBlessingPath, condBlessing] = cond(key, 'blessing')
+const loveOnly = (node: NumNode) => equal(condBlessing, 'love', node)
+const honorOnly = (node: NumNode) => equal(condBlessing, 'honor', node)
 
-// Burst: To the New World active
+// Burst: To the New World active (Blessing of Love only)
 const [condNewWorldPath, condNewWorld] = cond(key, 'newWorld')
-const newWorld_stellar_dmg_ = equal(
-  condNewWorld,
-  'on',
-  subscript(input.total.burstIndex, dm.burst.stellar_dmg_, { unit: '%' })
+const newWorld_stellar_dmg_ = loveOnly(
+  equal(
+    condNewWorld,
+    'on',
+    subscript(input.total.burstIndex, dm.burst.stellar_dmg_, { unit: '%' })
+  )
 )
 const newWorld_stellar_dmg_obj = objKeyValMap(stellarKeys, (k) => [
   `${k}_dmg_`,
@@ -178,105 +180,91 @@ const newWorld_stellar_dmg_obj = objKeyValMap(stellarKeys, (k) => [
 ])
 
 // Ascension 1 passive: Accolades (and C1/C4 enhancements)
-// Every party member holds 1 Accolade. The Accolades of Sealed members are
-// split equally among the members who are not Sealed: Love Seals Anastasya
-// (C1: the split Accolades give 300%), Honor Seals the other members.
+// Every party member holds 1 Accolade. Members who are Sealed also split theirs
+// equally among the members who are not: Love Seals Anastasya, Honor Seals the
+// other members. The base Accolade is always counted, although below C1 Sealed
+// members lose theirs while it is split.
 const [condAccoladesPath, condAccolades] = cond(key, 'accolades')
-const [condSealedPath, condSealed] = cond(key, 'sealed')
+const [condSealedSelfPath, condSealedSelf] = cond(key, 'sealedSelf')
+const [condSealedTeamPath, condSealedTeam] = cond(key, 'sealedTeam')
 const partySize = sum(...allElementKeys.map((ele) => tally[ele]))
-// 1 / (number of members who are not Sealed when Anastasya is Sealed)
-const sealedSelfShare = subscript(partySize, [0, 0, 1, 1 / 2, 1 / 3])
-const c1SealedSelfMult = sum(
-  one,
-  greaterEq(input.constellation, 1, dm.constellation1.sealedSelfMult - 1)
-)
-const accoladeCount = lookup(
-  condSealed,
-  {
-    self: unequal(
-      target.charKey,
-      key,
-      sum(one, prod(sealedSelfShare, c1SealedSelfMult))
-    ),
-    others: equal(target.charKey, key, partySize),
-  },
-  one
-)
 const c4AccoladesMult = sum(
   one,
   greaterEq(input.constellation, 4, dm.constellation4.accolades_mult - 1)
 )
-const accoladesMult = prod(accoladeCount, c4AccoladesMult)
-const a1Accolades_critDMG_ = greaterEq(
-  input.asc,
-  1,
-  equal(condAccolades, 'on', prod(accoladesMult, percent(dm.passive1.critDMG_)))
-)
-const c1Accolades_atk_ = greaterEq(
-  input.constellation,
-  1,
-  greaterEq(
-    input.asc,
-    1,
-    equal(
-      condAccolades,
-      'on',
-      equal(
-        target.charEle,
-        'cryo',
-        prod(accoladesMult, percent(dm.constellation1.cryo_atk_))
-      )
-    )
-  )
-)
-const c1Accolades_eleMas = greaterEq(
-  input.constellation,
-  1,
-  greaterEq(
-    input.asc,
-    1,
-    equal(
-      condAccolades,
-      'on',
-      unequal(
-        target.charEle,
-        'cryo',
-        prod(accoladesMult, dm.constellation1.eleMas)
-      )
-    )
-  )
-)
-// C6 Honor: the extra Doom attack counts every member's Accolades for
-// Anastasya, on top of those she already holds (none while she is Sealed)
-const c6DoomExtraAccolades = prod(
-  lookup(condSealed, { self: partySize, others: naught }, sum(partySize, -1)),
-  c4AccoladesMult
-)
-const c6DoomAccolades = {
-  premod: {
-    critDMG_: greaterEq(
+/** Bonuses given by `count` Accolades */
+function accoladeBonuses(
+  count: NumNode,
+  guard: (node: NumNode) => NumNode = (node) => node
+) {
+  const bonus = (value: NumNode) =>
+    greaterEq(
       input.asc,
       1,
-      equal(
-        condAccolades,
-        'on',
-        prod(c6DoomExtraAccolades, percent(dm.passive1.critDMG_))
-      )
-    ),
-    atk_: greaterEq(
-      input.constellation,
-      1,
-      greaterEq(
-        input.asc,
-        1,
-        equal(
-          condAccolades,
-          'on',
-          prod(c6DoomExtraAccolades, percent(dm.constellation1.cryo_atk_))
-        )
-      )
-    ),
-  },
+      equal(condAccolades, 'on', guard(prod(count, c4AccoladesMult, value)))
+    )
+  const c1Bonus = (value: NumNode) =>
+    greaterEq(input.constellation, 1, bonus(value))
+  return {
+    critDMG_: bonus(percent(dm.passive1.critDMG_)),
+    cryo_atk_: c1Bonus(percent(dm.constellation1.cryo_atk_)),
+    eleMas: c1Bonus(constant(dm.constellation1.eleMas)),
+  }
+}
+
+// Elemental Skill: 1 Accolade for each party member
+const accolades = accoladeBonuses(one)
+const a1Accolades_critDMG_ = accolades.critDMG_
+const c1Accolades_atk_ = equal(target.charEle, 'cryo', accolades.cryo_atk_)
+const c1Accolades_eleMas = unequal(target.charEle, 'cryo', accolades.eleMas)
+
+// Love, Anastasya is Sealed: her Accolade is split among the other members, and
+// each share gives 300% with C1
+const sealedSelf = accoladeBonuses(
+  prod(
+    subscript(partySize, [0, 0, 1, 1 / 2, 1 / 3]),
+    sum(
+      one,
+      greaterEq(input.constellation, 1, dm.constellation1.sealedSelfMult - 1)
+    )
+  ),
+  (node) => loveOnly(equal(condSealedSelf, 'on', node))
+)
+const sealedSelf_critDMG_disp = infoMut(sealedSelf.critDMG_, {
+  path: 'critDMG_',
+  isTeamBuff: true,
+})
+const sealedSelf_critDMG_ = unequal(
+  target.charKey,
+  key,
+  sealedSelf_critDMG_disp
+)
+const sealedSelf_atk_disp = infoMut(
+  equal(target.charEle, 'cryo', sealedSelf.cryo_atk_),
+  { path: 'atk_', isTeamBuff: true }
+)
+const sealedSelf_atk_ = unequal(target.charKey, key, sealedSelf_atk_disp)
+const sealedSelf_eleMas_disp = infoMut(
+  unequal(target.charEle, 'cryo', sealedSelf.eleMas),
+  { path: 'eleMas', isTeamBuff: true }
+)
+const sealedSelf_eleMas = unequal(target.charKey, key, sealedSelf_eleMas_disp)
+
+// Honor, the other members are Sealed: Anastasya gets all their Accolades
+const otherAccolades = sum(partySize, -1)
+const sealedTeam = accoladeBonuses(otherAccolades, (node) =>
+  honorOnly(equal(condSealedTeam, 'on', node))
+)
+const sealedTeam_critDMG_ = sealedTeam.critDMG_
+const sealedTeam_atk_ = sealedTeam.cryo_atk_
+
+// C6 Honor: the extra Doom attack counts every member's Accolades, which
+// Anastasya already holds if the other members are Sealed
+const c6Doom = accoladeBonuses(otherAccolades, (node) =>
+  unequal(condSealedTeam, 'on', node)
+)
+const c6DoomAccolades: Data = {
+  premod: { critDMG_: c6Doom.critDMG_, atk_: c6Doom.cryo_atk_ },
 }
 
 // Ascension 4 passive: Stellar Swirl base reaction multiplier for the party
@@ -456,18 +444,18 @@ const spearCryoNode = (arr: number[]) =>
   )
 const spearNodes: Record<string, NumNode> = Object.fromEntries(
   dm.skill.spearHitArr.flatMap((arr, i) => [
-    [`spear${i}`, notRadiance(spearCryoNode(arr))],
+    [`spear${i}`, honorOnly(notRadiance(spearCryoNode(arr)))],
     ...(spearHitCount[i] > 1
-      ? [[`spearRadiance${i}`, withRadiance(spearCryoNode(arr))]]
+      ? [[`spearRadiance${i}`, honorOnly(withRadiance(spearCryoNode(arr)))]]
       : []),
-    [`spearSc${i}`, spearStellar[i].sc],
-    [`spearSs${i}`, spearStellar[i].ss],
+    [`spearSc${i}`, honorOnly(spearStellar[i].sc)],
+    [`spearSs${i}`, honorOnly(spearStellar[i].ss)],
   ])
 )
 const doomNodes: Record<string, NumNode> = Object.fromEntries(
   doomStellar.flatMap((nodes, i) => [
-    [`doomSc${i}`, nodes.sc],
-    [`doomSs${i}`, nodes.ss],
+    [`doomSc${i}`, honorOnly(nodes.sc)],
+    [`doomSs${i}`, honorOnly(nodes.ss)],
   ])
 )
 
@@ -483,30 +471,34 @@ const dmgFormulas = {
   skill: {
     tapDmg: dmgNode('atk', dm.skill.tapDmg, 'skill'),
     holdDmg: dmgNode('atk', dm.skill.holdDmg, 'skill'),
-    crownDmg: notRadiance(dmgNode('atk', dm.skill.crownDmg, 'skill')),
-    crownRadianceDmg: withRadiance(dmgNode('atk', dm.skill.crownDmg, 'skill')),
-    crownScDmg: crownStellar.sc,
-    crownSsDmg: crownStellar.ss,
+    crownDmg: loveOnly(notRadiance(dmgNode('atk', dm.skill.crownDmg, 'skill'))),
+    crownRadianceDmg: loveOnly(
+      withRadiance(dmgNode('atk', dm.skill.crownDmg, 'skill'))
+    ),
+    crownScDmg: loveOnly(crownStellar.sc),
+    crownSsDmg: loveOnly(crownStellar.ss),
     ...spearNodes,
   },
   burst: {
-    newWorldDmg: dmgNode('atk', dm.burst.newWorldDmg, 'burst'),
-    crownAddlScDmg: crownAddlStellar.sc,
-    crownAddlSsDmg: crownAddlStellar.ss,
-    triumphScDmg: triumphStellar.sc,
-    triumphSsDmg: triumphStellar.ss,
-    evernightScDmg: evernightStellar.sc,
-    evernightSsDmg: evernightStellar.ss,
+    newWorldDmg: loveOnly(dmgNode('atk', dm.burst.newWorldDmg, 'burst')),
+    crownAddlScDmg: loveOnly(crownAddlStellar.sc),
+    crownAddlSsDmg: loveOnly(crownAddlStellar.ss),
+    triumphScDmg: loveOnly(triumphStellar.sc),
+    triumphSsDmg: loveOnly(triumphStellar.ss),
+    evernightScDmg: honorOnly(evernightStellar.sc),
+    evernightSsDmg: honorOnly(evernightStellar.ss),
     // Palestar Edict: Doom slashes scale with the burst level but are
     // considered Elemental Skill DMG
-    doomDmg: customDmgNode(
-      prod(
-        subscript(input.total.burstIndex, dm.burst.doomDmg, { unit: '%' }),
-        input.total.atk,
-        c2HonorMult
-      ),
-      'skill',
-      hitEle.cryo
+    doomDmg: honorOnly(
+      customDmgNode(
+        prod(
+          subscript(input.total.burstIndex, dm.burst.doomDmg, { unit: '%' }),
+          input.total.atk,
+          c2HonorMult
+        ),
+        'skill',
+        hitEle.cryo
+      )
     ),
     ...doomNodes,
   },
@@ -518,22 +510,22 @@ const dmgFormulas = {
     triumphScDmg: greaterEq(
       input.constellation,
       6,
-      equal(condC6Skill, 'on', equal(condBlessing, 'love', c6TriumphStellar.sc))
+      equal(condC6Skill, 'on', loveOnly(c6TriumphStellar.sc))
     ),
     triumphSsDmg: greaterEq(
       input.constellation,
       6,
-      equal(condC6Skill, 'on', equal(condBlessing, 'love', c6TriumphStellar.ss))
+      equal(condC6Skill, 'on', loveOnly(c6TriumphStellar.ss))
     ),
     doomScDmg: greaterEq(
       input.constellation,
       6,
-      equal(condC6Skill, 'on', equal(condBlessing, 'honor', c6DoomStellar.sc))
+      equal(condC6Skill, 'on', honorOnly(c6DoomStellar.sc))
     ),
     doomSsDmg: greaterEq(
       input.constellation,
       6,
-      equal(condC6Skill, 'on', equal(condBlessing, 'honor', c6DoomStellar.ss))
+      equal(condC6Skill, 'on', honorOnly(c6DoomStellar.ss))
     ),
   },
 }
@@ -548,6 +540,8 @@ export const data = dataObjForCharacterSheet(
     premod: {
       burstBoost: burstC3,
       skillBoost: skillC5,
+      critDMG_: sealedTeam_critDMG_,
+      atk_: sealedTeam_atk_,
       ...c6Honor_stellar_specialDmg_obj,
     },
     teamBuff: {
@@ -569,6 +563,9 @@ export const data = dataObjForCharacterSheet(
   {
     teamBuff: {
       premod: {
+        critDMG_: sealedSelf_critDMG_,
+        atk_: sealedSelf_atk_,
+        eleMas: sealedSelf_eleMas,
         ...c2_stellar_specialDmg_obj,
       },
     },
@@ -650,38 +647,6 @@ const sheet: TalentSheet = {
           }),
         },
         {
-          node: infoMut(dmgFormulas.skill.crownDmg, {
-            name: ct.chg('skill.skillParams.2'),
-            multi: hitMulti(crownHitCount),
-          }),
-        },
-        {
-          node: infoMut(dmgFormulas.skill.crownRadianceDmg, {
-            name: ct.chg('skill.skillParams.2'),
-            multi: hitMulti(crownHitCount - 1),
-          }),
-        },
-        {
-          node: infoMut(dmgFormulas.skill.crownScDmg, {
-            name: ct.ch('crownScDmg'),
-          }),
-        },
-        {
-          node: infoMut(dmgFormulas.skill.crownSsDmg, {
-            name: ct.ch('crownSsDmg'),
-          }),
-        },
-        {
-          text: ct.chg('skill.skillParams.14'),
-          value: dm.skill.crownDuration,
-          unit: 's',
-        },
-        {
-          text: ct.chg('skill.skillParams.15'),
-          value: dm.skill.honorDuration,
-          unit: 's',
-        },
-        {
           text: stg('cd'),
           value: dm.skill.cd,
           unit: 's',
@@ -696,38 +661,73 @@ const sheet: TalentSheet = {
       states: {
         love: {
           name: ct.ch('blessing.love'),
-          fields: [],
+          fields: [
+            {
+              node: infoMut(dmgFormulas.skill.crownDmg, {
+                name: ct.chg('skill.skillParams.2'),
+                multi: hitMulti(crownHitCount),
+              }),
+            },
+            {
+              node: infoMut(dmgFormulas.skill.crownRadianceDmg, {
+                name: ct.chg('skill.skillParams.2'),
+                multi: hitMulti(crownHitCount - 1),
+              }),
+            },
+            {
+              node: infoMut(dmgFormulas.skill.crownScDmg, {
+                name: ct.ch('crownScDmg'),
+              }),
+            },
+            {
+              node: infoMut(dmgFormulas.skill.crownSsDmg, {
+                name: ct.ch('crownSsDmg'),
+              }),
+            },
+            {
+              text: ct.chg('skill.skillParams.14'),
+              value: dm.skill.crownDuration,
+              unit: 's',
+            },
+          ],
         },
         honor: {
           name: ct.ch('blessing.honor'),
-          fields: dm.skill.spearHitArr.flatMap((_, i) => [
+          fields: [
+            ...dm.skill.spearHitArr.flatMap((_, i) => [
+              {
+                node: infoMut(spearNodes[`spear${i}`], {
+                  name: ct.chg(`skill.skillParams.${i + 4}`),
+                  multi: hitMulti(spearHitCount[i]),
+                }),
+              },
+              ...(spearNodes[`spearRadiance${i}`]
+                ? [
+                    {
+                      node: infoMut(spearNodes[`spearRadiance${i}`], {
+                        name: ct.chg(`skill.skillParams.${i + 4}`),
+                        multi: hitMulti(spearHitCount[i] - 1),
+                      }),
+                    },
+                  ]
+                : []),
+              {
+                node: infoMut(spearNodes[`spearSc${i}`], {
+                  name: ct.ch(`spearSc.${i}`),
+                }),
+              },
+              {
+                node: infoMut(spearNodes[`spearSs${i}`], {
+                  name: ct.ch(`spearSs.${i}`),
+                }),
+              },
+            ]),
             {
-              node: infoMut(spearNodes[`spear${i}`], {
-                name: ct.chg(`skill.skillParams.${i + 4}`),
-                multi: hitMulti(spearHitCount[i]),
-              }),
+              text: ct.chg('skill.skillParams.15'),
+              value: dm.skill.honorDuration,
+              unit: 's',
             },
-            ...(spearNodes[`spearRadiance${i}`]
-              ? [
-                  {
-                    node: infoMut(spearNodes[`spearRadiance${i}`], {
-                      name: ct.chg(`skill.skillParams.${i + 4}`),
-                      multi: hitMulti(spearHitCount[i] - 1),
-                    }),
-                  },
-                ]
-              : []),
-            {
-              node: infoMut(spearNodes[`spearSc${i}`], {
-                name: ct.ch(`spearSc.${i}`),
-              }),
-            },
-            {
-              node: infoMut(spearNodes[`spearSs${i}`], {
-                name: ct.ch(`spearSs.${i}`),
-              }),
-            },
-          ]),
+          ],
         },
       },
     }),
@@ -814,6 +814,7 @@ const sheet: TalentSheet = {
       path: condNewWorldPath,
       value: condNewWorld,
       teamBuff: true,
+      canShow: loveOnly(one),
       name: ct.ch('newWorldCond'),
       states: {
         on: {
@@ -854,31 +855,40 @@ const sheet: TalentSheet = {
       },
     }),
     ct.condTem('passive1', {
-      path: condSealedPath,
-      value: condSealed,
+      path: condSealedSelfPath,
+      value: condSealedSelf,
       teamBuff: true,
-      canShow: equal(condAccolades, 'on', 1),
-      name: ct.ch('sealedCond'),
+      canShow: loveOnly(equal(condAccolades, 'on', 1)),
+      name: ct.ch('sealedSelfCond'),
       states: {
-        self: {
-          name: ct.ch('sealed.self'),
+        on: {
           fields: [
             {
-              node: infoMut(
-                { ...accoladeCount },
-                { name: ct.ch('accoladesHeld'), fixed: 2 }
-              ),
+              node: sealedSelf_critDMG_disp,
+            },
+            {
+              node: sealedSelf_atk_disp,
+            },
+            {
+              node: sealedSelf_eleMas_disp,
             },
           ],
         },
-        others: {
-          name: ct.ch('sealed.others'),
+      },
+    }),
+    ct.condTem('passive1', {
+      path: condSealedTeamPath,
+      value: condSealedTeam,
+      canShow: honorOnly(equal(condAccolades, 'on', 1)),
+      name: ct.ch('sealedTeamCond'),
+      states: {
+        on: {
           fields: [
             {
-              node: infoMut(
-                { ...accoladeCount },
-                { name: ct.ch('accoladesHeld'), fixed: 2 }
-              ),
+              node: sealedTeam_critDMG_,
+            },
+            {
+              node: sealedTeam_atk_,
             },
           ],
         },
@@ -978,6 +988,7 @@ const sheet: TalentSheet = {
               node,
             })),
             {
+              canShow: (data) => data.get(condBlessing).value === 'honor',
               text: ct.ch('c2HonorMult'),
               value: dm.constellation2.honor_mult * 100,
               unit: '%',

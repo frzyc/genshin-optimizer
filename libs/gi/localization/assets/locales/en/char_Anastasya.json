@@ -7,47 +7,43 @@
   "crownScDmg": "Palestar Crown Stellar-Conduct DMG",
   "crownSsDmg": "Palestar Crown Stellar Swirl DMG",
   "spearSc": {
-    "0": "Blessed Spear 1-Hit Stellar-Conduct DMG",
-    "1": "Blessed Spear 2-Hit Stellar-Conduct DMG",
-    "2": "Blessed Spear 3-Hit Stellar-Conduct DMG",
-    "3": "Blessed Spear 4-Hit Stellar-Conduct DMG",
-    "4": "Blessed Spear 5-Hit Stellar-Conduct DMG"
+    "0": "1-Hit Stellar-Conduct DMG",
+    "1": "2-Hit Stellar-Conduct DMG",
+    "2": "3-Hit Stellar-Conduct DMG",
+    "3": "4-Hit Stellar-Conduct DMG",
+    "4": "5-Hit Stellar-Conduct DMG"
   },
   "spearSs": {
-    "0": "Blessed Spear 1-Hit Stellar Swirl DMG",
-    "1": "Blessed Spear 2-Hit Stellar Swirl DMG",
-    "2": "Blessed Spear 3-Hit Stellar Swirl DMG",
-    "3": "Blessed Spear 4-Hit Stellar Swirl DMG",
-    "4": "Blessed Spear 5-Hit Stellar Swirl DMG"
+    "0": "1-Hit Stellar Swirl DMG",
+    "1": "2-Hit Stellar Swirl DMG",
+    "2": "3-Hit Stellar Swirl DMG",
+    "3": "4-Hit Stellar Swirl DMG",
+    "4": "5-Hit Stellar Swirl DMG"
   },
   "burst": {
     "crownAddlScDmg": "Palestar Crown Additional Stellar-Conduct DMG",
     "crownAddlSsDmg": "Palestar Crown Additional Stellar Swirl DMG",
-    "triumphScDmg": "Palestar Edict: Triumph Stellar-Conduct DMG",
-    "triumphSsDmg": "Palestar Edict: Triumph Stellar Swirl DMG",
+    "triumphScDmg": "Triumph Stellar-Conduct DMG",
+    "triumphSsDmg": "Triumph Stellar Swirl DMG",
     "evernightScDmg": "The Evernight Yields to Dawn Stellar-Conduct DMG",
     "evernightSsDmg": "The Evernight Yields to Dawn Stellar Swirl DMG"
   },
   "doomSc": {
-    "0": "Palestar Edict: Doom 1-Hit Stellar-Conduct DMG",
-    "1": "Palestar Edict: Doom 2-Hit Stellar-Conduct DMG",
-    "2": "Palestar Edict: Doom 3-Hit Stellar-Conduct DMG"
+    "0": "Doom 1-Hit Stellar-Conduct DMG",
+    "1": "Doom 2-Hit Stellar-Conduct DMG",
+    "2": "Doom 3-Hit Stellar-Conduct DMG"
   },
   "doomSs": {
-    "0": "Palestar Edict: Doom 1-Hit Stellar Swirl DMG",
-    "1": "Palestar Edict: Doom 2-Hit Stellar Swirl DMG",
-    "2": "Palestar Edict: Doom 3-Hit Stellar Swirl DMG"
+    "0": "Doom 1-Hit Stellar Swirl DMG",
+    "1": "Doom 2-Hit Stellar Swirl DMG",
+    "2": "Doom 3-Hit Stellar Swirl DMG"
   },
   "newWorldCond": "To the New World is active",
-  "sealedCond": "Sealed party members",
-  "sealed": {
-    "self": "Anastasya (Blessing of Love)",
-    "others": "Other party members (Blessing of Honor)"
-  },
-  "accoladesHeld": "Accolades held",
+  "sealedSelfCond": "Anastasya is Sealed",
+  "sealedTeamCond": "Other party members are Sealed",
   "c2HonorMult": "Blessing of Honor: Normal Attack, The Evernight Yields to Dawn and Doom DMG",
-  "c6TriumphScDmg": "Triumph (200%) Stellar-Conduct DMG",
-  "c6TriumphSsDmg": "Triumph (200%) Stellar Swirl DMG",
-  "c6DoomScDmg": "Doom 3rd Hit (250%) Stellar-Conduct DMG",
-  "c6DoomSsDmg": "Doom 3rd Hit (250%) Stellar Swirl DMG"
+  "c6TriumphScDmg": "Triumph Stellar-Conduct DMG",
+  "c6TriumphSsDmg": "Triumph Stellar Swirl DMG",
+  "c6DoomScDmg": "Doom 3-Hit Stellar-Conduct DMG",
+  "c6DoomSsDmg": "Doom 3-Hit Stellar Swirl DMG"
 }
