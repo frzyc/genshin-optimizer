@@ -2,7 +2,7 @@ import { compileTagMapValues, read } from '@genshin-optimizer/pando/engine'
 import { describe, expect, it } from 'vitest'
 import { charTagMapNodeEntries, teamData, toTag, withMember } from '.'
 import { Calculator } from './calculator'
-import { data, keys, values } from './data'
+import { keys, values } from './data'
 import {
   enemy,
   enemyDebuff,
@@ -56,12 +56,12 @@ const defMult = (defIgn: number) =>
   level60Factor / (level60Factor + enemyDef * (1 - defIgn))
 
 describe('Ye Shunguang DEF ignore', () => {
-  it.each(['ult', 'exSpecial'] as const)(
-    'applies M2 40% DEF ignore to %s standardDmgInst',
-    (damageType1) => {
-      const ratio =
-        standardDmgInst(2, damageType1) / standardDmgInst(1, damageType1)
-      expect(ratio).toBeCloseTo(defMult(0.6) / defMult(0.2), 6)
-    }
-  )
+  it.each([
+    'ult',
+    'exSpecial',
+  ] as const)('applies M2 40% DEF ignore to %s standardDmgInst', (damageType1) => {
+    const ratio =
+      standardDmgInst(2, damageType1) / standardDmgInst(1, damageType1)
+    expect(ratio).toBeCloseTo(defMult(0.6) / defMult(0.2), 6)
+  })
 })
