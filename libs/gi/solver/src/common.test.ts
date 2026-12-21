@@ -89,14 +89,14 @@ describe('common.ts', () => {
       f1.arts.base,
       (f) => f.path[1],
       5,
-      false
+      true
     )
     const compute2 = precompute(
       f2.nodes,
       f2.arts.base,
       (f) => f.path[1],
       5,
-      false
+      true
     )
     const truth = cartesian(
       ...allArtifactSlotKeys.map((slot) => f1.arts.values[slot])

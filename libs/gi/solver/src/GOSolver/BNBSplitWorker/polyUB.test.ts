@@ -286,13 +286,7 @@ function doTest(...nodes: OptNode[]) {
   const poly = polyUB(nodes, exampleArts)
   const linear = linearUB(nodes, exampleArts)
   const abd = exampleArts.values
-  const compute = precompute(
-    nodes,
-    exampleArts.base,
-    (f) => f.path[1],
-    5,
-    false
-  )
+  const compute = precompute(nodes, exampleArts.base, (f) => f.path[1], 5, true)
   cartesian(abd.flower, abd.plume, abd.sands, abd.goblet, abd.circlet).forEach(
     (arts) => {
       const out = compute(arts as any)
