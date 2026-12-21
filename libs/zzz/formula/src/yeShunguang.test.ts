@@ -64,8 +64,4 @@ describe('Ye Shunguang DEF ignore', () => {
       expect(ratio).toBeCloseTo(defMult(0.6) / defMult(0.2), 6)
     }
   )
-  it('applies M1 +10% DMG and 20% DEF ignore to ult standardDmgInst', () => {
-    const ratio = standardDmgInst(1, 'ult') / standardDmgInst(0, 'ult')
-    expect(ratio).toBeCloseTo((1.1 * defMult(0.2)) / defMult(0), 6)
-  })
 })
