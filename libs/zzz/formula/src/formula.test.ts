@@ -15,6 +15,7 @@ import {
   charTagMapNodeEntries,
   conditionals,
   discTagMapNodeEntries,
+  Trigger,
   teamData,
   toTag,
   Vivian,
@@ -581,6 +582,47 @@ describe('team', () => {
         read(Vivian.buffs.core_electric_anom_mv_mult_.tag, undefined)
       ).val
     ).toBeCloseTo(456 * 0.1 * 0.032)
+  })
+  test.each([
+    [0, 0],
+    [0.3, 0],
+    [0.55, 0.3],
+    [0.95, 0.75],
+  ])('Trigger aftershock daze bonus with %f extra CRIT Rate', (crit_, expected) => {
+    const char = (key: CharacterKey) =>
+      charTagMapNodeEntries({
+        level: 60,
+        promotion: 5,
+        key,
+        mindscape: 0,
+        basic: 0,
+        dodge: 0,
+        special: 0,
+        assist: 0,
+        chain: 0,
+        core: 6,
+        potential: 0,
+      })
+    const data: TagMapNodeEntries = [
+      ...teamData(['Trigger', 'Anby']),
+      ...withMember(
+        'Trigger',
+        ...char('Trigger'),
+        ownBuff.initial.crit_.add(crit_)
+      ),
+      ...withMember('Anby', ...char('Anby')),
+    ]
+    const calc = new Calculator(
+      keys,
+      values,
+      compileTagMapValues(keys, data)
+    ).withTag({ src: 'Trigger', dst: 'Trigger' })
+    // Trigger has 5% base CRIT Rate; the bonus starts above 40%
+    expect(
+      calc.compute(
+        read(Trigger.buffs.ability_aftershock_dazeInc_.tag, undefined)
+      ).val
+    ).toBeCloseTo(expected)
   })
 })
 
