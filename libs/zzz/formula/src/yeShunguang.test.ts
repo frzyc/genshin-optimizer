@@ -50,16 +50,22 @@ function standardDmgInst(mindscape: number, damageType1: 'ult' | 'exSpecial') {
   return calc.compute(read(tag, undefined)).val
 }
 
-describe('Ye Shunguang M2 DEF ignore', () => {
-  it.each([
-    'ult',
-    'exSpecial',
-  ] as const)('raises %s standardDmgInst at M2 over M1', (damageType1) => {
-    expect(standardDmgInst(2, damageType1)).toBeGreaterThan(
-      standardDmgInst(1, damageType1)
-    )
-  })
-  it('M1 raises ult standardDmgInst over M0', () => {
-    expect(standardDmgInst(1, 'ult')).toBeGreaterThan(standardDmgInst(0, 'ult'))
+const level60Factor = 794
+const enemyDef = 952
+const defMult = (defIgn: number) =>
+  level60Factor / (level60Factor + enemyDef * (1 - defIgn))
+
+describe('Ye Shunguang DEF ignore', () => {
+  it.each(['ult', 'exSpecial'] as const)(
+    'applies M2 40% DEF ignore to %s standardDmgInst',
+    (damageType1) => {
+      const ratio =
+        standardDmgInst(2, damageType1) / standardDmgInst(1, damageType1)
+      expect(ratio).toBeCloseTo(defMult(0.6) / defMult(0.2), 6)
+    }
+  )
+  it('applies M1 +10% DMG and 20% DEF ignore to ult standardDmgInst', () => {
+    const ratio = standardDmgInst(1, 'ult') / standardDmgInst(0, 'ult')
+    expect(ratio).toBeCloseTo((1.1 * defMult(0.2)) / defMult(0), 6)
   })
 })
