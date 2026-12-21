@@ -181,8 +181,7 @@ const sheet = register(
       { ...baseTag, damageType1: 'exSpecial', skillType1: 'specialSkill' },
       'atk',
       undefined,
-      core_veilVulnerabilityCap_,
-      ...m2_exSpecial_defIgn_
+      core_veilVulnerabilityCap_
     ),
     dmgDazeAndAnomOverride(
       dm,
@@ -223,8 +222,7 @@ const sheet = register(
       { ...baseTag, damageType1: 'ult', skillType1: 'chainSkill' },
       'atk',
       undefined,
-      core_veilVulnerabilityCap_,
-      ...m2_ult_defIgn_
+      core_veilVulnerabilityCap_
     )
   ),
 
@@ -262,13 +260,7 @@ const sheet = register(
     'm1_defIgn_',
     ownBuff.combat.defIgn_.add(cmpGE(char.mindscape, 1, percent(dm.m1.defIgn_)))
   ),
-  registerBuff(
-    'm2_exSpecial_defIgn_',
-    m2_exSpecial_defIgn_,
-    undefined,
-    undefined,
-    false
-  ),
-  registerBuff('m2_ult_defIgn_', m2_ult_defIgn_, undefined, undefined, false)
+  registerBuff('m2_exSpecial_defIgn_', m2_exSpecial_defIgn_),
+  registerBuff('m2_ult_defIgn_', m2_ult_defIgn_)
 )
 export default sheet
