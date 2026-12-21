@@ -7,7 +7,7 @@ import {
   allArtifactSetKeys,
   allArtifactSlotKeys,
 } from '@genshin-optimizer/gi/consts'
-import type { CreateSolverConfigArgs } from '.'
+import type { CreateSolverConfigArgs } from './index.js'
 
 /** 4+1 ID groups. Off-piece may match the 4pc set so AAAAA is included. */
 export function rainbowFilter({
