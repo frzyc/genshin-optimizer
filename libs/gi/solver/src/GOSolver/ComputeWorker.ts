@@ -64,12 +64,26 @@ export class ComputeWorker {
     const arts = Object.values(preArts.values).sort(
       (a, b) => a.length - b.length
     )
+    const reads = new Set<string>()
     const compute = precompute(
       nodes,
       preArts.base,
-      (f) => f.path[1],
-      arts.length
+      (f) => {
+        const val = f.path[1]
+        reads.add(val)
+        return val
+      },
+      arts.length,
+      false
     )
+
+    for (const slot of arts) {
+      for (const a of slot) {
+        for (const r of reads) {
+          a.values[r] ??= 0
+        }
+      }
+    }
 
     const buffer = Array<ArtifactBuildData>(arts.length)
     const count = {
@@ -77,7 +91,6 @@ export class ComputeWorker {
       failed: 0,
       skipped: totalCount - countBuilds(preArts),
     }
-
     const permute = (i: number) => {
       if (i < 0) {
         const result = compute(buffer)

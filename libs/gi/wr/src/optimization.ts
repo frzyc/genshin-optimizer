@@ -67,13 +67,15 @@ export function optimize(
  * @param initial base stats for the formula
  * @param binding
  * @param slotCount the number of slots in the build (usually 5)
+ * @param undefinedIsZero treat undefined read node keys as zero
  * @returns
  */
 export function precompute<C extends number>(
   formulas: OptNode[],
   initial: Record<string, number>, //DynStat,
   binding: (readNode: ReadNode<number>) => string,
-  slotCount: C
+  slotCount: C,
+  undefinedIsZero: boolean
 ): (
   _: readonly {
     readonly values: Readonly<Record<string, number> /*DynStat */>
@@ -109,7 +111,10 @@ const x0=0` // making sure `const` has at least one entry
           let arr = slotCount
             ? new Array(slotCount)
                 .fill(null)
-                .map((_, i) => `(b[${i}].values["${key}"] ?? 0)`)
+                .map(
+                  (_, i) =>
+                    `(b[${i}].values["${key}"]${undefinedIsZero ? '??0' : ''})`
+                )
             : ['0']
           if (initial[key] && initial[key] !== 0) {
             arr = [initial[key].toString(), ...arr]

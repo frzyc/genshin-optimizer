@@ -84,8 +84,20 @@ describe('common.ts', () => {
     f1: { nodes: OptNode[]; arts: ArtifactsBySlot },
     f2: { nodes: OptNode[]; arts: ArtifactsBySlot }
   ) {
-    const compute1 = precompute(f1.nodes, f1.arts.base, (f) => f.path[1], 5)
-    const compute2 = precompute(f2.nodes, f2.arts.base, (f) => f.path[1], 5)
+    const compute1 = precompute(
+      f1.nodes,
+      f1.arts.base,
+      (f) => f.path[1],
+      5,
+      false
+    )
+    const compute2 = precompute(
+      f2.nodes,
+      f2.arts.base,
+      (f) => f.path[1],
+      5,
+      false
+    )
     const truth = cartesian(
       ...allArtifactSlotKeys.map((slot) => f1.arts.values[slot])
     ).map((aa) => compute1(aa as any))

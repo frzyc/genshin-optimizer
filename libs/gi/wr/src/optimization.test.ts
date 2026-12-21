@@ -135,7 +135,8 @@ describe('optimization', () => {
         [output1] as OptNode[],
         {},
         (x) => x.path[1],
-        1
+        1,
+        false
       )
       expect([
         ...compute([{ values: { 0: 32, 1: 77 } }] as const).slice(0, 1),
@@ -149,7 +150,7 @@ describe('optimization', () => {
         output2 = prod(r2, r3),
         _output3 = sum(output1, output2)
 
-      const compute = precompute([r1], {}, (x) => x.path[1], 1)
+      const compute = precompute([r1], {}, (x) => x.path[1], 1, false)
       expect([
         ...compute([{ values: { 0: 32 } }] as const).slice(0, 1),
       ]).toEqual([32])
@@ -162,7 +163,7 @@ describe('optimization', () => {
         output2 = prod(r2, r3),
         _output3 = sum(output1, output2)
 
-      const compute = precompute([constant(35)], {}, (x) => x.path[0], 0)
+      const compute = precompute([constant(35)], {}, (x) => x.path[0], 0, false)
       expect([...compute([] as const).slice(0, 1)]).toEqual([35])
     })
     test('Output is duplicated', () => {
@@ -177,7 +178,8 @@ describe('optimization', () => {
         [output3, output3] as OptNode[],
         {},
         (x) => x.path[1],
-        1
+        1,
+        false
       )
       expect([
         ...compute([{ values: { 0: 2, 1: 44, 2: 7 } }] as const).slice(0, 2),

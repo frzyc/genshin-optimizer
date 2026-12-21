@@ -86,7 +86,8 @@ export function optimizeTcUsingNodes(
       scalesWith.add(val)
       return val
     },
-    1
+    1,
+    false
   )
 
   const substatValue = (x: string, m: number) =>
@@ -101,7 +102,9 @@ export function optimizeTcUsingNodes(
   )
   const maxSubsAssignable = objMap(maxSubstats, (v, k) => v - existingRolls[k])
   let max = Number.NEGATIVE_INFINITY
-  const buffer: Record<string, number> = {} //Object.fromEntries([...subs].map((x) => [x, 0]))
+  const buffer: Record<string, number> = Object.fromEntries(
+    scalesWithSub.map((x) => [x, 0])
+  )
   const bufferRolls: Partial<Record<SubstatKey | 'other', number>> = {
     other: 0,
   } // Object.fromEntries([...subs].map((x) => [x, 0]))

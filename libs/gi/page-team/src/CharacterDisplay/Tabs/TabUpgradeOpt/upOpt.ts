@@ -133,7 +133,7 @@ export class UpOptCalculatorV2 {
     // Populate threshold[0] with current value. It's a bit convoluted :/
     const buildAsList = Object.values(build).filter((v) => v !== undefined)
     const artsBySlot = compactArtifacts(buildAsList, 0, false)
-    const evalFn = precompute(nodes, artsBySlot.base, (f) => f.path[1], 5)
+    const evalFn = precompute(nodes, artsBySlot.base, (f) => f.path[1], 5, true)
     const baseBuild = Object.values(artsBySlot.values).map((v) =>
       v.length > 0 ? v[0] : { id: '', values: {} }
     )
