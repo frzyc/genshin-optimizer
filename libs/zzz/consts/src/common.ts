@@ -178,6 +178,7 @@ export const statKeyTextMap: Partial<Record<string, string>> = {
   dazeRed_: 'Enemy Daze Taken Reduction',
   dmgInc_: 'Enemy DMG Taken Increase',
   direct_dmg_: 'Direct DMG Bonus',
+  final_dmg_: 'Final DMG Bonus',
 
   initial_hp: 'Initial HP',
   initial_def: 'Initial DEF',
@@ -222,6 +223,7 @@ export const statKeyTextMap: Partial<Record<string, string>> = {
   anom_base_mult_: 'Anomaly Base DMG Multiplier',
   veilVulnerabilityCap_: 'Veil Vulnerability',
   direct_dmg_mult_: 'Direct DMG Multiplier',
+  final_dmg_mult_: 'Final DMG Multiplier',
 }
 
 export const elementalData: Record<AttributeKey, string> = {

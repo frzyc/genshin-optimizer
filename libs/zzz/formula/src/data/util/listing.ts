@@ -51,6 +51,7 @@ export const stats = [
   'addl_disorder_',
   'veilVulnerabilityCap_',
   'direct_dmg_',
+  'final_dmg_',
 ] as const
 
 export const flatAndPercentStats = [

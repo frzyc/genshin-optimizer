@@ -124,6 +124,7 @@ const stats: Record<Stat, Desc> = {
   anom_mv_mult_: agg,
   veilVulnerabilityCap_: agg,
   direct_dmg_: agg,
+  final_dmg_: agg,
 } as const
 const finalStats = objFilterKeys(stats, [
   ...flatAndPercentStats,
@@ -185,6 +186,7 @@ export const ownTag = {
     anomaly_crit_mult_: fixed,
     anom_base_mult_: fixed,
     direct_dmg_mult_: fixed,
+    final_dmg_mult_: fixed,
   },
   formula: {
     standardDmgBase: agg,

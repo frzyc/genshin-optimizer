@@ -17,6 +17,7 @@ import {
   percent,
   register,
   registerBuff,
+  team,
   teamBuff,
 } from '../../util'
 import {
@@ -35,6 +36,23 @@ const { char } = own
 
 const { tigers_roar, chain_hit } = allBoolConditionals(key)
 
+const potential_basic_dazeInc_ = ownBuff.combat.dazeInc_.addWithDmgType(
+  'basic',
+  cmpGE(
+    char.potential,
+    2,
+    percent(subscript(char.potential, dm.potential.basic_dazeInc_))
+  )
+)
+const potential_dash_dazeInc_ = ownBuff.combat.dazeInc_.addWithDmgType(
+  'dash',
+  cmpGE(
+    char.potential,
+    2,
+    percent(subscript(char.potential, dm.potential.dash_dazeInc_))
+  )
+)
+
 const sheet = register(
   key,
   // Handles base stats, core stats and Mindscapes 3 + 5
@@ -50,7 +68,7 @@ const sheet = register(
       'basic',
       'BasicAttackTigerSevenFormsFlamingClaw',
       0,
-      { damageType1: 'basic' },
+      { damageType1: 'basic', skillType1: 'basicSkill' },
       'atk'
     ),
     dmgDazeAndAnomOverride(
@@ -58,7 +76,7 @@ const sheet = register(
       'basic',
       'BasicAttackTigerSevenFormsFlamingClaw',
       1,
-      { damageType1: 'basic' },
+      { damageType1: 'basic', skillType1: 'basicSkill' },
       'atk'
     ),
     // Dash attack Tiger Seven Forms Tiger Charge is physical
@@ -67,7 +85,7 @@ const sheet = register(
       'dodge',
       'DashAttackTigerSevenFormsTigerCharge',
       0,
-      { damageType1: 'dash' },
+      { damageType1: 'dash', skillType1: 'dodgeSkill' },
       'atk'
     ),
     // Dash Attack Tiger Seven Forms Mountain King's Game is physical
@@ -76,7 +94,7 @@ const sheet = register(
       'dodge',
       'DashAttackTigerSevenFormsMountainKingsGame',
       0,
-      { damageType1: 'dash' },
+      { damageType1: 'dash', skillType1: 'dodgeSkill' },
       'atk'
     ),
     // Chain Attack Suppressing Tiger Cauldron is an aftershock
@@ -85,8 +103,33 @@ const sheet = register(
       'chain',
       'ChainAttackSuppressingTigerCauldron',
       0,
-      { ...baseTag, damageType1: 'chain', damageType2: 'aftershock' },
+      {
+        ...baseTag,
+        damageType1: 'chain',
+        damageType2: 'aftershock',
+        skillType1: 'chainSkill',
+      },
       'atk'
+    ),
+    dmgDazeAndAnomOverride(
+      dm,
+      'basic',
+      'BasicAttackHuWei',
+      0,
+      { ...baseTag, damageType1: 'basic', skillType1: 'basicSkill' },
+      'atk',
+      undefined,
+      ...potential_basic_dazeInc_
+    ),
+    dmgDazeAndAnomOverride(
+      dm,
+      'dodge',
+      'DashAttackTigerSevenFormsMountainKingsGameHuWei',
+      0,
+      { ...baseTag, damageType1: 'dash', skillType1: 'dodgeSkill' },
+      'atk',
+      undefined,
+      ...potential_dash_dazeInc_
     )
   ),
 
@@ -98,6 +141,19 @@ const sheet = register(
 
   // Buffs
   registerBuff(
+    'core_impact1',
+    ownBuff.combat.impact.add(
+      min(
+        dm.core.maxImpact,
+        prod(
+          max(0, sum(own.final.atk, -dm.core.atk_threshold1)),
+          dm.core.impactStep,
+          percent(1 / dm.core.atk_step1)
+        )
+      )
+    )
+  ),
+  registerBuff(
     'core_crit_dmg_',
     teamBuff.combat.crit_dmg_.add(
       tigers_roar.ifOn(
@@ -106,9 +162,9 @@ const sheet = register(
           min(
             percent(dm.core.max_crit_dmg_),
             prod(
-              max(0, sum(own.final.atk, -dm.core.atk_threshold)),
+              max(0, sum(own.final.atk, -dm.core.atk_threshold2)),
               percent(dm.core.additional_crit_dmg_),
-              percent(1 / dm.core.atk_step)
+              percent(1 / dm.core.atk_step2)
             )
           )
         )
@@ -130,10 +186,69 @@ const sheet = register(
     )
   ),
   registerBuff(
-    'core_impact',
+    'core_impact2',
     ownBuff.combat.impact.add(
       tigers_roar.ifOn(percent(subscript(char.core, dm.core.impact)))
     )
+  ),
+  registerBuff(
+    'ability_stun_',
+    enemyDebuff.common.stun_.add(
+      cmpGE(
+        sum(
+          team.common.count.withSpecialty('attack'),
+          team.common.count.withSpecialty('rupture')
+        ),
+        1,
+        tigers_roar.ifOn(percent(dm.ability.stun_))
+      )
+    ),
+    undefined,
+    true
+  ),
+  registerBuff(
+    'potential_chain_final_dmg_',
+    teamBuff.combat.final_dmg_.addWithDmgType(
+      'chain',
+      cmpGE(
+        char.potential,
+        2,
+        tigers_roar.ifOn(
+          percent(subscript(char.potential, dm.potential.chain_final_dmg_))
+        )
+      )
+    ),
+    undefined,
+    true
+  ),
+  registerBuff(
+    'potential_ult_final_dmg_',
+    teamBuff.combat.final_dmg_.addWithDmgType(
+      'ult',
+      cmpGE(
+        char.potential,
+        2,
+        tigers_roar.ifOn(
+          percent(subscript(char.potential, dm.potential.ult_final_dmg_))
+        )
+      )
+    ),
+    undefined,
+    true
+  ),
+  registerBuff(
+    'potential_basic_dazeInc_',
+    potential_basic_dazeInc_,
+    undefined,
+    undefined,
+    false
+  ),
+  registerBuff(
+    'potential_dash_dazeInc_',
+    potential_dash_dazeInc_,
+    undefined,
+    undefined,
+    false
   ),
   registerBuff(
     'm1_crit_',

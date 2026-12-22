@@ -32,6 +32,7 @@ function getSkillStrings(data: CharacterData['skills']) {
     'StanceJougen',
     'StanceKagen',
     'DashAttackTigerSevenFormsMountainKingsGameMomentum',
+    'DashAttackTigerSevenFormsMountainKingsGameHuWei',
     'BasicAttackFallingPetalsDownfallFirstForm',
     'BasicAttackFallingPetalsDownfallSecondForm',
     'ChasingThunder',

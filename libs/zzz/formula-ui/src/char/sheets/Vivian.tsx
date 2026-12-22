@@ -35,6 +35,30 @@ const sheet = createBaseSheet(key, {
       ],
     },
   ],
+  potential: [
+    {
+      type: 'fields',
+      fields: [fieldForBuff(buff.potential_basic_anomBuildup_)],
+    },
+    {
+      type: 'conditional',
+      conditional: {
+        label: ch('featherbloomUsed'),
+        metadata: cond.featherbloomUsed,
+        fields: [
+          fieldForBuff(buff.potential_common_dmg_),
+          fieldForBuff(buff.potential_anomMas),
+        ],
+      },
+    },
+    {
+      type: 'fields',
+      fields: [
+        fieldForBuff(buff.potential_abloom_anom_mv_mult_),
+        fieldForBuff(buff.potential_disorder_buff_),
+      ],
+    },
+  ],
   ability: [
     {
       type: 'fields',

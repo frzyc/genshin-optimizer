@@ -4,6 +4,7 @@ import type { CharacterKey } from '@genshin-optimizer/zzz/consts'
 import { allStats, mappedStats } from '@genshin-optimizer/zzz/stats'
 import {
   allBoolConditionals,
+  allNumConditionals,
   customDmg,
   own,
   ownBuff,
@@ -29,6 +30,12 @@ const { char } = own
 
 const { abloom, prophecy, fluttering_featherbloom_used } =
   allBoolConditionals(key)
+const { featherbloomUsed } = allNumConditionals(
+  key,
+  true,
+  0,
+  dm.potential.maxStacks
+)
 
 const abilityCheck = (node: NumNode | number) =>
   cmpGE(
@@ -36,6 +43,14 @@ const abilityCheck = (node: NumNode | number) =>
     3,
     node
   )
+const potential_basic_anomBuildup_ = ownBuff.combat.anomBuildup_.addWithDmgType(
+  'basic',
+  cmpGE(
+    char.potential,
+    2,
+    percent(subscript(char.potential, dm.potential.basic_anomBuildup_))
+  )
+)
 const m4_crit_ = ownBuff.combat.crit_.add(cmpGE(char.mindscape, 4, percent(1)))
 
 const sheet = register(
@@ -100,7 +115,8 @@ const sheet = register(
       { ...baseTag, damageType1: 'basic' },
       'atk',
       undefined,
-      m4_crit_
+      m4_crit_,
+      ...potential_basic_anomBuildup_
     )
   ),
 
@@ -199,6 +215,57 @@ const sheet = register(
       'disorder',
       abilityCheck(percent(dm.ability.ether_anom_dmg_))
     )
+  ),
+  registerBuff(
+    'potential_basic_anomBuildup_',
+    potential_basic_anomBuildup_,
+    undefined,
+    undefined,
+    false
+  ),
+  registerBuff(
+    'potential_common_dmg_',
+    teamBuff.combat.common_dmg_.add(
+      cmpGE(
+        char.potential,
+        2,
+        prod(featherbloomUsed, percent(dm.potential.common_dmg_))
+      )
+    ),
+    undefined,
+    true
+  ),
+  registerBuff(
+    'potential_anomMas',
+    ownBuff.combat.anomMas.add(
+      cmpGE(
+        char.potential,
+        2,
+        prod(featherbloomUsed, subscript(char.potential, dm.potential.anomMas))
+      )
+    )
+  ),
+  registerBuff(
+    'potential_abloom_anom_mv_mult_',
+    teamBuff.combat.anom_mv_mult_.addWithDmgType(
+      'abloom',
+      cmpGE(
+        char.potential,
+        2,
+        percent(subscript(char.potential, dm.potential.abloom_anom_mv_mult_))
+      )
+    ),
+    undefined,
+    true
+  ),
+  registerBuff(
+    'potential_disorder_buff_',
+    teamBuff.combat.buff_.addWithDmgType(
+      'disorder',
+      cmpGE(char.potential, 2, percent(dm.potential.disorder_buff_))
+    ),
+    undefined,
+    true
   ),
   registerBuff(
     'm1_anomaly_dmg_',
