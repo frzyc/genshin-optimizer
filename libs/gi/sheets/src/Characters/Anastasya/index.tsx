@@ -12,6 +12,7 @@ import {
   greaterEq,
   infoMut,
   input,
+  lessThan,
   min,
   one,
   percent,
@@ -182,8 +183,7 @@ const newWorld_stellar_dmg_obj = objKeyValMap(stellarKeys, (k) => [
 // Ascension 1 passive: Accolades (and C1/C4 enhancements)
 // Every party member holds 1 Accolade. Members who are Sealed also split theirs
 // equally among the members who are not: Love Seals Anastasya, Honor Seals the
-// other members. The base Accolade is always counted, although below C1 Sealed
-// members lose theirs while it is split.
+// other members.
 const [condAccoladesPath, condAccolades] = cond(key, 'accolades')
 const [condSealedSelfPath, condSealedSelf] = cond(key, 'sealedSelf')
 const [condSealedTeamPath, condSealedTeam] = cond(key, 'sealedTeam')
@@ -214,7 +214,25 @@ function accoladeBonuses(
 
 // Elemental Skill: 1 Accolade for each party member
 const accolades = accoladeBonuses(one)
-const a1Accolades_critDMG_ = accolades.critDMG_
+const a1Accolades_critDMG_disp = infoMut(accolades.critDMG_, {
+  path: 'critDMG_',
+  isTeamBuff: true,
+})
+// Sealed members lose their own Accolade while it is split, until C1
+const losesAccolade = lessThan(
+  input.constellation,
+  1,
+  any(
+    1,
+    loveOnly(equal(condSealedSelf, 'on', equal(target.charKey, key, 1))),
+    honorOnly(equal(condSealedTeam, 'on', unequal(target.charKey, key, 1)))
+  )
+)
+const a1Accolades_critDMG_ = unequal(
+  losesAccolade,
+  1,
+  a1Accolades_critDMG_disp
+)
 const c1Accolades_atk_ = equal(target.charEle, 'cryo', accolades.cryo_atk_)
 const c1Accolades_eleMas = unequal(target.charEle, 'cryo', accolades.eleMas)
 
@@ -843,7 +861,7 @@ const sheet: TalentSheet = {
         on: {
           fields: [
             {
-              node: a1Accolades_critDMG_,
+              node: a1Accolades_critDMG_disp,
             },
             {
               text: stg('duration'),
@@ -969,7 +987,7 @@ const sheet: TalentSheet = {
     }),
   ]),
   constellation2: ct.talentTem('constellation2', [
-    ct.fieldsTem('constellation2', {
+    ct.headerTem('constellation2', {
       teamBuff: true,
       fields: Object.values(c2_stellar_specialDmg_obj).map((node) => ({
         node,

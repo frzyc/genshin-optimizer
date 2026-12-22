@@ -708,7 +708,7 @@ const sheet: TalentSheet = {
   ]),
 
   passive1: ct.talentTem('passive1', [
-    ct.fieldsTem('passive1', {
+    ct.headerTem('passive1', {
       teamBuff: true,
       canShow: equal(condAnchor, 'on', 1),
       fields: [
@@ -823,7 +823,7 @@ const sheet: TalentSheet = {
     { fields: [{ node: skillC5 }] },
   ]),
   constellation6: ct.talentTem('constellation6', [
-    ct.fieldsTem('constellation6', {
+    ct.headerTem('constellation6', {
       teamBuff: true,
       canShow: equal(condAnchor, 'on', 1),
       fields: [
@@ -832,7 +832,7 @@ const sheet: TalentSheet = {
         },
       ],
     }),
-    ct.fieldsTem('constellation6', {
+    ct.headerTem('constellation6', {
       teamBuff: true,
       canShow: equal(condForm, 'guard', 1),
       fields: [
