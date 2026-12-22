@@ -529,7 +529,7 @@ export default function TabBuild() {
     const cancellationError = new Error()
     try {
       let mergedBuilds: WeaponSolverBuild[] = []
-      const plots: Partial<Record<number, WeaponSolverBuild>>[] = []
+      const plots: Map<number, WeaponSolverBuild>[] = []
       const { targetNode, plotBaseNumNode } = firstProblem
 
       for (let i = 0; i < weaponCandidates.length; i++) {
@@ -569,11 +569,9 @@ export default function TabBuild() {
         )
         if (plotBaseNumNode)
           for (const { plotData } of results) {
-            const tagged: Partial<Record<number, WeaponSolverBuild>> = {}
-            for (const [k, b] of Object.entries(plotData ?? {}) as Array<
-              [string, SolverBuild | undefined]
-            >)
-              if (b) tagged[Number(k)] = { ...b, weaponId }
+            const tagged = new Map<number, WeaponSolverBuild>()
+            for (const [k, b] of plotData ?? [])
+              tagged.set(k, { ...b, weaponId })
             plots.push(tagged)
           }
 
@@ -590,35 +588,31 @@ export default function TabBuild() {
       cancelToken.current = () => {}
       if (plotBaseNumNode) {
         const plotData = mergePlot(plots)
-        const solverBuilds = Object.values(plotData)
+        const solverBuilds = Array.from(plotData.values())
         const targetNodeinfo = targetNode.info && resolveInfo(targetNode.info)
         const plotBaseNumNodeInfo =
           plotBaseNumNode.info && resolveInfo(plotBaseNumNode.info)
         if (targetNodeinfo?.unit === '%')
           solverBuilds.forEach(
-            (dataEntry) =>
-              dataEntry && (dataEntry.value = dataEntry.value * 100)
+            (dataEntry) => (dataEntry.value = dataEntry.value * 100)
           )
         if (plotBaseNumNodeInfo?.unit === '%')
           solverBuilds.forEach(
-            (dataEntry) =>
-              dataEntry && (dataEntry.plot = (dataEntry.plot ?? 0) * 100)
+            (dataEntry) => (dataEntry.plot = (dataEntry.plot ?? 0) * 100)
           )
         setChartData({
           valueNode: targetNode,
           plotNode: plotBaseNumNode,
-          data: solverBuilds
-            .filter(notEmpty)
-            .map(({ value, plot, artifactIds, weaponId }) => ({
-              artifactIds: objKeyMap(allArtifactSlotKeys, (slotKey) =>
-                artifactIds.find(
-                  (aId) => database.arts.get(aId)?.slotKey === slotKey
-                )
-              ),
-              weaponId,
-              value,
-              plot,
-            })),
+          data: solverBuilds.map(({ value, plot, artifactIds, weaponId }) => ({
+            artifactIds: objKeyMap(allArtifactSlotKeys, (slotKey) =>
+              artifactIds.find(
+                (aId) => database.arts.get(aId)?.slotKey === slotKey
+              )
+            ),
+            weaponId,
+            value,
+            plot,
+          })),
         })
       }
       const builds = mergedBuilds

@@ -557,19 +557,19 @@ export function mergeBuilds<T extends SolverBuild>(
   maxNum: number
 ): T[] {
   return builds
-    .flat()
+    .flat(1)
     .sort((a, b) => b.value - a.value)
     .slice(0, maxNum)
 }
 export function mergePlot<T extends SolverBuild>(
-  plots: Partial<Record<number, T>>[]
-): Partial<Record<number, T>> {
+  plots: Map<number, T>[]
+): Map<number, T> {
   let scale = 0.01
   const reductionScaling = 2,
     maxCount = 1500
   let keys = new Set(
     plots.flatMap((x) =>
-      Object.values(x).map((v) => v && Math.round(v.plot! / scale))
+      [...x.values()].map((v) => Math.round(v.plot! / scale))
     )
   )
   while (keys.size > maxCount) {
@@ -580,12 +580,12 @@ export function mergePlot<T extends SolverBuild>(
         .map((key) => Math.round(key / reductionScaling))
     )
   }
-  const result: Partial<Record<number, T>> = {}
+  const result = new Map<number, T>()
   for (const plot of plots)
-    for (const build of Object.values(plot)) {
-      if (!build) continue
+    for (const build of plot.values()) {
       const x = Math.round(build.plot! / scale) * scale
-      if (!result[x] || result[x]!.value < build.value) result[x] = build
+      const y = result.get(x)
+      if (!y || y.value < build.value) result.set(x, build)
     }
   return result
 }
@@ -840,7 +840,7 @@ export type ArtifactsBySlot = {
   values: Record<ArtifactSlotKey, ArtifactBuildData[]>
 }
 
-export type PlotData = Partial<Record<number, SolverBuild>>
+export type PlotData = Map<number, SolverBuild>
 export interface SolverBuild {
   value: number
   plot?: number

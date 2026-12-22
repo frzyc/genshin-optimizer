@@ -1,5 +1,4 @@
 import { prod, read, sum } from '@genshin-optimizer/pando/engine'
-import type { Progress } from './common.js'
 import { buildCount } from './common.js'
 import { Worker } from './worker.js'
 
@@ -9,7 +8,7 @@ test('Worker', () => {
   const readA = read({ q: 'a' }, 'sum')
   const readB = read({ q: 'b' }, 'sum')
   const nodes = [prod(readA, sum(readB, 2))]
-  const candidates = [...Array(7)].map((_) => [
+  const candidates = [...Array(4)].map((_) => [
     ...[...Array(10)].map((_, i) => ({ id: `t${i}` as ID, a: i, b: 10 - i })),
     ...[...Array(9)].map((_, i) => ({ id: `b${i}` as ID, a: i, b: 9 - i })),
   ])
@@ -19,32 +18,32 @@ test('Worker', () => {
     minimum: [Number.NEGATIVE_INFINITY],
     candidates,
     topN: 1,
+    splitThreshold: 1000,
   })
 
-  worker.add([{ ids, count: buildCount(ids) }])
-  expect(total(worker.progress)).toEqual(buildCount(ids))
-
-  const report = worker.resetProgress()
-  expect(report.computed).toEqual(0) // compute during `worker.compute` only
-  let totalProgress = report.skipped
-  let rem = report.remaining
-
-  while (worker.hasWork()) {
-    worker.compute()
-
-    const report = worker.resetProgress()
-    expect(total(report)).toEqual(rem)
-    totalProgress += report.computed + report.skipped
-    rem = report.remaining
+  worker.add([{ ids }])
+  let computed = 0
+  let skipped = 0
+  let best = Number.NEGATIVE_INFINITY
+  for (;;) {
+    skipped += worker.spreadSubworks()
+    if (!worker.subworks.length) break
+    const r = worker.compute()!
+    computed += r.computed
+    for (const b of r.builds) best = Math.max(best, b.value)
   }
 
-  const { builds } = worker.resetProgress()
-  expect(totalProgress).toEqual(buildCount(ids))
-  expect(builds.length).toEqual(1)
-  expect(builds[0].ids).toHaveLength(7)
-  expect(builds[0].value).toEqual(36 * 36)
-})
+  let oracle = Number.NEGATIVE_INFINITY
+  const [s0, s1, s2, s3] = candidates
+  for (const c0 of s0)
+    for (const c1 of s1)
+      for (const c2 of s2)
+        for (const c3 of s3) {
+          const sumA = c0.a + c1.a + c2.a + c3.a
+          const sumB = c0.b + c1.b + c2.b + c3.b
+          oracle = Math.max(oracle, sumA * (sumB + 2))
+        }
 
-function total(progress: Progress): number {
-  return progress.computed + progress.skipped + progress.remaining
-}
+  expect(computed + skipped).toEqual(buildCount(ids))
+  expect(best).toEqual(oracle)
+})

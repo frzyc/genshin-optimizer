@@ -34,7 +34,7 @@ export class ComputeWorker {
     this.nodes = constraints.map((x) => x.value)
     this.nodes.push(optTarget)
     if (plotBase) {
-      this.plotData = {}
+      this.plotData = new Map()
       this.nodes.push(plotBase)
     }
     this.nodes = optimize(this.nodes, {}, (_) => false)
@@ -94,14 +94,15 @@ export class ComputeWorker {
           }
           if (plotData) {
             const x = result[min.length + 1]
-            if (!plotData[x] || plotData[x]!.value < value) {
+            const y = plotData.get(x)
+            if (!y || y.value < value) {
               if (!build)
                 build = {
                   value,
                   artifactIds: buffer.map((x) => x.id).filter((id) => id),
                 }
               build.plot = x
-              plotData[x] = build
+              plotData.set(x, build)
             }
           }
         } else count.failed += 1
@@ -123,7 +124,7 @@ export class ComputeWorker {
 
   refresh(force: boolean): void {
     const { topN } = this
-    if (Object.keys(this.plotData ?? {}).length >= 100000)
+    if (this.plotData && this.plotData.size >= 100000)
       this.plotData = mergePlot([this.plotData!])
 
     if (this.builds.length >= 1000 || force) {
