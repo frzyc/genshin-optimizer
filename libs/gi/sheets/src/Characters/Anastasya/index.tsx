@@ -228,11 +228,7 @@ const losesAccolade = lessThan(
     honorOnly(equal(condSealedTeam, 'on', unequal(target.charKey, key, 1)))
   )
 )
-const a1Accolades_critDMG_ = unequal(
-  losesAccolade,
-  1,
-  a1Accolades_critDMG_disp
-)
+const a1Accolades_critDMG_ = unequal(losesAccolade, 1, a1Accolades_critDMG_disp)
 const c1Accolades_atk_ = equal(target.charEle, 'cryo', accolades.cryo_atk_)
 const c1Accolades_eleMas = unequal(target.charEle, 'cryo', accolades.eleMas)
 
