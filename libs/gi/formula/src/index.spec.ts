@@ -190,10 +190,8 @@ describe('res', () => {
         const u = upper.k + (upper.w['x'] ?? 0) * x
         const l = -lower.k - (lower.w['x'] ?? 0) * x
 
-        if (!(u >= v - tol))
-          expect(u).toBeGreaterThanOrEqual(v - tol)
-        if (!(l <= v + tol))
-          expect(l).toBeLessThanOrEqual(v + tol)
+        if (!(u >= v - tol)) expect(u).toBeGreaterThanOrEqual(v - tol)
+        if (!(l <= v + tol)) expect(l).toBeLessThanOrEqual(v + tol)
       }
     }
   })
