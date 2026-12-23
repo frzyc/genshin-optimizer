@@ -4,16 +4,6 @@
   "sourceRoot": "libs/zzz/dm/src",
   "projectType": "library",
   "targets": {
-    "load-dm": {
-      "options": {
-        "outputPath": "ZenlessData"
-      },
-      "inputs": [
-        {
-          "runtime": "git ls-tree --object-only HEAD libs/zzz/dm/ZenlessData"
-        }
-      ]
-    },
     "get-hakushin": {
       "executor": "@genshin-optimizer/zzz/dm:gen-hakushin",
       "outputs": ["{projectRoot}/HakushinData/**/*"]
