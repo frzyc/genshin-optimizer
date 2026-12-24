@@ -625,11 +625,9 @@ export function validateArtifact(
 
   // substat can't match mainstat
   const parsedSubstats = parseSubstats(substats, rarity, allowZeroSub)
-  const parsedUnactivated = parseSubstats(
-    unactivatedSubstats,
-    rarity,
-    allowZeroSub
-  )
+  const parsedUnactivated = unactivatedSubstats?.length
+    ? parseSubstats(unactivatedSubstats, rarity, allowZeroSub)
+    : []
   if (
     parsedSubstats.find((sub) => sub.key === mainStatKey) ||
     parsedUnactivated.find((sub) => sub.key === mainStatKey)

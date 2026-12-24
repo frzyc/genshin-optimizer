@@ -2,6 +2,7 @@ import { createTestDBStorage } from '@genshin-optimizer/common/database'
 import { allArtifactSetKeys, artMaxLevel } from '@genshin-optimizer/gi/consts'
 import { allStats } from '@genshin-optimizer/gi/stats'
 import { ArtCharDatabase } from '../ArtCharDatabase'
+import { validateArtifact } from './ArtifactDataManager'
 
 describe('ArtifactDataManager', () => {
   let database: ArtCharDatabase
@@ -20,6 +21,32 @@ describe('ArtifactDataManager', () => {
         allStats.art.data[setKey].rarities.includes(5)
     )!
   }
+
+  it('distinguishes absent unactivated substats from an editable empty line', () => {
+    const artifact = {
+      setKey: getValidFlowerSetKey(),
+      rarity: 5,
+      level: 0,
+      slotKey: 'flower',
+      mainStatKey: 'hp',
+      substats: [],
+      location: '',
+      lock: false,
+    }
+    expect(
+      validateArtifact(artifact, true)?.unactivatedSubstats
+    ).toBeUndefined()
+    expect(
+      validateArtifact({ ...artifact, unactivatedSubstats: [] }, true)
+        ?.unactivatedSubstats
+    ).toBeUndefined()
+    expect(
+      validateArtifact(
+        { ...artifact, unactivatedSubstats: [{ key: '', value: 0 }] },
+        true
+      )?.unactivatedSubstats?.[0]
+    ).toEqual({ key: '', value: 0 })
+  })
 
   it('should reject level exceeding max for rarity', () => {
     const validSetKey = getValidFlowerSetKey()
