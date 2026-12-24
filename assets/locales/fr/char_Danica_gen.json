@@ -1,0 +1,206 @@
+{
+  "name": "Danica",
+  "title": "Ombre au service du Palais d'hiver",
+  "description": "La cheffe des domestiques du Palais zapolyarny, exigeante dans l'exercice de ses fonctions et redoutable au combat.",
+  "constellationName": "Orcinus Orca",
+  "auto": {
+    "name": "Canon de la propreté",
+    "fields": {
+      "normal": {
+        "0": "<strong>Attaque normale</strong>",
+        "1": "Enchaîne jusqu'à 4 coups d'épée."
+      },
+      "charged": {
+        "0": "<strong>Attaque chargée</strong>",
+        "1": "Consomme de l'endurance de façon continue pour exécuter une succession d'entailles aussi rapides que tranchantes.",
+        "2": "L'attaque chargée se termine sur un coup puissant."
+      },
+      "plunging": {
+        "0": "<strong>Attaque plongeante</strong>",
+        "1": "Plonge depuis les airs pour frapper le sol, infligeant des DGT aux ennemis en chemin et des DGT de zone à l'impact."
+      }
+    },
+    "skillParams": {
+      "0": "DGT 1er coup",
+      "1": "DGT 2e coup",
+      "2": "DGT 3e coup",
+      "3": "DGT 4e coup",
+      "4": "DGT enchaînement attaque chargée",
+      "5": "DGT coup final attaque chargée",
+      "6": "Coût d'endurance attaque chargée",
+      "7": "Durée max",
+      "8": "DGT durant la chute",
+      "9": "DGT chute basse/élevée",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "skill": {
+    "name": "Ancre de nettoyage",
+    "description": {
+      "0": "Utilise une chaîne et une ancre pour infliger des <electro>DGT Électro de zone</electro> aux ennemis proches et invoquer une <strong>ancre de tempête</strong>, un outil indispensable à toute domestique.",
+      "1": "L'<strong>ancre de tempête</strong> suit votre personnage dans l'équipe et l'assiste au combat de différentes manières selon que Danica soit présente ou non sur le terrain :",
+      "2": [
+        " Si Danica <strong>n'est pas sur le terrain</strong> : l'<strong>ancre de tempête</strong> effectue une attaque coordonnée infligeant des <electro>DGT Électro de zone</electro> lorsqu'une attaque <electro>Électro</electro> ou <cryo>Cryo</cryo> de votre personnage déployé touche un ennemi, cet effet pouvant être déclenché une fois toutes les 1,5 s.",
+        " Si Danica <strong>est sur le terrain</strong> : elle utilise l'<strong>ancre de tempête</strong> pendant ses attaques normales pour infliger des <electro>DGT Électro</electro> ne pouvant pas être enchantés, mais elle ne peut plus effectuer d'attaques chargées ou plongeantes."
+      ],
+      "3": "<br/>",
+      "4": "De plus, pendant la durée d'une <strong>ancre de tempête</strong>, Danica peut accumuler de la <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>volonté de purification</strong></tooltip>, une ressource spéciale, lorsqu'une attaque <electro>Électro</electro> ou <cryo>Cryo</cryo> d'un autre personnage de l'équipe sur le terrain touche un ennemi ou qu'elle-même touche un ennemi en utilisant son <strong>ancre de tempête</strong> lors d'une attaque normale.",
+      "5": "Une fois sa <strong>volonté de purification</strong> au maximum, Danica peut la <strong></strong>consommer pour déclencher une compétence élémentaire spéciale selon qu'elle soit ou non sur le terrain :",
+      "6": [
+        " Si Danica <strong>n'est pas sur le terrain</strong> : basculer pour Danica déclenche la compétence élémentaire spéciale <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Volonté de protection</strong></tooltip>, créant une protection royale et lui permettant de devenir une <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>domestique « Garde royale »</strong></tooltip>.",
+        " Si Danica <strong>est sur le terrain</strong> : elle peut utiliser sa compétence élémentaire spéciale <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Volonté d'épuration</strong></tooltip> et devenir une <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>domestique « Nettoyeuse »</strong></tooltip>."
+      ],
+      "7": "<br/>",
+      "8": "Utiliser à nouveau la compétence élémentaire pendant la durée d'une <strong>ancre de tempête</strong> ne réinitialise pas la durée de l'<strong>ancre de tempête</strong>."
+    },
+    "skillParams": {
+      "0": "DGT compétence",
+      "1": "DGT d'Astroconduction Volonté de protection",
+      "2": "DGT d'Astroconduction Volonté d'épuration",
+      "3": "DGT attaque coordonnée (ancre de tempête)",
+      "4": "PV max du bouclier",
+      "5": "DGT Électro 1er coup (attaque normale d'ancre de tempête)",
+      "6": "DGT Électro 2e coup (attaque normale d'ancre de tempête)",
+      "7": "DGT Électro 3e coup (attaque normale d'ancre de tempête)",
+      "8": "DGT Électro 4e coup (attaque normale d'ancre de tempête)",
+      "9": "Durée d'ancre de tempête",
+      "10": "Temps de recharge (Volonté de protection)",
+      "11": "Temps de recharge",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "burst": {
+    "name": "Cérémonie de purification",
+    "description": {
+      "0": "Prend le contrôle du champ de bataille comme il sied à la fidèle servante de la Tsarine pour enchaîner 5 coups, infligeant chacun des <electro>DGT Électro de zone</electro>.",
+      "1": "<br/>",
+      "2": "<strong>Radiance « Astroconduction »</strong> :",
+      "3": [
+        " Les 1er et 5e coups infligent des <electro>DGT Électro de zone</electro> supplémentaires considérés comme des DGT de réaction d'Astroconduction.",
+        " Divers bonus sont accordés selon la <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>forme de servante</strong></tooltip> de Danica pendant 20 s après avoir utilisé un déchaînement élémentaire :"
+      ],
+      "4": "<strong>Domestique « Garde royale »</strong> : l'ATQ de tous les personnages de l'équipe augmente selon l'ATQ de Danica.",
+      "5": "<strong>Domestique « Nettoyeuse »</strong> : la <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>volonté de purification</strong></tooltip> de Danica se remplit au maximum et sa compétence élémentaire spéciale <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Volonté d'épuration</strong></tooltip> inflige davantage de DGT.",
+      "6": "Ces bonus sont annulés lorsque Danica sort de sa <strong>forme de servante</strong>."
+    },
+    "skillParams": {
+      "0": "DGT Électro/Astroconduction 1er coup",
+      "1": "DGT Électro 2e/3e/4e coup",
+      "2": "DGT Électro/Astroconduction 5e coup",
+      "3": "Bonus d'ATQ",
+      "4": "Limite de bonus d'ATQ",
+      "5": "Bonus DGT Volonté d'épuration",
+      "6": "Durée des bonus",
+      "7": "Temps de recharge",
+      "8": "Énergie élémentaire",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "passive1": {
+    "name": "Hymne des vagues anciennes",
+    "description": {
+      "0": "L'<strong>ancre de tempête</strong> diminue également la <electro>RÉS Électro</electro> des ennemis proches de 15 %.",
+      "1": "<strong>Radiance « Astroconduction »</strong> : la <electro>RÉS Électro</electro> des ennemis à proximité de l'<strong>ancre de tempête</strong> diminue de 15 % supplémentaires et leur <cryo>RÉS Cryo</cryo> de 30 %."
+    }
+  },
+  "passive2": {
+    "name": "L'heure est au grand nettoyage",
+    "description": {
+      "0": "Après avoir utilisé <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Volonté d'épuration</strong></tooltip>, la VIT d'attaque de Danica augmente de 20 % et toucher un ennemi avec une attaque normale utilisant l'<strong>ancre de tempête</strong> accorde 25 pts de <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>volonté de purification</strong></tooltip> supplémentaires, ces effets pouvant être cumulés 3 fois maximum.",
+      "1": "Après avoir utilisé <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Volonté de protection</strong></tooltip>, l'ATQ de Danica augmente de 20 %.",
+      "2": "Les effets susmentionnés durent jusqu'à la fin de la <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>forme de servante</strong></tooltip> concernée."
+    }
+  },
+  "passive3": {
+    "name": "Jubilé stellaire : Aucune négligence",
+    "description": {
+      "0": "Lorsqu'un personnage de l'équipe déclenche une réaction de Supraconduction, elle est convertie en réaction d'Astroconduction, dont les DGT de base augmentent selon l'ATQ de Danica : chaque tranche de 100 pts d'ATQ augmente les DGT de base de réaction d'Astroconduction de 0,7 %, les DGT pouvant être augmentés d'un maximum de 14 % de cette manière.",
+      "1": "<br/>",
+      "2": "De plus, Danica passe en <strong>radiance « Astroconduction »</strong> lorsqu'elle se trouve dans une <tooltip ns=tooltips_gen baseKey18=11330003 values=[]><strong>étendue polaris</strong></tooltip>."
+    }
+  },
+  "passive": {
+    "name": "Insensible au gel et à la neige",
+    "description": {
+      "0": "Dans les zones de Grand froid, vos personnages dans l'équipe obtiennent l'effet Foulée célère : augmente la VIT de déplacement de 10 % et diminue la consommation d'endurance de 10 %.",
+      "1": "Cet effet ne s'applique pas dans les donjons, dans les Donjons de la conquête et dans les Profondeurs spiralées, et ne peut pas être cumulé."
+    }
+  },
+  "constellation1": {
+    "name": "Service dans le palais glacé",
+    "description": {
+      "0": "Lorsque Danica déclenche la compétence élémentaire spéciale <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Volonté d'épuration</strong></tooltip> ou <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Volonté de protection</strong></tooltip>, elle récupère 20 pts d'énergie élémentaire, cet effet pouvant être déclenché une fois toutes les 14 s.",
+      "1": "De plus, après avoir utilisé le déchaînement élémentaire <tooltip ns=char_Danica_gen baseKey18=burst><strong>Cérémonie de purification</strong></tooltip>, les effets bonus de la forme de <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>domestique « Nettoyeuse »</strong></tooltip> augmentent de 120 %, et ceux de la forme de <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>domestique « Garde royale »</strong></tooltip> de 100 %."
+    }
+  },
+  "constellation2": {
+    "name": "Calme dans les sables brûlants",
+    "description": {
+      "0": "Danica peut utiliser immédiatement sa compétence élémentaire spéciale <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Volonté de protection</strong></tooltip> lorsqu'elle entre en combat.",
+      "1": "Après avoir utilisé sa compétence élémentaire spéciale de cette manière, Danica obtient un édit de purification pendant 6 s : permet d'utiliser son attaque normale avec un appui long pour déclencher sa compétence élémentaire spéciale <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Volonté d'épuration</strong></tooltip>, infligeant des DGT d'une valeur équivalant à 150 % des DGT d'origine, et passer en <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>domestique « Nettoyeuse »</strong></tooltip>. L'édit de purification est annulé lorsque Danica quitte le terrain.",
+      "2": "Les effets ci-dessus ne peuvent pas être déclenchés à nouveau pendant la durée de l'<strong>ancre de tempête</strong>.",
+      "3": "<br/>",
+      "4": "En invoquant une <strong>ancre de tempête</strong>, Danica accorde également 10 cumuls de <strong>chœur de célébration</strong> à tous les personnages de l'équipe à proximité.",
+      "5": "Lorsqu'un personnage avec cet effet inflige des DGT de réaction d'Astroconduction, il consomme 1 cumul de <strong>chœur de célébration</strong> pour augmenter les DGT infligés d'une valeur équivalant à 80 % de l'ATQ de Danica.",
+      "6": "De plus, lorsque Danica inflige des DGT de réaction d'Astroconduction alors qu'elle est en forme de <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>domestique « Nettoyeuse »</strong></tooltip>, elle peut consommer jusqu'à 2 cumuls de <strong>chœur de célébration</strong> pour augmenter les DGT infligés d'une valeur équivalant à 500 % de son ATQ.",
+      "7": "Réinitialiser la durée de l'<strong>ancre de tempête</strong> ou déclencher la compétence élémentaire spéciale <strong>Volonté d'épuration</strong> en utilisant une attaque normale avec un appui long réinitialise le cumuls de <strong>chœur de célébration</strong> des personnages de l'équipe à proximité."
+    }
+  },
+  "constellation3": {
+    "name": "Ombre dans la forêt de lames",
+    "description": {
+      "0": "Niveau d'aptitude <tooltip ns=char_Danica_gen baseKey18=burst><strong>Cérémonie de purification</strong></tooltip> +3.",
+      "1": "Niveau max : 15"
+    }
+  },
+  "constellation4": {
+    "name": "Bouclier dans le froid glacial",
+    "description": {
+      "0": "Lorsque le personnage déployé bénéficie d'une protection royale et inflige des DGT de réaction d'Astroconduction à un ennemi, les autres personnages de l'équipe récupère 3 pts d'énergie élémentaire, cet effet pouvant être déclenché une fois toutes les 3,5 s.",
+      "1": "De plus, la forme de <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>domestique « Nettoyeuse »</strong></tooltip> de Danica déploie également une protection royale, qui disparaît si elle sort de cette forme ou quitte le terrain."
+    }
+  },
+  "constellation5": {
+    "name": "Médiation dans la discorde",
+    "description": {
+      "0": "Niveau d'aptitude <tooltip ns=char_Danica_gen baseKey18=skill><strong>Ancre de nettoyage</strong></tooltip> +3.",
+      "1": "Niveau max : 15"
+    }
+  },
+  "constellation6": {
+    "name": "L'étoile qui s'éveille avant l'aube",
+    "description": {
+      "0": "Lorsqu'une <strong>ancre de tempête</strong> est présente, les DGT de réaction d'Astroconduction infligés par les personnages de l'équipe à proximité bénéficient d'une <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>élévation</strong></tooltip> de 15 %.",
+      "1": "De plus, les <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>formes de servante</strong></tooltip> de Danica sont renforcées :",
+      "2": "<strong>Domestique « Garde royale »</strong> : chaque tranche de 1 000 pts d'ATQ de Danica augmente les DGT de réaction d'Astroconduction infligés par votre personnage déployé de 10 %, jusqu'à un maximum de 40 %.",
+      "3": "<strong>Domestique « Nettoyeuse »</strong> : chaque tranche de 500 pts d'ATQ de Danica augmente le taux CRIT de la compétence élémentaire spéciale <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Volonté d'épuration</strong></tooltip> de Danica de 2,5 % et les DGT CRIT de 25 %, le taux CRIT pouvant être augmenté d'un maximum de 10 % et les DGT CRIT de 100 % de cette manière.",
+      "4": "Les renforcements susmentionnés durent jusqu'à ce que Danica quitte la <strong>forme de servante</strong> concernée."
+    }
+  }
+}

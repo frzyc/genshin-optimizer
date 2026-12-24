@@ -588,6 +588,46 @@
       "4": "<strong>Radiance « Astrodispersion »</strong> : les <strong>lames éthérées</strong> sont converties pour infliger des <anemo>DGT Anémo</anemo> considérés comme des DGT de réaction d'Astrodispersion."
     }
   },
+  "11470001": {
+    "name": "Volonté de purification",
+    "description": {
+      "0": "Lorsqu'une <strong>ancre de tempête</strong> est présente, Danica cumule de la <strong>volonté de purification</strong> des manières suivantes :",
+      "1": [
+        " Si Danica n'est pas sur le terrain, elle obtient 50 pts de volonté de purification lorsqu'une attaque <electro>Électro</electro> ou <cryo>Cryo</cryo> de votre personnage déployé touche un ennemi, cet effet pouvant être déclenché une fois toutes les 0,1 s.",
+        " Si Danica est sur le terrain, elle obtient 25 pts de volonté de purification lorsqu'elle touche un ennemi en utilisant son <strong>ancre de tempête</strong> lors d'une attaque normale, chaque coup de son attaque normale pouvant accorder de la volonté de purification une fois."
+      ],
+      "2": "<br/>",
+      "3": "De plus, en forme de <strong>domestique « Garde royale »</strong>, Danica peut uniquement obtenir de la volonté de purification lorsqu'une attaque <electro>Électro</electro> ou <cryo>Cryo</cryo> d'un autre personnage déployé touche un ennemi. De même, en forme de <strong>domestique « Nettoyeuse »</strong>, elle peut uniquement obtenir de la volonté de purification lorsqu'elle touche un ennemi en utilisant son <strong>ancre de tempête</strong> lors d'une attaque normale.",
+      "4": "<br/>",
+      "5": "Une fois la volonté de purification à 100 pts, Danica peut la consommer pour déclencher une compétence élémentaire spéciale selon qu'elle soit ou non sur le terrain et passer dans la <strong>forme de servante</strong> concernée."
+    }
+  },
+  "11470002": {
+    "name": "Volonté de protection",
+    "description": {
+      "0": "Danica peut utiliser cette compétence élémentaire spéciale lorsqu'elle est déployée si sa <strong>volonté de purification</strong> atteint le maximum alors qu'elle n'est pas sur le terrain.",
+      "1": "Cette compétence inflige des <electro>DGT Électro de zone</electro> considérés comme des DGT de réaction d'Astroconduction, réinitialise la durée des <strong>ancres de tempête</strong> et déploie une protection royale. Cette protection bénéficie d'une absorption des DGT qui dépend de l'ATQ de Danica, absorbe les <electro>DGT Électro</electro> 250 % plus efficacement et dure jusqu'à la fin de la forme <strong>Domestique « Garde royale »</strong> de Danica."
+    }
+  },
+  "11470003": {
+    "name": "Volonté d'épuration",
+    "description": {
+      "0": "Danica peut utiliser cette compétence élémentaire spéciale si sa <strong>volonté de purification</strong> atteint le maximum alors qu'elle est sur le terrain.",
+      "1": "Cette compétence inflige des <electro>DGT Électro de zone</electro> considérés comme des DGT de réaction d'Astroconduction."
+    }
+  },
+  "11470004": {
+    "name": "Formes de servante",
+    "description": {
+      "0": "Danica peut changer de forme après avoir utilisé une compétence élémentaire spéciale une fois sa <strong>volonté de purification</strong> au maximum.",
+      "1": "Danica se transforme en <strong>domestique « Garde royale »</strong> après avoir utilisé la compétence élémentaire spéciale <strong>Volonté de protection</strong>, qui se déclenche lorsqu'elle est déployée sur le terrain.",
+      "2": "Danica se transforme en <strong>domestique « Nettoyeuse »</strong> après avoir utilisé la compétence élémentaire spéciale <strong>Volonté d'épuration</strong>, qui se déclenche lorsqu'elle est déjà sur le terrain.",
+      "3": "En <strong>forme de servante</strong>, Danica ne peut pas passer à l'autre <strong>forme de servant</strong> pendant la durée de l'<strong>ancre de tempête</strong> en cours.",
+      "4": "<br/>",
+      "5": "<strong>Domestique « Garde royale »</strong> : entrer dans cette forme réinitialise la durée des <strong>ancres de tempête</strong>.",
+      "6": "<strong>Domestique « Nettoyeuse »</strong> : chaque utilisation de la compétence élémentaire spéciale <strong>Volonté d'épuration</strong> sous cette forme provoque le saut d'un coup dans l'attaque normale de Danica utilisant l'<strong>ancre de tempête</strong>, jusqu'à sauter les trois premiers coups au maximum. Après cinq utilisations de la compétence élémentaire spéciale <strong>Volonté d'épuration</strong>, l'<strong>ancre de tempête</strong> se détruit, ce qui fait sortir Danica de cette forme."
+    }
+  },
   "11480001": {
     "name": "Marque de broussailleur",
     "description": {
@@ -599,6 +639,59 @@
     "name": "Tugarin",
     "description": {
       "0": "Fidèle chien de chasse et compagnon d'Alyosha, Tugarin peut être invoqué sur le terrain grâce au déchaînement élémentaire <strong>Avancée du broussailleur</strong>. Il se rapproche de façon intermittente d'un ennemi afin de le mordre et d'activer toute <strong>marque de broussailleur</strong> présente."
+    }
+  },
+  "11490001": {
+    "name": "Bénédiction",
+    "description": {
+      "0": "Lorsque Anastasya utilise sa compétence élémentaire <strong>Le jugement divin de l'étoile polaire</strong>, elle libère sa puissance de différentes manières et obtient différentes bénédictions selon la méthode de déclenchement.",
+      "1": [
+        " <strong>Appui simple</strong> : accorde la bénédiction de l'<strong>amour</strong>.",
+        "<strong>Appui long</strong> : accorde la bénédiction de l'<strong>honneur</strong>."
+      ],
+      "2": "<br/>",
+      "3": "Chaque bénédiction permet à Anastasya d'utiliser différents déchaînements élémentaires et d'utiliser le pouvoir de <strong>scellement</strong> de différents manières.",
+      "4": "Anastasya bénéficie par défaut de la bénédiction de l'<strong>amour</strong> lorsqu'elle ne bénéficie pas de la bénédiction de l'<strong>honneur</strong>."
+    }
+  },
+  "11490002": {
+    "name": "Scellement",
+    "description": {
+      "0": "Cet état spécial est appliqué aux personnages lorsque Anastasya utilise son déchaînement élémentaire, les personnages affectés ne pouvant pas être déployés de vous-même sur le terrain.",
+      "1": "La durée initiale du scellement correspond à celle du déchaînement élémentaire associé, cette durée pouvant être diminuée par des moyens spécifiques.",
+      "2": "<br/>",
+      "3": "La <strong>bénédiction</strong> actuelle d'Anastasya détermine quel déchaînement élémentaire elle peut utiliser et comment elle manie le pouvoir du scellement :",
+      "4": [
+        " <strong>Amour</strong> : Anastasya se scelle elle-même lorsqu'elle n'est plus déployée, les DGT de réaction astrale infligés par les autres personnages de l'équipe à proximité diminuant la durée restante du scellement. Pendant une certaine durée après la fin du scellement, déployer Anastasya de vous-même lui permet d'utiliser sa compétence élémentaire de descellement spéciale <strong>Édit de l'étoile pâle : Triomphe</strong>.",
+        " <strong>Honneur</strong> : Anastasya scelle un maximum de 3 autres personnages dans l'équipe, ses attaques normales diminuant la durée restante du scellement. Pendant une certaine durée après la fin du scellement, sélectionner un personnage concerné pour la première fois ne le déploie pas, mais déclenche à la place la compétence élémentaire de descellement spéciale <strong>Édit de l'étoile pâle : Annihilation</strong>."
+      ]
+    }
+  },
+  "11490003": {
+    "name": "Édit de l'étoile pâle : Triomphe",
+    "description": {
+      "0": "Cette compétence élémentaire spéciale se déclenche lorsque Anastasya est déployée après la fin de son scellement, infligeant alors des <cryo>DGT Cryo de zone</cryo>.",
+      "1": "<strong>Radiance astrale</strong> : ces DGT sont convertis en <cryo>DGT Cryo de zone</cryo> considérés comme des DGT de réaction astrale correspondante."
+    }
+  },
+  "11490004": {
+    "name": "Édit de l'étoile pâle : Annihilation",
+    "description": {
+      "0": "Pendant une certaine durée après la fin du scellement d'un autre personnage de l'équipe, sélectionner ce personnage pour la première fois déclenche cette compétence élémentaire spéciale au lieu de le déployer.",
+      "1": "<strong>Édit de l'étoile pâle : Annihilation</strong> possède 3 phases, qui s'enchaînent dans l'ordre lorsque vous sélectionnez les personnages concernés pour la première fois ou que vous utilisez des compétences élémentaires.",
+      "2": [
+        " Phase 1 : enchaîne des taillades avec la <strong>lance bénie « Dolgomernoye »</strong>, infligeant plusieurs instances de <cryo>DGT Cryo de zone</cryo> ne pouvant pas être enchantés et considérés comme des DGT de compétence élémentaire, puis une dernière instance de <cryo>DGT Cryo de zone</cryo> considérés comme des DGT de réaction d'Astroconduction.",
+        " Phase 2 : effectue une taillade, infligeant des <cryo>DGT Cryo de zone</cryo> considérés comme des DGT de réaction d'Astroconduction.",
+        " Phase 3 : tire la <strong>lance bénie</strong> comme une flèche, infligeant davantage de <cryo>DGT Cryo de zone</cryo> considérés comme des DGT de réaction d'Astroconduction et mettant fin à la pause de la bénédiction."
+      ],
+      "3": "<br/>",
+      "4": "<strong>Radiance astrale</strong> : tous ces DGT de réaction d'Astroconduction sont convertis en <cryo>DGT Cryo de zone</cryo> considérés comme des DGT de réaction astrale correspondante."
+    }
+  },
+  "11490005": {
+    "name": "Gel",
+    "description": {
+      "0": "Cette mécanique particulière suspend la durée d'un effet, empêchant son décompte de progresser jusqu'à ce que l'effet ayant déclenché cette suspension prenne fin."
     }
   },
   "11500001": {

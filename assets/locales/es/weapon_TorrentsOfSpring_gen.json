@@ -1,0 +1,24 @@
+{
+  "name": "Marea de la Primavera",
+  "description": {
+    "0": "Un espadón tan pesado como el ancla de un barco que, según la leyenda, hace mucho tiempo perteneció a la fundadora del Puerto Belovodié."
+  },
+  "passiveName": "Trueno rompeolas",
+  "passiveDescription": {
+    "0": {
+      "0": "Aumenta en un <cryo>16%</cryo> el ATQ del portador de esta arma. Cuando el portador golpee a un enemigo con un ataque Electro, obtendrá durante 15 s el efecto de “compás de la sirvienta”, el cual aumenta en un <cryo>20%</cryo> el daño de Superconductor Estelar infligido por el personaje en uso del equipo. Mientras este efecto esté activo, cuando el portador cause una reacción de Superconductor Estelar o golpee a un enemigo con un ataque que inflija daño considerado como daño de Superconductor Estelar, los anteriores efectos se fortalecerán, de manera que el ATQ del portador aumentará en un <cryo>16%</cryo> adicional, y el daño de Superconductor Estelar infligido por el personaje en uso del equipo aumentará en un <cryo>20%</cryo> adicional. Estos efectos se pueden activar incluso cuando el portador de esta arma está en tu equipo pero no en uso."
+    },
+    "1": {
+      "0": "Aumenta en un <cryo>20%</cryo> el ATQ del portador de esta arma. Cuando el portador golpee a un enemigo con un ataque Electro, obtendrá durante 15 s el efecto de “compás de la sirvienta”, el cual aumenta en un <cryo>25%</cryo> el daño de Superconductor Estelar infligido por el personaje en uso del equipo. Mientras este efecto esté activo, cuando el portador cause una reacción de Superconductor Estelar o golpee a un enemigo con un ataque que inflija daño considerado como daño de Superconductor Estelar, los anteriores efectos se fortalecerán, de manera que el ATQ del portador aumentará en un <cryo>20%</cryo> adicional, y el daño de Superconductor Estelar infligido por el personaje en uso del equipo aumentará en un <cryo>25%</cryo> adicional. Estos efectos se pueden activar incluso cuando el portador de esta arma está en tu equipo pero no en uso."
+    },
+    "2": {
+      "0": "Aumenta en un <cryo>24%</cryo> el ATQ del portador de esta arma. Cuando el portador golpee a un enemigo con un ataque Electro, obtendrá durante 15 s el efecto de “compás de la sirvienta”, el cual aumenta en un <cryo>30%</cryo> el daño de Superconductor Estelar infligido por el personaje en uso del equipo. Mientras este efecto esté activo, cuando el portador cause una reacción de Superconductor Estelar o golpee a un enemigo con un ataque que inflija daño considerado como daño de Superconductor Estelar, los anteriores efectos se fortalecerán, de manera que el ATQ del portador aumentará en un <cryo>24%</cryo> adicional, y el daño de Superconductor Estelar infligido por el personaje en uso del equipo aumentará en un <cryo>30%</cryo> adicional. Estos efectos se pueden activar incluso cuando el portador de esta arma está en tu equipo pero no en uso."
+    },
+    "3": {
+      "0": "Aumenta en un <cryo>28%</cryo> el ATQ del portador de esta arma. Cuando el portador golpee a un enemigo con un ataque Electro, obtendrá durante 15 s el efecto de “compás de la sirvienta”, el cual aumenta en un <cryo>35%</cryo> el daño de Superconductor Estelar infligido por el personaje en uso del equipo. Mientras este efecto esté activo, cuando el portador cause una reacción de Superconductor Estelar o golpee a un enemigo con un ataque que inflija daño considerado como daño de Superconductor Estelar, los anteriores efectos se fortalecerán, de manera que el ATQ del portador aumentará en un <cryo>28%</cryo> adicional, y el daño de Superconductor Estelar infligido por el personaje en uso del equipo aumentará en un <cryo>35%</cryo> adicional. Estos efectos se pueden activar incluso cuando el portador de esta arma está en tu equipo pero no en uso."
+    },
+    "4": {
+      "0": "Aumenta en un <cryo>32%</cryo> el ATQ del portador de esta arma. Cuando el portador golpee a un enemigo con un ataque Electro, obtendrá durante 15 s el efecto de “compás de la sirvienta”, el cual aumenta en un <cryo>40%</cryo> el daño de Superconductor Estelar infligido por el personaje en uso del equipo. Mientras este efecto esté activo, cuando el portador cause una reacción de Superconductor Estelar o golpee a un enemigo con un ataque que inflija daño considerado como daño de Superconductor Estelar, los anteriores efectos se fortalecerán, de manera que el ATQ del portador aumentará en un <cryo>32%</cryo> adicional, y el daño de Superconductor Estelar infligido por el personaje en uso del equipo aumentará en un <cryo>40%</cryo> adicional. Estos efectos se pueden activar incluso cuando el portador de esta arma está en tu equipo pero no en uso."
+    }
+  }
+}

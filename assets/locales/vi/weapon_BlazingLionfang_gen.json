@@ -1,0 +1,24 @@
+{
+  "name": "Nanh Sư Tử Rực Lửa",
+  "description": {
+    "0": "Thanh đại kiếm được rèn từ hàng ngàn năm trước, khắc ghi một đoạn quá khứ kháng chiến. Lưỡi kiếm của nó nhanh như gió, cũng mãnh liệt như ngọn lửa bùng cháy."
+  },
+  "passiveName": "Bài Ca Liên Minh Đồng Lòng",
+  "passiveDescription": {
+    "0": {
+      "0": "Sau khi người trang bị đã dự bị trong đội tối thiểu 5s, sẽ nhận hiệu quả \"Tia Lửa Tái Sinh\": Tấn Công tăng <cryo>20%</cryo>. Trong trạng thái chiến đấu, khi đổi ra trận sẽ gây Sát Thương Phạm Vi bằng <cryo>280%</cryo> Tấn Công của người trang bị lên kẻ địch gần đó. Hiệu quả này mỗi 14s tối đa kích hoạt một lần. Sau khi ra trận được trên 10s, hiệu quả Tia Lửa Tái Sinh sẽ bị xóa."
+    },
+    "1": {
+      "0": "Sau khi người trang bị đã dự bị trong đội tối thiểu 5s, sẽ nhận hiệu quả \"Tia Lửa Tái Sinh\": Tấn Công tăng <cryo>25%</cryo>. Trong trạng thái chiến đấu, khi đổi ra trận sẽ gây Sát Thương Phạm Vi bằng <cryo>350%</cryo> Tấn Công của người trang bị lên kẻ địch gần đó. Hiệu quả này mỗi 14s tối đa kích hoạt một lần. Sau khi ra trận được trên 10s, hiệu quả Tia Lửa Tái Sinh sẽ bị xóa."
+    },
+    "2": {
+      "0": "Sau khi người trang bị đã dự bị trong đội tối thiểu 5s, sẽ nhận hiệu quả \"Tia Lửa Tái Sinh\": Tấn Công tăng <cryo>30%</cryo>. Trong trạng thái chiến đấu, khi đổi ra trận sẽ gây Sát Thương Phạm Vi bằng <cryo>420%</cryo> Tấn Công của người trang bị lên kẻ địch gần đó. Hiệu quả này mỗi 14s tối đa kích hoạt một lần. Sau khi ra trận được trên 10s, hiệu quả Tia Lửa Tái Sinh sẽ bị xóa."
+    },
+    "3": {
+      "0": "Sau khi người trang bị đã dự bị trong đội tối thiểu 5s, sẽ nhận hiệu quả \"Tia Lửa Tái Sinh\": Tấn Công tăng <cryo>35%</cryo>. Trong trạng thái chiến đấu, khi đổi ra trận sẽ gây Sát Thương Phạm Vi bằng <cryo>490%</cryo> Tấn Công của người trang bị lên kẻ địch gần đó. Hiệu quả này mỗi 14s tối đa kích hoạt một lần. Sau khi ra trận được trên 10s, hiệu quả Tia Lửa Tái Sinh sẽ bị xóa."
+    },
+    "4": {
+      "0": "Sau khi người trang bị đã dự bị trong đội tối thiểu 5s, sẽ nhận hiệu quả \"Tia Lửa Tái Sinh\": Tấn Công tăng <cryo>40%</cryo>. Trong trạng thái chiến đấu, khi đổi ra trận sẽ gây Sát Thương Phạm Vi bằng <cryo>560%</cryo> Tấn Công của người trang bị lên kẻ địch gần đó. Hiệu quả này mỗi 14s tối đa kích hoạt một lần. Sau khi ra trận được trên 10s, hiệu quả Tia Lửa Tái Sinh sẽ bị xóa."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "setName": "Epochal Advent",
+  "setEffects": {
+    "2": "ATK +18%.",
+    "4": "The equipping character gains 1 Starspark when they use an Elemental Skill, Elemental Burst, or perform a Normal Attack. Up to 2 Starsparks can be held at once. The equipping character gains Undying Radiance while holding at least 1 Starspark. This effect increases the CRIT Rate of their Cryo DMG by 20%, with an additional 20% CRIT Rate if that DMG is Stellar Glimmer reaction DMG. The equipping character loses 1 Starspark every 3s while on the field. Undying Radiance ends when all Starsparks are extinguished."
+  },
+  "pieces": {
+    "flower": {
+      "name": "Blossom of Grace",
+      "desc": "The flower that ever blooms signifies prosperity assured, proof of the unreserved love that the heavens hold for the earth."
+    },
+    "plume": {
+      "name": "Pinion of Ordained Duty",
+      "desc": "This never-fading feather represents fealty to the heavens — the greatest reward for loyalty is loyalty itself."
+    },
+    "sands": {
+      "name": "Sundial of the Everfaithful",
+      "desc": "The unceasing timepiece is the emblem of unwavering faith. There is no price too high for \"eternity\" to be preserved."
+    },
+    "goblet": {
+      "name": "Chalice of Steadfastness",
+      "desc": "A chalice brimming with tears, each a testament to steadfastness, symbolizing undying allegiance. You must love all more than you love any one person."
+    },
+    "circlet": {
+      "name": "Crown of Righteousness",
+      "desc": "This immortal crown stands for righteousness eternal. Before righteousness, yours is to obey, not to understand."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "setName": "Empyrean Sojourn",
+  "setEffects": {
+    "2": "Energy Recharge +20%.",
+    "4": "Increases the equipping character's Elemental Skill and Elemental Burst DMG by 25%.\\nThis may gain completely new blessings once the Xiao Lanterns rise high in the sky once more..."
+  },
+  "pieces": {
+    "flower": {
+      "name": "Blossom of the Ephemeral Dawn",
+      "desc": "A delicate flower carved from jade, once gifted by a certain musician to a dear friend as a keepsake."
+    },
+    "plume": {
+      "name": "Plume of the Crystal Rill",
+      "desc": "A feather embellished with jade, once kept beside the tuning pegs of a certain musician's instrument."
+    },
+    "sands": {
+      "name": "Sundial of the Lingering Hours",
+      "desc": "A jade sundial, whose shadow can tell no time once the sun has slipped beyond the horizon."
+    },
+    "goblet": {
+      "name": "Goblet of Vernal Splendor",
+      "desc": "A jade goblet, once placed beside a certain musician's instrument."
+    },
+    "circlet": {
+      "name": "Circlet of the Sunlit Firmament",
+      "desc": "A finely wrought jade hairpiece, once held dear by a certain musician, who kept it carefully tucked away in a dressing case."
+    }
+  }
+}

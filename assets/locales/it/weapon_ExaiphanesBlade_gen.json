@@ -3,7 +3,7 @@
   "description": {
     "0": "Una spada lunga che un tempo brillava della luce della Candida Stella. Nelle mani di chi viaggia, diventa una luce nuova priva di ogni legame con le epoche passate."
   },
-  "passiveName": "Cammino {F#della viaggiatrice}{M#del viaggiatore}",
+  "passiveName": "Cammino della viaggiatrice",
   "passiveDescription": {
     "0": {
       "0": "Quando {F#la viaggiatrice}{M#il viaggiatore} equipaggia quest'arma, il suo ATT aumenta di un <cryo>16%</cryo> per <cryo>8 </cryo>s dopo che ha colpito un avversario; allo stesso tempo, la sua energia elementale si ripristina di <cryo>3</cryo>. Quest'effetto può attivarsi una volta ogni <cryo>5 </cryo>s, anche quando il personaggio non si trova in campo."

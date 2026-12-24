@@ -1,0 +1,29 @@
+{
+  "setName": "Horizonte Esmeralda",
+  "setEffects": {
+    "2": "Recarga de Energia +20%",
+    "4": "Aumenta o Dano da Habilidade Elemental e do Supremo do portador em 25%.\\nQuando a Lanterna Celeste ascender novamente, talvez possua uma nova bênção..."
+  },
+  "pieces": {
+    "flower": {
+      "name": "Flor da Alvorada Efêmera",
+      "desc": "Uma flor delicada feita de jade, presenteada por uma certa música para um amigo."
+    },
+    "plume": {
+      "name": "Pluma do Riacho Cristalino",
+      "desc": "Uma pluma decorada com jade, outrora colocada ao lado dos afinadores do instrumento de uma certa música."
+    },
+    "sands": {
+      "name": "Relógio das Horas Remanescentes",
+      "desc": "Um relógio de sol de jade. Sua sombra pode dizer as horas quando o sol já cruzou a linha do horizonte."
+    },
+    "goblet": {
+      "name": "Cálice Esplendoroso",
+      "desc": "Um cálice de jade, outrora colocado ao lado do instrumento de uma certa música."
+    },
+    "circlet": {
+      "name": "Coroa do Firmamento Ensolarado",
+      "desc": "Um acessório de cabelo feito de jade refinado. Era usado por uma certa música, que o mantinha dentro de sua caixa de maquiagens."
+    }
+  }
+}

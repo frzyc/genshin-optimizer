@@ -1,0 +1,24 @@
+{
+  "name": "Torrents de printemps",
+  "description": {
+    "0": "Une épée colossale, aussi lourde qu'une ancre de navire. La légende raconte qu'elle a appartenu, autrefois, au fondateur du Port Belovodye."
+  },
+  "passiveName": "Tonnerre brisant les vagues",
+  "passiveDescription": {
+    "0": {
+      "0": "Augmente l'ATQ du personnage équipé de l'arme de <cryo>16 %</cryo>. Si une attaque Électro du personnage équipé de l'arme touche un ennemi, il obtient l'effet Mesure du service pendant 15 s : augmente les DGT de réaction d'Astroconduction infligés par votre personnage déployé de <cryo>20 %</cryo>. Pendant la durée de l'effet, les réactions d'Astroconduction déclenchées par le personnage équipé de l'arme ainsi que ses attaques touchant un ennemi et infligeant des DGT considérés comme des DGT de réaction d'Astroconduction renforcent l'effet : augmente l'ATQ du personnage équipé de l'arme de <cryo>16 %</cryo> supplémentaires et les DGT de réaction d'Astroconduction infligés par votre personnage déployé de <cryo>20 %</cryo> supplémentaires. Les effets susmentionnés peuvent être déclenchés même si le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé."
+    },
+    "1": {
+      "0": "Augmente l'ATQ du personnage équipé de l'arme de <cryo>20 %</cryo>. Si une attaque Électro du personnage équipé de l'arme touche un ennemi, il obtient l'effet Mesure du service pendant 15 s : augmente les DGT de réaction d'Astroconduction infligés par votre personnage déployé de <cryo>25 %</cryo>. Pendant la durée de l'effet, les réactions d'Astroconduction déclenchées par le personnage équipé de l'arme ainsi que ses attaques touchant un ennemi et infligeant des DGT considérés comme des DGT de réaction d'Astroconduction renforcent l'effet : augmente l'ATQ du personnage équipé de l'arme de <cryo>20 %</cryo> supplémentaires et les DGT de réaction d'Astroconduction infligés par votre personnage déployé de <cryo>25 %</cryo> supplémentaires. Les effets susmentionnés peuvent être déclenchés même si le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé."
+    },
+    "2": {
+      "0": "Augmente l'ATQ du personnage équipé de l'arme de <cryo>24 %</cryo>. Si une attaque Électro du personnage équipé de l'arme touche un ennemi, il obtient l'effet Mesure du service pendant 15 s : augmente les DGT de réaction d'Astroconduction infligés par votre personnage déployé de <cryo>30 %</cryo>. Pendant la durée de l'effet, les réactions d'Astroconduction déclenchées par le personnage équipé de l'arme ainsi que ses attaques touchant un ennemi et infligeant des DGT considérés comme des DGT de réaction d'Astroconduction renforcent l'effet : augmente l'ATQ du personnage équipé de l'arme de <cryo>24 %</cryo> supplémentaires et les DGT de réaction d'Astroconduction infligés par votre personnage déployé de <cryo>30 %</cryo> supplémentaires. Les effets susmentionnés peuvent être déclenchés même si le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé."
+    },
+    "3": {
+      "0": "Augmente l'ATQ du personnage équipé de l'arme de <cryo>28 %</cryo>. Si une attaque Électro du personnage équipé de l'arme touche un ennemi, il obtient l'effet Mesure du service pendant 15 s : augmente les DGT de réaction d'Astroconduction infligés par votre personnage déployé de <cryo>35 %</cryo>. Pendant la durée de l'effet, les réactions d'Astroconduction déclenchées par le personnage équipé de l'arme ainsi que ses attaques touchant un ennemi et infligeant des DGT considérés comme des DGT de réaction d'Astroconduction renforcent l'effet : augmente l'ATQ du personnage équipé de l'arme de <cryo>28 %</cryo> supplémentaires et les DGT de réaction d'Astroconduction infligés par votre personnage déployé de <cryo>35 %</cryo> supplémentaires. Les effets susmentionnés peuvent être déclenchés même si le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé."
+    },
+    "4": {
+      "0": "Augmente l'ATQ du personnage équipé de l'arme de <cryo>32 %</cryo>. Si une attaque Électro du personnage équipé de l'arme touche un ennemi, il obtient l'effet Mesure du service pendant 15 s : augmente les DGT de réaction d'Astroconduction infligés par votre personnage déployé de <cryo>40 %</cryo>. Pendant la durée de l'effet, les réactions d'Astroconduction déclenchées par le personnage équipé de l'arme ainsi que ses attaques touchant un ennemi et infligeant des DGT considérés comme des DGT de réaction d'Astroconduction renforcent l'effet : augmente l'ATQ du personnage équipé de l'arme de <cryo>32 %</cryo> supplémentaires et les DGT de réaction d'Astroconduction infligés par votre personnage déployé de <cryo>40 %</cryo> supplémentaires. Les effets susmentionnés peuvent être déclenchés même si le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé."
+    }
+  }
+}

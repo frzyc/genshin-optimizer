@@ -341,6 +341,9 @@
   "CelebrationChronalNexus": {
     "name": "Celebration Chronal Nexus"
   },
+  "OdeOfAspiration": {
+    "name": "Ode of Aspiration"
+  },
   "PyroSigil": {
     "name": "Pyro Sigil"
   },
@@ -1220,8 +1223,14 @@
   "Vesna": {
     "name": "Vesna"
   },
+  "Danica": {
+    "name": "Danica"
+  },
   "Alyosha": {
     "name": "Alyosha"
+  },
+  "Anastasya": {
+    "name": "Anastasya"
   },
   "Odette": {
     "name": "Odette"
@@ -1334,8 +1343,14 @@
   "VesnasStellaFortuna": {
     "name": "Vesna's Stella Fortuna"
   },
+  "DanicasStellaFortuna": {
+    "name": "Danica's Stella Fortuna"
+  },
   "AlyoshasStellaFortuna": {
     "name": "Alyosha's Stella Fortuna"
+  },
+  "AnastasyasStellaFortuna": {
+    "name": "Anastasya's Stella Fortuna"
   },
   "OdettesStellaFortuna": {
     "name": "Odette's Stella Fortuna"
@@ -9485,6 +9500,12 @@
   "RecipeSnowyNocturne": {
     "name": "Resep: Snowy Nocturne"
   },
+  "RecipeBerryCrumbleRoll": {
+    "name": "Resep: Berry Crumble Roll"
+  },
+  "RecipeTeaPartyPreludeLuckyLatte": {
+    "name": "Resep: Tea Party Prelude: Lucky Latte"
+  },
   "CraftedItems": {
     "name": "Hasil Craft"
   },
@@ -10390,6 +10411,18 @@
   },
   "ShatteredStabilityAnchor": {
     "name": "Shattered Stability Anchor"
+  },
+  "EffulgentIllusionsArmor": {
+    "name": "Effulgent Illusion's Armor"
+  },
+  "EffulgentIllusionsCrown": {
+    "name": "Effulgent Illusion's Crown"
+  },
+  "EffulgentIllusionsEssence": {
+    "name": "Effulgent Illusion's Essence"
+  },
+  "DamagedFlint": {
+    "name": "Damaged Flint"
   },
   "TileOfDecarabiansTower": {
     "name": "Tile of Decarabian's Tower"
@@ -14669,6 +14702,18 @@
   "SplendidGiftBox": {
     "name": "Splendid Gift Box"
   },
+  "PortablePalaceMaidSpecialTrainingProgramCalendar": {
+    "name": "Jadwal Portabel \"Program Pelatihan Khusus Pelayan Istana\""
+  },
+  "PalaceMaidSpecialTrainingProgram": {
+    "name": "Program Pelatihan Khusus Pelayan Istana"
+  },
+  "MorozovasNotes": {
+    "name": "Catatan Morozova"
+  },
+  "PostelnitskayaCourtHousekeepingManual": {
+    "name": "Panduan Tata Graha Istana Postelnitskaya"
+  },
   "LetterCopy": {
     "name": "Salinan Surat"
   },
@@ -14705,6 +14750,9 @@
   "CaseRecordIV": {
     "name": "Berkas Kasus (IV)"
   },
+  "ALetterFromTheFatui": {
+    "name": "Surat dari Fatui"
+  },
   "TearsAmongTheStars": {
     "name": "Air Mata di Lautan Bintang"
   },
@@ -14713,6 +14761,12 @@
   },
   "MoonPrayerBlossomFromColumbina": {
     "name": "Puspa Doa Rembulan dari Columbina"
+  },
+  "MemoriesBeforeDawn": {
+    "name": "Kenangan Sebelum \"Fajar\""
+  },
+  "OrbOfFulfilledWishes": {
+    "name": "Permata Pengabul Keinginan"
   },
   "SilkFlowerSeed": {
     "name": "Silk Flower Seed"
@@ -15223,6 +15277,36 @@
   },
   "RoyalCaviarBlini": {
     "name": "Royal Caviar Blini"
+  },
+  "GraceOfEverwinter": {
+    "name": "Grace of Everwinter"
+  },
+  "OrderOfTheMorning": {
+    "name": "Order of the Morning"
+  },
+  "SuspiciousBerryCrumbleRoll": {
+    "name": "Suspicious Berry Crumble Roll"
+  },
+  "BerryCrumbleRoll": {
+    "name": "Berry Crumble Roll"
+  },
+  "DeliciousBerryCrumbleRoll": {
+    "name": "Delicious Berry Crumble Roll"
+  },
+  "AnastasyaThemedIceCream": {
+    "name": "Anastasya-Themed Ice Cream"
+  },
+  "DanicaThemedIceCream": {
+    "name": "Danica-Themed Ice Cream"
+  },
+  "SuspiciousTeaPartyPreludeLuckyLatte": {
+    "name": "Suspicious Tea Party Prelude: Lucky Latte"
+  },
+  "TeaPartyPreludeLuckyLatte": {
+    "name": "Tea Party Prelude: Lucky Latte"
+  },
+  "DeliciousTeaPartyPreludeLuckyLatte": {
+    "name": "Delicious Tea Party Prelude: Lucky Latte"
   },
   "WingsOfFirstFlight": {
     "name": "Wings of First Flight"
@@ -16081,6 +16165,9 @@
   },
   "TeaScentedTassel": {
     "name": "Tea-Scented Tassel"
+  },
+  "CondensedCrystallum": {
+    "name": "Condensed Crystallum"
   },
   "FalconsDance": {
     "name": "Falcon's Dance"
@@ -17132,6 +17219,15 @@
   "TravelNotesSacredSpirit": {
     "name": "Catatan Perjalanan: Roh Suci"
   },
+  "AnastasyaMiracle": {
+    "name": "Anastasya: Miracle"
+  },
+  "DanicaHaven": {
+    "name": "Danica: Haven"
+  },
+  "TravelNotesBequeathedBounty": {
+    "name": "Catatan Perjalanan: Hadiah yang Berkesan"
+  },
   "EchoDandelionKnight": {
     "name": "Echo: Dandelion Knight"
   },
@@ -17603,6 +17699,9 @@
   "MityasAccessoryBox": {
     "name": "Kotak Aksesori Mitya"
   },
+  "ASmallGiftForDanica": {
+    "name": "A Small Gift for Danica"
+  },
   "InstructionsAnemoculusResonanceStone": {
     "name": "Panduan: Anemoculus Resonance Stone"
   },
@@ -17809,6 +17908,9 @@
   },
   "SphereOfFleetingShadow": {
     "name": "Sphere of Fleeting Shadow"
+  },
+  "WinterlightFrostpane": {
+    "name": "Winterlight Frostpane"
   },
   "TheMountainCloudsLetDownGoldenRain": {
     "name": "The Mountain Clouds Let Down Golden Rain"
@@ -18385,6 +18487,18 @@
   },
   "ComfortingTheClerk": {
     "name": "Menenangkan Pegawai Toko"
+  },
+  "DignifiedPoise": {
+    "name": "Sikap Anggun"
+  },
+  "CasualStretches": {
+    "name": "Latihan Ringan"
+  },
+  "FeathermoonRingDance": {
+    "name": "Tarian Feathermoon Ring"
+  },
+  "AdeptalCountenance": {
+    "name": "Rupa Adeptus"
   },
   "FantasticalMarvel": {
     "name": "Fantastical Marvel"
@@ -19058,6 +19172,9 @@
   "DawnsReturn": {
     "name": "Dawn's Return"
   },
+  "MasterAdventurer": {
+    "name": "Master Adventurer"
+  },
   "MagicGuide": {
     "name": "Magic Guide"
   },
@@ -19661,6 +19778,12 @@
   "ElementalTransfigurationBurningBlessing": {
     "name": "Elemental Transfiguration: Burning Blessing"
   },
+  "TheEyeOfIbniBelum": {
+    "name": "The Eye of Ibni-Belum"
+  },
+  "ElementalTransfigurationFrozenBlessing": {
+    "name": "Elemental Transfiguration: Frozen Blessing"
+  },
   "ElementalResonanceWovenIce": {
     "name": "Resonansi Elemental: Woven Ice"
   },
@@ -19937,6 +20060,9 @@
   "StreamingSong": {
     "name": "Streaming Song"
   },
+  "ToTheMoon": {
+    "name": "To the Moon"
+  },
   "Origin": {
     "name": "Origin"
   },
@@ -20201,8 +20327,11 @@
   "UnbreakableDurandarte": {
     "name": "Unbreakable: Durandarte"
   },
-  "ExaiphanesBlade": {
-    "name": "Exaiphanes Blade"
+  "ExaiphanesBladeFirstLight": {
+    "name": "Exaiphanes Blade: First Light"
+  },
+  "ExaiphanesBladeBrilliance": {
+    "name": "Exaiphanes Blade: Brilliance"
   },
   "AdventurerCamp": {
     "name": "Kemah Petualang"
@@ -20531,6 +20660,33 @@
   "CrescentMoonSerenity": {
     "name": "Ketenangan Bulan Sabit"
   },
+  "AStayBeforeTheCurtainsRise": {
+    "name": "Ruang Tunggu di Balik Tirai Megah"
+  },
+  "HospitalityInEveryDetail": {
+    "name": "Jamuan dengan Tata Krama Sempurna"
+  },
+  "AMomentOfQuietContemplation": {
+    "name": "Renungan yang Mendalam"
+  },
+  "CozyHomeByTheHearth": {
+    "name": "Hunian Hangat dengan Cahaya Perapian"
+  },
+  "ACornerOfTheFrostboundCity": {
+    "name": "Kota Besar Berselimut Embun Salju"
+  },
+  "SnowCoveredPond": {
+    "name": "Kolam Kecil Berselimut Salju"
+  },
+  "AFineVintageBrewedFromMemories": {
+    "name": "Minuman Nikmat Dari Kenangan Lama"
+  },
+  "StrongholdOfIronDiscipline": {
+    "name": "Kemah Komando Sekeras Baja"
+  },
+  "HomeInTheGlowOfLanterns": {
+    "name": "Tempat Peristirahatan di Bawah Cahaya Lentera"
+  },
   "TimberWallWithJadeEaves": {
     "name": "Tembok Kayu Dengan Tepi Atap Giok"
   },
@@ -20551,6 +20707,9 @@
   },
   "BasesCoolingSecret": {
     "name": "Rahasia Pendinginan Markas"
+  },
+  "FrostPatternedWallOfTheGrandHall": {
+    "name": "Dinding Hias Bermotif Salju"
   },
   "TraditionalCedarFlooring": {
     "name": "Ubin dari Kayu Aras"
@@ -20573,6 +20732,9 @@
   "BaseAlloyFlooring": {
     "name": "Lantai Paduan Logam Markas"
   },
+  "GrandHallsUnadornedStone": {
+    "name": "Batu Polos Rapi Paviliun Tinggi"
+  },
   "CheckeredCedarCeiling": {
     "name": "Langit-Langit Kotak-Kotak dari Kayu Aras"
   },
@@ -20593,6 +20755,9 @@
   },
   "BasePaneledCeiling": {
     "name": "Plafon Berpanel Markas"
+  },
+  "GrandHallsOrderlyDome": {
+    "name": "Kubah Rapi Paviliun Tinggi"
   },
   "TwoTierCandleChandelier": {
     "name": "Lampu Gantung Lilin 2 Lapis"
@@ -20836,6 +21001,9 @@
   },
   "BasesSoftTranquility": {
     "name": "Ketenangan Lembut Markas"
+  },
+  "CrystallineSplendorOfTheGrandHall": {
+    "name": "Kilau Cahaya Kristal Paviliun Tinggi"
   },
   "NorthernBirchFoldingCounter": {
     "name": "Konter Lipat Kayu Birch"
@@ -21116,6 +21284,18 @@
   "CandlePerchTallSquareTable": {
     "name": "Meja Kaki Tinggi \"Pemegang Lilin\""
   },
+  "TheaterMirrorGleamOfPassingShadows": {
+    "name": "Cermin Teater: Kilauan Bayangan"
+  },
+  "DiningRoundTableMirthfulFeast": {
+    "name": "Meja Bundar Ruang Makan: Perjamuan Riang"
+  },
+  "CourtLongTableQuietudeOfTheLongNight": {
+    "name": "Meja Panjang Istana: Keheningan Malam"
+  },
+  "CourtRoundTableMomentOfRepose": {
+    "name": "Meja Bundar Istana: Momen Istirahat"
+  },
   "BreezeBlessedBed": {
     "name": "Ranjang Sesejuk Angin"
   },
@@ -21295,6 +21475,9 @@
   },
   "IndoorSeatClashingColors": {
     "name": "Kursi Dalam Ruangan: Seni Beradu Warna"
+  },
+  "CourtChairDignifiedBearing": {
+    "name": "Kursi Istana: Sikap Anggun"
   },
   "NorthernStoneHearth": {
     "name": "Perapian Batu Northland"
@@ -21577,6 +21760,9 @@
   },
   "TracesAlongTheEdges": {
     "name": "Jejak di Sepanjang Tepian"
+  },
+  "CourtCarpetWreathOfWhitePlumes": {
+    "name": "Karpet Istana: Karangan Bulu Putih"
   },
   "VibrantPotBornInFlames": {
     "name": "Pot Berwarna-Warni: \"Lahir dari Api\""
@@ -21890,6 +22076,21 @@
   "SteadyCompanionThroughDreams": {
     "name": "Mimpi Selalu Menyertai"
   },
+  "TheaterOrnamentPrismaticFrostlight": {
+    "name": "Hiasan Teater: Cahaya Es"
+  },
+  "DiningBeverageDispenserBrimmingFragrance": {
+    "name": "Dispenser Minuman Ruang Makan: Aroma Meluap"
+  },
+  "DiningBeverageDispenserBouquetAwaitingTheTap": {
+    "name": "Dispenser Minuman Ruang Makan: Buket Menanti"
+  },
+  "DiningTeapotFlavorSealedInCeladon": {
+    "name": "Teko Ruang Makan: Rasa Celadon"
+  },
+  "DiningDrinkwareLinesTracedInGold": {
+    "name": "Wadah Minum Ruang Makan: Garis Emas"
+  },
   "RealizationsFromTheLandOfWisdom": {
     "name": "\"Kesadaran dari Tanah Kebijaksanaan\""
   },
@@ -22057,6 +22258,15 @@
   },
   "PureIntention": {
     "name": "Niat Murni"
+  },
+  "TheaterPaintingSwirlingFrostFeathers": {
+    "name": "Lukisan Teater: Pusaran Embun"
+  },
+  "TheaterFireplaceSnowmeltWarmth": {
+    "name": "Perapian Teater: Kehangatan Salju"
+  },
+  "CourtPaintingBranchedLightning": {
+    "name": "Lukisan Istana: Sambaran Petir"
   },
   "StrawHut": {
     "name": "Pondok Jerami"
@@ -22882,6 +23092,12 @@
   },
   "BasePillarUniversalBeacon": {
     "name": "Pilar Markas: Suar Serbaguna"
+  },
+  "TownFlooringSupport": {
+    "name": "Lantai Kota: Penyangga"
+  },
+  "MetalFloorIronRailsInFormation": {
+    "name": "Lantai Logam: Jalur Pelat Besi"
   },
   "LargeWinchandAxleCrane": {
     "name": "Perangkat Derek Roda Besar"
@@ -24020,6 +24236,9 @@
   "TavernCabinetTheArtOfDisplay": {
     "name": "Lemari Kedai: Filosofi Pajangan"
   },
+  "MetalBookshelfVolumesInOrder": {
+    "name": "Rak Buku Logam: Gulungan Tertata Rapi"
+  },
   "PoolOfSapphireGrace": {
     "name": "\"Kolam Renungan Awan\""
   },
@@ -24254,6 +24473,9 @@
   "FactoryRailingClearDemarcation": {
     "name": "Pagar Pabrik: Batas yang Jelas"
   },
+  "TownRailingProtectiveBorder": {
+    "name": "Pagar Kota: Batas Pelindung"
+  },
   "SmoothWoodenBench": {
     "name": "Bangku Kayu Panjang yang Mulus"
   },
@@ -24331,6 +24553,9 @@
   },
   "StableSupport": {
     "name": "Penyangga yang Kokoh"
+  },
+  "MetalSquareStoolOrderlyCaseFiles": {
+    "name": "Bangku Logam Persegi: Mudah Disimpan"
   },
   "TwoStoryHilichurlSentryTower": {
     "name": "Menara Penjaga 2 Lapis Hilichurl"
@@ -24430,6 +24655,9 @@
   },
   "DrapedSatin": {
     "name": "Satin yang Menjuntai"
+  },
+  "MetalLongTableASteadfastSurface": {
+    "name": "Meja Panjang Logam: Penopang Beban Berat"
   },
   "WineShopDisplayCounterToYourHeartsContent": {
     "name": "Rak Toko Anggur: Sepuas Hati"
@@ -24685,5 +24913,8 @@
   },
   "WhereFishSwimAndWatersSing": {
     "name": "Tempat Ikan Berenang dan Air Bernyanyi"
+  },
+  "AGiftForLiftingTheVeil": {
+    "name": "Hadiah Terangkatnya Tabir"
   }
 }

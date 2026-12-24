@@ -138,7 +138,7 @@
     }
   },
   "passive2": {
-    "name": "Domination de la Terre",
+    "name": "Domination de la terre",
     "description": {
       "0": "Augmente les DGT infligés par les attaques de Zhongli citées ci-dessous en fonction de ses PV max :",
       "1": [
