@@ -1,4 +1,4 @@
-import '@genshin-optimizer/gi/theme'
+import type {} from '@genshin-optimizer/gi/theme'
 import './App.scss'
 
 export * from './components'
