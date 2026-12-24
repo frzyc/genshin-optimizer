@@ -414,35 +414,31 @@ export default function TabBuild() {
       const weaponId = database.teams.getLoadoutWeapon(loadoutDatum).id
       if (plotBaseNumNode) {
         const plotData = mergePlot(results.map((x) => x.plotData!))
-        const solverBuilds = Object.values(plotData)
+        const solverBuilds = Array.from(plotData.values())
         const targetNodeinfo = targetNode.info && resolveInfo(targetNode.info)
         const plotBaseNumNodeInfo =
           plotBaseNumNode.info && resolveInfo(plotBaseNumNode.info)
         if (targetNodeinfo?.unit === '%')
           solverBuilds.forEach(
-            (dataEntry) =>
-              dataEntry && (dataEntry.value = dataEntry.value * 100)
+            (dataEntry) => (dataEntry.value = dataEntry.value * 100)
           )
         if (plotBaseNumNodeInfo?.unit === '%')
           solverBuilds.forEach(
-            (dataEntry) =>
-              dataEntry && (dataEntry.plot = (dataEntry.plot ?? 0) * 100)
+            (dataEntry) => (dataEntry.plot = (dataEntry.plot ?? 0) * 100)
           )
         setChartData({
           valueNode: targetNode,
           plotNode: plotBaseNumNode,
-          data: solverBuilds
-            .filter(notEmpty)
-            .map(({ value, plot, artifactIds }) => ({
-              artifactIds: objKeyMap(allArtifactSlotKeys, (slotKey) =>
-                artifactIds.find(
-                  (aId) => database.arts.get(aId)?.slotKey === slotKey
-                )
-              ),
-              weaponId,
-              value,
-              plot,
-            })),
+          data: solverBuilds.map(({ value, plot, artifactIds }) => ({
+            artifactIds: objKeyMap(allArtifactSlotKeys, (slotKey) =>
+              artifactIds.find(
+                (aId) => database.arts.get(aId)?.slotKey === slotKey
+              )
+            ),
+            weaponId,
+            value,
+            plot,
+          })),
         })
       }
       const builds = mergeBuilds(
