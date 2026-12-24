@@ -220,9 +220,9 @@ describe('weapons WR ↔ Pando', () => {
           (pPlain.compute(own.final.critDMG_).val as number)
       ).toBeCloseTo(0.0)
       expect(
-        (pRadCrit as number) -
+        (pRad.compute(own.final.critDMG_.stellarconduct).val as number) -
           (pPlain.compute(own.final.critDMG_.stellarconduct).val as number)
-      ).toBeCloseTo(0.0)
+      ).toBeCloseTo(0.36)
     })
     test('TulaytullahsRemembrance atkSPD_ R1', () => {
       const fixture = withWeapon('TulaytullahsRemembrance')
