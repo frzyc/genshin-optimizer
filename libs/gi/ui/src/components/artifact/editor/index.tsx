@@ -88,7 +88,7 @@ import {
   ArtifactStatWithUnit,
 } from '../ArtifactStatKeyDisplay'
 import { ArtifactSetSlotName } from '../ArtifactTrans'
-import { artifactReducer } from './ArtifactReducer'
+import { artifactReducer, mergeScannedInitialValues } from './ArtifactReducer'
 import { textsFromImage } from './ScanningUtil'
 import { SubstatEfficiencyDisplayCard } from './SubstatEfficiencyDisplayCard'
 import { SubstatInput } from './SubstatInput'
@@ -352,7 +352,7 @@ export function ArtifactEditor({
     }
   }, [artifactIdToEdit, database, artValuesDirty])
 
-  // When there is scanned artifacts and no artifact in editor, put latest scanned artifact in editor
+  // Load each scan with metadata from its matching saved artifact before editing.
   useEffect(() => {
     if (!processedNum || scannedData) return
     const processed = queue.shiftProcessed()
@@ -361,9 +361,13 @@ export function ArtifactEditor({
     setScannedData(rest)
     artifactDispatch({
       type: 'overwrite',
-      artifact: scannedArt,
+      artifact: mergeScannedInitialValues(
+        scannedArt,
+        database.arts,
+        artifactIdToEdit
+      ),
     })
-  }, [queue, processedNum, scannedData])
+  }, [queue, processedNum, scannedData, database, artifactIdToEdit])
 
   useEffect(() => {
     const pasteFunc = (e: Event) => {
