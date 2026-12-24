@@ -399,7 +399,10 @@ export function cachedArtifact(
     return value / getSubstatValue(key)
   }
 
-  const getSubstatEffRoll = (substats: ICachedSubstat[] | undefined) => {
+  const getSubstatEffRoll = (
+    substats: ICachedSubstat[] | undefined,
+    countRolls: boolean
+  ) => {
     substats?.forEach((substat, index): void => {
       const { key, value } = substat
       if (!key) {
@@ -428,12 +431,14 @@ export function cachedArtifact(
           possibleRolls.map((roll) => roll.length)
         )
 
-        if (possibleLengths.size !== 1) {
-          // Ambiguous Rolls
-          allPossibleRolls.push({ index, substatRolls: possibleRolls })
-        } else {
-          // Unambiguous Rolls
-          totalUnambiguousRolls += possibleRolls[0].length
+        if (countRolls) {
+          if (possibleLengths.size !== 1) {
+            // Ambiguous Rolls
+            allPossibleRolls.push({ index, substatRolls: possibleRolls })
+          } else {
+            // Unambiguous Rolls
+            totalUnambiguousRolls += possibleRolls[0].length
+          }
         }
 
         substat.rolls = possibleRolls.reduce((best, current) =>
@@ -459,8 +464,8 @@ export function cachedArtifact(
     })
   }
 
-  getSubstatEffRoll(substats)
-  getSubstatEffRoll(unactivatedSubstats)
+  getSubstatEffRoll(substats, true)
+  getSubstatEffRoll(unactivatedSubstats, false)
 
   if (errors.length) return { artifact: validated, errors }
 
@@ -520,6 +525,11 @@ export function cachedArtifact(
     (accu, { rolls }) => accu + rolls.length,
     0
   )
+
+  if (totalRolls !== undefined && artifactRolls !== totalRolls)
+    errors.push(
+      `Recorded totalRolls is ${totalRolls}, but the selected substats and initial rolls are incompatible (reconstructed ${artifactRolls} rolls).`
+    )
 
   if (artifactRolls > upperBound)
     errors.push(

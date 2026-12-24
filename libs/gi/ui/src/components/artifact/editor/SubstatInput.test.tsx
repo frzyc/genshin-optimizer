@@ -26,7 +26,8 @@ const initialArtifact: IArtifact = {
 
 function EditorHarness({ initial }: { initial: IArtifact }) {
   const [artifact, dispatch] = useReducer(artifactReducer, initial)
-  const cached = artifact && cachedArtifact(artifact, 'test').artifact
+  const result = artifact && cachedArtifact(artifact, 'test')
+  const cached = result?.artifact
   return (
     <>
       <button
@@ -54,6 +55,7 @@ function EditorHarness({ initial }: { initial: IArtifact }) {
         Level 4
       </button>
       <output data-testid="artifact">{JSON.stringify(artifact)}</output>
+      <output data-testid="errors">{JSON.stringify(result?.errors)}</output>
       <SubstatInput
         index={3}
         artifact={cached}
@@ -319,6 +321,58 @@ describe('fourth substat checkbox', () => {
       />
     )
     expect(currentArtifact().substats[3].initialValue).toBe(5.1)
+  })
+
+  it('reports a totalRolls conflict after selecting an incompatible initial roll', () => {
+    render(
+      <EditorHarness
+        initial={{
+          ...initialArtifact,
+          level: 12,
+          totalRolls: 6,
+          substats: [
+            ...initialArtifact.substats.slice(0, 3),
+            { key: 'def_', value: 20.4 },
+          ],
+        }}
+      />
+    )
+    expect(screen.getByTestId('errors').textContent).toBe('[]')
+    const slider = screen.getByRole('slider', {
+      name: 'editor.substat.initialRoll',
+    })
+    fireEvent.change(slider, { target: { value: '5.1' } })
+    expect(currentArtifact().substats[3].initialValue).toBe(5.1)
+    expect(screen.getByTestId('errors').textContent).toContain(
+      'Recorded totalRolls is 6'
+    )
+    fireEvent.change(slider, { target: { value: '0' } })
+    expect(screen.getByTestId('errors').textContent).toBe('[]')
+  })
+
+  it.each([
+    undefined,
+    7,
+  ])('allows the four-roll initial value when totalRolls is %s', (totalRolls) => {
+    render(
+      <EditorHarness
+        initial={{
+          ...initialArtifact,
+          level: 12,
+          totalRolls,
+          substats: [
+            ...initialArtifact.substats.slice(0, 3),
+            { key: 'def_', value: 20.4 },
+          ],
+        }}
+      />
+    )
+    const slider = screen.getByRole('slider', {
+      name: 'editor.substat.initialRoll',
+    })
+    fireEvent.change(slider, { target: { value: '5.1' } })
+    expect(currentArtifact().substats[3].initialValue).toBe(5.1)
+    expect(screen.getByTestId('errors').textContent).toBe('[]')
   })
 
   it('retains a rounded flat-stat roll from an alternative decomposition', () => {
