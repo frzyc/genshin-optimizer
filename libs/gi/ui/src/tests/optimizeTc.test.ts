@@ -206,6 +206,16 @@ describe('A general optimizeTC usecase', () => {
     expect(result.found).toBe(false)
     expect(result.failed).toBeGreaterThan(0)
     expect(result.distributed).toBe(0)
-    expect(result.maxBuffer).toEqual({})
+    expect(result.maxBuffer).toEqual({
+      atk: 0,
+      atk_: 0,
+      critDMG_: 0,
+      critRate_: 0,
+      eleMas: 0,
+      enerRech_: 0,
+      hp: 0,
+      hp_: 0,
+      pyro_dmg_: 0,
+    })
   })
 })

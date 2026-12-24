@@ -28,7 +28,7 @@ export function makeObjective(
     {},
     ({ path: [p] }) => p !== 'dyn'
   )
-  const evalFn = precompute(allNodes, {}, (f) => f.path[1], 1)
+  const evalFn = precompute(allNodes, {}, (f) => f.path[1], 1, true)
   const allKeys = new Set<string>()
   forEachNodes(allNodes, (f) => {
     if (f.operation === 'read') allKeys.add(f.path[1])

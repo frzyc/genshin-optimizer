@@ -286,7 +286,7 @@ function doTest(...nodes: OptNode[]) {
   const poly = polyUB(nodes, exampleArts)
   const linear = linearUB(nodes, exampleArts)
   const abd = exampleArts.values
-  const compute = precompute(nodes, exampleArts.base, (f) => f.path[1], 5)
+  const compute = precompute(nodes, exampleArts.base, (f) => f.path[1], 5, true)
   cartesian(abd.flower, abd.plume, abd.sands, abd.goblet, abd.circlet).forEach(
     (arts) => {
       const out = compute(arts as any)
@@ -398,7 +398,7 @@ describe('polyUB', () => {
       )
       const p = polyUB([n], fakeArts)
       const l = linearUB([n], fakeArts)
-      const compute = precompute([n], {}, (f) => f.path[1], 1)
+      const compute = precompute([n], {}, (f) => f.path[1], 1, false)
       fakeArts.values.circlet.forEach((art) => {
         expect(evalPoly(p, art.values)[0]).toBeGreaterThanOrEqual(
           compute([art] as const)[0]
@@ -440,7 +440,7 @@ describe('polyUB', () => {
       ]
       const p = polyUB(nodes, fakeArts)
       const l = linearUB(nodes, fakeArts)
-      const compute = precompute(nodes, {}, (f) => f.path[1], 1)
+      const compute = precompute(nodes, {}, (f) => f.path[1], 1, false)
       fakeArts.values.circlet.forEach((art) => {
         expect(evalPoly(p, art.values)[0]).toBeGreaterThanOrEqual(
           compute([art] as const)[0] - prettyMuchZero
@@ -498,7 +498,7 @@ describe('polyUB', () => {
 
       const p = polyUB([n, n2], fakeArts)
       const l = linearUB([n, n2], fakeArts)
-      const compute = precompute([n, n2], {}, (f) => f.path[1], 1)
+      const compute = precompute([n, n2], {}, (f) => f.path[1], 1, false)
       fakeArts.values.circlet.forEach((art) => {
         expect(evalPoly(p, art.values)[0]).toBeGreaterThanOrEqual(
           compute([art] as const)[0] - prettyMuchZero
@@ -576,7 +576,7 @@ describe('polyUB', () => {
 
       const p = polyUB([n], fakeArts)
       const l = linearUB([n], fakeArts)
-      const compute = precompute([n], {}, (f) => f.path[1], 1)
+      const compute = precompute([n], {}, (f) => f.path[1], 1, false)
       fakeArts.values.circlet.forEach((art) => {
         expect(evalPoly(p, art.values)[0]).toBeGreaterThanOrEqual(
           compute([art] as const)[0] - prettyMuchZero
