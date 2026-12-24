@@ -1,0 +1,204 @@
+{
+  "name": "다니카",
+  "title": "여왕의 그림자",
+  "description": "얼음 궁전의 궁정 하녀장. 매사에 엄격하며, 막강한 전투력을 자랑한다",
+  "constellationName": "범고래자리",
+  "auto": {
+    "name": "청소 규칙",
+    "fields": {
+      "normal": {
+        "0": "<strong>일반 공격</strong>",
+        "1": "대검으로 최대 4번 공격한다."
+      },
+      "charged": {
+        "0": "<strong>강공격</strong>",
+        "1": "스태미나를 지속해서 소모해 빠른 속도로 연속 베기를 한다.",
+        "2": "강공격 종료 시 추가로 한 번 더 강력하게 휘두른다."
+      },
+      "plunging": {
+        "0": "<strong>낙하 공격</strong>",
+        "1": "공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다"
+      }
+    },
+    "skillParams": {
+      "0": "1단 공격 피해",
+      "1": "2단 공격 피해",
+      "2": "3단 공격 피해",
+      "3": "4단 공격 피해",
+      "4": "강공격 순환 피해",
+      "5": "강공격 종결 피해",
+      "6": "강공격 스태미나 소모",
+      "7": "최대 지속 시간",
+      "8": "낙하 기간 피해",
+      "9": "저공/고공 추락 충격 피해",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "skill": {
+    "name": "청소용 닻",
+    "description": {
+      "0": "사슬과 닻을 휘둘러 주변의 적에게 <electro>번개 원소 범위 피해</electro>를 주고, 하녀의 필수품인 <strong>번개 닻</strong>을 소환한다.",
+      "1": "<strong>번개 닻</strong>은 파티 내 자신의 캐릭터를 따라다니며, 다니카의 필드 위 존재 여부에 따라 다른 방식으로 전투를 지원한다. 다니카의 필드 위 존재 여부에 따른 효과:",
+      "2": [
+        "<strong>대기 상태</strong>: 파티 내 현재 필드 위 캐릭터가 원소 타입이 <electro>번개 원소</electro> 또는 <cryo>얼음 원소</cryo>인 공격으로 적 명중 시, <strong>번개 닻</strong>이 협동 공격으로 <electro>번개 원소 범위 피해</electro>를 준다. 해당 효과는 1.5초마다 최대 1회 발동한다.",
+        "<strong>필드 위 상태</strong>: 다니카가 일반 공격 시 <strong>번개 닻</strong>을 휘둘러 다른 원소 부여 효과로 대체될 수 없는 <electro>번개 원소 피해</electro>를 주고, 강공격과 낙하 공격을 할 수 없게 된다."
+      ],
+      "3": "<br/>",
+      "4": "또한 <strong>번개 닻</strong> 존재 기간 동안, 파티 내 현재 필드 위 원소 타입이 <electro>번개 원소</electro> 또는 <cryo>얼음 원소</cryo>인 다른 캐릭터의 공격이 적에게 명중하거나, 다니카가 <strong>번개 닻</strong>을 휘둘러 진행하는 일반 공격이 적에게 명중할 시, 다니카에게 <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>청결</strong></tooltip>이 축적된다.",
+      "5": "<strong>청결</strong>이 최대치까지 축적되면 다니카의 필드 위 존재 여부에 따라 모든 <strong>청결</strong>을 소모해 상응하는 특수 원소전투 스킬을 발동할 수 있다. 다니카의 필드 위 존재 여부에 따른 효과:",
+      "6": [
+        "<strong>대기 상태</strong>: 다니카가 등장할 시 특수 원소전투 스킬 <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>호위의 의지</strong></tooltip>를 발동해 호위 보호막을 펼치고, 다니카가 <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>하녀·호위자</strong></tooltip> 형태에 진입한다.",
+        "<strong>필드 위 상태</strong>: 다니카가 특수 원소전투 스킬 <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>소탕의 의지</strong></tooltip>를 발동할 수 있게 되며, 발동 시 <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>하녀·소탕자</strong></tooltip> 형태에 진입한다."
+      ],
+      "7": "<br/>",
+      "8": "<strong>번개 닻</strong> 존재 기간 동안，다시 원소전투 스킬을 발동해도 이미 존재하는 <strong>번개 닻</strong>의 지속 시간이 갱신되지 않는다"
+    },
+    "skillParams": {
+      "0": "스킬 피해",
+      "1": "호위의 의지 별 초전도 피해",
+      "2": "소탕의 의지 별 초전도 피해",
+      "3": "번개 닻 협동 공격 피해",
+      "4": "보호막 흡수량",
+      "5": "번개 닻 일반 공격 1단 번개 원소 피해",
+      "6": "번개 닻 일반 공격 2단 번개 원소 피해",
+      "7": "번개 닻 일반 공격 3단 번개 원소 피해",
+      "8": "번개 닻 일반 공격 4단 번개 원소 피해",
+      "9": "번개 닻 지속 시간",
+      "10": "호위의 의지 재사용 대기시간",
+      "11": "스킬 재사용 대기시간",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "burst": {
+    "name": "정화 의식",
+    "description": {
+      "0": "여왕을 모시는 측근의 예법으로 전장을 지배하며, 연속 5단 공격으로 각각 <electro>번개 원소 범위 피해</electro>를 준다.",
+      "1": "<br/>",
+      "2": "<strong>섬광·별 초전도</strong>:",
+      "3": [
+        "1단 및 5단 공격이 별 초전도 반응 피해로 간주되는 <electro>번개 원소 범위 피해</electro>를 추가로 준다.",
+        "원소폭발 발동 후 20초 동안, 다니카가 <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>하녀 형태</strong></tooltip>일 경우, 각 형태에 상응하는 강화 효과를 획득한다. 다니카의 형태에 따른 효과:"
+      ],
+      "4": "<strong>하녀·호위자</strong> 형태: 파티 내 모든 캐릭터의 공격력이 다니카의 공격력에 기반해 증가한다.",
+      "5": "<strong>하녀·소탕자</strong> 형태: 다니카의 <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>청결</strong></tooltip>을 최대치까지 누적하고, 특수 원소전투 스킬 <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>소탕의 의지</strong></tooltip>가 더 높은 피해를 준다.",
+      "6": "<strong>하녀 형태</strong> 종료 시, 상응하는 강화 효과가 제거된다"
+    },
+    "skillParams": {
+      "0": "1단 번개 원소 피해/별 초전도 피해",
+      "1": "2단/3단/4단 번개 원소 피해",
+      "2": "5단 번개 원소 피해/별 초전도 피해",
+      "3": "공격력 보너스 비율",
+      "4": "공격력 보너스 최대치",
+      "5": "소탕의 의지 피해 증가",
+      "6": "강화 효과 지속 시간",
+      "7": "재사용 대기시간",
+      "8": "원소 에너지",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "passive1": {
+    "name": "옛 파도의 노래",
+    "description": {
+      "0": "<strong>번개 닻</strong> 주변 적의 <electro>번개 원소 내성</electro>이 15% 감소한다.",
+      "1": "<strong>섬광·별 초전도</strong>: <strong>번개 닻</strong> 주변 적의 <electro>번개 원소 내성</electro>이 추가로 15% 감소하고, <cryo>얼음 원소 내성</cryo>이 30% 감소한다"
+    }
+  },
+  "passive2": {
+    "name": "대청소",
+    "description": {
+      "0": "<tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>소탕의 의지</strong></tooltip> 발동 후, 다니카의 공격 속도가 20% 증가하고, <strong>번개 닻</strong>으로 진행한 일반 공격이 적에게 명중 시 <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>청결</strong></tooltip>을 추가로 25pt 획득한다. 해당 효과는 최대 3스택 중첩된다.",
+      "1": "<tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>호위의 의지</strong></tooltip> 발동 후, 다니카의 공격력이 20% 증가한다.",
+      "2": "상술한 각 효과는 상응하는 <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>하녀 형태</strong></tooltip>가 종료될 때까지 지속된다"
+    }
+  },
+  "passive3": {
+    "name": "별빛 축복·완벽한 솜씨",
+    "description": {
+      "0": "파티 내 캐릭터가 초전도 반응 발동 시 별 초전도 반응으로 전환되며, 다니카의 공격력을 기반으로 파티 내 캐릭터가 주는 별 초전도 반응의 기본 피해가 증가한다: 공격력 100pt당 별 초전도 반응의 기본 피해가 0.7% 증가하며, 해당 방식으로 피해가 최대 14% 증가한다.",
+      "1": "또한 <tooltip ns=tooltips_gen baseKey18=11330003 values=[]><strong>극지의 별영역</strong></tooltip> 내에 있을 경우, 다니카가 <strong>섬광·별 초전도</strong> 상태에 진입한다"
+    }
+  },
+  "passive": {
+    "name": "고고한 자태",
+    "description": {
+      "0": "혹한 환경에서 파티 내 자신의 캐릭터가 속행 효과를 획득한다: 이동 속도 10% 증가, 스태미나 소모 10% 감소. 해당 효과는 비경, 영역 토벌, 나선 비경에서 적용되지 않으며, 속행 효과는 중첩되지 않는다"
+    }
+  },
+  "constellation1": {
+    "name": "얼음 궁전의 봉사",
+    "description": {
+      "0": "특수 원소전투 스킬 <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>소탕의 의지</strong></tooltip> 또는 <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>호위의 의지</strong></tooltip> 발동 시, 다니카의 원소 에너지를 20pt 회복한다. 해당 효과는 14초마다 최대 1회 발동된다.",
+      "1": "또한, 원소폭발 <tooltip ns=char_Danica_gen baseKey18=burst><strong>정화 의식</strong></tooltip> 발동 후, <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>하녀·소탕자</strong></tooltip> 형태에 상응하는 강화 효과가 120% 증가하고, <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>하녀·호위자</strong></tooltip> 형태에 상응하는 강화 효과가 100% 증가한다"
+    }
+  },
+  "constellation2": {
+    "name": "모래 사막의 고요",
+    "description": {
+      "0": "전투에 진입할 때마다 다니카는 즉시 특수 원소전투 스킬 <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>호위의 의지</strong></tooltip>를 발동할 수 있다.",
+      "1": "이 방식으로 해당 특수 원소전투 스킬을 발동한 후 6초 동안, 다니카는 「소탕 명령」을 획득한다: 지속 시간 동안 다니카는 일반 공격을 홀드하면 특수 원소전투 스킬 <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>소탕의 의지</strong></tooltip>를 발동해 기존의 150%에 해당하는 피해를 주고, <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>하녀·소탕자</strong></tooltip> 형태로 전환한다. 다니카가 퇴장하면 「소탕 명령」은 제거된다.",
+      "2": "상술한 효과는 <strong>번개 닻</strong>의 지속 시간 동안 다시 발동하지 않는다.",
+      "3": "<br/>",
+      "4": "<strong>번개 닻</strong> 소환 시, 다니카는 주변에 있는 파티 내 모든 캐릭터에게 <strong>축가</strong>를 10스택 부여한다.",
+      "5": "해당 효과를 보유한 캐릭터가 별 초전도 반응 피해를 줄 시, <strong>축가</strong>를 1스택 소모해 주는 피해가 다니카 공격력의 80%만큼 증가한다.",
+      "6": "또한, 다니카가 <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>하녀·소탕자</strong></tooltip> 형태에서 별 초전도 반응 피해를 줄 시 <strong>축가</strong>를 최대 2스택 소모해 주는 피해가 다니카 공격력의 500%만큼 증가한다.",
+      "7": "<strong>번개 닻</strong>의 지속 시간이 초기화되거나, 일반 공격을 홀드해 특수 원소전투 스킬 <strong>소탕의 의지</strong>를 발동하면 주변에 있는 파티 내 모든 캐릭터가 보유한 <strong>축가</strong>의 스택 수가 초기화된다"
+    }
+  },
+  "constellation3": {
+    "name": "칼날 숲속의 잔영",
+    "description": {
+      "0": "원소폭발 <tooltip ns=char_Danica_gen baseKey18=burst><strong>정화 의식</strong></tooltip>의 스킬 레벨+3",
+      "1": "최대 Lv.15까지 상승"
+    }
+  },
+  "constellation4": {
+    "name": "혹한 지대의 수호",
+    "description": {
+      "0": "호위 보호막의 비호를 받는 현재 필드 위 캐릭터가 적에게 별 초전도 반응 피해를 줄 시, 파티 내 주변의 다른 캐릭터가 원소 에너지를 3pt 회복한다. 해당 효과는 3.5초마다 최대 1회 발동된다.",
+      "1": "또한, 다니카가 <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>하녀·소탕자</strong></tooltip> 형태에 진입할 시에도 호위 보호막을 전개한다. 보호막은 다니카의 해당 형태가 해제되거나 퇴장할 때까지 지속된다"
+    }
+  },
+  "constellation5": {
+    "name": "분쟁 구역의 중재",
+    "description": {
+      "0": "원소전투 스킬 <tooltip ns=char_Danica_gen baseKey18=skill><strong>청소용 닻</strong></tooltip>의 스킬 레벨+3",
+      "1": "최대 Lv.15까지 상승"
+    }
+  },
+  "constellation6": {
+    "name": "이른 아침의 별빛",
+    "description": {
+      "0": "<strong>번개 닻</strong> 존재 기간 동안, 주변에 있는 파티 내 캐릭터가 주는 별 초전도 반응 피해가 15% <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>승격</strong></tooltip>한다.",
+      "1": "또한, 다니카의 <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>하녀 형태</strong></tooltip>가 강화된다:",
+      "2": "<strong>하녀·호위자</strong> 형태: 다니카의 공격력에 기반해 공격력 1000pt당 파티 내 현재 필드 위 캐릭터가 주는 별 초전도 반응 피해가 10% 증가하고, 최대 40%까지 증가한다.",
+      "3": "<strong>하녀·소탕자</strong> 형태: 다니카의 공격력에 기반해 공격력 500pt당 다니카의 특수 원소전투 스킬 <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>소탕의 의지</strong></tooltip>의 치명타 확률이 2.5%, 치명타 피해가 25% 증가한다. 해당 방식으로 치명타 확률은 최대 10%, 치명타 피해는 최대 100%까지 증가한다.",
+      "4": "상술한 강화 효과는 다니카의 해당 <strong>하녀 형태</strong>가 해제될 때까지 지속된다"
+    }
+  }
+}

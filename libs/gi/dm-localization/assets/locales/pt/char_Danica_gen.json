@@ -1,0 +1,204 @@
+{
+  "name": "Danica",
+  "title": "Sombra Guardiã do Palácio Invernal",
+  "description": "Empregada Chefe da corte do Palácio Zapolyarny. Rigorosa e poderosa.",
+  "constellationName": "Orcinus Orca",
+  "auto": {
+    "name": "Lei Canônica da Limpeza",
+    "fields": {
+      "normal": {
+        "0": "<strong>Ataque Normal</strong>",
+        "1": "Realiza até 4 golpes consecutivos."
+      },
+      "charged": {
+        "0": "<strong>Ataque Carregado</strong>",
+        "1": "Drena Stamina ao longo do tempo para realizar cortes contínuos.",
+        "2": "Ao final da sequência, realiza um corte ainda mais poderoso."
+      },
+      "plunging": {
+        "0": "<strong>Ataque Imersivo</strong>",
+        "1": "Mergulha em pleno ar para golpear o chão, causando dano aos inimigos em seu caminho e infligindo dano em uma AdE durante o impacto."
+      }
+    },
+    "skillParams": {
+      "0": "Dano do 1° Golpe",
+      "1": "Dano do 2° Golpe",
+      "2": "Dano do 3° Golpe",
+      "3": "Dano do 4° Golpe",
+      "4": "Dano de Loop de Ataque Carregado",
+      "5": "Dano Final de Ataque Carregado",
+      "6": "Consumo de Stamina de Ataque Carregado",
+      "7": "Duração Máxima",
+      "8": "Dano Durante a Queda",
+      "9": "Dano de Queda de Baixa/Alta Altitude",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "skill": {
+    "name": "Faxinâncora",
+    "description": {
+      "0": "Brande sua corrente e Âncora do Navio, causando <electro>Dano Electro em AdE</electro> contra os inimigos próximos, e invocando a <strong>Âncora Trovejante</strong> essencial de uma Empregada.",
+      "1": "A <strong>Âncora Trovejante</strong> seguirá o personagem da equipe, e lutará de formas coordenadas diferentes se Danica estiver ou não em campo. Se Danica estiver:",
+      "2": [
+        " <strong>Fora de campo</strong>: quando o ataque do personagem ativo <electro>Electro</electro> ou <cryo>Cryo</cryo> atingir um inimigo, <strong>Âncora Trovejante</strong> realizará um Ataque Coordenado que causa <electro>Dano Electro em AdE</electro>. Esse efeito pode ser desencadeado uma vez a cada 1.5s.",
+        " <strong>Ativa</strong>: quando Danica realizar um Ataque Normal, brandirá sua <strong>Âncora Trovejante</strong> para causar <electro>Dano Electro</electro> que não pode ser substituído. Não será possível realizar Ataques Carregados e Imersivos."
+      ],
+      "3": "<br/>",
+      "4": "Além disso, na duração de <strong>Âncora Trovejante</strong>, quando os ataques dos outros personagens ativos <electro>Electro</electro> ou <cryo>Cryo</cryo> atingirem um inimigo, ou quando Danica atingir um inimigo com seu Ataque Normal brandindo sua <strong>Âncora Trovejante</strong>, ela acumulará a <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Intenção Faxineira</strong></tooltip> especial.",
+      "5": "Quando <strong>Intenção Faxineira</strong> alcançar o máximo, consumirá tudo de <strong>Intenção Faxineira</strong> para lançar a Habilidade Elemental especial dependendo se Danica for ou não a personagem ativa. Se Danica estiver:",
+      "6": [
+        " <strong>Fora de campo</strong>: troca para Danica como personagem ativa e lança a Habilidade Elemental especial <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Determinação Protetora</strong></tooltip>, criando um Escudo Real e fazendo Danica entrar no estado <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Empregada: Proteção Real</strong></tooltip>.",
+        " <strong>Ativa</strong>: Danica pode lançar sua Habilidade Elemental especial <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Determinação Purificadora</strong></tooltip>, e entra no estado <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Empregada: Faxineira</strong></tooltip>."
+      ],
+      "7": "<br/>",
+      "8": "Na duração de <strong>Âncora Trovejante</strong>, lançar a Habilidade Elemental novamente não redefinirá a duração da <strong>Âncora Trovejante</strong> que você já possui."
+    },
+    "skillParams": {
+      "0": "Dano de Habilidade",
+      "1": "Dano de Supercondutor Estelar de Determinação Protetora",
+      "2": "Dano de Supercondutor Estelar de Determinação Purificadora",
+      "3": "Dano de Ataque Coordenado de Âncora Trovejante",
+      "4": "Absorção do Escudo",
+      "5": "Dano Electro do 1º Golpe do Ataque Normal de Âncora Trovejante",
+      "6": "Dano Electro do 2º Golpe do Ataque Normal de Âncora Trovejante",
+      "7": "Dano Electro do 3º Golpe do Ataque Normal de Âncora Trovejante",
+      "8": "Dano Electro do 4º Golpe do Ataque Normal de Âncora Trovejante",
+      "9": "Duração de Âncora Trovejante",
+      "10": "Recarga de Determinação Protetora",
+      "11": "Recarga de Habilidade",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "burst": {
+    "name": "Ritual de Limpeza",
+    "description": {
+      "0": "Assume o comando do campo de batalha como retentora da Tsaritsa, lançando um ataque de cinco golpes, cada um causando <electro>Dano Electro em AdE</electro>.",
+      "1": "<br/>",
+      "2": "<strong>Brilho Reluzente: Supercondutor Estelar</strong>:",
+      "3": [
+        " O primeiro e o quinto golpe do ataque causarão <electro>Dano Electro em AdE</electro> adicional que é considerado Dano de Supercondutor Estelar.",
+        " Nos 20s após lançar o Supremo, se Danica estiver em <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Forma Servente</strong></tooltip>, obtém fortalecimentos correspondentes. Se Danica estiver em:"
+      ],
+      "4": "<strong>Empregada: Proteção Real</strong>: aumenta o ATQ de todos os membros da equipe com base no ATQ de Danica.",
+      "5": "<strong>Empregada: Faxineira</strong>: faz Danica acumular <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Intenção Faxineira</strong></tooltip> ao máximo, e aumenta o Dano causado ao lançar a Habilidade Elemental especial <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Determinação Purificadora</strong></tooltip>.",
+      "6": "Ao sair de <strong>Forma Servente</strong>, removerá os respectivos fortalecimentos."
+    },
+    "skillParams": {
+      "0": "Dano Electro/Dano de Supercondutor Estelar do 1º Golpe",
+      "1": "Dano Electro do 2º/3º/4º Golpe",
+      "2": "Dano Electro/Dano de Supercondutor Estelar do 5º Golpe",
+      "3": "Proporção de Bônus de ATQ",
+      "4": "Limite de Bônus de ATQ",
+      "5": "Aumento de Dano de Determinação Purificadora",
+      "6": "Duração do Efeito de Fortalecimento",
+      "7": "Recarga",
+      "8": "Energia Elemental",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "passive1": {
+    "name": "Canto do Mar Antigo",
+    "description": {
+      "0": "<strong>Âncora Trovejante</strong> reduz a <electro>RES Electro</electro> dos inimigos próximos em 15%.",
+      "1": "<strong>Brilho Reluzente: Supercondutor Estelar</strong>: <strong>Âncora Trovejante</strong> reduz a <electro>RES Electro</electro> em mais 15%, e reduz a <cryo>RES Cryo</cryo> em 30%."
+    }
+  },
+  "passive2": {
+    "name": "Dia da Faxina",
+    "description": {
+      "0": "Depois de lançar <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Determinação Purificadora</strong></tooltip>, aumenta a velocidade de ataque de Danica em 20%, e brande a <strong>Âncora Trovejante</strong> para realizar um Ataque Normal que, ao atingir um inimigo, faz ela obter 25 a mais de <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Intenção Faxineira</strong></tooltip>. Esse efeito pode ser acumulado até 3 vezes.",
+      "1": "Depois de lançar <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Determinação Protetora</strong></tooltip>, aumenta o ATQ de Danica em 20%.",
+      "2": "Esses efeitos durarão até o fim da <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Forma Servente</strong></tooltip> correspondente."
+    }
+  },
+  "passive3": {
+    "name": "Bênção das Estrelas: Nada Ignorado",
+    "description": {
+      "0": "Quando um membro da equipe desencadear Supercondutor, desencadeará Supercondutor Estelar, e aumentará o Dano Básico de Supercondutor Estelar causado pelo personagem com base no ATQ de Danica: cada 100 de ATQ aumenta o Dano Básico de Supercondutor Estelar em 0.7%. É possível aumentar o Dano até 14% dessa forma.",
+      "1": "Além disso, quando estiver dentro de <tooltip ns=tooltips_gen baseKey18=11330003 values=[]><strong>Campo da Estrela Polar</strong></tooltip>, Danica entrará no estado <strong>Brilho Estelar: Supercondutor Estelar</strong>."
+    }
+  },
+  "passive": {
+    "name": "Insensível perante a Neve",
+    "description": {
+      "0": "Quando estiver em ambientes de Frio Extremo, os membros do seu grupo ganham o efeito Passos Ágeis: Veloc. Mov. aumenta em 10% e reduz o consumo de Stamina em 10%. Não tem efeito em Domínios, Domínios Dizimados ou Abismo do Espiral. O efeito Passos Ágeis não se acumula."
+    }
+  },
+  "constellation1": {
+    "name": "Serviço ao Palácio Congelado",
+    "description": {
+      "0": "Ao lançar a Habilidade Elemental especial <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Determinação Purificadora</strong></tooltip> ou <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Determinação Protetora</strong></tooltip>, regenera 20 de Energia Elemental para Danica. Esse efeito pode ser desencadeado uma vez a cada 14s.",
+      "1": "Além disso, ao lançar o Supremo <tooltip ns=char_Danica_gen baseKey18=burst><strong>Ritual de Limpeza</strong></tooltip>, aumenta o fortalecimento de <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Empregada: Faxineira</strong></tooltip> em 120% e de <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Empregada: Proteção Real</strong></tooltip> em 100%."
+    }
+  },
+  "constellation2": {
+    "name": "Quietude Perante as Areias",
+    "description": {
+      "0": "Cada vez que entrar em batalha, Danica pode lançar imediatamente sua Habilidade Elemental Especial <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Determinação Protetora</strong></tooltip>.",
+      "1": "Ela também obtém Comando de Limpeza por 6s após lançar a Habilidade Elemental Especial dessa forma: nesse período, ela pode manter pressionado o ataque para lançar a Habilidade Elemental Especial <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Determinação Purificadora</strong></tooltip>, causando 150% do Dano original e trocando para o estado <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Empregada: Faxineira</strong></tooltip>. Quando Danica sair de campo, remove Comando de Limpeza.",
+      "2": "Esse efeito não pode ser desencadeado novamente na duração de <strong>Âncora Trovejante</strong>.",
+      "3": "<br/>",
+      "4": "Ao invocar a <strong>Âncora Trovejante</strong>, Danica concede 10 acúmulos de <strong>Eulogia</strong> para todos os membros próximos da equipe.",
+      "5": "Quando personagens que possuem esse efeito causarem Dano de Supercondutor Estelar, consumirão 1 acúmulo de <strong>Eulogia</strong> para aumentar o Dano causado. É possível aumentar o Dano em 80% do ATQ de Danica.",
+      "6": "Além disso, quando Danica está em <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Empregada: Faxineira</strong></tooltip> e causar Dano de Supercondutor Estelar, pode consumir até 2 acúmulos de <strong>Eulogia</strong> para aumentar o Dano causado em 500% de seu ATQ.",
+      "7": "Quando redefinir a duração de <strong>Âncora Trovejante</strong> ou lançar a Habilidade Elemental Especial <strong>Determinação Purificadora</strong> através de manter pressionado o Ataque Normal, redefinirá todos os acúmulos de <strong>Eulogia</strong> possuídos por todos os membros próximos da equipe."
+    }
+  },
+  "constellation3": {
+    "name": "Sombra Errante da Floresta de Lâminas",
+    "description": {
+      "0": "Aumenta o nível do <tooltip ns=char_Danica_gen baseKey18=burst><strong>Ritual de Limpeza</strong></tooltip> em 3.",
+      "1": "O nível máximo de elevação é 15."
+    }
+  },
+  "constellation4": {
+    "name": "Proteção das Terras Geladas",
+    "description": {
+      "0": "Quando o personagem ativo estiver sob a proteção do Escudo Real e causar Dano de Supercondutor Estelar contra o inimigo, regenerará 3 de Energia Elemental para os outros personagens próximos da equipe. Esse efeito pode ser desencadeado uma vez a cada 3.5s.",
+      "1": "Além disso, quando Danica entrar no estado <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Empregada: Faxineira</strong></tooltip>, também criará um Escudo Real que durará até Danica sair desse estado ou sair de campo."
+    }
+  },
+  "constellation5": {
+    "name": "Mediação de Conflitos",
+    "description": {
+      "0": "Aumenta o nível da <tooltip ns=char_Danica_gen baseKey18=skill><strong>Faxinâncora</strong></tooltip> em 3.",
+      "1": "O nível máximo de elevação é 15."
+    }
+  },
+  "constellation6": {
+    "name": "Estrela Desperta do Amanhecer",
+    "description": {
+      "0": "Na duração de <strong>Âncora Trovejante</strong>, <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>Eleva</strong></tooltip> o Dano de Supercondutor Estelar causado pelos personagens da equipe em 15%.",
+      "1": "Além disso, <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Forma Servente</strong></tooltip> de Danica é fortalecida:",
+      "2": "Estado <strong>Empregada: Proteção Real</strong>: aumenta o Dano de Supercondutor Estelar do personagem ativo em 10% a cada 1.000 do ATQ de Danica. É possível aumentar até 40%.",
+      "3": "Estado <strong>Empregada: Faxineira</strong>: aumenta a Taxa CRIT em 2.5% e o Dano CRIT em 25% da Habilidade Elemental Especial de Danica <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Determinação Purificadora</strong></tooltip> a cada 500 de seu ATQ. É possível aumentar a Taxa CRIT até 10% e o Dano CRIT até 100% dessa forma.",
+      "4": "Esse fortalecimento dura até Danica sair da <strong>Forma Servente</strong> correspondente."
+    }
+  }
+}

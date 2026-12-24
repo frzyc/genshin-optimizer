@@ -2,7 +2,7 @@
   "setName": "Corazón del Guardián",
   "setEffects": {
     "2": "DEF +30%.",
-    "4": "Por cada miembro de tu equipo con un tipo elemental distinto, La RES Elemental del personaje que lleve este conjunto aumenta en un 30% contra dicho elemento."
+    "4": "Por cada miembro de tu equipo con un tipo elemental distinto, la RES Elemental del personaje que lleve este conjunto aumenta en un 30% contra dicho elemento."
   },
   "pieces": {
     "flower": {

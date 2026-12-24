@@ -1,0 +1,204 @@
+{
+  "name": "Danica",
+  "title": "Kış Sarayının Gölge Hizmetkarı",
+  "description": "Zapolyarny Sarayı'nın Baş Hizmetçisi. Görevinde son derece titiz, savaşta ise oldukça becerikli.",
+  "constellationName": "Orka",
+  "auto": {
+    "name": "Temizliğin Altın Kuralı",
+    "fields": {
+      "normal": {
+        "0": "<strong>Normal Saldırı</strong>",
+        "1": "Arka arkaya en fazla 4 saldırı yapar."
+      },
+      "charged": {
+        "0": "<strong>Yüklü Saldırı</strong>",
+        "1": "Zamanla Dayanıklılık harcayarak arka arkaya saldırılar yapar.",
+        "2": "Saldırıları daha güçlü bir darbeyle bitirir."
+      },
+      "plunging": {
+        "0": "<strong>Havadan Saldırı</strong>",
+        "1": "Havadayken dalışa geçerek yere vurur ve yoluna çıkan düşmanlara Alan Hasarı verir."
+      }
+    },
+    "skillParams": {
+      "0": "1 Vuruş Hasarı",
+      "1": "2 Vuruş Hasarı",
+      "2": "3 Vuruş Hasarı",
+      "3": "4 Vuruş Hasarı",
+      "4": "Yüklü Saldırı Döngüsel Hasarı",
+      "5": "Yüklü Saldırı Son Vuruş Hasarı",
+      "6": "Yüklü Saldırı Dayanıklılık Maliyeti",
+      "7": "Maks. Süre",
+      "8": "Havadan Saldırı Hasarı",
+      "9": "Havadan Saldırı Hasarı (Alçaktan/Yüksekten)",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "skill": {
+    "name": "Temizlik Çapası",
+    "description": {
+      "0": "Zincirini ve çapasını savurarak yakındaki düşmanlara <electro>Elektrik Alan Hasarı</electro> verir ve tüm hizmetçilerin vazgeçilmezi olan bir <strong>Fırtına Çapası</strong> çağırır.",
+      "1": "<strong>Fırtına Çapası</strong>, aktif karakterini takip eder ve Danica'nın savaş alanında olup olmamasına göre savaşa farklı şekillerde destek verir. Danica:",
+      "2": [
+        "<strong>Savaş alanında değilse</strong>: Aktif karakterinin <electro>Elektrik</electro> veya <cryo>Buz</cryo> saldırıları bir düşmana isabet ettiğinde <strong>Fırtına Çapası</strong>, <electro>Elektrik Alan Hasarı</electro> veren bir ortak saldırı gerçekleştirir. Bu etki 1,5 saniyede bir tetiklenebilir.",
+        "<strong>Savaş alanındaysa</strong>: <strong>Fırtına Çapası</strong> ile Normal Saldırı yaparak başka element tesirleriyle değiştirilemeyen <electro>Elektrik Hasarı</electro> verir. Yüklü Saldırı veya Havadan Saldırı yapamaz."
+      ],
+      "3": "<br/>",
+      "4": "Ayrıca <strong>Fırtına Çapası</strong> alandayken Danica, <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Temizlik İradesi</strong></tooltip> adlı özel bir kaynak biriktirebilir. Grubundaki başka bir aktif karakter, düşmana <electro>Elektrik</electro> veya <cryo>Buz</cryo> saldırısı isabet ettirdiğinde ya da Danica <strong>Fırtına Çapası</strong> ile yaptığı Normal Saldırıları düşmana isabet ettirdiğinde bu kaynağı kazanır.",
+      "5": "<strong>Temizlik İradesi</strong> maksimum düzeye ulaştığında Danica, savaş alanında olup olmamasına göre tüm <strong>Temizlik İradesini</strong> tüketerek bir özel Element Becerisi kullanabilir. Danica:",
+      "6": [
+        "<strong>Savaş alanında değilse</strong>: Danica'ya geçiş yaptığında <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Koruma İradesi</strong></tooltip> adlı özel Element Becerisini kullanır, bir Kraliyet Kalkanı oluşturur ve <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hizmetçi: Kraliyet Muhafızı</strong></tooltip> formuna girer.",
+        "<strong>Savaş alanındaysa</strong>: <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Arındırma İradesi</strong></tooltip> adlı özel Element Becerisini kullanarak <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hizmetçi: Temizlikçi</strong></tooltip> formuna girer."
+      ],
+      "7": "<br/>",
+      "8": "<strong>Fırtına Çapası</strong> alandayken Danica'nın Element Becerisini tekrar kullanmak, mevcut <strong>Fırtına Çapasının</strong> süresini yenilemez."
+    },
+    "skillParams": {
+      "0": "Beceri Hasarı",
+      "1": "Koruma İradesi Yıldız İletimi Hasarı",
+      "2": "Arındırma İradesi Yıldız İletimi Hasarı",
+      "3": "Fırtına Çapası Ortak Saldırı Hasarı",
+      "4": "Kalkanın Hasar Emilimi",
+      "5": "Fırtına Çapası Normal Saldırı 1 Vuruş Elektrik Hasarı",
+      "6": "Fırtına Çapası Normal Saldırı 2 Vuruş Elektrik Hasarı",
+      "7": "Fırtına Çapası Normal Saldırı 3 Vuruş Elektrik Hasarı",
+      "8": "Fırtına Çapası Normal Saldırı 4 Vuruş Elektrik Hasarı",
+      "9": "Fırtına Çapası Süresi",
+      "10": "Koruma İradesi BS",
+      "11": "Beceri BS",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "burst": {
+    "name": "Dünyayı Arındırma Ayini",
+    "description": {
+      "0": "Çariçe'nin sadık hizmetkarına yaraşır bir şekilde, savaş alanının komutasını devralarak arka arkaya 5 saldırı yapar, bu saldırıların her biri <electro>Elektrik Alan Hasarı</electro> verir.",
+      "1": "<br/>",
+      "2": "<strong>Işıltı: Yıldız İletimi</strong>:",
+      "3": [
+        "Birinci ve beşinci saldırılar, Yıldız İletimi tepkimesi Hasarı sayılan ek <electro>Elektrik Alan Hasarı</electro> verir.",
+        "Danica, Element Patlamasını kullandıktan sonraki 20 saniye boyunca <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hizmetkar Formundayken</strong></tooltip>, bulunduğu forma bağlı olarak ek güçlendirmeler kazanır. Danica:"
+      ],
+      "4": "<strong>Hizmetçi: Kraliyet Muhafızı</strong> formundaysa tüm grup üyelerinin Saldırısını Danica'nın Saldırısına bağlı olarak artırır.",
+      "5": "<strong>Hizmetçi: Temizlikçi</strong> formundaysa: Danica'nın <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Temizlik İradesi</strong></tooltip> tamamen dolar ve <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Arındırma İradesi</strong></tooltip> özel Element Becerisinin verdiği Hasar artar.",
+      "6": "Danica, <strong>Hizmetkar Formundan</strong> çıktığında bu güçlendirmeler sona erer."
+    },
+    "skillParams": {
+      "0": "1 Vuruş Elektrik Hasarı/Yıldız İletimi Hasarı",
+      "1": "2/3/4 Vuruş Elektrik Hasarı",
+      "2": "5 Vuruş Elektrik Hasarı/Yıldız İletimi Hasarı",
+      "3": "Saldırı Bonusu Oranı",
+      "4": "Maks. Saldırı Bonusu",
+      "5": "Arındırma İradesi Hasar Artışı",
+      "6": "Güçlendirme Süresi",
+      "7": "BS",
+      "8": "Enerji Maliyeti",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "passive1": {
+    "name": "Kadim Dalgaların Şarkısı",
+    "description": {
+      "0": "<strong>Fırtına Çapası</strong>, aynı zamanda yakındaki düşmanların <electro>Elektrik Direncini</electro> %15 azaltır.",
+      "1": "<strong>Işıltı: Yıldız İletimi</strong>: <strong>Fırtına Çapasının</strong> yakınındaki düşmanların <electro>Elektrik Direnci</electro> fazladan %15, <cryo>Buz Direnci</cryo> ise %30 azalır."
+    }
+  },
+  "passive2": {
+    "name": "Temizlik Zamanı",
+    "description": {
+      "0": "Danica, <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Arındırma İradesi</strong></tooltip> Becerisini kullandıktan sonra %20 Saldırı Hızı kazanır ve <strong>Fırtına Çapası</strong> ile yaptığı Normal Saldırılar, bir düşmana isabet ettiğinde Danica'ya fazladan 25 <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Temizlik İradesi</strong></tooltip> kazandırır. Yukarıdaki etkiler 3 kademeye kadar birikebilir.",
+      "1": "Danica, <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Koruma İradesi</strong></tooltip> Becerisini kullandıktan sonra %20 Saldırı kazanır.",
+      "2": "Bu etkilerin her biri, ilgili <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hizmetkar Formu</strong></tooltip> sona erene kadar devam eder."
+    }
+  },
+  "passive3": {
+    "name": "Yıldız Takdisi: Gözden Kaçan Kalmadı",
+    "description": {
+      "0": "Grup üyeleri Süper İletim tetiklediğinde bu tepkime Yıldız İletimi olarak değişir ve grup üyelerinin Temel Yıldız İletimi Hasarı, Danica'nın Saldırısına bağlı olarak artar: Danica'nın sahip olduğu her 100 Saldırı, Temel Yıldız İletimi Hasarını %0,7 artırır. Bu şekilde en fazla %14 artış elde edilebilir.",
+      "1": "Ayrıca Danica, bir <tooltip ns=tooltips_gen baseKey18=11330003 values=[]><strong>Kutup Yıldızı Alanı</strong></tooltip> içindeyken <strong>Işıltı: Yıldız İletimi</strong> durumuna girer."
+    }
+  },
+  "passive": {
+    "name": "Kar ve Ayaza Kayıtsız",
+    "description": {
+      "0": "Kendi grup üyelerin Dondurucu Soğuk bölgelerinde Hızlı Adım etkisini kazanır: Hareket Hızı %10 artar ve Dayanıklılık Tüketimi %10 azalır. Zindanlarda, Ezici Zindanlarda veya Hiçlik Sarmalında etkili değildir. Hızlı Adım etkileri birikmez."
+    }
+  },
+  "constellation1": {
+    "name": "Donuk Sarayda Hizmet",
+    "description": {
+      "0": "Danica, <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Arındırma İradesi</strong></tooltip> veya <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Koruma İradesi</strong></tooltip> özel Element Becerilerini kullandığında 20 Element Enerjisi yeniler. Bu etki 14 saniyede bir tetiklenebilir.",
+      "1": "Ayrıca <tooltip ns=char_Danica_gen baseKey18=burst><strong>Dünyayı Arındırma Ayini</strong></tooltip> Element Patlaması kullanıldığında, <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hizmetçi: Temizlikçi</strong></tooltip> formunun güçlendirmeleri %120, <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hizmetçi: Kraliyet Muhafızı</strong></tooltip> formunun güçlendirmeleri ise %100 artar."
+    }
+  },
+  "constellation2": {
+    "name": "Kavurucu Kumların Arasındaki Sükunet",
+    "description": {
+      "0": "Danica savaşa girer girmez <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Koruma İradesi</strong></tooltip> özel Element Becerisini kullanabilir.",
+      "1": "Danica, özel Element Becerisini bu şekilde kullandıktan sonra 6 saniyeliğine Arınma Fermanı kazanır. Bu süre boyunca Normal Saldırı butonuna basılı tutarak <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Arındırma İradesi</strong></tooltip> özel Element Becerisini kullanabilir, Becerinin orijinal Hasarının %150'si kadar Hasar verir ve <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hizmetçi: Temizlikçi</strong></tooltip> formuna geçer. Danica savaş alanından ayrıldığında Arınma Fermanı sona erer.",
+      "2": "Yukarıdaki etkiler, <strong>Fırtına Çapası</strong> etkinken tekrar tetiklenmez.",
+      "3": "<br/>",
+      "4": "Ayrıca Danica, <strong>Fırtına Çapası</strong> çağırdığında yakındaki tüm grup üyelerine 10 kademe <strong>Kutlama Şarkısı</strong> kazandırır.",
+      "5": "Bu etkiye sahip karakterler, Yıldız İletimi tepkimesi Hasarı verirken 1 kademe <strong>Kutlama Şarkısı</strong> tüketerek verdikleri bu Hasarı Danica'nın Saldırısının %80'i kadar artırır.",
+      "6": "Ayrıca Danica, <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hizmetçi: Temizlikçi</strong></tooltip> formundayken Yıldız İletimi tepkimesi Hasarı verdiğinde en fazla 2 kademe <strong>Kutlama Şarkısı</strong> tüketebilir ve verdiği Hasarı kendi Saldırısının %500'ü kadar artırır.",
+      "7": "<strong>Fırtına Çapası</strong> süresini sıfırlamak veya Normal Saldırı butonuna basılı tutarak <strong>Arındırma İradesi</strong> özel Element Becerisini kullanmak, yakındaki tüm grup üyelerinin <strong>Kutlama Şarkısı</strong> kademe sayısını yeniler."
+    }
+  },
+  "constellation3": {
+    "name": "Kılıç Ormanındaki Gölge",
+    "description": {
+      "0": "<tooltip ns=char_Danica_gen baseKey18=burst><strong>Dünyayı Arındırma Ayini</strong></tooltip> seviyesini 3 artırır.",
+      "1": "Maksimum yükseltme seviyesi 15'tir."
+    }
+  },
+  "constellation4": {
+    "name": "Yakıcı Soğuktaki Kalkan",
+    "description": {
+      "0": "Kraliyet Kalkanı ile korunan aktif karakter, bir düşmana Yıldız İletimi tepkimesi Hasarı verdiğinde yakındaki diğer grup üyeleri 3 Element Enerjisi kazanır. Bu etki 3,5 saniyede bir tetiklenebilir.",
+      "1": "Ayrıca Danica, <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hizmetçi: Temizlikçi</strong></tooltip> formuna geçtiğinde de bir Kraliyet Kalkanı oluşturur. Bu kalkan, Danica bu formdan çıkana ya da alandan ayrılana kadar kaybolmaz."
+    }
+  },
+  "constellation5": {
+    "name": "Kargaşanın Ortasındaki Arabulucu",
+    "description": {
+      "0": "<tooltip ns=char_Danica_gen baseKey18=skill><strong>Temizlik Çapası</strong></tooltip> seviyesini 3 artırır.",
+      "1": "Maksimum yükseltme seviyesi 15'tir."
+    }
+  },
+  "constellation6": {
+    "name": "Şafak Sökmeden Uyanan Yıldız",
+    "description": {
+      "0": "<strong>Fırtına Çapası</strong> alandayken yakındaki grup üyeleri Yıldız İletimi tepkimesi tetiklediğinde, verilen Hasar %15 <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>yükselir</strong></tooltip>.",
+      "1": "Ayrıca Danica'nın <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hizmetkar Formları</strong></tooltip> aşağıdaki güçlendirmeleri kazanır:",
+      "2": "<strong>Hizmetçi: Kraliyet Muhafızı</strong> formu: Danica'nın her 1.000 Saldırısı için aktif grup üyesinin verdiği Yıldız İletimi tepkimesi Hasarını %10 artırır, bu şekilde en fazla %40 artış elde edilebilir.",
+      "3": "<strong>Hizmetçi: Temizlikçi</strong> formu: <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Arındırma İradesi</strong></tooltip> özel Element Becerisi, Danica'nın sahip olduğu her 500 Saldırı için %2,5 Kritik Oranı ve %25 Kritik Hasar kazanır. Bu bonuslar en fazla %10 Kritik Oranı ve %100 Kritik Hasar sağlayabilir.",
+      "4": "Bu formlara özgü güçlendirmeler, Danica ilgili <strong>Hizmetkar Formundan</strong> çıkana kadar devam eder."
+    }
+  }
+}

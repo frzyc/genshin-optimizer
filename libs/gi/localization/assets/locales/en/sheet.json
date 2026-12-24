@@ -215,7 +215,8 @@
       "radiance": "Radiance effect",
       "gainRadianceSc": "Character gains the <strong>Radiance: Stellar-Conduct</strong> effect",
       "gainRadianceSs": "Character gains the <strong>Radiance: Stellar Swirl</strong> effect",
-      "triggerOrHit": "Character triggers a Stellar Glimmer reaction or deals Stellar Glimmer reaction DMG"
+      "triggerOrHit": "Character triggers a Stellar Glimmer reaction or deals Stellar Glimmer reaction DMG",
+      "triggerOrHitSc": "Character triggers a <stellarconduct>Stellar-Conduct</stellarconduct> reaction or deals <stellarconduct>Stellar-Conduct</stellarconduct> reaction DMG"
     },
     "polestar": {
       "inside": "Character inside a Polestar Field",

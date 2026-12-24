@@ -1,0 +1,29 @@
+{
+  "setName": "Yeni Çağın Doğuşu",
+  "setEffects": {
+    "2": "+%18 Saldırı.",
+    "4": "Kuşanan karakter bir Element Becerisi, Element Patlaması veya Normal Saldırı kullandığında 1 Yıldız Kıvılcımı kazanır. Aynı anda en fazla 2 Yıldız Kıvılcımı bulundurulabilir. Karakter en az 1 Yıldız Kıvılcımına sahipse Sönmeyen Işıltı etkisini kazanır. Bu etki, Buz Hasarının Kritik Oranını %20 artırır ve verilen Hasar, Yıldız Parıltısı Tepkimesi Hasarı ise fazladan %20 Kritik Oranı sağlar. Kuşanan karakter savaş alanındaysa her 3 saniyede bir 1 Yıldız Kıvılcımı kaybeder. Tüm Yıldız Kıvılcımları tüketildiğinde Sönmeyen Işıltı da sona erer."
+  },
+  "pieces": {
+    "flower": {
+      "name": "Takdis Çiçeği",
+      "desc": "Hiç solmayan bu çiçek, bereketi simgeler. Göklerin yeryüzüne beslediği koşulsuz sevginin kanıtıdır."
+    },
+    "plume": {
+      "name": "Mukadder Vazife Tüyü",
+      "desc": "Asla solmayan bu tüy, göklere duyulan bağlılığı temsil eder. Sadakatin en büyük ödülü, sadakatin ta kendisidir."
+    },
+    "sands": {
+      "name": "Ebedi Sadakatin Güneş Saati",
+      "desc": "Durmaksızın çalışan bu saat, sarsılmaz inancın simgesidir. \"Sonsuzluğun\" korunabilmesi uğruna ödenmeyecek hiçbir bedel yoktur."
+    },
+    "goblet": {
+      "name": "Metanet Kadehi",
+      "desc": "Her damlası metanetin bir nişanesi olan gözyaşlarıyla dolup taşan bir kadeh. Ölümsüz sadakati simgeler. Herkesi, tek bir kişiyi sevdiğinden daha çok sevmelisin."
+    },
+    "circlet": {
+      "name": "Doğruluk Tacı",
+      "desc": "Bu ölümsüz taç, ebedi doğruluğu simgeler. Doğruluğun karşısında sana düşen anlamak değil, itaat etmektir."
+    }
+  }
+}

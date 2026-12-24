@@ -1,0 +1,24 @@
+{
+  "name": "Torrenti primaverili",
+  "description": {
+    "0": "Una spada colossale, pesante quanto l'ancora di una nave. La leggenda narra che un tempo appartenesse al fondatore di Porto Belovodye."
+  },
+  "passiveName": "Fulmine spezzaonda",
+  "passiveDescription": {
+    "0": {
+      "0": "L'ATT del personaggio che equipaggia l'arma aumenta di un <cryo>16%</cryo> e, quando i suoi attacchi di Electro colpiscono gli avversari, questo personaggio ottiene l'effetto \"Misura dell'assistente\" per 15 s, che aumenta di un <cryo>20%</cryo> i DAN da reazione di Astroconduzione inflitti dal membro attivo del gruppo. Mentre quest'effetto è attivo, quando il personaggio che equipaggia l'arma colpisce un nemico con attacchi che innescano Astroconduzione o che infliggono DAN considerati DAN da reazione di Astroconduzione, l'effetto viene potenziato, aumentando l'ATT del personaggio che equipaggia l'arma di un ulteriore <cryo>16%</cryo> e il bonus DAN da reazione di Astroconduzione del membro attivo del gruppo di un <cryo>20%</cryo> aggiuntivo. Questi effetti possono attivarsi anche quando il personaggio che equipaggia l'arma non è in campo."
+    },
+    "1": {
+      "0": "L'ATT del personaggio che equipaggia l'arma aumenta di un <cryo>20%</cryo> e, quando i suoi attacchi di Electro colpiscono gli avversari, questo personaggio ottiene l'effetto \"Misura dell'assistente\" per 15 s, che aumenta di un <cryo>25%</cryo> i DAN da reazione di Astroconduzione inflitti dal membro attivo del gruppo. Mentre quest'effetto è attivo, quando il personaggio che equipaggia l'arma colpisce un nemico con attacchi che innescano Astroconduzione o che infliggono DAN considerati DAN da reazione di Astroconduzione, l'effetto viene potenziato, aumentando l'ATT del personaggio che equipaggia l'arma di un ulteriore <cryo>20%</cryo> e il bonus DAN da reazione di Astroconduzione del membro attivo del gruppo di un <cryo>25%</cryo> aggiuntivo. Questi effetti possono attivarsi anche quando il personaggio che equipaggia l'arma non è in campo."
+    },
+    "2": {
+      "0": "L'ATT del personaggio che equipaggia l'arma aumenta di un <cryo>24%</cryo> e, quando i suoi attacchi di Electro colpiscono gli avversari, questo personaggio ottiene l'effetto \"Misura dell'assistente\" per 15 s, che aumenta di un <cryo>30%</cryo> i DAN da reazione di Astroconduzione inflitti dal membro attivo del gruppo. Mentre quest'effetto è attivo, quando il personaggio che equipaggia l'arma colpisce un nemico con attacchi che innescano Astroconduzione o che infliggono DAN considerati DAN da reazione di Astroconduzione, l'effetto viene potenziato, aumentando l'ATT del personaggio che equipaggia l'arma di un ulteriore <cryo>24%</cryo> e il bonus DAN da reazione di Astroconduzione del membro attivo del gruppo di un <cryo>30%</cryo> aggiuntivo. Questi effetti possono attivarsi anche quando il personaggio che equipaggia l'arma non è in campo."
+    },
+    "3": {
+      "0": "L'ATT del personaggio che equipaggia l'arma aumenta di un <cryo>28%</cryo> e, quando i suoi attacchi di Electro colpiscono gli avversari, questo personaggio ottiene l'effetto \"Misura dell'assistente\" per 15 s, che aumenta di un <cryo>35%</cryo> i DAN da reazione di Astroconduzione inflitti dal membro attivo del gruppo. Mentre quest'effetto è attivo, quando il personaggio che equipaggia l'arma colpisce un nemico con attacchi che innescano Astroconduzione o che infliggono DAN considerati DAN da reazione di Astroconduzione, l'effetto viene potenziato, aumentando l'ATT del personaggio che equipaggia l'arma di un ulteriore <cryo>28%</cryo> e il bonus DAN da reazione di Astroconduzione del membro attivo del gruppo di un <cryo>35%</cryo> aggiuntivo. Questi effetti possono attivarsi anche quando il personaggio che equipaggia l'arma non è in campo."
+    },
+    "4": {
+      "0": "L'ATT del personaggio che equipaggia l'arma aumenta di un <cryo>32%</cryo> e, quando i suoi attacchi di Electro colpiscono gli avversari, questo personaggio ottiene l'effetto \"Misura dell'assistente\" per 15 s, che aumenta di un <cryo>40%</cryo> i DAN da reazione di Astroconduzione inflitti dal membro attivo del gruppo. Mentre quest'effetto è attivo, quando il personaggio che equipaggia l'arma colpisce un nemico con attacchi che innescano Astroconduzione o che infliggono DAN considerati DAN da reazione di Astroconduzione, l'effetto viene potenziato, aumentando l'ATT del personaggio che equipaggia l'arma di un ulteriore <cryo>32%</cryo> e il bonus DAN da reazione di Astroconduzione del membro attivo del gruppo di un <cryo>40%</cryo> aggiuntivo. Questi effetti possono attivarsi anche quando il personaggio che equipaggia l'arma non è in campo."
+    }
+  }
+}

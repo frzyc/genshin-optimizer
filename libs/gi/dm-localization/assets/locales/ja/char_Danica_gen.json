@@ -1,0 +1,198 @@
+{
+  "name": "ダニカ",
+  "title": "スネージナヤパレスに侍る影",
+  "description": "スネージナヤパレスの宮廷メイド長。厳格に職務をこなし、強大な戦闘力を誇る。",
+  "constellationName": "カサートカ座",
+  "auto": {
+    "name": "穢れなき規律",
+    "fields": {
+      "normal": {
+        "0": "<strong>通常攻撃</strong>",
+        "1": "最大4段の連続攻撃を行う。"
+      },
+      "charged": {
+        "0": "<strong>重撃</strong>",
+        "1": "継続的にスタミナを消費し、素早く連続で斬撃を繰り出す。",
+        "2": "重撃終了時、より強力な一撃を放つ。"
+      },
+      "plunging": {
+        "0": "<strong>落下攻撃</strong>",
+        "1": "空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。"
+      }
+    },
+    "skillParams": {
+      "0": "1段ダメージ",
+      "1": "2段ダメージ",
+      "2": "3段ダメージ",
+      "3": "4段ダメージ",
+      "4": "連続重撃ダメージ",
+      "5": "重撃終了ダメージ",
+      "6": "重撃スタミナ消費",
+      "7": "最大継続時間",
+      "8": "落下期間のダメージ",
+      "9": "低空/高空落下攻撃ダメージ",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "skill": {
+    "name": "塵を払う錨",
+    "description": {
+      "0": "鎖と錨を振り回して周囲の敵に<electro>雷元素範囲ダメージ</electro>を与え、侍女として欠かせない<strong>雷の錨</strong>を召喚する。",
+      "1": "<strong>雷の錨</strong>はチーム内の自身のキャラクターと共に移動し、ダニカがフィールド上にいるかどうかに応じて、異なる方法で戦闘をサポートする。",
+      "2": "・ダニカが<strong>待機中</strong>の場合、チーム内のフィールド上キャラクターの<electro>雷元素</electro>または<cryo>氷元素</cryo>攻撃が敵に命中した時、<strong>雷の錨</strong>が追加攻撃を行い、<electro>雷元素範囲ダメージ</electro>を与える。この効果は1.5秒ごとに1回のみ発動可能。",
+      "3": "・ダニカが<strong>フィールド上</strong>にいる場合、ダニカの通常攻撃は<strong>雷の錨</strong>を振り回す攻撃に変わり、元素付与によって他の元素に変化しない<electro>雷元素ダメージ</electro>を与える。この状態の時、重撃と落下攻撃は発動できない。",
+      "4": "<br/>",
+      "5": "また、<strong>雷の錨</strong>が存在している間、フィールド上にいる他のチーム内キャラクターによる<electro>雷元素</electro>または<cryo>氷元素</cryo>攻撃が敵に命中した時、またはダニカが<strong>雷の錨</strong>を振り回す通常攻撃が敵に命中した時、ダニカは特殊な<tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>塵払いの心得</strong></tooltip>を獲得する。",
+      "6": "<strong>塵払いの心得</strong>が上限に達した時、ダニカがフィールド上にいるかどうかに応じて、すべての<strong>塵払いの心得</strong>を消費して対応する特殊元素スキルを発動できる。",
+      "7": "・ダニカが<strong>待機中</strong>の場合、ダニカがフィールド上に登場する時に特殊元素スキル<tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>護衛の意思</strong></tooltip>を発動して護衛シールドを展開し、ダニカは<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>「護衛の侍女」</strong></tooltip>状態に入る。",
+      "8": "・ダニカが<strong>フィールド上</strong>にいる場合、ダニカは特殊元素スキル<tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>掃討の意思</strong></tooltip>を発動し、<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>「掃討の侍女」</strong></tooltip>状態に入る。",
+      "9": "<br/>",
+      "10": "<strong>雷の錨</strong>が存在する間は、再度元素スキルを発動しても、すでに存在している<strong>雷の錨</strong>の継続時間はリセットされない。"
+    },
+    "skillParams": {
+      "0": "スキルダメージ",
+      "1": "「護衛の意思」の星電導ダメージ",
+      "2": "「掃討の意思」の星電導ダメージ",
+      "3": "「雷の錨」の追加攻撃ダメージ",
+      "4": "シールド吸収量上限",
+      "5": "「雷の錨」通常攻撃1段雷元素ダメージ",
+      "6": "「雷の錨」通常攻撃2段雷元素ダメージ",
+      "7": "「雷の錨」通常攻撃3段雷元素ダメージ",
+      "8": "「雷の錨」通常攻撃4段雷元素ダメージ",
+      "9": "「雷の錨」継続時間",
+      "10": "「護衛の意思」クールタイム",
+      "11": "クールタイム",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "burst": {
+    "name": "世祓いの威儀",
+    "description": {
+      "0": "女皇の側近としての作法をもって戦場を統べ、5段の連続攻撃でそれぞれ<electro>雷元素範囲ダメージ</electro>を与える。",
+      "1": "<br/>",
+      "2": "<strong>輝映・星電導</strong>",
+      "3": "・1段目と5段目の攻撃は、追加で星電導反応ダメージとみなされる<electro>雷元素範囲ダメージ</electro>を与える。",
+      "4": "・元素爆発を発動してから20秒間、ダニカが<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>「侍女」状態</strong></tooltip>にある場合、それぞれの状態に応じた強化効果を獲得する。",
+      "5": "<strong>「護衛の侍女」</strong>状態：チーム全員の攻撃力がアップする。アップ量はダニカの攻撃力を基準とする。",
+      "6": "<strong>「掃討の侍女」</strong>状態：ダニカの<tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>塵払いの心得</strong></tooltip>を上限まで獲得し、特殊元素スキル<tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>掃討の意思</strong></tooltip>の与えるダメージをアップさせる。",
+      "7": "<strong>「侍女」状態</strong>が解除されると、対応する強化効果も解除される。"
+    },
+    "skillParams": {
+      "0": "1段雷元素ダメージ/星電導ダメージ",
+      "1": "2段/3段/4段雷元素ダメージ",
+      "2": "5段雷元素ダメージ/星電導ダメージ",
+      "3": "攻撃力上昇率",
+      "4": "攻撃力アップ上限",
+      "5": "「掃討の意思」ダメージアップ",
+      "6": "強化効果継続時間",
+      "7": "クールタイム",
+      "8": "元素エネルギー",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "passive1": {
+    "name": "古波の賛歌",
+    "description": {
+      "0": "<strong>雷の錨</strong>は、追加で周囲にいる敵の<electro>雷元素耐性</electro>-15%の効果を得る。",
+      "1": "<strong>輝映・星電導</strong>：<strong>雷の錨</strong>の周囲にいる敵の<electro>雷元素耐性</electro>がさらに-15%、<cryo>氷元素耐性</cryo>-30%。"
+    }
+  },
+  "passive2": {
+    "name": "掃除の時間",
+    "description": {
+      "0": "<tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>掃討の意思</strong></tooltip>発動後、ダニカの攻撃速度+20%。さらに、<strong>雷の錨</strong>を振るう通常攻撃が敵に命中した時、追加で<tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>塵払いの心得</strong></tooltip>を25獲得する。この効果は最大3層まで重ね掛け可能。",
+      "1": "<tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>護衛の意思</strong></tooltip>発動後、ダニカの攻撃力+20%。",
+      "2": "上記の効果はそれぞれ対応する<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>「侍女」状態</strong></tooltip>が終了するまで継続する。"
+    }
+  },
+  "passive3": {
+    "name": "星光の祝福・抜かりなし",
+    "description": {
+      "0": "チーム内のキャラクターが超電導反応を起こすと、超電導反応は星電導反応へと変わり、ダニカの攻撃力に基づいて、チームのキャラクターが与える星電導反応の基礎ダメージがアップする。攻撃力100につき、星電導反応の基礎ダメージ+0.7%。この方法でアップできるダメージは最大14%まで。",
+      "1": "また、<tooltip ns=tooltips_gen baseKey18=11330003 values=[]><strong>極星フィールド</strong></tooltip>にいる間、ダニカは<strong>輝映・星電導</strong>状態に入る。"
+    }
+  },
+  "passive": {
+    "name": "霜雪に屈せず",
+    "description": {
+      "0": "極寒環境にいる際、チーム内にいる自身のキャラクター全員が疾走効果を獲得し、移動速度+10%、スタミナ消費-10%。この効果は秘境、征討領域、深境螺旋では発動しない。また、疾走効果は重ね掛け不可。"
+    }
+  },
+  "constellation1": {
+    "name": "氷の宮殿の侍女",
+    "description": {
+      "0": "特殊元素スキル<tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>掃討の意思</strong></tooltip>、または<tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>護衛の意思</strong></tooltip>を発動した時、追加でダニカの元素エネルギーを20回復する。この効果は14秒ごとに1回のみ発動可能。",
+      "1": "また、元素爆発<tooltip ns=char_Danica_gen baseKey18=burst><strong>世祓いの威儀</strong></tooltip>を発動した後、<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>「掃討の侍女」</strong></tooltip>状態による強化効果は元の120%分アップする。また、<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>「護衛の侍女」</strong></tooltip>状態による強化効果は元の100%分アップする。"
+    }
+  },
+  "constellation2": {
+    "name": "熱砂に佇む静寂",
+    "description": {
+      "0": "戦闘状態に入るたび、ダニカは直ちに特殊元素スキル<tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>護衛の意思</strong></tooltip>を発動できる。",
+      "1": "この方法で特殊元素スキルを発動した後の6秒間、ダニカは「掃討命令」の効果を獲得する。効果期間中、ダニカの通常攻撃を長押しすると、特殊元素スキル<tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>掃討の意思</strong></tooltip>を発動し、本来の150%分のダメージを与え、<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>「掃討の侍女」</strong></tooltip>状態に切り替わる。ダニカが退場する時、「掃討命令」効果は解除される。",
+      "2": "上記効果は、<strong>雷の錨</strong>の継続時間以内に一度しか発動しない。",
+      "3": "<br/>",
+      "4": "<strong>雷の錨</strong>を召喚する時、ダニカはさらに周囲のチーム全員に<strong>祝歌</strong>を10層付与する。",
+      "5": "この効果を持つキャラクターが星電導反応ダメージを与える時、<strong>祝歌</strong>を1層消費して与えるダメージをアップする。ダメージアップ量はダニカの攻撃力の80%分に相当する。",
+      "6": "また、ダニカが<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>「掃討の侍女」</strong></tooltip>状態で星電導反応ダメージを与える時、<strong>祝歌</strong>を最大2層消費して与えるダメージをアップできる。ダメージアップ量はダニカの攻撃力の500%分に相当する。",
+      "7": "<strong>雷の錨</strong>の継続時間がリセットされた時、または通常攻撃の長押しで特殊元素スキル<strong>掃討の意思</strong>を発動した時、周囲のチーム全員が持つ<strong>祝歌</strong>の層数はリセットされる。"
+    }
+  },
+  "constellation3": {
+    "name": "刃の森を巡る影",
+    "description": {
+      "0": "元素爆発<tooltip ns=char_Danica_gen baseKey18=burst><strong>世祓いの威儀</strong></tooltip>のスキルLv.+3。",
+      "1": "最大Lv.15まで。"
+    }
+  },
+  "constellation4": {
+    "name": "苦寒の地の加護",
+    "description": {
+      "0": "護衛シールドに守られているフィールド上キャラクターが敵に星電導反応ダメージを与えた時、付近にいるチーム内の他キャラクターの元素エネルギーを3回復する。この効果は3.5秒ごとに1回のみ発動可能。",
+      "1": "また、ダニカが<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>「掃討の侍女」</strong></tooltip>状態に入った時にも護衛シールドが展開され、この状態の終了時あるいは退場時まで継続する。"
+    }
+  },
+  "constellation5": {
+    "name": "不協和音の調停",
+    "description": {
+      "0": "元素スキル<tooltip ns=char_Danica_gen baseKey18=skill><strong>塵を払う錨</strong></tooltip>のスキルLv.+3。",
+      "1": "最大Lv.15まで。"
+    }
+  },
+  "constellation6": {
+    "name": "暁に目覚める星",
+    "description": {
+      "0": "<strong>雷の錨</strong>が存在する時、付近にいるチーム内キャラクターが与える星電導反応ダメージは15%<tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>向上</strong></tooltip>する。",
+      "1": "また、ダニカの<tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>「侍女」状態</strong></tooltip>が以下のように強化される。",
+      "2": "・<strong>「護衛の侍女」</strong>状態の時、ダニカの攻撃力1000につき、フィールド上にいるチーム内キャラクターが与える星電導反応ダメージ+10%、最大40%まで。",
+      "3": "・<strong>「掃討の侍女」</strong>状態の時、ダニカの攻撃力500につき、ダニカの特殊元素スキル<tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>掃討の意思</strong></tooltip>の会心率+2.5%、会心ダメージ+25%。この方式でアップできる会心率は最大10%、会心ダメージは最大100%まで。",
+      "4": "上記の強化効果は、ダニカが対応する<strong>「侍女」状態</strong>を解除するまで継続する。"
+    }
+  }
+}

@@ -2273,6 +2273,25 @@ export const formulaCatalog = {
       category: 'burst',
     },
   },
+  Anastasya: {
+    normal1: {
+      sheet: 'Anastasya',
+      name: 'normal1',
+      dims: {
+        dmg: {
+          et: 'own',
+          qt: 'formula',
+          q: 'dmg',
+          sheet: 'Anastasya',
+          move: 'normal',
+          ele: 'physical',
+          name: 'normal1',
+        },
+      },
+      exposeInProd: true,
+      category: 'auto',
+    },
+  },
   AratakiItto: {
     normal_0: {
       sheet: 'AratakiItto',
@@ -9587,6 +9606,24 @@ export const formulaCatalog = {
       },
       exposeInProd: false,
       category: 'constellation2',
+    },
+  },
+  Danica: {
+    normal1: {
+      sheet: 'Danica',
+      name: 'normal1',
+      dims: {
+        dmg: {
+          et: 'own',
+          qt: 'formula',
+          q: 'dmg',
+          sheet: 'Danica',
+          move: 'normal',
+          name: 'normal1',
+        },
+      },
+      exposeInProd: true,
+      category: 'auto',
     },
   },
   Dehya: {

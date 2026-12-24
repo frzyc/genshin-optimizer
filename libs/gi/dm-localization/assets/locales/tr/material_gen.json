@@ -341,6 +341,9 @@
   "CelebrationChronalNexus": {
     "name": "Kutlama Zaman Bağı"
   },
+  "OdeOfAspiration": {
+    "name": "Arzu Övgüsü"
+  },
   "PyroSigil": {
     "name": "Ateş Mührü"
   },
@@ -1220,8 +1223,14 @@
   "Vesna": {
     "name": "Vesna"
   },
+  "Danica": {
+    "name": "Danica"
+  },
   "Alyosha": {
     "name": "Alyosha"
+  },
+  "Anastasya": {
+    "name": "Anastasya"
   },
   "Odette": {
     "name": "Odette"
@@ -1334,8 +1343,14 @@
   "VesnasStellaFortuna": {
     "name": "Vesna'nın Yaşam Yıldızı"
   },
+  "DanicasStellaFortuna": {
+    "name": "Danica'nın Yaşam Yıldızı"
+  },
   "AlyoshasStellaFortuna": {
     "name": "Alyosha'nın Yaşam Yıldızı"
+  },
+  "AnastasyasStellaFortuna": {
+    "name": "Anastasya'nın Yaşam Yıldızı"
   },
   "OdettesStellaFortuna": {
     "name": "Odette'in Yaşam Yıldızı"
@@ -9485,6 +9500,12 @@
   "RecipeSnowyNocturne": {
     "name": "Tarif: Karlı Noktürn"
   },
+  "RecipeBerryCrumbleRoll": {
+    "name": "Tarif: Orman Meyveli Çıtır Rulo"
+  },
+  "RecipeTeaPartyPreludeLuckyLatte": {
+    "name": "Tarif: Çay Saati Girizgahı: Şanslı Latte"
+  },
   "CraftedItems": {
     "name": "Üretilen Malzemeler"
   },
@@ -10390,6 +10411,18 @@
   },
   "ShatteredStabilityAnchor": {
     "name": "Kırılan İstikrar Çapası"
+  },
+  "EffulgentIllusionsArmor": {
+    "name": "Işıltılı Yanılsama Zırhı"
+  },
+  "EffulgentIllusionsCrown": {
+    "name": "Işıltılı Yanılsama Tacı"
+  },
+  "EffulgentIllusionsEssence": {
+    "name": "Işıltılı Yanılsama Özü"
+  },
+  "DamagedFlint": {
+    "name": "Hasarlı Çakmak Taşı"
   },
   "TileOfDecarabiansTower": {
     "name": "Decarabian'ın Kırık Çinisi"
@@ -14643,7 +14676,7 @@
     "name": "Renkli Kristal"
   },
   "PremiumAccessoryCustomizationBox": {
-    "name": "Premium Aksesuar Özelleştirme Kutusu"
+    "name": "Değerli Aksesuar Özelleştirme Kutusu"
   },
   "StardustTrailFieryGleam": {
     "name": "Yıldız Tozu İzi: Ateşli Parıltı"
@@ -14668,6 +14701,18 @@
   },
   "SplendidGiftBox": {
     "name": "Görkemli Hediye Kutusu"
+  },
+  "PortablePalaceMaidSpecialTrainingProgramCalendar": {
+    "name": "Taşınabilir \"Saray Hizmetçisi Özel Eğitim Programı\" Takvimi"
+  },
+  "PalaceMaidSpecialTrainingProgram": {
+    "name": "Saray Hizmetçisi Özel Eğitim Programı"
+  },
+  "MorozovasNotes": {
+    "name": "Morozova'nın Notları"
+  },
+  "PostelnitskayaCourtHousekeepingManual": {
+    "name": "Postelnitskaya Saray İdaresi El Kitabı"
   },
   "LetterCopy": {
     "name": "Mektup Kopyası"
@@ -14705,6 +14750,9 @@
   "CaseRecordIV": {
     "name": "Vaka Dosyası (IV)"
   },
+  "ALetterFromTheFatui": {
+    "name": "Fatui'den Mektup"
+  },
   "TearsAmongTheStars": {
     "name": "Yıldızlar Arasındaki Gözyaşları"
   },
@@ -14713,6 +14761,12 @@
   },
   "MoonPrayerBlossomFromColumbina": {
     "name": "Columbina'nın Ay Duası Çiçeği"
+  },
+  "MemoriesBeforeDawn": {
+    "name": "\"Şafak\"tan Önceki Anılar"
+  },
+  "OrbOfFulfilledWishes": {
+    "name": "Gerçekleşen Dilekler Kristali"
   },
   "SilkFlowerSeed": {
     "name": "İpek Çiçeği Tohumu"
@@ -15223,6 +15277,36 @@
   },
   "RoyalCaviarBlini": {
     "name": "Kraliyet Havyarlı Blini"
+  },
+  "GraceOfEverwinter": {
+    "name": "Sonsuz Kış Lütfu"
+  },
+  "OrderOfTheMorning": {
+    "name": "Sabah Düzeni"
+  },
+  "SuspiciousBerryCrumbleRoll": {
+    "name": "Orman Meyveli Çıtır Rulo (Tuhaf)"
+  },
+  "BerryCrumbleRoll": {
+    "name": "Orman Meyveli Çıtır Rulo"
+  },
+  "DeliciousBerryCrumbleRoll": {
+    "name": "Orman Meyveli Çıtır Rulo (Lezzetli)"
+  },
+  "AnastasyaThemedIceCream": {
+    "name": "Anastasya Temalı Dondurma"
+  },
+  "DanicaThemedIceCream": {
+    "name": "Danica Temalı Dondurma"
+  },
+  "SuspiciousTeaPartyPreludeLuckyLatte": {
+    "name": "Çay Saati Girizgahı: Şanslı Latte (Tuhaf)"
+  },
+  "TeaPartyPreludeLuckyLatte": {
+    "name": "Çay Saati Girizgahı: Şanslı Latte"
+  },
+  "DeliciousTeaPartyPreludeLuckyLatte": {
+    "name": "Çay Saati Girizgahı: Şanslı Latte (Lezzetli)"
   },
   "WingsOfFirstFlight": {
     "name": "İlk Uçuş Kanatları"
@@ -16081,6 +16165,9 @@
   },
   "TeaScentedTassel": {
     "name": "Çay Kokulu Püskül"
+  },
+  "CondensedCrystallum": {
+    "name": "Yoğun Kristal"
   },
   "FalconsDance": {
     "name": "Şahin Dansı"
@@ -17132,6 +17219,15 @@
   "TravelNotesSacredSpirit": {
     "name": "Gezi Notları: Kutsal Ruh"
   },
+  "AnastasyaMiracle": {
+    "name": "Anastasya: Mucize"
+  },
+  "DanicaHaven": {
+    "name": "Danica: Sığınak"
+  },
+  "TravelNotesBequeathedBounty": {
+    "name": "Gezi Notları: Miras Kalan Ödül"
+  },
   "EchoDandelionKnight": {
     "name": "Yankı: Karahindiba Şövalyesi"
   },
@@ -17603,6 +17699,9 @@
   "MityasAccessoryBox": {
     "name": "Mitya'nın Aksesuar Kutusu"
   },
+  "ASmallGiftForDanica": {
+    "name": "Danica İçin Küçük Bir Hediye"
+  },
   "InstructionsAnemoculusResonanceStone": {
     "name": "Talimatlar: Rüzgar Özü Rezonans Taşı"
   },
@@ -17809,6 +17908,9 @@
   },
   "SphereOfFleetingShadow": {
     "name": "Uçup Giden Gölge Küresi"
+  },
+  "WinterlightFrostpane": {
+    "name": "Kış Işığı Penceresi"
   },
   "TheMountainCloudsLetDownGoldenRain": {
     "name": "Dağların Altın Yağmuru"
@@ -18384,7 +18486,19 @@
     "name": "Çalışma Vakti"
   },
   "ComfortingTheClerk": {
-    "name": "Tezgahtarı Rahatlatma"
+    "name": "Çalışanı Rahatlatma"
+  },
+  "DignifiedPoise": {
+    "name": "Asil Duruş"
+  },
+  "CasualStretches": {
+    "name": "Hafif Gerinme"
+  },
+  "FeathermoonRingDance": {
+    "name": "Ay Tüyü Halkası Dansı"
+  },
+  "AdeptalCountenance": {
+    "name": "Adeptus İfadesi"
   },
   "FantasticalMarvel": {
     "name": "Olağanüstü Mucize"
@@ -18462,7 +18576,7 @@
     "name": "Güvercin Tüyü Ay Çiyi"
   },
   "FloatingLotusListeningSpring": {
-    "name": "Floating Lotus, Listening Spring"
+    "name": "Bahar Ezgisiyle Süzülen Nilüfer"
   },
   "VigorousYapping": {
     "name": "Heyecanlı Sohbet"
@@ -19057,6 +19171,9 @@
   },
   "DawnsReturn": {
     "name": "Şafağın Dönüşü"
+  },
+  "MasterAdventurer": {
+    "name": "Usta Maceracı"
   },
   "MagicGuide": {
     "name": "Büyü Rehberi"
@@ -19661,6 +19778,12 @@
   "ElementalTransfigurationBurningBlessing": {
     "name": "Element Başkalaşımı: Yanma Lütfu"
   },
+  "TheEyeOfIbniBelum": {
+    "name": "Ibni-Belum'un Gözü"
+  },
+  "ElementalTransfigurationFrozenBlessing": {
+    "name": "Element Başkalaşımı: Donma Lütfu"
+  },
   "ElementalResonanceWovenIce": {
     "name": "Element Rezonansı: Örülü Buzlar"
   },
@@ -19937,6 +20060,9 @@
   "StreamingSong": {
     "name": "Akış Şarkısı"
   },
+  "ToTheMoon": {
+    "name": "Aya Doğru"
+  },
   "Origin": {
     "name": "Köken"
   },
@@ -20201,8 +20327,11 @@
   "UnbreakableDurandarte": {
     "name": "Sarsılmaz: Durandarte"
   },
-  "ExaiphanesBlade": {
-    "name": "Exaiphanes Kılıcı"
+  "ExaiphanesBladeFirstLight": {
+    "name": "Exaiphanes Kılıcı: İlk Işık"
+  },
+  "ExaiphanesBladeBrilliance": {
+    "name": "Exaiphanes Kılıcı: Parlaklık"
   },
   "AdventurerCamp": {
     "name": "Maceracı Kampı"
@@ -20531,6 +20660,33 @@
   "CrescentMoonSerenity": {
     "name": "Hilal Huzuru"
   },
+  "AStayBeforeTheCurtainsRise": {
+    "name": "Perde Açılmadan Önce"
+  },
+  "HospitalityInEveryDetail": {
+    "name": "Ayrıntılara Sinen Misafirperverlik"
+  },
+  "AMomentOfQuietContemplation": {
+    "name": "Sessiz Bir Düşünce Anı"
+  },
+  "CozyHomeByTheHearth": {
+    "name": "Şömine Başında Sıcak Yuva"
+  },
+  "ACornerOfTheFrostboundCity": {
+    "name": "Donmuş Şehrin Bir Köşesi"
+  },
+  "SnowCoveredPond": {
+    "name": "Karla Kaplı Gölet"
+  },
+  "AFineVintageBrewedFromMemories": {
+    "name": "Anılardan Demlenen Yıllanmış Bir Lezzet"
+  },
+  "StrongholdOfIronDiscipline": {
+    "name": "Demir Disiplin Kalesi"
+  },
+  "HomeInTheGlowOfLanterns": {
+    "name": "Fenerlerin Işıltısındaki Yuva"
+  },
   "TimberWallWithJadeEaves": {
     "name": "Yeşim Saçaklı Ahşap Duvar"
   },
@@ -20551,6 +20707,9 @@
   },
   "BasesCoolingSecret": {
     "name": "Üssün Soğutma Sırrı"
+  },
+  "FrostPatternedWallOfTheGrandHall": {
+    "name": "Büyük Salonun Kırağı Desenli Duvarı"
   },
   "TraditionalCedarFlooring": {
     "name": "Geleneksel Sedir Döşeme"
@@ -20573,6 +20732,9 @@
   "BaseAlloyFlooring": {
     "name": "Alaşım Üs Zemini"
   },
+  "GrandHallsUnadornedStone": {
+    "name": "Büyük Salonun Sade Taşı"
+  },
   "CheckeredCedarCeiling": {
     "name": "Kareli Sedir Tavan"
   },
@@ -20593,6 +20755,9 @@
   },
   "BasePaneledCeiling": {
     "name": "Üs Tavan Paneli"
+  },
+  "GrandHallsOrderlyDome": {
+    "name": "Büyük Salonun Düzenli Kubbesi"
   },
   "TwoTierCandleChandelier": {
     "name": "İki Kademeli Avize"
@@ -20836,6 +21001,9 @@
   },
   "BasesSoftTranquility": {
     "name": "Üssün Sakin Huzuru"
+  },
+  "CrystallineSplendorOfTheGrandHall": {
+    "name": "Büyük Salonun Kristal İhtişamı"
   },
   "NorthernBirchFoldingCounter": {
     "name": "Kuzey Huş Ağacı Köşeli Tezgah"
@@ -21116,6 +21284,18 @@
   "CandlePerchTallSquareTable": {
     "name": "\"Mum Ayaklığı\" Yüksek Kare Masa"
   },
+  "TheaterMirrorGleamOfPassingShadows": {
+    "name": "Tiyatro Aynası: Geçen Gölgelerin Parıltısı"
+  },
+  "DiningRoundTableMirthfulFeast": {
+    "name": "Yuvarlak Yemek Masası: Neşeli Ziyafet"
+  },
+  "CourtLongTableQuietudeOfTheLongNight": {
+    "name": "Uzun Saray Masası: Uzun Gecenin Sükuneti"
+  },
+  "CourtRoundTableMomentOfRepose": {
+    "name": "Yuvarlak Saray Masası: İstirahat Anı"
+  },
   "BreezeBlessedBed": {
     "name": "Zarif Esinti Yatağı"
   },
@@ -21295,6 +21475,9 @@
   },
   "IndoorSeatClashingColors": {
     "name": "İç Mekan Koltuğu: \"Çakışan Renkler\""
+  },
+  "CourtChairDignifiedBearing": {
+    "name": "Saray Sandalyesi: Asil Duruş"
   },
   "NorthernStoneHearth": {
     "name": "Taş Şömine"
@@ -21577,6 +21760,9 @@
   },
   "TracesAlongTheEdges": {
     "name": "Kenarlardaki İzler"
+  },
+  "CourtCarpetWreathOfWhitePlumes": {
+    "name": "Saray Halısı: Beyaz Tüylü Çelenk"
   },
   "VibrantPotBornInFlames": {
     "name": "Renkli Saksı: Alevlerden Doğan"
@@ -21890,6 +22076,21 @@
   "SteadyCompanionThroughDreams": {
     "name": "\"Rüyalarda Hep Var Olan Yoldaş\""
   },
+  "TheaterOrnamentPrismaticFrostlight": {
+    "name": "Tiyatro Süs Eşyası: Prizmatik Buz Işığı"
+  },
+  "DiningBeverageDispenserBrimmingFragrance": {
+    "name": "Restoran İçecek Sebili: Buram Buram Kokular"
+  },
+  "DiningBeverageDispenserBouquetAwaitingTheTap": {
+    "name": "Restoran İçecek Sebili: Bekleyen Rayiha"
+  },
+  "DiningTeapotFlavorSealedInCeladon": {
+    "name": "Restoran Demliği: Porselendeki Tatlar"
+  },
+  "DiningDrinkwareLinesTracedInGold": {
+    "name": "Restoran Bardakları: Altın İşlemeli Çizgiler"
+  },
   "RealizationsFromTheLandOfWisdom": {
     "name": "\"Bilgelik Diyarı İdrakı\""
   },
@@ -22057,6 +22258,15 @@
   },
   "PureIntention": {
     "name": "İyi Niyet"
+  },
+  "TheaterPaintingSwirlingFrostFeathers": {
+    "name": "Tiyatro Tablosu: Savrulan Buz Tüyleri"
+  },
+  "TheaterFireplaceSnowmeltWarmth": {
+    "name": "Tiyatro Şöminesi: Karları Eriten Sıcaklık"
+  },
+  "CourtPaintingBranchedLightning": {
+    "name": "Saray Tablosu: Dallanan Yıldırım"
   },
   "StrawHut": {
     "name": "Hasır Kulübe"
@@ -22882,6 +23092,12 @@
   },
   "BasePillarUniversalBeacon": {
     "name": "Üs Sütunu: Evrensel İşaret Feneri"
+  },
+  "TownFlooringSupport": {
+    "name": "Kasaba Zemini: Destek"
+  },
+  "MetalFloorIronRailsInFormation": {
+    "name": "Metal Zemin: Düzenli Demir Raylar"
   },
   "LargeWinchandAxleCrane": {
     "name": "Büyük Çıkrıklı ve Akslı Vinç"
@@ -24020,6 +24236,9 @@
   "TavernCabinetTheArtOfDisplay": {
     "name": "Han Dolabı: Sergileme Sanatı"
   },
+  "MetalBookshelfVolumesInOrder": {
+    "name": "Metal Kitaplık: Düzenli Ciltler"
+  },
   "PoolOfSapphireGrace": {
     "name": "Safir İhtişam Havuzu"
   },
@@ -24254,6 +24473,9 @@
   "FactoryRailingClearDemarcation": {
     "name": "Fabrika Korkuluğu: Net Sınırlar"
   },
+  "TownRailingProtectiveBorder": {
+    "name": "Kasaba Korkuluğu: Koruyucu Sınır"
+  },
   "SmoothWoodenBench": {
     "name": "Pürüzsüz Ahşap Bank"
   },
@@ -24331,6 +24553,9 @@
   },
   "StableSupport": {
     "name": "Sağlam Destek"
+  },
+  "MetalSquareStoolOrderlyCaseFiles": {
+    "name": "Metal Kare Tabure: Düzenli Vaka Dosyaları"
   },
   "TwoStoryHilichurlSentryTower": {
     "name": "İki Katlı Dağ Yabanisi Nöbet Kulesi"
@@ -24430,6 +24655,9 @@
   },
   "DrapedSatin": {
     "name": "Dökümlü Saten"
+  },
+  "MetalLongTableASteadfastSurface": {
+    "name": "Metal Uzun Masa: Sağlam Yüzey"
   },
   "WineShopDisplayCounterToYourHeartsContent": {
     "name": "Şarap Dükkanı Vitrini: Kalbinden Geçenler"
@@ -24685,5 +24913,8 @@
   },
   "WhereFishSwimAndWatersSing": {
     "name": "Balıkların Yüzdüğü ve Suların Şarkı Söylediği Yer"
+  },
+  "AGiftForLiftingTheVeil": {
+    "name": "Perdeleri Kaldıran Hediye"
   }
 }

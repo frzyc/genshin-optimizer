@@ -1,0 +1,24 @@
+{
+  "name": "Torrents of Spring",
+  "description": {
+    "0": "Pedang besar yang berat seperti jangkar kapal. Konon pedang ini dulunya milik pendiri Port Belovodye."
+  },
+  "passiveName": "Wavebreaking Thunder",
+  "passiveDescription": {
+    "0": {
+      "0": "ATK Karakter yang mengenakan +<cryo>16%</cryo>. Saat serangan Electro Karakter yang mengenakan mengenai musuh, akan memperoleh efek Attendant's Measure selama 15 detik: DMG reaksi Stellar-Conduct yang diakibatkan Karakter aktif dalam party meningkat <cryo>20%</cryo>. Selama efek ini berlangsung, jika serangan Karakter yang mengenakan memicu reaksi Stellar-Conduct atau dianggap sebagai DMG reaksi Stellar-Conduct mengenai musuh, maka efek ini akan diperkuat: ATK Karakter yang mengenakan +<cryo>16%</cryo> lagi, dan DMG reaksi Stellar-Conduct yang diakibatkan Karakter aktif dalam party +<cryo>20%</cryo> lagi. Efek ini tetap dapat terpicu meskipun Karakter yang mengenakan ada di dalam party namun sedang tidak berada di medan pertempuran."
+    },
+    "1": {
+      "0": "ATK Karakter yang mengenakan +<cryo>20%</cryo>. Saat serangan Electro Karakter yang mengenakan mengenai musuh, akan memperoleh efek Attendant's Measure selama 15 detik: DMG reaksi Stellar-Conduct yang diakibatkan Karakter aktif dalam party meningkat <cryo>25%</cryo>. Selama efek ini berlangsung, jika serangan Karakter yang mengenakan memicu reaksi Stellar-Conduct atau dianggap sebagai DMG reaksi Stellar-Conduct mengenai musuh, maka efek ini akan diperkuat: ATK Karakter yang mengenakan +<cryo>20%</cryo> lagi, dan DMG reaksi Stellar-Conduct yang diakibatkan Karakter aktif dalam party +<cryo>25%</cryo> lagi. Efek ini tetap dapat terpicu meskipun Karakter yang mengenakan ada di dalam party namun sedang tidak berada di medan pertempuran."
+    },
+    "2": {
+      "0": "ATK Karakter yang mengenakan +<cryo>24%</cryo>. Saat serangan Electro Karakter yang mengenakan mengenai musuh, akan memperoleh efek Attendant's Measure selama 15 detik: DMG reaksi Stellar-Conduct yang diakibatkan Karakter aktif dalam party meningkat <cryo>30%</cryo>. Selama efek ini berlangsung, jika serangan Karakter yang mengenakan memicu reaksi Stellar-Conduct atau dianggap sebagai DMG reaksi Stellar-Conduct mengenai musuh, maka efek ini akan diperkuat: ATK Karakter yang mengenakan +<cryo>24%</cryo> lagi, dan DMG reaksi Stellar-Conduct yang diakibatkan Karakter aktif dalam party +<cryo>30%</cryo> lagi. Efek ini tetap dapat terpicu meskipun Karakter yang mengenakan ada di dalam party namun sedang tidak berada di medan pertempuran."
+    },
+    "3": {
+      "0": "ATK Karakter yang mengenakan +<cryo>28%</cryo>. Saat serangan Electro Karakter yang mengenakan mengenai musuh, akan memperoleh efek Attendant's Measure selama 15 detik: DMG reaksi Stellar-Conduct yang diakibatkan Karakter aktif dalam party meningkat <cryo>35%</cryo>. Selama efek ini berlangsung, jika serangan Karakter yang mengenakan memicu reaksi Stellar-Conduct atau dianggap sebagai DMG reaksi Stellar-Conduct mengenai musuh, maka efek ini akan diperkuat: ATK Karakter yang mengenakan +<cryo>28%</cryo> lagi, dan DMG reaksi Stellar-Conduct yang diakibatkan Karakter aktif dalam party +<cryo>35%</cryo> lagi. Efek ini tetap dapat terpicu meskipun Karakter yang mengenakan ada di dalam party namun sedang tidak berada di medan pertempuran."
+    },
+    "4": {
+      "0": "ATK Karakter yang mengenakan +<cryo>32%</cryo>. Saat serangan Electro Karakter yang mengenakan mengenai musuh, akan memperoleh efek Attendant's Measure selama 15 detik: DMG reaksi Stellar-Conduct yang diakibatkan Karakter aktif dalam party meningkat <cryo>40%</cryo>. Selama efek ini berlangsung, jika serangan Karakter yang mengenakan memicu reaksi Stellar-Conduct atau dianggap sebagai DMG reaksi Stellar-Conduct mengenai musuh, maka efek ini akan diperkuat: ATK Karakter yang mengenakan +<cryo>32%</cryo> lagi, dan DMG reaksi Stellar-Conduct yang diakibatkan Karakter aktif dalam party +<cryo>40%</cryo> lagi. Efek ini tetap dapat terpicu meskipun Karakter yang mengenakan ada di dalam party namun sedang tidak berada di medan pertempuran."
+    }
+  }
+}

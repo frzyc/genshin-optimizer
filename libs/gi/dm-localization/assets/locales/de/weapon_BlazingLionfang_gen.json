@@ -1,0 +1,24 @@
+{
+  "name": "Flammender Löwenzahn",
+  "description": {
+    "0": "Vor tausend Jahren geschmiedetes Großschwert, das eine Geschichte der Auflehnung in sich trägt. In seiner Handhabung ist es schnell wie ein Sturm und heiß wie ein Feuerwerk."
+  },
+  "passiveName": "Lied des gemeinsamen Gelöbnisses",
+  "passiveDescription": {
+    "0": {
+      "0": "Verleiht dem Träger, wenn er zumindest 5 s inaktiv in der Truppe ist, den Effekt „Zu neuem Leben erweckender Sternenfunke“: Erhöht den ANG um <cryo>20 %</cryo>. Fügt, wenn der Träger im Kampf eingewechselt wird, Gegnern in der Nähe Flächenschaden zu, der <cryo>280 %</cryo> des ANG des Trägers entspricht, 14 s Abklingzeit. Entfernt, sobald der Träger mehr als 10 s aktiv auf dem Feld ist, den Effekt „Zu neuem Leben erweckender Sternenfunke“."
+    },
+    "1": {
+      "0": "Verleiht dem Träger, wenn er zumindest 5 s inaktiv in der Truppe ist, den Effekt „Zu neuem Leben erweckender Sternenfunke“: Erhöht den ANG um <cryo>25 %</cryo>. Fügt, wenn der Träger im Kampf eingewechselt wird, Gegnern in der Nähe Flächenschaden zu, der <cryo>350 %</cryo> des ANG des Trägers entspricht, 14 s Abklingzeit. Entfernt, sobald der Träger mehr als 10 s aktiv auf dem Feld ist, den Effekt „Zu neuem Leben erweckender Sternenfunke“."
+    },
+    "2": {
+      "0": "Verleiht dem Träger, wenn er zumindest 5 s inaktiv in der Truppe ist, den Effekt „Zu neuem Leben erweckender Sternenfunke“: Erhöht den ANG um <cryo>30 %</cryo>. Fügt, wenn der Träger im Kampf eingewechselt wird, Gegnern in der Nähe Flächenschaden zu, der <cryo>420 %</cryo> des ANG des Trägers entspricht, 14 s Abklingzeit. Entfernt, sobald der Träger mehr als 10 s aktiv auf dem Feld ist, den Effekt „Zu neuem Leben erweckender Sternenfunke“."
+    },
+    "3": {
+      "0": "Verleiht dem Träger, wenn er zumindest 5 s inaktiv in der Truppe ist, den Effekt „Zu neuem Leben erweckender Sternenfunke“: Erhöht den ANG um <cryo>35 %</cryo>. Fügt, wenn der Träger im Kampf eingewechselt wird, Gegnern in der Nähe Flächenschaden zu, der <cryo>490 %</cryo> des ANG des Trägers entspricht, 14 s Abklingzeit. Entfernt, sobald der Träger mehr als 10 s aktiv auf dem Feld ist, den Effekt „Zu neuem Leben erweckender Sternenfunke“."
+    },
+    "4": {
+      "0": "Verleiht dem Träger, wenn er zumindest 5 s inaktiv in der Truppe ist, den Effekt „Zu neuem Leben erweckender Sternenfunke“: Erhöht den ANG um <cryo>40 %</cryo>. Fügt, wenn der Träger im Kampf eingewechselt wird, Gegnern in der Nähe Flächenschaden zu, der <cryo>560 %</cryo> des ANG des Trägers entspricht, 14 s Abklingzeit. Entfernt, sobald der Träger mehr als 10 s aktiv auf dem Feld ist, den Effekt „Zu neuem Leben erweckender Sternenfunke“."
+    }
+  }
+}
