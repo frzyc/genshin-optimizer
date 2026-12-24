@@ -536,6 +536,7 @@ export default function cryo(
         path: condBurstFrostglowPath,
         value: condBurstFrostglow,
         name: ch('burstCond'),
+        teamBuff: true,
         states: objKeyMap(frostglowArr, (stack) => ({
           name: st('stack', { count: stack }),
           fields: [
