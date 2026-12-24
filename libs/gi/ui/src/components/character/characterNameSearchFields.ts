@@ -1,12 +1,12 @@
 import type { CharacterKey, GenderKey } from '@genshin-optimizer/gi/consts'
-import { useMemo } from 'react'
-import { useTranslation } from 'react-i18next'
 import {
   allCharacterKeys,
   charKeyToLocGenderedCharKey,
 } from '@genshin-optimizer/gi/consts'
 import { i18n } from '@genshin-optimizer/gi/i18n'
 import { getCharEle } from '@genshin-optimizer/gi/stats'
+import { useMemo } from 'react'
+import { useTranslation } from 'react-i18next'
 import {
   matchesCommandSearchAny,
   splitCamelCaseForSearch,
