@@ -1,6 +1,11 @@
 import { timeStringMs } from '@genshin-optimizer/common/util'
 import { Alert, Grid, LinearProgress, styled, Typography } from '@mui/material'
-import type { ReactNode } from 'react'
+import {
+  type ReactNode,
+  useCallback,
+  useRef,
+  useSyncExternalStore,
+} from 'react'
 
 export const warningBuildNumber = 10000000
 export type BuildStatus = {
@@ -13,6 +18,8 @@ export type BuildStatus = {
   skippedPerSecond: number // number of configs skipped in the last second (none are tested)
   startTime?: number
   finishTime?: number
+  changed: boolean
+  cb?: () => void
 }
 
 const Monospace = styled('strong')({
@@ -23,23 +30,52 @@ const BorderLinearProgress = styled(LinearProgress)(() => ({
   height: 10,
   borderRadius: 5,
 }))
+
+function useBuildStatus(buildStatus: BuildStatus): BuildStatus {
+  let last = useRef<BuildStatus>({ ...buildStatus })
+  return useSyncExternalStore(
+    useCallback(
+      (cb) => {
+        if (buildStatus.cb)
+          throw new Error(
+            'Only one BuildAlert can be used for each BuildStatus'
+          )
+        buildStatus.cb = cb
+        return () => {
+          buildStatus.cb = undefined
+        }
+      },
+      [buildStatus]
+    ),
+    useCallback(() => {
+      if (buildStatus.changed) {
+        buildStatus.changed = false
+        last.current = { ...buildStatus }
+      }
+      return last.current
+    }, [buildStatus])
+  )
+}
+
 export default function BuildAlert({
-  status: {
+  buildStatus,
+  characterName,
+}: {
+  buildStatus: BuildStatus
+  characterName: ReactNode
+}) {
+  const status = useBuildStatus(buildStatus)
+  const {
     type,
     tested,
-    failed: _,
     skipped,
     total,
     testedPerSecond,
     skippedPerSecond,
     startTime,
     finishTime,
-  },
-  characterName,
-}: {
-  status: BuildStatus
-  characterName: ReactNode
-}) {
+  } = status
+
   const hasTotal = Number.isFinite(total)
 
   const generatingBuilds = type !== 'inactive'
