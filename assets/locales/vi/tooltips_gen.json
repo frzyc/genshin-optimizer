@@ -585,6 +585,46 @@
       "4": "<strong>Tỏa Sáng: Tinh-Khuếch Tán</strong>: <strong>Linh Kiếm</strong> chuyển sang gây <anemo>Sát Thương Nguyên Tố Phong</anemo> được xem là sát thương phản ứng Tinh-Khuếch Tán."
     }
   },
+  "11470001": {
+    "name": "Quyết Tâm Dọn Dẹp",
+    "description": {
+      "0": "Trong thời gian <strong>Mỏ Neo Sấm Sét</strong> tồn tại, Danica sẽ tích lũy <strong>Quyết Tâm Dọn Dẹp</strong>. Quyết Tâm Dọn Dẹp có thể nhận được thông qua các cách sau:",
+      "1": [
+        "Khi Danica dự bị, đòn tấn công Nguyên Tố <electro>Lôi</electro> hoặc <cryo>Băng</cryo> của nhân vật ra trận hiện tại trong đội đánh trúng kẻ địch sẽ nhận được 50 điểm, mỗi 0.1s tối đa kích hoạt một lần.",
+        "Khi Danica trong trận, dùng <strong>Mỏ Neo Sấm Sét</strong> thực hiện Tấn Công Thường đánh trúng kẻ địch sẽ nhận được 25 điểm, mỗi đòn đánh thường tối đa nhận được một lần Quyết Tâm Dọn Dẹp theo cách này."
+      ],
+      "2": "<br/>",
+      "3": "Ngoài ra, khi Danica ở hình thái <strong>Hầu Gái - Cận Vệ Hoàng Gia</strong>, chỉ có thể nhận Quyết Tâm Dọn Dẹp thông qua nhân vật khác ra trận hiện tại trong đội dùng đòn tấn công Nguyên Tố <electro>Lôi</electro> hoặc <cryo>Băng</cryo> đánh trúng kẻ địch. Khi ở hình thái <strong>Hầu Gái - Người Dọn Dẹp</strong>, chỉ có thể nhận Quyết Tâm Dọn Dẹp thông qua Tấn Công Thường của <strong>Mỏ Neo Sấm Sét</strong> đánh trúng kẻ địch.",
+      "4": "<br/>",
+      "5": "Khi Quyết Tâm Dọn Dẹp đạt giới hạn 100 điểm, Danica có thể tiêu hao toàn bộ Quyết Tâm Dọn Dẹp để thi triển Kỹ Năng Nguyên Tố đặc biệt tương ứng tùy vào việc bản thân có đang trong trận hay không, và tiến vào <strong>Hình Thái Hầu Cận</strong> tương ứng."
+    }
+  },
+  "11470002": {
+    "name": "Ý Chí Bảo Vệ",
+    "description": {
+      "0": "Khi <strong>Quyết Tâm Dọn Dẹp</strong> tích lũy đến giới hạn, nếu Danica đang dự bị, khi đổi Danica ra trận sẽ thi triển Kỹ Năng Nguyên Tố đặc biệt này.",
+      "1": "Gây <electro>Sát Thương Phạm Vi Nguyên Tố Lôi</electro> được xem là sát thương phản ứng Tinh-Siêu Dẫn, đặt lại thời gian duy trì của <strong>Mỏ Neo Sấm Sét</strong> và triển khai Khiên Hoàng Gia. Lượng hấp thụ sát thương của Khiên Hoàng Gia sẽ dựa trên Tấn Công của Danica, có 250% hiệu quả hấp thụ <electro>Sát Thương Nguyên Tố Lôi</electro>, duy trì đến khi Danica thoát khỏi hình thái <strong>Hầu Gái - Cận Vệ Hoàng Gia</strong>."
+    }
+  },
+  "11470003": {
+    "name": "Ý Chí Quét Sạch",
+    "description": {
+      "0": "Khi <strong>Quyết Tâm Dọn Dẹp</strong> tích lũy đến giới hạn, nếu Danica đang trong trận sẽ có thể thi triển Kỹ Năng Nguyên Tố đặc biệt này.",
+      "1": "Gây <electro>Sát Thương Phạm Vi Nguyên Tố Lôi</electro> được xem là sát thương phản ứng Tinh-Siêu Dẫn."
+    }
+  },
+  "11470004": {
+    "name": "Hình Thái Hầu Cận",
+    "description": {
+      "0": "Khi <strong>Quyết Tâm Dọn Dẹp</strong> tích lũy đến giới hạn, sau khi Danica thi triển Kỹ Năng Nguyên Tố đặc biệt tương ứng, sẽ lần lượt tiến vào hình thái đặc biệt tương ứng.",
+      "1": "Sau khi đổi từ dự bị sang ra trận và thi triển Kỹ Năng Nguyên Tố đặc biệt <strong>Ý Chí Bảo Vệ</strong>, sẽ vào hình thái <strong>Hầu Gái - Cận Vệ Hoàng Gia</strong>.",
+      "2": "Sau khi thi triển Kỹ Năng Nguyên Tố đặc biệt <strong>Ý Chí Quét Sạch</strong> khi đang trong trận, sẽ vào hình thái <strong>Hầu Gái - Người Dọn Dẹp</strong>.",
+      "3": "Khi trong <strong>Hình Thái Hầu Cận</strong>, trong thời gian duy trì <strong>Mỏ Neo Sấm Sét</strong> lần này, sẽ không thể lần nữa tiến vào <strong>Hình Thái Hầu Cận</strong> còn lại.",
+      "4": "<br/>",
+      "5": "<strong>Hầu Gái - Cận Vệ Hoàng Gia</strong>: Khi vào hình thái này, sẽ đặt lại thời gian duy trì của <strong>Mỏ Neo Sấm Sét</strong>.",
+      "6": "<strong>Hầu Gái - Người Dọn Dẹp</strong>: Khi ở hình thái này, mỗi lần thi triển Kỹ Năng Nguyên Tố đặc biệt <strong>Ý Chí Quét Sạch</strong>, Tấn Công Thường vung <strong>Mỏ Neo Sấm Sét</strong> đều sẽ bỏ qua 1 đòn tấn công trong đó, tối đa bỏ qua 3 đòn tấn công đầu. Sau khi thi triển 5 lần Kỹ Năng Nguyên Tố đặc biệt <strong>Ý Chí Quét Sạch</strong>, <strong>Mỏ Neo Sấm Sét</strong> sẽ bị phá hủy, đồng thời khiến Danica thoát khỏi hình thái này."
+    }
+  },
   "11480001": {
     "name": "Dấu Ấn Săn Bắn",
     "description": {
@@ -596,6 +636,59 @@
     "name": "Tugarin",
     "description": {
       "0": "Đồng đội chó săn rất đáng tin cậy của Alyosha, có thể thông qua thi triển Kỹ Năng Nộ <strong>Thợ Săn Tiến Bước</strong> để triệu hồi ra trận. Sẽ di chuyển nhanh đến gần một kẻ địch theo chu kỳ và thực hiện tấn công cắn xé, đồng thời kích hoạt <strong>Dấu Ấn Săn Bắn</strong> đã có."
+    }
+  },
+  "11490001": {
+    "name": "Chúc Phúc",
+    "description": {
+      "0": "Khi thi triển Kỹ Năng Nguyên Tố <strong>Ánh Sao Cực Phán Xét</strong>, dựa trên nhấn, nhấn giữ, Anastasya sẽ giải phóng quyền năng theo những cách khác nhau và nhận được Chúc Phúc khác nhau.",
+      "1": [
+        "<strong>Nhấn</strong>: Ban Chúc Phúc <strong>\"Yêu Thương\"</strong>.",
+        "<strong>Nhấn Giữ</strong>: Ban Chúc Phúc <strong>\"Vinh Quang\"</strong>."
+      ],
+      "2": "<br/>",
+      "3": "Dưới hai loại Chúc Phúc này, Anastasya có thể lần lượt thi triển Kỹ Năng Nộ tương ứng, và có những cách sử dụng khác nhau đối với quyền năng <strong>Phong Ấn</strong>.",
+      "4": "Khi chưa ban Chúc Phúc <strong>\"Vinh Quang\"</strong>, Anastasya sẽ luôn sở hữu Chúc Phúc <strong>\"Yêu Thương\"</strong>."
+    }
+  },
+  "11490002": {
+    "name": "Phong Ấn",
+    "description": {
+      "0": "Trạng thái đặc biệt được áp dụng cho nhân vật khi Anastasya thi triển Kỹ Năng Nộ. Khi nhân vật trong trạng thái Phong Ấn, sẽ không thể chủ động đổi ra trận.",
+      "1": "Thời gian duy trì ban đầu của Phong Ấn bằng với thời gian duy trì của Kỹ Năng Nộ tương ứng. Thông qua cách thức nhất định, có thể giảm thời gian duy trì còn lại của Phong Ấn.",
+      "2": "<br/>",
+      "3": "Dựa theo <strong>Chúc Phúc</strong> mà Anastasya sở hữu, Anastasya sẽ thi triển Kỹ Năng Nộ tương ứng, và sử dụng quyền năng Phong Ấn theo những cách khác nhau. Nếu Chúc Phúc mà Anastasya sở hữu là:",
+      "4": [
+        "<strong>\"Yêu Thương\"</strong>: Khi Anastasya đổi về dự bị trong đội, sẽ tự phong ấn bản thân. Khi tất cả nhân vật trong đội ở gần gây sát thương phản ứng Tinh Tú Lấp Lánh, sẽ giảm thời gian duy trì còn lại của Phong Ấn. Trong một khoảng thời gian sau khi kết thúc Phong Ấn, khi chủ động đổi Anastasya ra trận, sẽ thi triển Kỹ Năng Nguyên Tố giải phong ấn đặc biệt <strong>Sắc Lệnh Sao Nhạt - Khải Hoàn</strong>.",
+        "<strong>\"Vinh Quang\"</strong>: Anastasya sẽ phong ấn tối đa ba nhân vật khác trong đội. Khi Anastasya thực hiện Tấn Công Thường, có thể giảm thời gian duy trì còn lại của Phong Ấn. Trong một khoảng thời gian sau khi kết thúc phong ấn, lần đầu nhấn vào nhân vật tương ứng sẽ không đổi nhân vật đó ra trận, mà chuyển sang thi triển Kỹ Năng Nguyên Tố giải phong ấn đặc biệt <strong>Sắc Lệnh Sao Nhạt - Hủy Diệt</strong>."
+      ]
+    }
+  },
+  "11490003": {
+    "name": "Sắc Lệnh Sao Nhạt - Khải Hoàn",
+    "description": {
+      "0": "Kỹ Năng Nguyên Tố đặc biệt, khi Phong Ấn của bản thân Anastasya kết thúc và đổi ra trận sẽ thi triển. Gây <cryo>Sát Thương Phạm Vi Nguyên Tố Băng</cryo> được xem là sát thương phản ứng Tinh-Siêu Dẫn cho kẻ địch ở gần.",
+      "1": "<strong>Tỏa Sáng: Tinh Tú Lấp Lánh</strong>: Sát thương kể trên đổi thành gây <cryo>Sát Thương Phạm Vi Nguyên Tố Băng</cryo> được xem là sát thương phản ứng Tinh Tú Lấp Lánh tương ứng."
+    }
+  },
+  "11490004": {
+    "name": "Sắc Lệnh Sao Nhạt - Hủy Diệt",
+    "description": {
+      "0": "Trong một khoảng thời gian sau khi kết thúc Phong Ấn của các nhân vật khác trong đội, khi lần đầu nhấn vào nhân vật tương ứng sẽ không đổi nhân vật đó ra trận, mà chuyển sang thi triển Kỹ Năng Nguyên Tố đặc biệt này.",
+      "1": "<strong>Sắc Lệnh Sao Nhạt - Hủy Diệt</strong> có tổng cộng 3 đòn, khi nhấn lần đầu vào nhân vật tương ứng, hoặc khi nhấn Kỹ Năng Nguyên Tố, sẽ lần lượt thi triển 3 đòn tấn công.",
+      "2": [
+        "Đòn 1: Dùng <strong>Thương Thần Thánh - Dolgomernoye</strong> tung các đòn chém liên tiếp, gây ra nhiều lần <cryo>Sát Thương Phạm Vi Nguyên Tố Băng</cryo> không thể bị thay thế, được xem là sát thương Kỹ Năng Nguyên Tố, và cuối cùng sẽ gây 1 lần <cryo>Sát Thương Phạm Vi Nguyên Tố Băng</cryo> được xem là sát thương phản ứng Tinh-Siêu Dẫn.",
+        "Đòn 2: Tiến hành 1 đòn chém, gây <cryo>Sát Thương Phạm Vi Nguyên Tố Băng</cryo> được xem là sát thương phản ứng Tinh-Siêu Dẫn.",
+        "Đòn 3: Bắn <strong>Thương Thần Thánh</strong> ra như một mũi tên, gây <cryo>Sát Thương Phạm Vi Nguyên Tố Băng</cryo> cao hơn, được xem là sát thương phản ứng Tinh-Siêu Dẫn, đồng thời kết thúc hiệu quả tạm dừng thời gian duy trì Chúc Phúc."
+      ],
+      "3": "<br/>",
+      "4": "<strong>Tỏa Sáng: Tinh Tú Lấp Lánh</strong>: Sát thương phản ứng Tinh-Siêu Dẫn kể trên đổi thành gây <cryo>Sát Thương Phạm Vi Nguyên Tố Băng</cryo> được xem là sát thương phản ứng Tinh Tú Lấp Lánh tương ứng."
+    }
+  },
+  "11490005": {
+    "name": "Đóng Băng",
+    "description": {
+      "0": "Một cơ chế đặc biệt. Các hiệu ứng bị Đóng Băng sẽ không bị trừ thời gian duy trì cho đến khi hiệu ứng kích hoạt Đóng Băng kết thúc."
     }
   },
   "11500001": {

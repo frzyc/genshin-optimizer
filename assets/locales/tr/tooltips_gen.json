@@ -587,6 +587,46 @@
       "4": "<strong>Işıltı: Yıldız Girdabı</strong>: <strong>Ruh Kılıçları</strong> tarafından verilen Hasar, Yıldız Girdabı Tepkimesi Hasarı sayılan <anemo>Rüzgar Hasarına</anemo> dönüşür."
     }
   },
+  "11470001": {
+    "name": "Temizlik İradesi",
+    "description": {
+      "0": "<strong>Fırtına Çapası</strong> alandayken Danica aşağıdaki yollarla <strong>Temizlik İradesi</strong> biriktirir:",
+      "1": [
+        "Danica savaş alanında değilken, aktif grup üyesinin <electro>Elektrik</electro> veya <cryo>Buz</cryo> saldırıları bir düşmana isabet ettiğinde 50 Temizlik İradesi kazanır. Bu etki 0,1 saniyede bir tetiklenebilir.",
+        "Danica savaş alanındayken, <strong>Fırtına Çapası</strong> ile yaptığı Normal Saldırılar bir düşmana isabet ettiğinde 25 Temizlik İradesi kazanır. Normal Saldırı dizisindeki her bir vuruş, bu yolla yalnızca bir defa Temizlik İradesi kazandırabilir."
+      ],
+      "2": "<br/>",
+      "3": "Ayrıca Danica <strong>Hizmetçi: Kraliyet Muhafızı</strong> formundayken, yalnızca Danica dışındaki aktif karakterlerin <electro>Elektrik</electro> veya <cryo>Buz</cryo> saldırıları düşmana isabet ettiğinde Temizlik İradesi kazanabilir. <strong>Hizmetçi: Temizlikçi</strong> formundayken ise yalnızca <strong>Fırtına Çapası</strong> ile yaptığı Normal Saldırılar düşmana isabet ettiğinde Temizlik İradesi kazanabilir.",
+      "4": "<br/>",
+      "5": "Temizlik İradesi üst sınırı 100'dür ve bu sınıra ulaştığında Danica tüm iradesini tüketerek bir özel Element Becerisi kullanabilir ve ilgili <strong>Hizmetkar Formuna</strong> geçebilir. Kullanacağı Beceri ve geçeceği form, o sırada savaş alanında olup olmamasına göre değişir."
+    }
+  },
+  "11470002": {
+    "name": "Koruma İradesi",
+    "description": {
+      "0": "Danica savaş alanında değilken <strong>Temizlik İradesi</strong> tamamen dolu halde alana girdiğinde kullandığı bir özel Element Becerisi.",
+      "1": "Yıldız İletimi tepkimesi Hasarı sayılan <electro>Elektrik Alan Hasarı</electro> verir, <strong>Fırtına Çapası</strong> süresini sıfırlar ve bir Kraliyet Kalkanı oluşturur. Bu kalkanın Hasar Emilimi, Danica'nın Saldırısına bağlı olarak artar ve <electro>Elektrik Hasarına</electro> karşı %250 etkilidir. Kalkan, Danica <strong>Hizmetçi: Kraliyet Muhafızı</strong> formundan çıkana kadar kaybolmaz."
+    }
+  },
+  "11470003": {
+    "name": "Arındırma İradesi",
+    "description": {
+      "0": "Danica'nın savaş alanındayken <strong>Temizlik İradesi</strong> tamamen dolduğunda kullanabildiği özel Element Becerisi.",
+      "1": "Yıldız İletimi tepkimesi Hasarı sayılan <electro>Elektrik Alan Hasarı</electro> verir."
+    }
+  },
+  "11470004": {
+    "name": "Hizmetkar Formu",
+    "description": {
+      "0": "Danica, maksimum <strong>Temizlik İradesi</strong> kademesine ulaşıp özel Element Becerisini kullandığında ilgili özel forma geçer.",
+      "1": "Danica, savaş alanına girerken <strong>Koruma İradesi</strong> özel Element Becerisini kullanırsa <strong>Hizmetçi: Kraliyet Muhafızı</strong> formuna girer.",
+      "2": "Danica, savaş alanındayken <strong>Arındırma İradesi</strong> özel Element Becerisini kullanırsa <strong>Hizmetçi: Temizlikçi</strong> formuna girer.",
+      "3": "Danica bir <strong>Hizmetkar Formundayken</strong>, mevcut <strong>Fırtına Çapası</strong> aktif kaldığı sürece diğer <strong>Hizmetkar Formuna</strong> geçemez.",
+      "4": "<br/>",
+      "5": "<strong>Hizmetçi: Kraliyet Muhafızı</strong>: Bu forma geçildiğinde <strong>Fırtına Çapasının</strong> süresi sıfırlanır.",
+      "6": "<strong>Hizmetçi: Temizlikçi</strong>: Bu formdayken <strong>Arındırma İradesi</strong> özel Element Becerisi her kullanıldığında, Danica'nın <strong>Fırtına Çapası</strong> ile yaptığı Normal Saldırı kombosunda (en fazla ilk 3 saldırıya kadar) 1 saldırı adımı atlanır. <strong>Arındırma İradesi</strong> özel Element Becerisi 5 kere kullanıldıktan sonra <strong>Fırtına Çapası</strong> yok olur ve Danica bu formdan çıkar."
+    }
+  },
   "11480001": {
     "name": "Avcının İşareti",
     "description": {
@@ -599,6 +639,59 @@
     "description": {
       "0": "<strong>Avcının İlerleyişi</strong> Element Patlaması ile alana çağrılabilen, Alyosha'nın güvenilir av köpeği ve yoldaşı.",
       "1": "Düzenli aralıklarla bir düşmana yaklaşıp ona saldırır ve mevcut tüm <strong>Avcının İşaretlerini</strong> etkinleştirir."
+    }
+  },
+  "11490001": {
+    "name": "Lütuflar",
+    "description": {
+      "0": "Anastasya, <strong>Kutup Yıldızının İlahi Yargısı</strong> Element Becerisini kullandığında, Beceriye dokunulmasına veya basılı tutulmasına bağlı olarak gücünü farklı biçimlerde açığa çıkarır ve farklı Lütuflar kazanır.",
+      "1": [
+        "<strong>Dokun</strong>: <strong>Sevgi</strong> Lütfu kazanır.",
+        "<strong>Basılı Tut</strong>: <strong>Onur</strong> Lütfu kazanır."
+      ],
+      "2": "<br/>",
+      "3": "Her bir Lütuf, Anastasya'nın farklı bir Element Patlaması kullanmasını ve <strong>Mühürleme</strong> gücünü farklı bir şekilde kontrol etmesini sağlar.",
+      "4": "Anastasya, <strong>Onur</strong> Lütfuna sahip olmadığında daima <strong>Sevgi</strong> Lütfuna sahiptir."
+    }
+  },
+  "11490002": {
+    "name": "Mühürleme",
+    "description": {
+      "0": "Anastasya'nın Element Patlaması kullanıldığında karakterlere uygulanan özel bir durum. Mühürlü durumdaki karakterlere doğrudan geçiş yapılamaz.",
+      "1": "Başlangıçtaki Mühürleme süresi, ilgili Element Patlamasının süresine eşittir. Kalan süre belirli yöntemlerle kısaltılabilir.",
+      "2": "<br/>",
+      "3": "Anastasya'nın <strong>Lütuf</strong> durumu, hangi Element Patlamasını kullanacağını ve Mühürleme gücünü nasıl kontrol edeceğini belirler:",
+      "4": [
+        "<strong>Sevgi</strong>: Anastasya, savaş alanından çıktığında kendini mühürler. Yakındaki herhangi bir grup üyesinin verdiği Yıldız Parıltısı Tepkimesi Hasarı, bu Mühürlü durumun kalan süresini kısaltabilir. Mühürlü durumu bittikten sonra belirli bir süre içinde Anastasya'ya geçiş yapmak, <strong>Soluk Yıldız Fermanı: Zafer</strong> özel Mühür Açma Element Becerisini tetikler.",
+        "<strong>Onur</strong>: Anastasya diğer grup üyelerinden en fazla üçünü mühürler. Anastasya ile Normal Saldırı yapmak, Mühürlemenin kalan süresini kısaltabilir. Bir karakterin Mühürlü durumu sona erdikten sonra belirli bir süre içinde o karakteri ilk defa seçmek, karaktere geçiş yapmak yerine <strong>Soluk Yıldız Fermanı: Kıyamet</strong> özel Mühür Açma Element Becerisini tetikler."
+      ]
+    }
+  },
+  "11490003": {
+    "name": "Soluk Yıldız Fermanı: Zafer",
+    "description": {
+      "0": "Kendi Mühürlü durumu bittikten sonra Anastasya'ya geçiş yapıldığında tetiklenen bir özel Element Becerisi. Yakındaki düşmanlara <cryo>Buz Alan Hasarı</cryo> verir. Bu Hasar, Yıldız İletimi tepkimesi Hasarı sayılır.",
+      "1": "<strong>Işıltı: Yıldız Parıltısı</strong>: Söz konusu Hasar, artık ilgili Yıldız Parıltısı tepkimesinin hasarı sayılan <cryo>Buz Alan Hasarı</cryo> verir."
+    }
+  },
+  "11490004": {
+    "name": "Soluk Yıldız Fermanı: Kıyamet",
+    "description": {
+      "0": "Farklı bir grup üyesinin Mühürlü durumu sona erdikten sonra belirli bir süre içinde o karakteri ilk defa seçmek, karaktere geçiş yapmak yerine bu özel Element Becerisini tetikler.",
+      "1": "<strong>Soluk Yıldız Fermanı: Kıyamet</strong> 3 aşamadan oluşur, bu aşamalar ilgili karakterler ilk kez seçildiğinde veya Element Becerisine basıldığında sırayla gerçekleşir.",
+      "2": [
+        "1. Aşama: <strong>Kutsanmış Mızrak: Dolgomernoye</strong> ile art arda kesici darbeler savurarak birden fazla defa <cryo>Buz Alan Hasarı</cryo> veren, diğer Element Tesirleriyle değiştirilemeyen ve Element Becerisi Hasarı sayılan vuruşlar yapar. Ardından Yıldız İletimi tepkimesi Hasarı sayılan son bir <cryo>Buz Alan Hasarı</cryo> daha verir.",
+        "2. Aşama: Bir darbe indirir ve Yıldız İletimi tepkimesi Hasarı sayılan <cryo>Buz Alan Hasarı</cryo> verir.",
+        "3. Aşama: <strong>Kutsanmış Mızrağı</strong> bir ok gibi fırlatarak, Yıldız İletimi tepkimesi Hasarı sayılan daha büyük bir <cryo>Buz Alan Hasarı</cryo> verir ve Lütufların süresindeki geçici duraklatma etkisini sonlandırır."
+      ],
+      "3": "<br/>",
+      "4": "<strong>Işıltı: Yıldız Parıltısı</strong>: Yukarıda belirtilen Yıldız İletimi tepkimesi Hasarı, bunun yerine ilgili Yıldız Parıltısı tepkimesinin Hasarı sayılan <cryo>Buz Alan Hasarı</cryo> olarak verilir."
+    }
+  },
+  "11490005": {
+    "name": "Duraklatma",
+    "description": {
+      "0": "Özel bir mekanik. Bir etkinin süresini durdurur ve duraklatma durumunu tetikleyen etki sona erene kadar sürenin azalmasını engeller."
     }
   },
   "11500001": {

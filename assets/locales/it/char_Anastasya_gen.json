@@ -1,0 +1,204 @@
+{
+  "name": "Anastasya",
+  "title": "Risveglio della corona di ghiaccio",
+  "description": "La Tsaritsa, sovrana di tutta Snezhnaya e Archon di Cryo servita dai Fatui. Colei che ha giurato di opporsi ai Princìpi celesti.",
+  "constellationName": "Autocratrix Anastasis",
+  "auto": {
+    "name": "L'alba dopo l'inverno eterno",
+    "fields": {
+      "normal": {
+        "0": "<strong>Attacco normale</strong>",
+        "1": "Scocca fino a 5 frecce consecutive con un arco."
+      },
+      "charged": {
+        "0": "<strong>Attacco caricato</strong>",
+        "1": "Effettua un <strong>attacco mirato</strong> ancora più preciso con DAN aumentati.",
+        "2": "Mentre mira, sulla punta della freccia si accumula l'elemento Cryo. Una freccia di Cryo caricata al massimo infligge <cryo>DAN da Cryo</cryo>."
+      },
+      "plunging": {
+        "0": "<strong>Attacco in picchiata</strong>",
+        "1": "Scocca una pioggia di frecce a mezz'aria prima di cadere al suolo, colpendo gli avversari lungo il percorso e infliggendo DAN ad area all'impatto."
+      }
+    },
+    "skillParams": {
+      "0": "DAN da 1º colpo",
+      "1": "DAN da 2º colpo",
+      "2": "DAN da 3º colpo",
+      "3": "DAN da 4º colpo",
+      "4": "DAN da 5º colpo",
+      "5": "ATT mirato",
+      "6": "ATT mirato a piena carica",
+      "7": "DAN da ATT in picchiata",
+      "8": "DAN da ATT in picchiata basso/alto",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "skill": {
+    "name": "Giudizio divino dell'Astro polare",
+    "description": {
+      "0": "Rivela l'autentica natura della Trascendenza e infligge <cryo>DAN da Cryo ad area</cryo>, scatenando il suo potere in vari modi e ottenendo diverse <tooltip ns=tooltips_gen baseKey18=11490001 values=[]><strong>Benedizioni</strong></tooltip> in base alla diversa pressione dell'abilità.",
+      "1": "<br/>",
+      "2": "<strong>Pressione</strong>",
+      "3": "Ottiene la Benedizione dell'<strong>Amore</strong> ed evoca la <strong>Corona della Candida Stella</strong>, un cimelio della corte imperiale.",
+      "4": "La <strong>Corona della Candida Stella</strong> segue il personaggio attivo e infligge 2 iterazioni di <cryo>DAN da Cryo ad area</cryo> agli avversari vicini ogni 2 s.",
+      "5": "Nello stato di <tooltip ns=tooltips_gen baseKey18=11500004 values=[]><strong>Splendore: Barlume astrale</strong></tooltip>, i DAN inflitti dalla seconda iterazione di ogni attacco della <strong>Corona della Candida Stella</strong> diventano <cryo>DAN da Cryo ad area</cryo> considerati DAN da reazione di Barlume astrale corrispondente.",
+      "6": "<br/>",
+      "7": "<strong>Pressione prolungata</strong>",
+      "8": "Ottiene la Benedizione dell'<strong>Onore</strong> e dimostra la suprema abilità con le armi tramandata dalla corte imperiale.",
+      "9": "In questa modalità, gli attacchi normali di Anastasya vengono sostituiti da una sequenza di massimo 5 attacchi con la <strong>Lancia benedetta: Dolgomernoye</strong>, che infliggono <cryo>DAN da Cryo ad area</cryo> non influenzabili da altre infusioni elementali. In questa modalità non può eseguire attacchi caricati, la sua resistenza all'interruzione aumenta e può muoversi sull'acqua.",
+      "10": "Nello stato di <strong>Splendore: Barlume astrale</strong>, i DAN dell'ultima iterazione di ciascun attacco normale effettuato con la <strong>Lancia benedetta</strong> diventano <cryo>DAN da Cryo ad area</cryo> considerati DAN della reazione di Barlume astrale corrispondente."
+    },
+    "skillParams": {
+      "0": "DAN da abilità pressione",
+      "1": "DAN da abilità pressione prolungata",
+      "2": "DAN da Cryo Corona della Candida Stella",
+      "3": "DAN da Astroconduzione/Turbinio astrale Corona della Candida Stella",
+      "4": "DAN da Cryo 1º colpo",
+      "5": "DAN da Cryo 2º colpo",
+      "6": "DAN da Cryo 3º colpo",
+      "7": "DAN da Cryo 4º colpo",
+      "8": "DAN da Cryo 5º colpo",
+      "9": "DAN da Astroconduzione/Turbinio astrale 1º colpo",
+      "10": "DAN da Astroconduzione/Turbinio astrale 2º colpo",
+      "11": "DAN da Astroconduzione/Turbinio astrale 3º colpo",
+      "12": "DAN da Astroconduzione/Turbinio astrale 4º colpo",
+      "13": "DAN da Astroconduzione/Turbinio astrale 5º colpo",
+      "14": "Durata Corona della Candida Stella",
+      "15": "Durata Benedizione dell'Onore",
+      "16": "TdR",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "burst": {
+    "name": "Verso il nuovo mondo",
+    "description": {
+      "0": "La <tooltip ns=tooltips_gen baseKey18=11490001 values=[]><strong>Benedizione</strong></tooltip> attuale di Anastasya determina quale Tripudio elementale può utilizzare e come esercita il potere del <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Sigillo</strong></tooltip>.",
+      "1": "<br/>",
+      "2": "<strong>Verso il nuovo mondo</strong>",
+      "3": "Può essere utilizzato mentre Anastasya possiede la Benedizione dell'<strong>Amore</strong>. Infligge <cryo>DAN da Cryo ad area</cryo> e mette in pausa la durata residua della Corona della Candida Stella.",
+      "4": "Durante questo periodo di tempo, tutti i membri del gruppo nelle vicinanze infliggono DAN aumentati con le reazioni di Barlume astrale, mentre la Corona della Candida Stella infligge 1 iterazione aggiuntiva di <cryo>DAN da Cryo ad area</cryo>, considerati DAN da reazione di Astroconduzione con ogni attacco. Inoltre, Anastasya applica il <strong>Sigillo</strong> su sé stessa quando esce dal campo durante questo periodo di tempo. Al termine del <strong>Sigillo</strong>, può utilizzare l'abilità elementale speciale di rimozione del Sigillo <tooltip ns=tooltips_gen baseKey18=11490003 values=[]><strong>Editto della Candida Stella: Trionfo</strong></tooltip>.",
+      "5": "<br/>",
+      "6": "<strong>La notte eterna cede all'alba</strong>",
+      "7": "Può essere utilizzato mentre Anastasya possiede la Benedizione dell'<strong>Onore</strong>. Scatena il potere della <strong>Lancia benedetta</strong>, infliggendo <cryo>DAN da Cryo ad area</cryo> considerati DAN da reazione di Astroconduzione, e mette in pausa la durata residua della Benedizione.",
+      "8": "Inoltre, Anastasya applica il <strong>Sigillo</strong> su un massimo di 3 altri membri del gruppo. Al termine del Sigillo, Anastasya può utilizzare l'abilità elementale speciale di rimozione del Sigillo <tooltip ns=tooltips_gen baseKey18=11490004 values=[]><strong>Editto della Candida Stella: Rovina</strong></tooltip>.",
+      "9": "<br/>",
+      "10": "Nello stato di <strong>Splendore: Barlume astrale</strong>, tutti i DAN da reazione di Astroconduzione sopracitati vengono invece inflitti come <cryo>DAN da Cryo ad area</cryo> considerati DAN della reazione di Barlume astrale corrispondente."
+    },
+    "skillParams": {
+      "0": "DAN da abilità Verso il nuovo mondo",
+      "1": "Aumento DAN reazioni di Barlume astrale Verso il nuovo mondo",
+      "2": "DAN aggiuntivi da Astroconduzione/Turbinio astrale Corona della Candida Stella",
+      "3": "DAN da Astroconduzione/Turbinio astrale Trionfo",
+      "4": "DAN da Astroconduzione/Turbinio astrale La notte eterna cede all'alba",
+      "5": "DAN da Cryo 1º colpo Rovina",
+      "6": "DAN da Astroconduzione/Turbinio astrale 1º colpo Rovina",
+      "7": "DAN da Astroconduzione/Turbinio astrale 2º colpo Rovina",
+      "8": "DAN da Astroconduzione/Turbinio astrale 3º colpo Rovina",
+      "9": "Durata Verso il nuovo mondo",
+      "10": "Durata La notte eterna cede all'alba",
+      "11": "TdR",
+      "12": "Costo energia",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "passive1": {
+    "name": "Il radioso regno della notte",
+    "description": {
+      "0": "Tutti i membri del gruppo ottengono <strong>Encomi</strong> per 20 s dopo che Anastasya ha usato la sua abilità elementale <strong>Giudizio divino dell'Astro polare</strong>, aumentando i loro DAN da CRIT di un 12%.",
+      "1": "Quando un membro del gruppo ha il <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Sigillo</strong></tooltip> applicato, i suoi <strong>Encomi</strong> vengono distribuiti temporaneamente e in modo equo tra i membri del gruppo che non hanno il <strong>Sigillo</strong>, fino a 8 s dopo la fine del Sigillo del suddetto personaggio."
+    }
+  },
+  "passive2": {
+    "name": "Lamento per i perduti",
+    "description": {
+      "0": "Quando Anastasya è nel gruppo, le reazioni di Barlume astrale innescate dai membri del gruppo ottengono i seguenti effetti.",
+      "1": " · <strong>Astroconduzione</strong>: ogni volta che conferisce un effetto positivo, il Campo astropolare viene potenziato, e la creazione di un Prisma stellare permette al Campo di generare un effetto positivo istantaneamente.",
+      "2": [
+        " <strong>Turbinio astrale</strong>: i Vortici astrali e i Vortici erranti appena creati salgono immediatamente al livello 2. Questo incremento di livello può attivarsi una volta ogni 1 s. Il moltiplicatore di base di Turbinio astrale aumenta di un 10%."
+      ]
+    }
+  },
+  "passive3": {
+    "name": "Giubileo astrale: Ritorno immacolato",
+    "description": {
+      "0": "Anastasya entra nello stato di <strong>Splendore: Astroconduzione</strong> quando si trova all'interno di un <tooltip ns=tooltips_gen baseKey18=11330003 values=[]><strong>Campo astropolare</strong></tooltip>, o nello stato di <strong>Splendore: Turbinio astrale</strong> per 8 s dopo che un membro vicino del gruppo ha innescato una reazione di Turbinio astrale.",
+      "1": "Quando un membro del gruppo innesca una reazione di Superconduzione o Turbinio di Cryo, questa diventa una reazione di Astroconduzione o Turbinio astrale rispettivamente, e i DAN base di tali reazioni aumentano di un ulteriore 0,7% per ogni 100 punti di ATT di Anastasya, fino a un 14% di aumento massimo."
+    }
+  },
+  "passive": {
+    "name": "Grazia nevosa",
+    "description": {
+      "0": "I membri del gruppo recuperano gradualmente i PS quando non sono in combattimento a Snezhnaya (esclusa Nod-Krai). Non ha effetto nei domini, nei Domini della conquista o nell'Abisso a spirale.",
+      "1": "Inoltre, quando Anastasya è nel gruppo, l'energia dell'Occhio delle Graie non diminuisce e, se è inferiore a un 30%, si ricarica immediatamente fino a quella quantità."
+    }
+  },
+  "constellation1": {
+    "name": "Agli anni trascorsi, ai cuori ancora ardenti",
+    "description": {
+      "0": "Il talento d'ascensione <tooltip ns=char_Anastasya_gen baseKey18=passive1><strong>Il radioso regno della notte</strong></tooltip> viene potenziato: gli <strong>Encomi</strong> aumentano anche l'ATT dei personaggi di <cryo>Cryo</cryo> di un 15% e la maestria elementale dei personaggi degli altri tipi elementali di 60.",
+      "1": "Inoltre, quando un personaggio ha il <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Sigillo</strong></tooltip> applicato, la distribuzione equa degli <strong>Encomi</strong> non comporta la rimozione degli <strong>Encomi</strong> del personaggio che li condivide. Quando Anastasya ha il <strong>Sigillo</strong> applicato, gli <strong>Encomi</strong> distribuiti in modo equo tra gli altri personaggi forniscono bonus pari a un 300% di quelli originali."
+    }
+  },
+  "constellation2": {
+    "name": "All'inverno, a tutti coloro che ne avvertono il morso",
+    "description": {
+      "0": "Dopo che Anastasya ha usato la sua abilità elementale, <strong>Giudizio divino dell'Astro polare</strong>, si applicano i seguenti effetti in base alla sua Benedizione attuale.",
+      "1": [
+        " <strong>Amore</strong>: i DAN da CRIT delle reazioni di Barlume astrale innescate da tutti i membri vicini del gruppo aumentano di un 50% per 30 s.",
+        " <strong>Onore</strong>: i DAN inflitti dagli attacchi normali di Anastasya, dal Tripudio elementale <strong>La notte eterna cede all'alba</strong> e dall'abilità elementale speciale di rimozione del Sigillo <tooltip ns=tooltips_gen baseKey18=11490004 values=[]><strong>Editto della Candida Stella: Rovina</strong></tooltip> aumentano a un 130% dei DAN originali per 15 s."
+      ],
+      "2": "<br/>",
+      "3": "Inoltre, i DAN delle reazioni di Barlume astrale inflitti da tutti i membri del gruppo nelle vicinanze vengono <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>innalzati</strong></tooltip> di un 5%."
+    }
+  },
+  "constellation3": {
+    "name": "Alle notti bianche, diamo alle fiamme il nostro dolore",
+    "description": {
+      "0": "Aumenta di 3 il livello del Tripudio elementale <strong><tooltip ns=char_Anastasya_gen baseKey18=burst>Verso il nuovo mondo</tooltip></strong>.",
+      "1": "Il livello di potenziamento massimo è 15."
+    }
+  },
+  "constellation4": {
+    "name": "Ai tiranni, canta il coro dei ribelli",
+    "description": {
+      "0": "Potenzia gli <strong><tooltip ns=char_Anastasya_gen baseKey18=passive1>Encomi</tooltip><tooltip ns=char_Anastasya_gen baseKey18=constellation1></tooltip></strong> aumentando i bonus di DAN da CRIT, ATT e maestria elementale a un 130% dei loro valori originali."
+    }
+  },
+  "constellation5": {
+    "name": "In marcia, si spengano le ultime braci della marcescenza",
+    "description": {
+      "0": "Aumenta di 3 il livello di <strong><tooltip ns=char_Anastasya_gen baseKey18=skill>Giudizio divino dell'Astro polare</tooltip></strong>.",
+      "1": "Il livello di potenziamento massimo è 15."
+    }
+  },
+  "constellation6": {
+    "name": "Alza gli occhi, l'alba immacolata arriverà",
+    "description": {
+      "0": "Dopo che Anastasya ha utilizzato la sua abilità elementale, <strong>Giudizio divino dell'Astro polare</strong>, si applicano i seguenti effetti in base alla sua Benedizione attuale.",
+      "1": [
+        " <strong>Amore</strong>: la volta successiva che un altro personaggio entra in campo, si attiva un effetto equivalente a <tooltip ns=tooltips_gen baseKey18=11490003 values=[]><strong>Editto della Candida Stella: Trionfo</strong></tooltip>, che infligge DAN pari a un 200% dei suoi DAN originali. Inoltre, i DAN da reazione di Barlume astrale inflitti da tutti i membri del gruppo vicini vengono <strong>innalzati</strong> di un 10%.",
+        " <strong>Onore</strong>: la volta successiva che si aziona l'abilità elementale, si attiva un effetto equivalente al terzo attacco di <tooltip ns=tooltips_gen baseKey18=11490004 values=[]><strong>Editto della Candida Stella: Rovina</strong></tooltip>, che infligge DAN pari a un 250% dei suoi DAN originali. Se gli altri membri del gruppo non hanno il <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Sigillo</strong></tooltip> applicato, per questo attacco Anastasya viene considerata in possesso di tutti gli <tooltip ns=char_Anastasya_gen baseKey18=passive1><strong>Encomi</strong></tooltip> degli altri membri del gruppo. Gli effetti sopracitati vengono rimossi quando il <strong>Sigillo</strong> di altri membri del gruppo termina. Inoltre, i DAN da reazione di Barlume astrale inflitti da Anastasya vengono <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>innalzati</strong></tooltip> di un 20%."
+      ],
+      "2": "<br/>",
+      "3": "Gli effetti sopracitati durano 30 s e possono essere attivati una volta ogni 15 s."
+    }
+  }
+}

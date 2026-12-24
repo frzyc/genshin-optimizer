@@ -1,0 +1,29 @@
+{
+  "setName": "Phụng Trời Dẫn Ngọc",
+  "setEffects": {
+    "2": "Hiệu Quả Nạp Nguyên Tố tăng 20%.",
+    "4": "Sát thương Kỹ Năng Nguyên Tố và Kỹ Năng Nộ của người trang bị tăng 25%.\\nKhi Đèn Tiêu bay lên lần nữa, có lẽ sẽ nhận được chúc phúc hoàn toàn mới..."
+  },
+  "pieces": {
+    "flower": {
+      "name": "Một Sợi Bụi Sương",
+      "desc": "Đóa hoa chạm khắc từ ngọc bích, từng là tín vật của một vị nhạc sư tặng cho người bạn của mình."
+    },
+    "plume": {
+      "name": "Lông Vũ Xanh Tươi",
+      "desc": "Lông vũ trang trí ngọc bích, từng được một vị nhạc sư đặt trên chốt đàn."
+    },
+    "sands": {
+      "name": "Ngọc Bội Lưu Luyến",
+      "desc": "Đồng hồ mặt trời chế tác từ ngọc bích, đương nhiên không thể tính giờ vào ban đêm."
+    },
+    "goblet": {
+      "name": "Ly Rót Cảnh Đẹp",
+      "desc": "Chiếc ly được chế tác từ ngọc bích, từng được một vị nhạc sư nào đó đặt bên cạnh đàn."
+    },
+    "circlet": {
+      "name": "Vương Miện Mây Sáng",
+      "desc": "Phụ kiện trâm cài tóc chạm khắc từ ngọc bích, từng được một vị nhạc sư nào đó trân trọng cất giữ trong hộp trang điểm."
+    }
+  }
+}

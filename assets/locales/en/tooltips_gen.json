@@ -585,6 +585,46 @@
       "4": "<strong>Radiance: Stellar Swirl</strong>: DMG dealt by the <strong>Spirit Blades</strong> become <anemo>Anemo DMG</anemo> that is considered Stellar Swirl reaction DMG instead."
     }
   },
+  "11470001": {
+    "name": "Will to Cleanse",
+    "description": {
+      "0": "While the <strong>Storm Anchor</strong> is present, Danica accumulates <strong>Will to Cleanse</strong> in the following ways:",
+      "1": [
+        " While off the field, Danica gains 50 Will to Cleanse when the active party member's <electro>Electro</electro> or <cryo>Cryo</cryo> attacks hit an opponent. This effect can be triggered once every 0.1s;",
+        " While on the field, Danica gains 25 Will to Cleanse when her Normal Attacks using the <strong>Storm Anchor</strong> hit an opponent. Each attack in her Normal Attack sequence can grant Will to Cleanse this way only once."
+      ],
+      "2": "<br/>",
+      "3": "Additionally, in <strong>Maid: Royal Guard</strong> form, Danica can only gain Will to Cleanse when <electro>Electro</electro> or <cryo>Cryo</cryo> attacks from active characters (Danica excluded) hit an opponent; in <strong>Maid: Cleaner</strong> form, she can only gain Will to Cleanse by hitting opponents with Normal Attacks using the <strong>Storm Anchor</strong>.",
+      "4": "<br/>",
+      "5": "Danica can consume all her Will to Cleanse once it reaches the maximum of 100 to use a special Elemental Skill and enter the corresponding <strong>Attendant Form</strong>. The Skill and form depend on whether or not she is on the field."
+    }
+  },
+  "11470002": {
+    "name": "Will to Protect",
+    "description": {
+      "0": "A special Elemental Skill used when Danica is switched in from off-field with maximum <strong>Will to Cleanse</strong>.",
+      "1": "Deals <electro>AoE Electro DMG</electro> that is considered Stellar-Conduct reaction DMG, resets the duration of the <strong>Storm Anchor</strong>, and creates a Royal Aegis. The shield's DMG Absorption scales with Danica's ATK and has 250% effectiveness against <electro>Electro DMG</electro>. It lasts until Danica leaves <strong>Maid: Royal Guard</strong> form."
+    }
+  },
+  "11470003": {
+    "name": "Will to Purge",
+    "description": {
+      "0": "A special Elemental Skill Danica can use while on the field with maximum <strong>Will to Cleanse</strong>.",
+      "1": "Deals <electro>AoE Electro DMG</electro> that is considered Stellar-Conduct reaction DMG."
+    }
+  },
+  "11470004": {
+    "name": "Attendant Form",
+    "description": {
+      "0": "Danica enters the corresponding special form after using a special Elemental Skill at maximum <strong>Will to Cleanse</strong>.",
+      "1": "Danica enters <strong>Maid: Royal Guard</strong> form after using the special Elemental Skill <strong>Will to Protect</strong> when switched in.",
+      "2": "Danica enters <strong>Maid: Cleaner</strong> form after using the special Elemental Skill <strong>Will to Purge</strong> while on the field.",
+      "3": "While she is in an <strong>Attendant Form</strong>, Danica will not be able to enter the other <strong>Attendant Form</strong> while the current <strong>Storm Anchor</strong> remains active.",
+      "4": "<br/>",
+      "5": "<strong>Maid: Royal Guard</strong>: Resets the duration of the <strong>Storm Anchor</strong> upon entering this form.",
+      "6": "<strong>Maid: Cleaner</strong>: Each use of the special Elemental Skill <strong>Will to Purge</strong> while in this form causes Danica's Normal Attack sequence using the <strong>Storm Anchor</strong> to skip 1 attack in the sequence, up to the first 3 attacks in the sequence. After 5 uses of the special Elemental Skill <strong>Will to Purge</strong>, the <strong>Storm Anchor</strong> is destroyed, causing Danica to leave this form."
+    }
+  },
   "11480001": {
     "name": "Hunter's Mark",
     "description": {
@@ -597,6 +637,59 @@
     "description": {
       "0": "Alyosha's trusted hunting hound and companion, which can be summoned to the field using the Elemental Burst <strong>Hunter's Advance</strong>.",
       "1": "Periodically moves close to an opponent to maul them, and activate any existing <strong>Hunter's Marks</strong>."
+    }
+  },
+  "11490001": {
+    "name": "Blessed",
+    "description": {
+      "0": "When Anastasya uses her Elemental Skill <strong>Polestar's Divine Judgment</strong>, she unleashes her power in different ways and gains a different Blessing depending on whether the skill is tapped or held.",
+      "1": [
+        "<strong>Tap</strong>: Gains the Blessing of <strong>Love</strong>;",
+        "<strong>Hold</strong>: Gains the Blessing of <strong>Honor</strong>."
+      ],
+      "2": "<br/>",
+      "3": "Each Blessing allows Anastasya to use a different Elemental Burst and wield the power of <strong>Sealing</strong> differently.",
+      "4": "Anastasya always holds the Blessing of <strong>Love</strong> when she does not hold the Blessing of <strong>Honor</strong>."
+    }
+  },
+  "11490002": {
+    "name": "Seal",
+    "description": {
+      "0": "A special state applied to characters when Anastasya uses her Elemental Burst. Characters in the Sealed state cannot be actively switched in.",
+      "1": "The initial Sealing duration matches the duration of the corresponding Elemental Burst. Its remaining duration can be reduced through specific means.",
+      "2": "<br/>",
+      "3": "Anastasya's <strong>Blessing</strong> determines which Elemental Burst she uses and how she wields the power of Sealing:",
+      "4": [
+        "<strong>Love</strong>: Anastasya Seals herself when she switches off-field. Stellar Glimmer reaction DMG dealt by any nearby party member can reduce the remaining duration of her Sealed state. For a limited time after her Sealed state ends, actively switching Anastasya in triggers the special Unsealing Elemental Skill <strong>Palestar Edict: Triumph</strong>;",
+        "<strong>Honor</strong>: Anastasya Seals up to 3 other party members. Anastasya can reduce the remaining duration of Sealing by using Normal Attacks. For a limited time after a character's Sealed state ends, selecting that character for the first time triggers the special Unsealing Elemental Skill <strong>Palestar Edict: Doom</strong> instead of switching them in."
+      ]
+    }
+  },
+  "11490003": {
+    "name": "Palestar Edict: Triumph",
+    "description": {
+      "0": "A special Elemental Skill triggered by switching Anastasya in after her own Sealed state ends. Deals <cryo>AoE Cryo DMG</cryo> to nearby opponents. This DMG is considered Stellar-Conduct reaction DMG.",
+      "1": "<strong>Radiance: Stellar Glimmer</strong>: The aforementioned DMG is instead dealt as <cryo>AoE Cryo DMG</cryo> that is considered DMG from the corresponding Stellar Glimmer reaction."
+    }
+  },
+  "11490004": {
+    "name": "Palestar Edict: Doom",
+    "description": {
+      "0": "For a limited time after another party member's Sealed state ends, selecting that character for the first time triggers this special Elemental Skill instead of switching them in.",
+      "1": "<strong>Palestar Edict: Doom</strong> has 3 stages, performed in sequence by selecting the corresponding characters for the first time or pressing the Elemental Skill.",
+      "2": [
+        "Stage 1: Performs a series of slashes with the <strong>Blessed Spear: Dolgomernoye</strong>, dealing multiple instances of <cryo>AoE Cryo DMG</cryo> that cannot be overridden by other Elemental Infusions and are considered Elemental Skill DMG, followed by a final instance of <cryo>AoE Cryo DMG</cryo> that is considered Stellar-Conduct reaction DMG;",
+        "Stage 2: Performs a slash, dealing <cryo>AoE Cryo DMG</cryo> that is considered Stellar-Conduct reaction DMG;",
+        "Stage 3: Fires the <strong>Blessed Spear</strong> as an arrow, dealing greater <cryo>AoE Cryo DMG</cryo> considered Stellar-Conduct reaction DMG and ending the temporary freeze on Blessed's duration."
+      ],
+      "3": "<br/>",
+      "4": "<strong>Radiance: Stellar Glimmer</strong>: The Stellar-Conduct reaction DMG described above is instead dealt as <cryo>AoE Cryo DMG</cryo> considered DMG from the corresponding Stellar Glimmer reaction."
+    }
+  },
+  "11490005": {
+    "name": "Freeze",
+    "description": {
+      "0": "A special mechanic. Pauses an effect's duration, preventing it from counting down until the effect that triggered the freeze ends."
     }
   },
   "11500001": {

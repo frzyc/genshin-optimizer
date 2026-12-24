@@ -341,6 +341,9 @@
   "CelebrationChronalNexus": {
     "name": "Гранулы времени: Праздник"
   },
+  "OdeOfAspiration": {
+    "name": "Ода сердечных стремлений"
+  },
   "PyroSigil": {
     "name": "Печать Пиро"
   },
@@ -1220,8 +1223,14 @@
   "Vesna": {
     "name": "Весна"
   },
+  "Danica": {
+    "name": "Даника"
+  },
   "Alyosha": {
     "name": "Алёша"
+  },
+  "Anastasya": {
+    "name": "Анастасия"
   },
   "Odette": {
     "name": "Одетта"
@@ -1334,8 +1343,14 @@
   "VesnasStellaFortuna": {
     "name": "Удача Весны"
   },
+  "DanicasStellaFortuna": {
+    "name": "Удача Даники"
+  },
   "AlyoshasStellaFortuna": {
     "name": "Удача Алёши"
+  },
+  "AnastasyasStellaFortuna": {
+    "name": "Удача Анастасии"
   },
   "OdettesStellaFortuna": {
     "name": "Удача Одетты"
@@ -9485,6 +9500,12 @@
   "RecipeSnowyNocturne": {
     "name": "Рецепт: Снежный ноктюрн"
   },
+  "RecipeBerryCrumbleRoll": {
+    "name": "Рецепт: Хрустящий ягодный рулет"
+  },
+  "RecipeTeaPartyPreludeLuckyLatte": {
+    "name": "Рецепт: Прелюдия к чаепитию: Латте удачи"
+  },
   "CraftedItems": {
     "name": "Созданные Предметы"
   },
@@ -10390,6 +10411,18 @@
   },
   "ShatteredStabilityAnchor": {
     "name": "Разбитый якорь стабильности"
+  },
+  "EffulgentIllusionsArmor": {
+    "name": "Доспехи сияющей иллюзии"
+  },
+  "EffulgentIllusionsCrown": {
+    "name": "Венец сияющей иллюзии"
+  },
+  "EffulgentIllusionsEssence": {
+    "name": "Сущность сияющей иллюзии"
+  },
+  "DamagedFlint": {
+    "name": "Повреждённый кремень"
   },
   "TileOfDecarabiansTower": {
     "name": "Плитка башни Декарабиана"
@@ -14669,6 +14702,18 @@
   "SplendidGiftBox": {
     "name": "Великолепная подарочная коробка"
   },
+  "PortablePalaceMaidSpecialTrainingProgramCalendar": {
+    "name": "Карманное расписание «Программы особой подготовки придворной горничной»"
+  },
+  "PalaceMaidSpecialTrainingProgram": {
+    "name": "Программа особой подготовки придворной горничной"
+  },
+  "MorozovasNotes": {
+    "name": "Заметки Морозовой"
+  },
+  "PostelnitskayaCourtHousekeepingManual": {
+    "name": "Руководство Постельницких по ведению дворцового хозяйства"
+  },
   "LetterCopy": {
     "name": "Копия письма"
   },
@@ -14679,13 +14724,13 @@
     "name": "Газетная вырезка"
   },
   "GeneralHistoryOfSnezhnayaSupplementI": {
-    "name": "Дополнение к Истории Снежной I"
+    "name": "Дополнение к Истории Снежной. Том I"
   },
   "GeneralHistoryOfSnezhnayaSupplementII": {
-    "name": "Дополнение к Истории Снежной II"
+    "name": "Дополнение к Истории Снежной. Том II"
   },
   "GeneralHistoryOfSnezhnayaSupplementIII": {
-    "name": "Дополнение к Истории Снежной III"
+    "name": "Дополнение к Истории Снежной. Том III"
   },
   "BelyiAndChernyi": {
     "name": "Белый и Чёрный"
@@ -14705,6 +14750,9 @@
   "CaseRecordIV": {
     "name": "Материалы дела IV"
   },
+  "ALetterFromTheFatui": {
+    "name": "Письмо Фатуи"
+  },
   "TearsAmongTheStars": {
     "name": "Слёзы средь звёзд"
   },
@@ -14713,6 +14761,12 @@
   },
   "MoonPrayerBlossomFromColumbina": {
     "name": "Цветок лунной молитвы Коломбины"
+  },
+  "MemoriesBeforeDawn": {
+    "name": "Воспоминания до рассвета"
+  },
+  "OrbOfFulfilledWishes": {
+    "name": "Жемчужина исполнения желаний"
   },
   "SilkFlowerSeed": {
     "name": "Семена шелковицы"
@@ -15223,6 +15277,36 @@
   },
   "RoyalCaviarBlini": {
     "name": "Королевские блины с икрой"
+  },
+  "GraceOfEverwinter": {
+    "name": "Благодать вечной зимы"
+  },
+  "OrderOfTheMorning": {
+    "name": "Утренний порядок"
+  },
+  "SuspiciousBerryCrumbleRoll": {
+    "name": "Странный хрустящий ягодный рулет"
+  },
+  "BerryCrumbleRoll": {
+    "name": "Хрустящий ягодный рулет"
+  },
+  "DeliciousBerryCrumbleRoll": {
+    "name": "Вкусный хрустящий ягодный рулет"
+  },
+  "AnastasyaThemedIceCream": {
+    "name": "Анастасия: Мороженое"
+  },
+  "DanicaThemedIceCream": {
+    "name": "Даника: Мороженое"
+  },
+  "SuspiciousTeaPartyPreludeLuckyLatte": {
+    "name": "Странная прелюдия к чаепитию: Латте удачи"
+  },
+  "TeaPartyPreludeLuckyLatte": {
+    "name": "Прелюдия к чаепитию: Латте удачи"
+  },
+  "DeliciousTeaPartyPreludeLuckyLatte": {
+    "name": "Вкусная прелюдия к чаепитию: Латте удачи"
   },
   "WingsOfFirstFlight": {
     "name": "Крылья новичка"
@@ -16081,6 +16165,9 @@
   },
   "TeaScentedTassel": {
     "name": "Кисточка с ароматом чая"
+  },
+  "CondensedCrystallum": {
+    "name": "Застывший кварц"
   },
   "FalconsDance": {
     "name": "Танец сокола"
@@ -17127,10 +17214,19 @@
     "name": "Снежные крылья"
   },
   "AchievementStillness": {
-    "name": "Достижение: Умиротворение"
+    "name": "Умиротворение"
   },
   "TravelNotesSacredSpirit": {
-    "name": "Боевой пропуск: Священный дух"
+    "name": "Священный дух"
+  },
+  "AnastasyaMiracle": {
+    "name": "Чудо"
+  },
+  "DanicaHaven": {
+    "name": "Пристанище"
+  },
+  "TravelNotesBequeathedBounty": {
+    "name": "Наследие"
   },
   "EchoDandelionKnight": {
     "name": "Эхо: Рыцарь Одуванчик"
@@ -17603,6 +17699,9 @@
   "MityasAccessoryBox": {
     "name": "Шкатулка с украшениями Мити"
   },
+  "ASmallGiftForDanica": {
+    "name": "Маленький подарок для Даники"
+  },
   "InstructionsAnemoculusResonanceStone": {
     "name": "Инструкции: Камень эха анемокула"
   },
@@ -17809,6 +17908,9 @@
   },
   "SphereOfFleetingShadow": {
     "name": "Сфера мимолётной тени"
+  },
+  "WinterlightFrostpane": {
+    "name": "Окно сверкающего инея"
   },
   "TheMountainCloudsLetDownGoldenRain": {
     "name": "Горные облака роняют чудесный дождь"
@@ -18385,6 +18487,18 @@
   },
   "ComfortingTheClerk": {
     "name": "Успокоить продавца"
+  },
+  "DignifiedPoise": {
+    "name": "Благородная осанка"
+  },
+  "CasualStretches": {
+    "name": "Лёгкая тренировка"
+  },
+  "FeathermoonRingDance": {
+    "name": "Танец Кольца лунного пера"
+  },
+  "AdeptalCountenance": {
+    "name": "Изящество Адепта"
   },
   "FantasticalMarvel": {
     "name": "Чудесная идея"
@@ -19058,6 +19172,9 @@
   "DawnsReturn": {
     "name": "Возвращение рассвета"
   },
+  "MasterAdventurer": {
+    "name": "Искатель приключений экстра-класса"
+  },
   "MagicGuide": {
     "name": "Руководство по магии"
   },
@@ -19661,6 +19778,12 @@
   "ElementalTransfigurationBurningBlessing": {
     "name": "Трансформация элементов: Благословение огня"
   },
+  "TheEyeOfIbniBelum": {
+    "name": "Око Ибни-Белума"
+  },
+  "ElementalTransfigurationFrozenBlessing": {
+    "name": "Трансформация элементов: Благословение заморозки"
+  },
   "ElementalResonanceWovenIce": {
     "name": "Элементальный резонанс: Переплетение Крио"
   },
@@ -19937,6 +20060,9 @@
   "StreamingSong": {
     "name": "Плывущая песня"
   },
+  "ToTheMoon": {
+    "name": "На Луну"
+  },
   "Origin": {
     "name": "Изначальный"
   },
@@ -20201,8 +20327,11 @@
   "UnbreakableDurandarte": {
     "name": "Несокрушимый: Дюрандаль"
   },
-  "ExaiphanesBlade": {
-    "name": "Клинок озарения"
+  "ExaiphanesBladeFirstLight": {
+    "name": "Клинок озарения: Изначальный свет"
+  },
+  "ExaiphanesBladeBrilliance": {
+    "name": "Клинок озарения: Струящееся сияние"
   },
   "AdventurerCamp": {
     "name": "Лагерь искателей приключений"
@@ -20531,6 +20660,33 @@
   "CrescentMoonSerenity": {
     "name": "Тихий пейзаж новой луны"
   },
+  "AStayBeforeTheCurtainsRise": {
+    "name": "Мгновения перед спектаклем"
+  },
+  "HospitalityInEveryDetail": {
+    "name": "Церемониальное гостеприимство"
+  },
+  "AMomentOfQuietContemplation": {
+    "name": "Застывшие раздумья"
+  },
+  "CozyHomeByTheHearth": {
+    "name": "Благоденствие у очага"
+  },
+  "ACornerOfTheFrostboundCity": {
+    "name": "Уголок заснеженного города"
+  },
+  "SnowCoveredPond": {
+    "name": "Заснеженный пруд"
+  },
+  "AFineVintageBrewedFromMemories": {
+    "name": "Напиток воспоминаний"
+  },
+  "StrongholdOfIronDiscipline": {
+    "name": "Лагерь железной дисциплины"
+  },
+  "HomeInTheGlowOfLanterns": {
+    "name": "Приют среди огней"
+  },
   "TimberWallWithJadeEaves": {
     "name": "Деревянная стена с нефритовым карнизом"
   },
@@ -20551,6 +20707,9 @@
   },
   "BasesCoolingSecret": {
     "name": "Секретный рецепт прохлады базы"
+  },
+  "FrostPatternedWallOfTheGrandHall": {
+    "name": "Заиндевелая стена высоких залов"
   },
   "TraditionalCedarFlooring": {
     "name": "Кедровый традиционный пол"
@@ -20573,6 +20732,9 @@
   "BaseAlloyFlooring": {
     "name": "Металлическое польное покрытие базы"
   },
+  "GrandHallsUnadornedStone": {
+    "name": "Строгий каменный пол высоких залов"
+  },
   "CheckeredCedarCeiling": {
     "name": "Кедровый клетчатый потолок"
   },
@@ -20593,6 +20755,9 @@
   },
   "BasePaneledCeiling": {
     "name": "Прочный панельный потолок базы"
+  },
+  "GrandHallsOrderlyDome": {
+    "name": "Строгий купол высоких залов"
   },
   "TwoTierCandleChandelier": {
     "name": "Двухъярусная люстра со свечами"
@@ -20836,6 +21001,9 @@
   },
   "BasesSoftTranquility": {
     "name": "Мягкое сияние базы"
+  },
+  "CrystallineSplendorOfTheGrandHall": {
+    "name": "Кристальное великолепие высоких залов"
   },
   "NorthernBirchFoldingCounter": {
     "name": "Угловая стойка из северной берёзы"
@@ -21116,6 +21284,18 @@
   "CandlePerchTallSquareTable": {
     "name": "Высокий столик: Для свечей"
   },
+  "TheaterMirrorGleamOfPassingShadows": {
+    "name": "Театральное зеркало: Сияющее мгновение"
+  },
+  "DiningRoundTableMirthfulFeast": {
+    "name": "Круглый стол для ресторана: Пир весёлых бесед"
+  },
+  "CourtLongTableQuietudeOfTheLongNight": {
+    "name": "Дворцовый длинный стол: Тишина долгой ночи"
+  },
+  "CourtRoundTableMomentOfRepose": {
+    "name": "Дворцовый круглый стол: Уголок тихого отдыха"
+  },
   "BreezeBlessedBed": {
     "name": "Кровать благословения ветра"
   },
@@ -21295,6 +21475,9 @@
   },
   "IndoorSeatClashingColors": {
     "name": "Комнатное кресло: Контрастное искусство"
+  },
+  "CourtChairDignifiedBearing": {
+    "name": "Дворцовый стул: Безупречная осанка"
   },
   "NorthernStoneHearth": {
     "name": "Северный каменный очаг"
@@ -21577,6 +21760,9 @@
   },
   "TracesAlongTheEdges": {
     "name": "Следы по краям"
+  },
+  "CourtCarpetWreathOfWhitePlumes": {
+    "name": "Дворцовый ковёр: Кольцо белых перьев"
   },
   "VibrantPotBornInFlames": {
     "name": "Яркий кувшин: Рождённый в пламени"
@@ -21890,6 +22076,21 @@
   "SteadyCompanionThroughDreams": {
     "name": "Спутник сладких снов"
   },
+  "TheaterOrnamentPrismaticFrostlight": {
+    "name": "Театральное украшение: Преломление морозных граней"
+  },
+  "DiningBeverageDispenserBrimmingFragrance": {
+    "name": "Ёмкость для напитков: Свежесть через край"
+  },
+  "DiningBeverageDispenserBouquetAwaitingTheTap": {
+    "name": "Ёмкость для напитков: Самовар"
+  },
+  "DiningTeapotFlavorSealedInCeladon": {
+    "name": "Чайник: Аромат в лазурной керамике"
+  },
+  "DiningDrinkwareLinesTracedInGold": {
+    "name": "Кружка: Грани в золотой оправе"
+  },
   "RealizationsFromTheLandOfWisdom": {
     "name": "«Постижения из страны мудрости»"
   },
@@ -22057,6 +22258,15 @@
   },
   "PureIntention": {
     "name": "Благие намерения"
+  },
+  "TheaterPaintingSwirlingFrostFeathers": {
+    "name": "Театральная картина: Кружение морозных перьев"
+  },
+  "TheaterFireplaceSnowmeltWarmth": {
+    "name": "Театральный камин: Тепло тающего снега"
+  },
+  "CourtPaintingBranchedLightning": {
+    "name": "Дворцовая картина: Молния, застывшая ветвями"
   },
   "StrawHut": {
     "name": "Соломенная хижина"
@@ -22882,6 +23092,12 @@
   },
   "BasePillarUniversalBeacon": {
     "name": "Колонна базы: Универсальный маяк"
+  },
+  "TownFlooringSupport": {
+    "name": "Городской пол: Опора"
+  },
+  "MetalFloorIronRailsInFormation": {
+    "name": "Металлический пол: Железный путь"
   },
   "LargeWinchandAxleCrane": {
     "name": "Большое подъёмное устройство с блоками"
@@ -24020,6 +24236,9 @@
   "TavernCabinetTheArtOfDisplay": {
     "name": "Шкаф таверны: Искусство оформления"
   },
+  "MetalBookshelfVolumesInOrder": {
+    "name": "Металлический книжный шкаф: Установленный порядок"
+  },
   "PoolOfSapphireGrace": {
     "name": "Озеро сапфирной милости"
   },
@@ -24254,6 +24473,9 @@
   "FactoryRailingClearDemarcation": {
     "name": "Ограждение фабрики: Чёткие границы"
   },
+  "TownRailingProtectiveBorder": {
+    "name": "Городское ограждение: Надёжная защита"
+  },
   "SmoothWoodenBench": {
     "name": "Гладкая деревянная скамейка"
   },
@@ -24331,6 +24553,9 @@
   },
   "StableSupport": {
     "name": "Надёжная опора"
+  },
+  "MetalSquareStoolOrderlyCaseFiles": {
+    "name": "Металлический табурет: Порядок в делах"
   },
   "TwoStoryHilichurlSentryTower": {
     "name": "Двухъярусная караульная башня хиличурлов"
@@ -24430,6 +24655,9 @@
   },
   "DrapedSatin": {
     "name": "Шёлковые драпировки"
+  },
+  "MetalLongTableASteadfastSurface": {
+    "name": "Длинный металлический стол: Решение важных дел"
   },
   "WineShopDisplayCounterToYourHeartsContent": {
     "name": "Витрина для вина: Сколько душе угодно"
@@ -24685,5 +24913,8 @@
   },
   "WhereFishSwimAndWatersSing": {
     "name": "Где плавают рыбы и поют воды"
+  },
+  "AGiftForLiftingTheVeil": {
+    "name": "Дар, развеявший пелену"
   }
 }

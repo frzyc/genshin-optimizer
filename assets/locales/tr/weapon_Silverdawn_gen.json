@@ -1,0 +1,24 @@
+{
+  "name": "Gümüş Şafak",
+  "description": {
+    "0": "Kış şafağı kadar saf bir uzun yay. Kresnik'in Meşalesinde yakılan ilk kristal alevinde dövüldüğü söylenir."
+  },
+  "passiveName": "Beyaz Yıldız Uvertürü",
+  "passiveDescription": {
+    "0": {
+      "0": "Kuşanan karakter, bir Element Becerisi veya Element Patlaması kullandıktan sonra 6 saniyeliğine Beyaz Tacın Mirası etkisini kazanır. Bu etki; karakterin Saldırısını <cryo>%40</cryo>, Yıldız Parıltısı tepkimesinin Kritik Hasarını ise <cryo>%40</cryo> artırır. Kuşanan karakter, Beyaz Tacın Mirası etkisi aktifken bir Yıldız Parıltısı tepkimesi tetiklerse veya Yıldız Parıltısı Tepkimesi Hasarı verirse etkinin süresi 3sn uzar. Bu uzatma her 0,1 saniyede bir tetiklenebilir ve her bir Beyaz Tacın Mirası etkisi boyunca en fazla 8 defa gerçekleşebilir. Ayrıca kuşanan karakter bir Yıldız Parıltısı tepkimesi tetiklediğinde veya Yıldız Parıltısı Tepkimesi Hasarı verdiğinde <cryo>10</cryo> Element Enerjisi yeniler. Bu durum 18 saniyede bir gerçekleşebilir. Bu etkiler kuşanan karakter savaş alanında olmasa bile tetiklenebilir."
+    },
+    "1": {
+      "0": "Kuşanan karakter, bir Element Becerisi veya Element Patlaması kullandıktan sonra 6 saniyeliğine Beyaz Tacın Mirası etkisini kazanır. Bu etki; karakterin Saldırısını <cryo>%52</cryo>, Yıldız Parıltısı tepkimesinin Kritik Hasarını ise <cryo>%52</cryo> artırır. Kuşanan karakter, Beyaz Tacın Mirası etkisi aktifken bir Yıldız Parıltısı tepkimesi tetiklerse veya Yıldız Parıltısı Tepkimesi Hasarı verirse etkinin süresi 3sn uzar. Bu uzatma her 0,1 saniyede bir tetiklenebilir ve her bir Beyaz Tacın Mirası etkisi boyunca en fazla 8 defa gerçekleşebilir. Ayrıca kuşanan karakter bir Yıldız Parıltısı tepkimesi tetiklediğinde veya Yıldız Parıltısı Tepkimesi Hasarı verdiğinde <cryo>10,5</cryo> Element Enerjisi yeniler. Bu durum 18 saniyede bir gerçekleşebilir. Bu etkiler kuşanan karakter savaş alanında olmasa bile tetiklenebilir."
+    },
+    "2": {
+      "0": "Kuşanan karakter, bir Element Becerisi veya Element Patlaması kullandıktan sonra 6 saniyeliğine Beyaz Tacın Mirası etkisini kazanır. Bu etki; karakterin Saldırısını <cryo>%64</cryo>, Yıldız Parıltısı tepkimesinin Kritik Hasarını ise <cryo>%64</cryo> artırır. Kuşanan karakter, Beyaz Tacın Mirası etkisi aktifken bir Yıldız Parıltısı tepkimesi tetiklerse veya Yıldız Parıltısı Tepkimesi Hasarı verirse etkinin süresi 3sn uzar. Bu uzatma her 0,1 saniyede bir tetiklenebilir ve her bir Beyaz Tacın Mirası etkisi boyunca en fazla 8 defa gerçekleşebilir. Ayrıca kuşanan karakter bir Yıldız Parıltısı tepkimesi tetiklediğinde veya Yıldız Parıltısı Tepkimesi Hasarı verdiğinde <cryo>11</cryo> Element Enerjisi yeniler. Bu durum 18 saniyede bir gerçekleşebilir. Bu etkiler kuşanan karakter savaş alanında olmasa bile tetiklenebilir."
+    },
+    "3": {
+      "0": "Kuşanan karakter, bir Element Becerisi veya Element Patlaması kullandıktan sonra 6 saniyeliğine Beyaz Tacın Mirası etkisini kazanır. Bu etki; karakterin Saldırısını <cryo>%76</cryo>, Yıldız Parıltısı tepkimesinin Kritik Hasarını ise <cryo>%76</cryo> artırır. Kuşanan karakter, Beyaz Tacın Mirası etkisi aktifken bir Yıldız Parıltısı tepkimesi tetiklerse veya Yıldız Parıltısı Tepkimesi Hasarı verirse etkinin süresi 3sn uzar. Bu uzatma her 0,1 saniyede bir tetiklenebilir ve her bir Beyaz Tacın Mirası etkisi boyunca en fazla 8 defa gerçekleşebilir. Ayrıca kuşanan karakter bir Yıldız Parıltısı tepkimesi tetiklediğinde veya Yıldız Parıltısı Tepkimesi Hasarı verdiğinde <cryo>11,5</cryo> Element Enerjisi yeniler. Bu durum 18 saniyede bir gerçekleşebilir. Bu etkiler kuşanan karakter savaş alanında olmasa bile tetiklenebilir."
+    },
+    "4": {
+      "0": "Kuşanan karakter, bir Element Becerisi veya Element Patlaması kullandıktan sonra 6 saniyeliğine Beyaz Tacın Mirası etkisini kazanır. Bu etki; karakterin Saldırısını <cryo>%88</cryo>, Yıldız Parıltısı tepkimesinin Kritik Hasarını ise <cryo>%88</cryo> artırır. Kuşanan karakter, Beyaz Tacın Mirası etkisi aktifken bir Yıldız Parıltısı tepkimesi tetiklerse veya Yıldız Parıltısı Tepkimesi Hasarı verirse etkinin süresi 3sn uzar. Bu uzatma her 0,1 saniyede bir tetiklenebilir ve her bir Beyaz Tacın Mirası etkisi boyunca en fazla 8 defa gerçekleşebilir. Ayrıca kuşanan karakter bir Yıldız Parıltısı tepkimesi tetiklediğinde veya Yıldız Parıltısı Tepkimesi Hasarı verdiğinde <cryo>12</cryo> Element Enerjisi yeniler. Bu durum 18 saniyede bir gerçekleşebilir. Bu etkiler kuşanan karakter savaş alanında olmasa bile tetiklenebilir."
+    }
+  }
+}

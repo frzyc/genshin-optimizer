@@ -341,6 +341,9 @@
   "CelebrationChronalNexus": {
     "name": "事象凝核·盛会"
   },
+  "OdeOfAspiration": {
+    "name": "颂愿心向"
+  },
   "PyroSigil": {
     "name": "火之印"
   },
@@ -1220,8 +1223,14 @@
   "Vesna": {
     "name": "薇斯纳"
   },
+  "Danica": {
+    "name": "达妮卡"
+  },
   "Alyosha": {
     "name": "阿罗夏"
+  },
+  "Anastasya": {
+    "name": "安娜丝塔夏"
   },
   "Odette": {
     "name": "奥黛塔"
@@ -1334,8 +1343,14 @@
   "VesnasStellaFortuna": {
     "name": "薇斯纳的命星"
   },
+  "DanicasStellaFortuna": {
+    "name": "达妮卡的命星"
+  },
   "AlyoshasStellaFortuna": {
     "name": "阿罗夏的命星"
+  },
+  "AnastasyasStellaFortuna": {
+    "name": "安娜丝塔夏的命星"
   },
   "OdettesStellaFortuna": {
     "name": "奥黛塔的命星"
@@ -9485,6 +9500,12 @@
   "RecipeSnowyNocturne": {
     "name": "食谱：雪色夜曲"
   },
+  "RecipeBerryCrumbleRoll": {
+    "name": "食谱：浆果酥酥卷"
+  },
+  "RecipeTeaPartyPreludeLuckyLatte": {
+    "name": "食谱：茶会序曲 ·幸运拿铁"
+  },
   "CraftedItems": {
     "name": "合成产物"
   },
@@ -10390,6 +10411,18 @@
   },
   "ShatteredStabilityAnchor": {
     "name": "破碎的稳定锚"
+  },
+  "EffulgentIllusionsArmor": {
+    "name": "光溢幻象的甲胄"
+  },
+  "EffulgentIllusionsCrown": {
+    "name": "光溢幻象的冠冕"
+  },
+  "EffulgentIllusionsEssence": {
+    "name": "光溢幻象的根源"
+  },
+  "DamagedFlint": {
+    "name": "破损的燧石"
   },
   "TileOfDecarabiansTower": {
     "name": "高塔孤王的破瓦"
@@ -14669,6 +14702,18 @@
   "SplendidGiftBox": {
     "name": "精彩礼盒"
   },
+  "PortablePalaceMaidSpecialTrainingProgramCalendar": {
+    "name": "便携版《宫廷女仆特训计划》日程表"
+  },
+  "PalaceMaidSpecialTrainingProgram": {
+    "name": "《宫廷女仆特训计划》"
+  },
+  "MorozovasNotes": {
+    "name": "莫罗佐娃的笔记"
+  },
+  "PostelnitskayaCourtHousekeepingManual": {
+    "name": "别捷尼茨卡娅宫廷家政管理手册"
+  },
   "LetterCopy": {
     "name": "信件副本"
   },
@@ -14705,6 +14750,9 @@
   "CaseRecordIV": {
     "name": "案件档案·其四"
   },
+  "ALetterFromTheFatui": {
+    "name": "愚人众的来信"
+  },
   "TearsAmongTheStars": {
     "name": "星间之泪"
   },
@@ -14713,6 +14761,12 @@
   },
   "MoonPrayerBlossomFromColumbina": {
     "name": "哥伦比娅赠予你的祈月之花"
+  },
+  "MemoriesBeforeDawn": {
+    "name": "「黎明」之前的回忆"
+  },
+  "OrbOfFulfilledWishes": {
+    "name": "成愿宝珠"
   },
   "SilkFlowerSeed": {
     "name": "「霓裳花」的种子"
@@ -15223,6 +15277,36 @@
   },
   "RoyalCaviarBlini": {
     "name": "皇家特制鱼子酱布林饼"
+  },
+  "GraceOfEverwinter": {
+    "name": "「永冬的恩典」"
+  },
+  "OrderOfTheMorning": {
+    "name": "「晨间的秩序」"
+  },
+  "SuspiciousBerryCrumbleRoll": {
+    "name": "奇怪的浆果酥酥卷"
+  },
+  "BerryCrumbleRoll": {
+    "name": "浆果酥酥卷"
+  },
+  "DeliciousBerryCrumbleRoll": {
+    "name": "美味的浆果酥酥卷"
+  },
+  "AnastasyaThemedIceCream": {
+    "name": "冰淇淋・安娜丝塔夏"
+  },
+  "DanicaThemedIceCream": {
+    "name": "冰淇淋・达妮卡"
+  },
+  "SuspiciousTeaPartyPreludeLuckyLatte": {
+    "name": "奇怪的茶会序曲 ·幸运拿铁"
+  },
+  "TeaPartyPreludeLuckyLatte": {
+    "name": "茶会序曲 ·幸运拿铁"
+  },
+  "DeliciousTeaPartyPreludeLuckyLatte": {
+    "name": "美味的茶会序曲 ·幸运拿铁"
   },
   "WingsOfFirstFlight": {
     "name": "初始之翼"
@@ -16081,6 +16165,9 @@
   },
   "TeaScentedTassel": {
     "name": "青翦垂缨"
+  },
+  "CondensedCrystallum": {
+    "name": "沉凝遂晶"
   },
   "FalconsDance": {
     "name": "鹰隼之舞"
@@ -17132,6 +17219,15 @@
   "TravelNotesSacredSpirit": {
     "name": "纪行·灵圣"
   },
+  "AnastasyaMiracle": {
+    "name": "安娜丝塔夏·奇迹"
+  },
+  "DanicaHaven": {
+    "name": "达妮卡·栖泊"
+  },
+  "TravelNotesBequeathedBounty": {
+    "name": "纪行·留馈"
+  },
   "EchoDandelionKnight": {
     "name": "游迹·蒲公英骑士"
   },
@@ -17603,6 +17699,9 @@
   "MityasAccessoryBox": {
     "name": "米提亚的饰品盒"
   },
+  "ASmallGiftForDanica": {
+    "name": "达妮卡收到的小礼物"
+  },
   "InstructionsAnemoculusResonanceStone": {
     "name": "说明：风神瞳共鸣石"
   },
@@ -17809,6 +17908,9 @@
   },
   "SphereOfFleetingShadow": {
     "name": "「掠影之球机」"
+  },
+  "WinterlightFrostpane": {
+    "name": "「极映之霜牖」"
   },
   "TheMountainCloudsLetDownGoldenRain": {
     "name": "云山复沓百雨金"
@@ -18385,6 +18487,18 @@
   },
   "ComfortingTheClerk": {
     "name": "安抚店员"
+  },
+  "DignifiedPoise": {
+    "name": "端庄仪态"
+  },
+  "CasualStretches": {
+    "name": "轻松锻炼"
+  },
+  "FeathermoonRingDance": {
+    "name": "翦月环舞"
+  },
+  "AdeptalCountenance": {
+    "name": "仙家仪容"
   },
   "FantasticalMarvel": {
     "name": "幻戏瑰意"
@@ -19058,6 +19172,9 @@
   "DawnsReturn": {
     "name": "重光临晨"
   },
+  "MasterAdventurer": {
+    "name": "大师级的冒险者"
+  },
   "MagicGuide": {
     "name": "魔导绪论"
   },
@@ -19661,6 +19778,12 @@
   "ElementalTransfigurationBurningBlessing": {
     "name": "元素幻变：燃烧祝佑"
   },
+  "TheEyeOfIbniBelum": {
+    "name": "伊比尼伯龙之眼"
+  },
+  "ElementalTransfigurationFrozenBlessing": {
+    "name": "元素幻变：冻结祝佑"
+  },
   "ElementalResonanceWovenIce": {
     "name": "元素共鸣：交织之冰"
   },
@@ -19937,6 +20060,9 @@
   "StreamingSong": {
     "name": "浮槃之歌"
   },
+  "ToTheMoon": {
+    "name": "奔月"
+  },
   "Origin": {
     "name": "原初"
   },
@@ -20201,8 +20327,11 @@
   "UnbreakableDurandarte": {
     "name": "无毁·督兰嘉德"
   },
-  "ExaiphanesBlade": {
-    "name": "星锋剑"
+  "ExaiphanesBladeFirstLight": {
+    "name": "星锋剑·源光"
+  },
+  "ExaiphanesBladeBrilliance": {
+    "name": "星锋剑·流辉"
   },
   "AdventurerCamp": {
     "name": "冒险家的临时营地"
@@ -20531,6 +20660,33 @@
   "CrescentMoonSerenity": {
     "name": "新月的谧景"
   },
+  "AStayBeforeTheCurtainsRise": {
+    "name": "华幕将启的驻留"
+  },
+  "HospitalityInEveryDetail": {
+    "name": "礼仪齐备的款待"
+  },
+  "AMomentOfQuietContemplation": {
+    "name": "凝驻的沉思"
+  },
+  "CozyHomeByTheHearth": {
+    "name": "炉火暖照的安居"
+  },
+  "ACornerOfTheFrostboundCity": {
+    "name": "结霜宏城的一隅"
+  },
+  "SnowCoveredPond": {
+    "name": "覆雪的小池"
+  },
+  "AFineVintageBrewedFromMemories": {
+    "name": "旧忆酿成的佳饮"
+  },
+  "StrongholdOfIronDiscipline": {
+    "name": "号令如铁的营垒"
+  },
+  "HomeInTheGlowOfLanterns": {
+    "name": "灯火掩映的归处"
+  },
   "TimberWallWithJadeEaves": {
     "name": "玉面檐枋墙"
   },
@@ -20551,6 +20707,9 @@
   },
   "BasesCoolingSecret": {
     "name": "「基地的清凉秘方」"
+  },
+  "FrostPatternedWallOfTheGrandHall": {
+    "name": "「高阁的霜纹饰墙」"
   },
   "TraditionalCedarFlooring": {
     "name": "垂香木传统地板"
@@ -20573,6 +20732,9 @@
   "BaseAlloyFlooring": {
     "name": "「基地的合金地坪」"
   },
+  "GrandHallsUnadornedStone": {
+    "name": "「高阁的严整素石」"
+  },
   "CheckeredCedarCeiling": {
     "name": "垂香木方格天花板"
   },
@@ -20593,6 +20755,9 @@
   },
   "BasePaneledCeiling": {
     "name": "「基地的坚实顶板」"
+  },
+  "GrandHallsOrderlyDome": {
+    "name": "「高阁的规整穹顶」"
   },
   "TwoTierCandleChandelier": {
     "name": "双层烛台吊灯"
@@ -20836,6 +21001,9 @@
   },
   "BasesSoftTranquility": {
     "name": "「基地的沉静漫射」"
+  },
+  "CrystallineSplendorOfTheGrandHall": {
+    "name": "「高阁的晶色华彩」"
   },
   "NorthernBirchFoldingCounter": {
     "name": "极北桦木折角柜台"
@@ -21116,6 +21284,18 @@
   "CandlePerchTallSquareTable": {
     "name": "高脚「置烛」方几"
   },
+  "TheaterMirrorGleamOfPassingShadows": {
+    "name": "剧院镜子-「菱光瞬影」"
+  },
+  "DiningRoundTableMirthfulFeast": {
+    "name": "餐厅圆桌-「欢语乐宴」"
+  },
+  "CourtLongTableQuietudeOfTheLongNight": {
+    "name": "宫廷长桌-「长夜静案」"
+  },
+  "CourtRoundTableMomentOfRepose": {
+    "name": "宫廷圆桌-「静几留闲」"
+  },
   "BreezeBlessedBed": {
     "name": "柔风加护的床榻"
   },
@@ -21295,6 +21475,9 @@
   },
   "IndoorSeatClashingColors": {
     "name": "室内座椅-「撞色艺术」"
+  },
+  "CourtChairDignifiedBearing": {
+    "name": "宫廷座椅-「平稳端直」"
   },
   "NorthernStoneHearth": {
     "name": "北地石制壁炉"
@@ -21577,6 +21760,9 @@
   },
   "TracesAlongTheEdges": {
     "name": "「循棱印迹」"
+  },
+  "CourtCarpetWreathOfWhitePlumes": {
+    "name": "宫廷地毯-「白羽环纹」"
   },
   "VibrantPotBornInFlames": {
     "name": "炫彩陶罐-「生于烈焰」"
@@ -21890,6 +22076,21 @@
   "SteadyCompanionThroughDreams": {
     "name": "「常伴梦乡」"
   },
+  "TheaterOrnamentPrismaticFrostlight": {
+    "name": "剧院摆饰-「霜色折光」"
+  },
+  "DiningBeverageDispenserBrimmingFragrance": {
+    "name": "餐厅饮品桶-「满溢清芬」"
+  },
+  "DiningBeverageDispenserBouquetAwaitingTheTap": {
+    "name": "餐厅饮品桶-「醇香待引」"
+  },
+  "DiningTeapotFlavorSealedInCeladon": {
+    "name": "餐厅茶壶-「青瓷凝味」"
+  },
+  "DiningDrinkwareLinesTracedInGold": {
+    "name": "餐厅杯盏-「素棱嵌金」"
+  },
   "RealizationsFromTheLandOfWisdom": {
     "name": "「卓识之地的余醒」"
   },
@@ -22057,6 +22258,15 @@
   },
   "PureIntention": {
     "name": "「纯粹之意」"
+  },
+  "TheaterPaintingSwirlingFrostFeathers": {
+    "name": "剧院挂画-「回旋霜羽」"
+  },
+  "TheaterFireplaceSnowmeltWarmth": {
+    "name": "剧院壁炉-「融雪暖意」"
+  },
+  "CourtPaintingBranchedLightning": {
+    "name": "宫廷挂画-「凝雷成枝」"
   },
   "StrawHut": {
     "name": "干草庐屋"
@@ -22882,6 +23092,12 @@
   },
   "BasePillarUniversalBeacon": {
     "name": "基地立柱-「万用信标」"
+  },
+  "TownFlooringSupport": {
+    "name": "城镇地板-「支撑」"
+  },
+  "MetalFloorIronRailsInFormation": {
+    "name": "金属地板-「列铁如道」"
   },
   "LargeWinchandAxleCrane": {
     "name": "大型轮轴起重装置"
@@ -24020,6 +24236,9 @@
   "TavernCabinetTheArtOfDisplay": {
     "name": "酒馆立柜-「陈列哲学」"
   },
+  "MetalBookshelfVolumesInOrder": {
+    "name": "金属书架-「置卷归列」"
+  },
   "PoolOfSapphireGrace": {
     "name": "「灵沼云池」"
   },
@@ -24254,6 +24473,9 @@
   "FactoryRailingClearDemarcation": {
     "name": "工厂护栏-「明确界定」"
   },
+  "TownRailingProtectiveBorder": {
+    "name": "城镇栏杆-「屏护」"
+  },
   "SmoothWoodenBench": {
     "name": "平整的木制长凳"
   },
@@ -24331,6 +24553,9 @@
   },
   "StableSupport": {
     "name": "「稳固的支撑」"
+  },
+  "MetalSquareStoolOrderlyCaseFiles": {
+    "name": "金属方凳-「规整收案」"
   },
   "TwoStoryHilichurlSentryTower": {
     "name": "丘丘双层警戒台"
@@ -24430,6 +24655,9 @@
   },
   "DrapedSatin": {
     "name": "「垂织柔缎」"
+  },
+  "MetalLongTableASteadfastSurface": {
+    "name": "金属长桌-「平定重案」"
   },
   "WineShopDisplayCounterToYourHeartsContent": {
     "name": "酒肆货柜-「会须百杯饮」"
@@ -24685,5 +24913,8 @@
   },
   "WhereFishSwimAndWatersSing": {
     "name": "「游鱼与水中歌」"
+  },
+  "AGiftForLiftingTheVeil": {
+    "name": "「缘于解蔽的赠礼」"
   }
 }
