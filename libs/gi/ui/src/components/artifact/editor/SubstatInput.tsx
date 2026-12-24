@@ -17,7 +17,7 @@ import { allStats } from '@genshin-optimizer/gi/stats'
 import { StatIcon } from '@genshin-optimizer/gi/svgicons'
 import {
   artDisplayValue,
-  getSubstatRolls,
+  getSubstatRollsByInitial,
   getSubstatSummedRolls,
   getSubstatValuesPercent,
   sortedSubstatRolls,
@@ -142,30 +142,15 @@ export function SubstatInput({
 
   const possibleInitialRolls = useMemo(() => {
     if (!key) return undefined
-    const decompositions = getSubstatRolls(key, value, rarity)
+    const decompositions = getSubstatRollsByInitial(key, value, rarity)
     if (!decompositions.length) return undefined
-
-    // The roll table stores only one representative per roll count. Enumerate
-    // sequences to retain other valid first rolls, including float32 rounding
-    // differences caused by the order in which the game adds rolls.
-    const tiers = allStats.art.sub[rarity][key].map((roll) =>
-      unit === '%' ? Math.fround(Math.fround(roll) * 100) : Math.fround(roll)
-    )
-    const display = (v: number) =>
-      unit === '%'
-        ? (Math.round(Math.fround(v * 10)) / 10).toFixed(1)
-        : Math.round(v).toFixed(0)
-    const target = artDisplayValue(value, unit)
-    const maxRolls = Math.max(...decompositions.map((roll) => roll.length))
-    const possible = new Set<number>()
-    const visit = (sum: number, count: number, initial: number) => {
-      if (display(sum) === target) possible.add(initial)
-      if (count === maxRolls) return
-      for (const tier of tiers)
-        visit(Math.fround(sum + tier), count + 1, initial)
-    }
-    for (const tier of tiers) visit(tier, 1, Number.parseFloat(display(tier)))
-    return [...possible].sort((a, b) => a - b)
+    return [
+      ...new Set(
+        decompositions.map((roll) =>
+          Number.parseFloat(artDisplayValue(roll[0], unit))
+        )
+      ),
+    ].sort((a, b) => a - b)
   }, [key, value, rarity, unit])
 
   const initialRollValues = rollNum > 1 ? (possibleInitialRolls ?? []) : []

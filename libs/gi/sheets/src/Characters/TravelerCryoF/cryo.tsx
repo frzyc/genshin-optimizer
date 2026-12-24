@@ -562,6 +562,7 @@ export default function cryo(
         })),
       }),
       ct.headerTem('constellation6', {
+        teamBuff: true,
         fields: [
           ...Object.values(c6Frostglow_stellar_dmg_dispObj).map((node) => ({
             node,

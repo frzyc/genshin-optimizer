@@ -17,6 +17,7 @@ import {
   getMainStatDisplayValue,
   getSubstatRange,
   getSubstatRolls,
+  getSubstatRollsByInitial,
   getSubstatValue,
 } from '@genshin-optimizer/gi/util'
 import type { ArtCharDatabase } from '../ArtCharDatabase'
@@ -408,27 +409,17 @@ export function cachedArtifact(
       substat.efficiency = efficiency(value, key)
 
       let possibleRolls = getSubstatRolls(key, value, rarity)
-      // Pin the recorded initial roll as the first roll. If the initial value can't
-      // be applied to the current value (e.g. the value was just edited and `initialValue`
-      // hasn't been reconciled yet), fall back to any assumed decomposition.
+      // Prefer a complete decomposition with the recorded first roll. An
+      // incompatible initial value can occur transiently while editing, so
+      // retain the ordinary decomposition as a fallback.
       if (substat.initialValue !== undefined && possibleRolls.length) {
-        const accurateValue = possibleRolls[0].reduce((a, b) => a + b, 0)
-        const ivAccurateValue = getSubstatRolls(
+        const matchingRolls = getSubstatRollsByInitial(
           key,
-          substat.initialValue,
-          rarity
-        )[0]?.[0]
-        const lookupValue =
-          ivAccurateValue !== undefined ? accurateValue - ivAccurateValue : 0
-
-        if (ivAccurateValue !== undefined && lookupValue > 1e-3) {
-          const remainingRolls = getSubstatRolls(key, lookupValue, rarity)
-          if (remainingRolls.length)
-            possibleRolls = remainingRolls.map((roll) => [
-              ivAccurateValue,
-              ...roll,
-            ])
-        }
+          value,
+          rarity,
+          substat.initialValue
+        )
+        if (matchingRolls.length) possibleRolls = matchingRolls
       }
 
       if (possibleRolls.length) {

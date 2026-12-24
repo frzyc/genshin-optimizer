@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { cachedArtifact } from '@genshin-optimizer/gi/db'
 import type { IArtifact } from '@genshin-optimizer/gi/good'
-import { getSubstatRolls } from '@genshin-optimizer/gi/util'
+import { artDisplayValue, getSubstatRolls } from '@genshin-optimizer/gi/util'
 import { cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { StrictMode, useReducer } from 'react'
 import { afterEach, describe, expect, it } from 'vitest'
@@ -155,6 +155,59 @@ describe('fourth substat checkbox', () => {
       screen.getByRole('slider', { name: 'editor.substat.initialRoll' })
     ).toHaveProperty('value', '5.8')
     expect(currentArtifact().substats[3].initialValue).toBe(5.8)
+  })
+
+  it('offers the initial roll for four-star flat HP with a total of 836', () => {
+    expect(getSubstatRolls('hp', 836, 4)[0]).toHaveLength(4)
+    render(
+      <EditorHarness
+        initial={{
+          ...initialArtifact,
+          rarity: 4,
+          level: 16,
+          slotKey: 'sands',
+          mainStatKey: 'atk_',
+          substats: [
+            { key: 'critRate_', value: 3.1 },
+            { key: 'critDMG_', value: 6.2 },
+            { key: 'def_', value: 5.8 },
+            { key: 'hp', value: 836 },
+          ],
+        }}
+      />
+    )
+    const slider = screen.getByRole('slider', {
+      name: 'editor.substat.initialRoll',
+    })
+    fireEvent.change(slider, { target: { value: '167' } })
+    expect(currentArtifact().substats[3].initialValue).toBe(167)
+  })
+
+  it('keeps the cached total when selecting an initial roll for four-star HP%', () => {
+    render(
+      <EditorHarness
+        initial={{
+          ...initialArtifact,
+          rarity: 4,
+          level: 16,
+          substats: [
+            { key: 'critRate_', value: 3.1 },
+            { key: 'critDMG_', value: 6.2 },
+            { key: 'def_', value: 5.8 },
+            { key: 'hp_', value: 14.5 },
+          ],
+        }}
+      />
+    )
+    const slider = screen.getByRole('slider', {
+      name: 'editor.substat.initialRoll',
+    })
+    fireEvent.change(slider, { target: { value: '3.3' } })
+    const artifact = currentArtifact()
+    expect(artifact.substats[3].initialValue).toBe(3.3)
+    const substat = cachedArtifact(artifact, 'test').artifact.substats[3]
+    expect(artDisplayValue(substat.rolls[0], '%')).toBe('3.3')
+    expect(artDisplayValue(substat.accurateValue, '%')).toBe('14.5')
   })
 
   it('lets a multi-roll initial value be selected below level 20', () => {
