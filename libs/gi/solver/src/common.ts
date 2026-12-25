@@ -552,16 +552,18 @@ export function filterArts(
   }
 }
 
-export function mergeBuilds(
-  builds: SolverBuild[][],
+export function mergeBuilds<T extends SolverBuild>(
+  builds: T[][],
   maxNum: number
-): SolverBuild[] {
+): T[] {
   return builds
     .flat(1)
     .sort((a, b) => b.value - a.value)
     .slice(0, maxNum)
 }
-export function mergePlot(plots: PlotData[]): PlotData {
+export function mergePlot<T extends SolverBuild>(
+  plots: Map<number, T>[]
+): Map<number, T> {
   let scale = 0.01
   const reductionScaling = 2,
     maxCount = 1500
@@ -578,7 +580,7 @@ export function mergePlot(plots: PlotData[]): PlotData {
         .map((key) => Math.round(key / reductionScaling))
     )
   }
-  const result: PlotData = new Map()
+  const result = new Map<number, T>()
   for (const plot of plots)
     for (const build of plot.values()) {
       const x = Math.round(build.plot! / scale) * scale

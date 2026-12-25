@@ -15,6 +15,12 @@ export type OptProblemInput = {
 
   topN: number
   plotBase?: OptNode
+  /**
+   * Optional lower bound for the optimization target. Builds whose value is
+   * below this threshold can be pruned. Used when solving multiple related
+   * problems (e.g. one per weapon) that share a single top-N list.
+   */
+  initialThreshold?: number
 }
 
 export type WorkerCommand =

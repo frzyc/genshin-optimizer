@@ -179,5 +179,48 @@
     "newArt": "New Artifact",
     "oldArt": "Old Artifact",
     "tcArt": "TC Artifact"
+  },
+  "weaponOpt": {
+    "title": "Weapon Optimization",
+    "experimental": "Experimental",
+    "tooltip": "Optimizes the weapon together with the artifacts, using the weapons selected in the settings.",
+    "toggle": "Optimize Weapons",
+    "weaponsSelected": "Weapons selected",
+    "distinctToTest": "Distinct weapons to test",
+    "weaponConds": "Weapon conditionals",
+    "conds": "Conditionals",
+    "condsNoneNeeded": "none needed",
+    "condsSet": "{{enabled}}/{{total}} set",
+    "condsOff": "Conditionals off:",
+    "noneSelected": "No weapon selected, using the equipped weapon.",
+    "runWarning": "Each selected weapon adds one optimization run.",
+    "selectedCount": "{{count}}/{{total}} selected",
+    "distinctCount": "{{count}} distinct",
+    "useOtherChar": "Use other characters' weapons ({{count}})",
+    "useTeammate": "Use teammates' weapons ({{count}})",
+    "search": "Search weapon or character",
+    "selectRarity": "Select all {{rarity}}-star weapons",
+    "unselectRarity": "Unselect all {{rarity}}-star weapons",
+    "selectAll": "Select all",
+    "selectShown": "Select shown",
+    "clearButEquipped": "Clear all but equipped",
+    "resetConds": "Reset conditionals",
+    "noWeapon": "No weapon found.",
+    "card": {
+      "use": "Use",
+      "notUsed": "Not used",
+      "equipped": "Equipped",
+      "notAllowed": "Not allowed",
+      "usedBy": "Used by <1></1>",
+      "equippedBy": "Equipped by <1></1>",
+      "teammate": "Teammate",
+      "condsOn": "{{count}} cond.",
+      "condsOff": "cond. off",
+      "passiveConds": "Weapon passive conditionals"
+    },
+    "progress": {
+      "weapon": "Weapon <1>{{current}}/{{total}}</1>",
+      "acrossWeapons": "across <1>{{count}}</1> weapons"
+    }
   }
 }
