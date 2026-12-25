@@ -5,6 +5,7 @@ import Alhaitham from './Character_Alhaitham_Card.jpg'
 import Aloy from './Character_Aloy_Card.png'
 import Alyosha from './Character_Alyosha_Card.webp'
 import Amber from './Character_Amber_Card.jpg'
+import Anastasya from './Character_Anastasya_Card.webp'
 import AratakiItto from './Character_Arataki_Itto_Card.jpg'
 import Arlecchino from './Character_Arlecchino_Card.jpg'
 import Baizhu from './Character_Baizhu_Card.jpg'
@@ -24,6 +25,7 @@ import Collei from './Character_Collei_Card.jpg'
 import Columbina from './Character_Columbina_Card.webp'
 import Cyno from './Character_Cyno_Card.jpg'
 import Dahlia from './Character_Dahlia_Card.jpg'
+import Danica from './Character_Danica_Card.webp'
 import Dehya from './Character_Dehya_Card.jpg'
 import Diluc from './Character_Diluc_Card.jpg'
 import Diona from './Character_Diona_Card.png'
@@ -132,6 +134,7 @@ const charCards = {
   Aloy,
   Alyosha,
   Amber,
+  Anastasya,
   AratakiItto,
   Arlecchino,
   Baizhu,
@@ -150,6 +153,7 @@ const charCards = {
   Columbina,
   Cyno,
   Dahlia,
+  Danica,
   Dehya,
   Diluc,
   Diona,

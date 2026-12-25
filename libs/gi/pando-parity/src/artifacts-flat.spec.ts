@@ -55,6 +55,8 @@ const SETS: readonly Probe[] = [
   { key: 'Adventurer', pcs: [0, 2], moved: 'hp' },
   { key: 'DefendersWill', pcs: [0, 2, 4], moved: 'def' },
   { key: 'EmblemOfSeveredFate', pcs: [0, 2, 4], moved: 'enerRech_' },
+  { key: 'EmpyreanSojourn', pcs: [0, 2, 4], moved: 'enerRech_' },
+  { key: 'EpochalAdvent', pcs: [0, 2, 4], moved: 'atk' },
   { key: 'Gambler', pcs: [0, 2] },
   { key: 'LuckyDog', pcs: [0, 2], moved: 'def' },
   { key: 'OceanHuedClam', pcs: [0, 2, 4] },

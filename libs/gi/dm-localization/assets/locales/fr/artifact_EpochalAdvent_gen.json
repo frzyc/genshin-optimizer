@@ -1,0 +1,29 @@
+{
+  "setName": "Avènement historique",
+  "setEffects": {
+    "2": "Augmente l'ATQ de 18 %.",
+    "4": "Lorsque le personnage équipé de l'artéfact utilise une compétence élémentaire, un déchaînement élémentaire ou une attaque normale, il obtient une étincelle stellaire, jusqu'à un maximum de 2 étincelles. Avec des étincelles stellaires, le personnage équipé de l'artéfact obtient l'effet Éclat éternel : augmente le taux CRIT des DGT Cryo infligés de 20 %, avec une augmentation supplémentaire de 20 % si les DGT sont des DGT de réaction astrale. Le personnage équipé de l'artéfact perd une étincelle stellaire toutes les 3 s lorsqu'il est sur le terrain, l'éclat éternel prenant fin lorsque toutes les étincelles ont été consommées."
+  },
+  "pieces": {
+    "flower": {
+      "name": "Fleur de la bénédiction",
+      "desc": "La fleur qui fleurit sans cesse symbolise la prospérité assurée, preuve de l'amour inconditionnel que le ciel porte à la terre."
+    },
+    "plume": {
+      "name": "Plume du devoir ordonné",
+      "desc": "Cette plume qui ne se fane jamais symbolise la fidélité aux cieux. La plus grande récompense pour la loyauté est la loyauté elle-même."
+    },
+    "sands": {
+      "name": "Cadran solaire de la fidélité",
+      "desc": "Le garde-temps qui ne cesse de fonctionner est l'emblème d'une foi inébranlable. Aucun prix n'est trop élevé pour préserver l'éternité."
+    },
+    "goblet": {
+      "name": "Calice de la constance",
+      "desc": "Un calice débordant de larmes, chacune témoignant de la constance, symbolisant une fidélité indéfectible. Il faut aimer tous plus que quiconque."
+    },
+    "circlet": {
+      "name": "Diadème du règne juste",
+      "desc": "Cette couronne immortelle symbolise la justice éternelle. Devant la justice, votre devoir est d'obéir, non de comprendre."
+    }
+  }
+}

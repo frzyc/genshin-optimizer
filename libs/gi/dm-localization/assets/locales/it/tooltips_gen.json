@@ -590,6 +590,46 @@
       "4": "Nello stato di <strong>Splendore: Turbinio astrale</strong>, i DAN inflitti dalle <strong>Lame spirituali</strong> diventano <anemo>DAN da Anemo</anemo> considerati come DAN da reazione Turbinio astrale."
     }
   },
+  "11470001": {
+    "name": "Volontà purificatrice",
+    "description": {
+      "0": "Quando l'<strong>Ancora tempestosa</strong> è presente, Danica accumula <strong>Volontà purificatrice</strong> nei seguenti modi:",
+      "1": [
+        " quando è fuori dal campo, Danica ottiene 50 punti di Volontà purificatrice quando gli attacchi di <electro>Electro</electro> o di <cryo>Cryo</cryo> del membro attivo del gruppo colpiscono un avversario. Quest'effetto può attivarsi una volta ogni 0,1 s;",
+        " quando è in campo, Danica ottiene 25 punti di Volontà purificatrice quando i suoi attacchi normali che utilizzano l'<strong>Ancora tempestosa</strong> colpiscono un avversario. Ogni attacco della sua sequenza di attacchi normali può conferire Volontà purificatrice in questo modo una sola volta."
+      ],
+      "2": "<br/>",
+      "3": "Inoltre, nella modalità <strong>Cameriera: Guardia reale</strong>, Danica può ottenere Volontà purificatrice solo quando gli attacchi di <electro>Electro</electro> o di <cryo>Cryo</cryo> dei tuoi personaggi attivi (esclusa Danica) colpiscono un avversario. Nella modalità <strong>Cameriera: Epuratrice</strong>, può ottenere Volontà purificatrice solo colpendo gli avversari con gli attacchi normali che utilizzano l'<strong>Ancora tempestosa</strong>.",
+      "4": "<br/>",
+      "5": "Quando la sua Volontà purificatrice raggiunge il massimo di 100 punti, Danica può consumarla tutta per utilizzare un'abilità elementale speciale ed entrare nella <strong>modalità Cameriera</strong> corrispondente. L'abilità e la modalità dipendono dalla sua presenza o meno in campo."
+    }
+  },
+  "11470002": {
+    "name": "Volontà protettrice",
+    "description": {
+      "0": "Un'abilità elementale speciale utilizzata quando Danica entra in campo con la <strong>Volontà purificatrice</strong> al massimo.",
+      "1": "Infligge <electro>DAN da Electro ad area</electro> considerati DAN da reazione di Astroconduzione, reimposta la durata dell'<strong>Ancora tempestosa</strong> e crea un'Egida reale. L'assorbimento DAN dello scudo si basa sull'ATT di Danica e possiede un 250% di efficienza contro i <electro>DAN da Electro</electro>. L'Egida reale dura finché Danica non abbandona la forma <strong>Cameriera: Guardia reale</strong>."
+    }
+  },
+  "11470003": {
+    "name": "Volontà annientatrice",
+    "description": {
+      "0": "Un'abilità elementale speciale che Danica può utilizzare quando è in campo e ha la <strong>Volontà purificatrice</strong> al massimo.",
+      "1": "Infligge <electro>DAN da Electro ad area</electro>, considerati DAN da reazione di Astroconduzione."
+    }
+  },
+  "11470004": {
+    "name": "Modalità Cameriera",
+    "description": {
+      "0": "Danica entra nella modalità speciale corrispondente dopo aver usato un'abilità elementale speciale con la <strong>Volontà purificatrice</strong> al massimo.",
+      "1": "Danica entra nella modalità <strong>Cameriera: Guardia reale</strong> dopo aver usato l'abilità elementale speciale <strong>Volontà protettrice</strong> quando entra in campo.",
+      "2": "Danica entra nella modalità <strong>Cameriera: Epuratrice</strong> dopo aver usato l'abilità elementale speciale <strong>Volontà annientatrice</strong> mentre è in campo.",
+      "3": "Mentre si trova in una delle <strong>modalità Cameriera</strong>, Danica non può entrare nell'altra <strong>modalità</strong> finché l'attuale <strong>Ancora tempestosa</strong> è attiva.",
+      "4": "<br/>",
+      "5": "<strong>Cameriera: Guardia reale</strong>: ripristina la durata dell'<strong>Ancora tempestosa</strong> quando entra in questa modalità.",
+      "6": "<strong>Cameriera: Epuratrice</strong>: ogni volta che usa l'abilità elementale speciale <strong>Volontà annientatrice</strong> in questa modalità, Danica salta 1 attacco nella sequenza dei suoi attacchi normali con l'<strong>Ancora tempestosa</strong>, fino ai primi 3 attacchi della sequenza. Dopo aver usato 5 volte l'abilità elementale speciale <strong>Volontà annientatrice</strong>, l'<strong>Ancora tempestosa</strong> viene distrutta e Danica esce da questa modalità."
+    }
+  },
   "11480001": {
     "name": "Marchio del cacciatore",
     "description": {
@@ -602,6 +642,59 @@
     "description": {
       "0": "Il fedele cane da caccia e compagno di Alyosha, che può essere richiamato in campo tramite il Tripudio elementale <strong>Avanzata del cacciatore</strong>.",
       "1": "Si avvicina periodicamente a un avversario per azzannarlo e attiva i <strong>Marchi del cacciatore</strong> presenti."
+    }
+  },
+  "11490001": {
+    "name": "Benedizione",
+    "description": {
+      "0": "Quando Anastasya usa la sua abilità elementale <strong>Giudizio divino dell'Astro polare</strong>, sprigiona il suo potere in modi diversi e ottiene una Benedizione in base alla pressione dell'abilità.",
+      "1": [
+        " <strong>Pressione</strong>: ottiene la Benedizione dell'<strong>Amore</strong>.",
+        " <strong>Pressione prolungata</strong>: ottiene la Benedizione dell'<strong>Onore</strong>."
+      ],
+      "2": "<br/>",
+      "3": "Ogni Benedizione permette ad Anastasya di usare un Tripudio elementale diverso e di esercitare il potere del <strong>Sigillo</strong> in modo differente.",
+      "4": "Se Anastasya non possiede la Benedizione dell'<strong>Onore</strong>, ha sempre quella dell'<strong>Amore</strong>."
+    }
+  },
+  "11490002": {
+    "name": "Sigillo",
+    "description": {
+      "0": "Uno stato speciale applicato ai personaggi quando Anastasya usa il suo Tripudio elementale. Quando i personaggi hanno il Sigillo applicato non possono entrare in campo.",
+      "1": "La durata iniziale del suddetto stato corrisponde alla durata del Tripudio elementale in questione. Il tempo rimanente può essere ridotto in modi specifici.",
+      "2": "<br/>",
+      "3": "La <strong>Benedizione</strong> di Anastasya determina quale Tripudio elementale utilizza e come usa il potere del Sigillo.",
+      "4": [
+        " <strong>Amore</strong>: Anastasya applica il Sigillo su sé stessa quando esce dal campo. I DAN inflitti da qualsiasi membro del gruppo nelle vicinanze tramite la reazione di Barlume astrale possono ridurre la durata rimanente del suo Sigillo. Per un breve periodo di tempo, dopo la fine del Sigillo, far entrare Anastasya in campo attiva l'abilità elementale speciale di rimozione del Sigillo <strong>Editto della Candida Stella: Trionfo</strong>.",
+        " <strong>Onore</strong>: Anastasya applica il Sigillo su un massimo di 3 altri membri del gruppo, e può ridurre la durata rimanente di tale stato usando gli attacchi normali. Per un breve periodo di tempo, selezionare un altro personaggio per la prima volta dopo che il suo Sigillo è terminato attiva l'abilità elementale speciale di rimozione del Sigillo <strong>Editto della Candida Stella: Rovina</strong> invece di farlo entrare in campo."
+      ]
+    }
+  },
+  "11490003": {
+    "name": "Editto della Candida Stella: Trionfo",
+    "description": {
+      "0": "Un'abilità elementale speciale che si attiva quando Anastasya entra in campo al termine del suo Sigillo. Infligge <cryo>DAN da Cryo ad area</cryo> agli avversari vicini, considerati DAN da reazione di Astroconduzione.",
+      "1": "Nello stato di <strong>Splendore: Barlume astrale</strong>, i DAN sopracitati vengono invece inflitti come <cryo>DAN da Cryo ad area</cryo> considerati DAN della reazione di Barlume astrale corrispondente."
+    }
+  },
+  "11490004": {
+    "name": "Editto della Candida Stella: Rovina",
+    "description": {
+      "0": "Per un periodo limitato di tempo dopo la fine del Sigillo di un altro membro del gruppo, selezionando per la prima volta quel personaggio si attiva questa abilità elementale speciale invece di farlo entrare in campo.",
+      "1": "<strong>Editto della Candida Stella: Rovina</strong> presenta 3 fasi, eseguite in sequenza selezionando per la prima volta i personaggi corrispondenti o premendo il pulsante dell'abilità elementale.",
+      "2": [
+        " Fase 1: esegue una serie di fendenti con la <strong>Lancia benedetta: Dolgomernoye</strong>, infliggendo più iterazioni di <cryo>DAN da Cryo ad area</cryo> non influenzabili da altre infusioni elementali e considerati DAN da abilità elementale, seguite da un'ultima iterazione di <cryo>DAN da Cryo ad area</cryo> considerati DAN da reazione di Astroconduzione.",
+        " Fase 2: esegue un fendente, infliggendo <cryo>DAN da Cryo ad area</cryo> considerati DAN da reazione di Astroconduzione.",
+        " Fase 3: scaglia la <strong>Lancia benedetta</strong> come una freccia, infliggendo ingenti <cryo>DAN da Cryo ad area</cryo> considerati DAN da reazione di Astroconduzione, e ponendo fine all'effetto di congelamento temporaneo del personaggio benedetto."
+      ],
+      "3": "<br/>",
+      "4": "Nello stato di <strong>Splendore: Barlume astrale</strong>, i DAN da reazione di Astroconduzione sopracitati vengono invece inflitti come <cryo>DAN da Cryo ad area</cryo> considerati DAN della reazione di Barlume astrale corrispondente."
+    }
+  },
+  "11490005": {
+    "name": "Congelamento",
+    "description": {
+      "0": "Una meccanica speciale. Mette in pausa la durata di un effetto, impedendo che il tempo residuo proceda fino al termine dell'effetto che ha attivato il congelamento."
     }
   },
   "11500001": {

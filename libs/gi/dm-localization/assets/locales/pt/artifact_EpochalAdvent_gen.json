@@ -1,0 +1,29 @@
+{
+  "setName": "Legado Histórico",
+  "setEffects": {
+    "2": "ATQ +18%",
+    "4": "Quando o portador lançar a Habilidade Elemental, Supremo ou Ataque Normal, obtém 1 de Estrela de Fogo. Pode possuir até 2. Ao possuir Estrela de Fogo, o portador obtém Luz Inextinguível: aumenta a Taxa CRIT do Dano Cryo causado em 20%. Se esse Dano for considerado Dano de Reação de Brilho Estelar, aumenta a Taxa CRIT em mais 20%. Quando o portador for o personagem ativo, removerá 1 acúmulo de Estrela de Fogo a cada 3s. Depois que todas as Estrelas de Fogo apagarem, removerá o efeito Luz Inextinguível."
+  },
+  "pieces": {
+    "flower": {
+      "name": "Flor da Graça",
+      "desc": "A flor que desabrocha eternamente significa prosperidade garantida, prova do amor incondicional que os céus possuem pela terra."
+    },
+    "plume": {
+      "name": "Pluma do Dever Ordenado",
+      "desc": "Essa pena indesbotável representa a lealdade para com os céus. A maior recompensa da leal é a própria lealdade."
+    },
+    "sands": {
+      "name": "Relógio da Confiança",
+      "desc": "O relógio eterno é o emblema de fé inabalável. Todo preço vale a pena pela eternidade."
+    },
+    "goblet": {
+      "name": "Cálice da Lealdade",
+      "desc": "Um cálice repleto de lágrimas testemunhas da determinação, simbolizando lealdade imortal. Você deve amar tudo mais do que qualquer pessoa."
+    },
+    "circlet": {
+      "name": "Coroa da Justiça",
+      "desc": "Essa coroa imortal representa a justiça eterna. Perante ela, seu dever é obedecer, não entender."
+    }
+  }
+}

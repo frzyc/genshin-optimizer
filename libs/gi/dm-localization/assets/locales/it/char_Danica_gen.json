@@ -1,0 +1,204 @@
+{
+  "name": "Danica",
+  "title": "Assistente ombra del Palazzo d'Inverno",
+  "description": "La Capocameriera del Palazzo Zapolyarny, diligente nei suoi doveri e formidabile in combattimento.",
+  "constellationName": "Orcinus Orca",
+  "auto": {
+    "name": "Canone di pulizia",
+    "fields": {
+      "normal": {
+        "0": "<strong>Attacco normale</strong>",
+        "1": "Sferra fino a 4 colpi consecutivi."
+      },
+      "charged": {
+        "0": "<strong>Attacco caricato</strong>",
+        "1": "Consuma vigore nel tempo per sferrare fendenti continui.",
+        "2": "Al termine della sequenza, sferra un fendente più potente."
+      },
+      "plunging": {
+        "0": "<strong>Attacco in picchiata</strong>",
+        "1": "Attacca scagliandosi contro il suolo da mezz'aria, infliggendo DAN agli avversari lungo la traiettoria e DAN ad area all'impatto."
+      }
+    },
+    "skillParams": {
+      "0": "DAN da 1º colpo",
+      "1": "DAN da 2º colpo",
+      "2": "DAN da 3º colpo",
+      "3": "DAN da 4º colpo",
+      "4": "DAN da ATT caricato ciclici",
+      "5": "DAN da ATT caricato finali",
+      "6": "Costo vigore ATT caricato",
+      "7": "Durata max",
+      "8": "DAN da ATT in picchiata",
+      "9": "DAN da ATT in picchiata basso/alto",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "skill": {
+    "name": "Ancora purificatrice",
+    "description": {
+      "0": "Brandisce la catena e l'ancora per infliggere <electro>DAN da Electro ad area</electro> agli avversari nelle vicinanze ed evoca un'<strong>Ancora tempestosa</strong>, uno strumento essenziale per qualsiasi cameriera.",
+      "1": "L'<strong>Ancora tempestosa</strong> segue il personaggio attivo e lo aiuta in diversi modi, a seconda della presenza o meno in campo di Danica.",
+      "2": [
+        " Se Danica è <strong>fuori campo</strong>, l'<strong>Ancora tempestosa</strong> esegue un attacco coordinato che infligge <electro>DAN da Electro ad area</electro> quando gli attacchi di <electro>Electro</electro> o di <cryo>Cryo</cryo> del personaggio attivo colpiscono un avversario. Quest'effetto può attivarsi una volta ogni 1,5 s.",
+        " Se Danica è <strong>in campo</strong>, usa l'<strong>Ancora tempestosa</strong> per i suoi attacchi normali, infliggendo <electro>DAN da Electro</electro> non influenzabili da altre infusioni elementali, e non può effettuare attacchi caricati o in picchiata."
+      ],
+      "3": "<br/>",
+      "4": "Inoltre, mentre l'<strong>Ancora tempestosa</strong> è presente, Danica può accumulare la risorsa speciale <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Volontà purificatrice</strong></tooltip>. Danica ottiene questa risorsa quando un altro membro attivo nel tuo gruppo colpisce un avversario con un attacco di <electro>Electro</electro> o <cryo>di Cryo</cryo> o quando lei stessa colpisce un avversario con i suoi attacchi normali usando l'<strong>Ancora tempestosa</strong>.",
+      "5": "Una volta raggiunto il limite massimo, Danica consuma tutta la sua <strong>Volontà purificatrice</strong> per usare un'abilità elementale speciale che cambia a seconda della sua presenza o meno in campo.",
+      "6": [
+        " Se Danica è <strong>fuori campo</strong>, passare a lei scatena l'abilità elementale speciale <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Volontà protettrice</strong></tooltip>, che le consente di creare un'Egida reale ed entrare nella modalità <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Cameriera: Guardia reale</strong></tooltip>.",
+        " Se Danica è <strong>in campo</strong>, Danica può usare la sua abilità elementale <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Volontà annientatrice</strong></tooltip> ed entrare nella modalità <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Cameriera: Epuratrice</strong></tooltip>."
+      ],
+      "7": "<br/>",
+      "8": "Utilizzando nuovamente la sua abilità elementale, la durata dell'<strong>Ancora tempestosa</strong> di Danica non si ripristina."
+    },
+    "skillParams": {
+      "0": "DAN da abilità",
+      "1": "DAN da Astroconduzione Volontà protettrice",
+      "2": "DAN da Astroconduzione Volontà annientatrice",
+      "3": "DAN da attacco coordinato Ancora tempestosa",
+      "4": "Assorbimento DAN scudo",
+      "5": "DAN da Electro da 1º colpo attacco normale Ancora tempestosa",
+      "6": "DAN da Electro da 2º colpo attacco normale Ancora tempestosa",
+      "7": "DAN da Electro da 3º colpo attacco normale Ancora tempestosa",
+      "8": "DAN da Electro da 4º colpo attacco normale Ancora tempestosa",
+      "9": "Durata Ancora tempestosa",
+      "10": "TdR Volontà protettrice",
+      "11": "TdR abilità",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "burst": {
+    "name": "Rito che purifica il mondo",
+    "description": {
+      "0": "Prende il comando del campo di battaglia, come si confà a una fedele servitrice della Tsaritsa, scatenando 5 attacchi consecutivi che infliggono ciascuno <electro>DAN da Electro ad area</electro>.",
+      "1": "<br/>",
+      "2": "Nello stato di <strong>Splendore: Astroconduzione</strong>, il primo e il quinto attacco infliggono <electro>DAN da Electro ad area</electro> aggiuntivi, considerati DAN da reazione di Astroconduzione. Per 20 s dopo aver usato il suo Tripudio elementale, Danica ottiene anche potenziamenti aggiuntivi mentre si trova in una delle sue <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Modalità Cameriera</strong></tooltip>.",
+      "3": [
+        " Se Danica è in modalità <strong>Cameriera: Guardia reale</strong>, aumenta l'ATT di tutti i membri del gruppo in base al suo ATT.",
+        " Se Danica è in modalità <strong>Cameriera: Epuratrice</strong>, porta la <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Volontà purificatrice</strong></tooltip> al massimo e aumenta i DAN inflitti dall'abilità elementale speciale <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Volontà annientatrice</strong></tooltip>."
+      ],
+      "4": "I potenziamenti corrispondenti vengono rimossi quando Danica esce dalle suddette <strong>modalità Cameriera</strong>."
+    },
+    "skillParams": {
+      "0": "DAN da Electro/Astroconduzione 1º colpo",
+      "1": "DAN da Electro 2º/3º/4º colpo",
+      "2": "DAN da Electro/Astroconduzione 5º colpo",
+      "3": "Tasso bonus ATT",
+      "4": "Bonus ATT max",
+      "5": "Aumento DAN da Volontà annientatrice",
+      "6": "Durata potenziamento",
+      "7": "TdR",
+      "8": "Costo energia",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "passive1": {
+    "name": "Inno delle onde antiche",
+    "description": {
+      "0": "L'<strong>Ancora tempestosa</strong> riduce di un 15% anche la <electro>RES a Electro</electro> degli avversari vicini.",
+      "1": "Nello stato di <strong>Splendore: Astroconduzione</strong>, gli <strong>avversari</strong> vicini all'<strong>Ancora tempestosa</strong> subiscono un'ulteriore riduzione delle RES a <electro>Electro</electro> e a <cryo>Cryo</cryo> pari rispettivamente a un 15% e a un 30%."
+    }
+  },
+  "passive2": {
+    "name": "Giorno di pulizia",
+    "description": {
+      "0": "Dopo aver usato <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Volontà annientatrice</strong></tooltip>, la VEL d'ATT di Danica aumenta di un 20% e i suoi attacchi normali con l'<strong>Ancora tempestosa</strong> le conferiscono 25 punti aggiuntivi di <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Volontà purificatrice</strong></tooltip> quando colpiscono un avversario. I suddetti effetti possono accumularsi fino a 3 volte.",
+      "1": "Dopo aver usato <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Volontà protettrice</strong></tooltip>, l'ATT di Danica aumenta di un 20%.",
+      "2": "Ognuno di questi effetti dura fino al termine della corrispondente <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>modalità Cameriera</strong></tooltip>."
+    }
+  },
+  "passive3": {
+    "name": "Giubileo astrale: Negligenza vietata",
+    "description": {
+      "0": "Quando i membri del gruppo innescano una reazione di Superconduzione, questa si trasforma in Astroconduzione, e i DAN base da Astroconduzione dei membri del gruppo vengono aumentati in base all'ATT di Danica. Per ogni 100 di ATT di Danica, i suddetti DAN base aumentano di uno 0,7%, fino a un 14% massimo.",
+      "1": "Inoltre, quando Danica si trova in un <tooltip ns=tooltips_gen baseKey18=11330003 values=[]><strong>Campo astropolare</strong></tooltip>, entra nello stato di <strong>Splendore: Astroconduzione</strong>."
+    }
+  },
+  "passive": {
+    "name": "Imperterrita tra gelo e neve",
+    "description": {
+      "0": "I membri del tuo gruppo ottengono l'effetto Piè veloce negli ambienti con freddo estremo: la VEL di movimento aumenta di un 10%, mentre il consumo di vigore diminuisce di un 10%. Non ha effetto nei domini, nei Domini della conquista o nell'Abisso a spirale. Piè veloce non è cumulabile."
+    }
+  },
+  "constellation1": {
+    "name": "Al servizio del Palazzo di ghiaccio",
+    "description": {
+      "0": "Danica recupera 20 punti di energia elementale quando usa l'abilità elementale speciale <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Volontà annientatrice</strong></tooltip> o <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Volontà protettrice</strong></tooltip>. Quest'effetto può attivarsi una volta ogni 14 s.",
+      "1": "Inoltre, usare il Tripudio elementale <tooltip ns=char_Danica_gen baseKey18=burst><strong>Rito che purifica il mondo</strong></tooltip> aumenta di un 120% i potenziamenti di <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Cameriera: Epuratrice</strong></tooltip> e di un 100% quelli di <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Cameriera: Guardia reale</strong></tooltip>."
+    }
+  },
+  "constellation2": {
+    "name": "Quiete tra le sabbie roventi",
+    "description": {
+      "0": "Danica può usare immediatamente la sua abilità elementale speciale <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Volontà protettrice</strong></tooltip> quando entra in combattimento.",
+      "1": "Danica ottiene Editto di pulizia per 6 s dopo aver usato la sua abilità elementale speciale in questo modo. Per tale durata, può tenere premuto l'attacco normale per usare l'abilità elementale speciale <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Volontà annientatrice</strong></tooltip>, infliggendo un 150% dei suoi DAN originali, e passare alla modalità <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Cameriera: Epuratrice</strong></tooltip>. Editto di pulizia viene rimosso quando Danica lascia il campo.",
+      "2": "Gli effetti sopracitati non possono innescarsi di nuovo mentre l'<strong>Ancora tempestosa</strong> è attiva.",
+      "3": "<br/>",
+      "4": "Danica fornisce 10 accumuli di <strong>Inno celebrativo</strong> a tutti i membri vicini del gruppo quando evoca l'<strong>Ancora tempestosa</strong>.",
+      "5": "I personaggi con quest'effetto consumano 1 accumulo di <strong>Inno celebrativo</strong> quando infliggono DAN da reazione di Astroconduzione, aumentando tali DAN di una quantità pari a un 80% dell'ATT di Danica.",
+      "6": "Inoltre, Danica può consumare fino a 2 accumuli di <strong>Inno celebrativo</strong> quando infligge DAN da reazione di Astroconduzione nella sua modalità <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Cameriera: Epuratrice</strong></tooltip>, aumentando i DAN di una quantità pari a un 500% del suo ATT.",
+      "7": "Ripristinare la durata dell'<strong>Ancora tempestosa</strong> o usare l'abilità elementale speciale <strong>Volontà annientatrice</strong> tenendo premuto l'attacco normale ripristina il numero di accumuli di <strong>Inno celebrativo</strong> in possesso di tutti i membri vicini del gruppo."
+    }
+  },
+  "constellation3": {
+    "name": "Ombra nella foresta di lame",
+    "description": {
+      "0": "Aumenta di 3 il livello di <tooltip ns=char_Danica_gen baseKey18=burst><strong>Rito che purifica il mondo</strong></tooltip>.",
+      "1": "Il livello di potenziamento massimo è 15."
+    }
+  },
+  "constellation4": {
+    "name": "Egida nel freddo pungente",
+    "description": {
+      "0": "L'energia elementale degli altri membri del gruppo vicini si ripristina di 3 quando il personaggio attivo protetto da Egida reale infligge DAN da reazione di Astroconduzione a un avversario. Quest'effetto può attivarsi una volta ogni 3,5 s.",
+      "1": "Danica crea inoltre un'Egida reale quando entra nella modalità <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Cameriera: Epuratrice</strong></tooltip>. L'Egida dura fino al termine di questa modalità o finché non lascia il campo."
+    }
+  },
+  "constellation5": {
+    "name": "Mediazione nella discordia",
+    "description": {
+      "0": "Aumenta di 3 il livello di <tooltip ns=char_Danica_gen baseKey18=skill><strong>Ancora purificatrice</strong></tooltip>.",
+      "1": "Il livello di potenziamento massimo è 15."
+    }
+  },
+  "constellation6": {
+    "name": "Stella che precede l'alba",
+    "description": {
+      "0": "I DAN da reazione di Astroconduzione dei membri vicini del gruppo vengono <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>innalzati</strong></tooltip> di un 15% quando è presente l'<strong>Ancora tempestosa</strong>.",
+      "1": "Inoltre, le <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>modalità Cameriera</strong></tooltip> di Danica ottengono i seguenti potenziamenti.",
+      "2": [
+        " <strong>Cameriera: Guardia reale</strong>: aumenta i DAN da reazione di Astroconduzione inflitti dal membro attivo del gruppo di un 10% per ogni 1.000 punti di ATT di Danica, fino a un 40% di aumento massimo.",
+        " <strong>Cameriera: Epuratrice</strong>: l'abilità elementale speciale di Danica <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Volontà annientatrice</strong></tooltip> ottiene un 2,5% di tasso di CRIT e un 25% di DAN da CRIT per ogni 500 punti di ATT di Danica. Il valore massimo ottenibile è di un 10% per il tasso di CRIT e di un 100% per i DAN da CRIT."
+      ],
+      "3": "Questi potenziamenti, specifici delle due modalità di Danica, durano finché le suddette <strong>modalità</strong> sono attive."
+    }
+  }
+}

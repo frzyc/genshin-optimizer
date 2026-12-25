@@ -160,7 +160,7 @@
       "4": [
         "<strong>Electrocargado Lunar</strong>: el ATQ de tu personaje en uso del equipo aumenta en una cantidad equivalente al 1% de la Vida Máx. de Colombina.",
         "<strong>Florecimiento Lunar</strong>: la Maestría Elemental de tu personaje en uso del equipo aumenta en una cantidad equivalente al 0.35% de la Vida Máx. de Colombina.",
-        "<strong>Cristalización Lunar</strong>: la DEF del personaje en uso del equipo aumenta en una cantidad equivalente al 1% de la Vida Máx. de Colombina."
+        "<strong>Cristalización Lunar</strong>: la DEF de tu personaje en uso del equipo aumenta en una cantidad equivalente al 1% de la Vida Máx. de Colombina."
       ],
       "5": "<br/>",
       "6": "El daño de Reacción Lunar de todos los personajes cercanos del equipo <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>asciende</strong></tooltip> en un 7%."

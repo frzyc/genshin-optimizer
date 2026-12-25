@@ -6,6 +6,7 @@ import {
   getArtifactEfficiency,
   getSubstatEfficiency,
   getSubstatRolls,
+  getSubstatRollsByInitial,
 } from './artifact'
 
 const artifactSubstatRoll = allStats.art.subRoll
@@ -95,6 +96,37 @@ describe('Substat Rolls/efficiency', () => {
       expect(getSubstatRolls('def_', 0, 4)).toEqual([])
     })
   })
+  describe('getSubstatRollsByInitial()', () => {
+    test('returns complete sequences matching the initial roll and displayed total', () => {
+      const rolls = getSubstatRollsByInitial('hp_', 14.5, 4, 3.3)
+      expect(rolls.length).toBeGreaterThan(0)
+      for (const sequence of rolls) {
+        expect(sequence[0]).toBeCloseTo(3.26)
+        const total = sequence.reduce(
+          (sum, roll) =>
+            Math.fround(sum + Math.fround(Math.fround(roll / 100) * 100)),
+          0
+        )
+        expect((Math.round(Math.fround(total * 10)) / 10).toFixed(1)).toBe(
+          '14.5'
+        )
+      }
+    })
+
+    test('supports flat rolls and rejects incompatible first rolls', () => {
+      const rolls = getSubstatRollsByInitial('hp', 836, 4, 167)
+      expect(rolls.length).toBeGreaterThan(0)
+      for (const sequence of rolls) {
+        expect(Math.round(sequence[0])).toBe(167)
+        expect(
+          Math.round(sequence.reduce((sum, roll) => Math.fround(sum + roll), 0))
+        ).toBe(836)
+      }
+      expect(getSubstatRollsByInitial('hp_', 14.5, 4, 4.7)).toEqual([])
+      expect(getSubstatRollsByInitial('hp_', 14.6, 4, 3.3)).toEqual([])
+    })
+  })
+
   describe('getSubstatEfficiency()', () => {
     test('should deal with one roll', () => {
       expect(getSubstatEfficiency('def_', [0.0729 * 100])).toEqual(100)

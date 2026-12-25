@@ -11,6 +11,7 @@ import Alhaitham from './Alhaitham'
 import Aloy from './Aloy'
 import Alyosha from './Alyosha'
 import Amber from './Amber'
+import Anastasya from './Anastasya'
 import AratakiItto from './AratakiItto'
 import Arlecchino from './Arlecchino'
 import Baizhu from './Baizhu'
@@ -30,6 +31,7 @@ import Collei from './Collei'
 import Columbina from './Columbina'
 import Cyno from './Cyno'
 import Dahlia from './Dahlia'
+import Danica from './Danica'
 import Dehya from './Dehya'
 import Diluc from './Diluc'
 import Diona from './Diona'
@@ -151,6 +153,7 @@ const characters: Record<CharacterSheetKey, CharacterSheet> = {
   Aloy,
   Alyosha,
   Amber,
+  Anastasya,
   AratakiItto,
   Arlecchino,
   Baizhu,
@@ -169,6 +172,7 @@ const characters: Record<CharacterSheetKey, CharacterSheet> = {
   Columbina,
   Cyno,
   Dahlia,
+  Danica,
   Dehya,
   Diluc,
   Diona,

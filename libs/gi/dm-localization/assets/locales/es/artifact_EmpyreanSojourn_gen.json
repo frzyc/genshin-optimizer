@@ -1,0 +1,29 @@
+{
+  "setName": "Travesía Empírea",
+  "setEffects": {
+    "2": "Recarga de Energía +20%.",
+    "4": "Aumenta en un 25% el daño de la Habilidad Elemental y Definitiva del portador de este conjunto.\\nTal vez otorgue una nueva bendición cuando las linternas celestes vuelvan a elevarse en el cielo..."
+  },
+  "pieces": {
+    "flower": {
+      "name": "Pizca de Polvo y Rocío",
+      "desc": "Una flor tallada en jade que cierta compositora le regaló a una amiga como amuleto."
+    },
+    "plume": {
+      "name": "Pluma del Arroyo Cristalino",
+      "desc": "Una pluma adornada con jade que cierta compositora colocó una vez en las clavijas de su cítara."
+    },
+    "sands": {
+      "name": "Desvelo del Reloj de Jade",
+      "desc": "Un reloj de sol fabricado con jade y que, como es natural, no puede indicar la hora por la noche."
+    },
+    "goblet": {
+      "name": "Cáliz del Esplendor Primaveral",
+      "desc": "Un cáliz forjado con jade que cierta compositora colocó una vez junto a su cítara."
+    },
+    "circlet": {
+      "name": "Tocado de Nubes Claras",
+      "desc": "Un accesorio de jade para la cabeza que cierta compositora guardó con sumo cuidado en su joyero."
+    }
+  }
+}

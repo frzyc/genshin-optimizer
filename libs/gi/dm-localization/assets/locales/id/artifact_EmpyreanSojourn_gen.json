@@ -1,0 +1,29 @@
+{
+  "setName": "Empyrean Sojourn",
+  "setEffects": {
+    "2": "Energy Recharge +20%.",
+    "4": "DMG Elemental Skill dan Elemental Burst Karakter yang mengenakan +25%.\\n\\nSaat Lentera Xiao kembali diterbangkan, mungkin akan ada berkah baru ...."
+  },
+  "pieces": {
+    "flower": {
+      "name": "Blossom of the Ephemeral Dawn",
+      "desc": "Sekuntum bunga yang diukir dari batu giok. Pernah diberikan oleh seorang musisi kepada temannya sebagai kenang-kenangan."
+    },
+    "plume": {
+      "name": "Plume of the Crystal Rill",
+      "desc": "Sehelai bulu yang dihiasi dengan batu giok. Dulu ditempatkan di samping pasak alat musik milik seorang musisi."
+    },
+    "sands": {
+      "name": "Sundial of the Lingering Hours",
+      "desc": "Sebuah jam matahari dari batu giok, yang tentunya tidak bisa mengukur jam lagi saat matahari telah terbenam."
+    },
+    "goblet": {
+      "name": "Goblet of Vernal Splendor",
+      "desc": "Sebuah piala yang terbuat dari batu giok. Dulu ditempatkan di samping alat musik milik seorang musisi."
+    },
+    "circlet": {
+      "name": "Circlet of the Sunlit Firmament",
+      "desc": "Sebuah hiasan rambut dari batu giok yang disimpan dengan hati-hati oleh seorang musisi di dalam kotak riasnya."
+    }
+  }
+}

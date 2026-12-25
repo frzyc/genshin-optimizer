@@ -1,5 +1,5 @@
-import { allArtifactSlotKeys } from '@genshin-optimizer/gi/consts'
 import type { ArtifactSlotKey } from '@genshin-optimizer/gi/consts'
+import { allArtifactSlotKeys } from '@genshin-optimizer/gi/consts'
 import { useDatabase } from '@genshin-optimizer/gi/db-ui'
 import { ArtifactCardPico, WeaponCardPico } from '@genshin-optimizer/gi/ui'
 import { Box } from '@mui/material'

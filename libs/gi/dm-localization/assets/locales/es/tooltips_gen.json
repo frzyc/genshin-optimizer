@@ -590,6 +590,48 @@
       "5": "Los <strong>filos feéricos</strong> pasarán a infligir <anemo>Daño Anemo</anemo> considerado como daño de Torbellino Estelar."
     }
   },
+  "11470001": {
+    "name": "Determinación purificadora",
+    "description": {
+      "0": "Mientras el <strong>ancla truenopreciso</strong> esté activa, Dánica acumulará <strong>determinación purificadora</strong>. Esta podrá obtenerse de las siguientes formas:",
+      "1": [
+        "Cuando Dánica se encuentre en tu equipo pero no en uso y el personaje en uso del equipo golpee a un enemigo con un ataque <electro>Electro</electro> o <cryo>Cryo</cryo>, obtendrá 50 pts. Este efecto solo puede ocurrir una vez cada 0.1 s.",
+        "Cuando Dánica esté en uso, al golpear a un enemigo con un Ataque Normal usando el <strong>ancla truenopreciso</strong>, obtendrá 25 pts. Cada Ataque Normal solo podrá proporcionar determinación purificadora una vez de esta forma."
+      ],
+      "2": "<br/>",
+      "3": "Además, cuando Dánica se encuentre en el estado de <strong>sirvienta: guardia imperial</strong>, solo podrá obtener determinación purificadora a través de los ataques <electro>Electro</electro> o <cryo>Cryo</cryo> con los que otro personaje en uso del equipo golpee a un enemigo. Cuando se encuentre en el estado de <strong>sirvienta: purgadora</strong>, solo podrá obtener determinación purificadora a través de los Ataques Normales realizados con el <strong>ancla truenopreciso</strong> que golpeen a un enemigo.",
+      "4": "<br/>",
+      "5": "Cuando la determinación purificadora llegue al límite de 100 pts., Dánica los podrá consumir todos para usar la Habilidad Elemental especial correspondiente y entrar en el respectivo <strong>estado de sirvienta</strong> dependiendo de si está en uso o no."
+    }
+  },
+  "11470002": {
+    "name": "Voluntad protectora",
+    "description": {
+      "0": "Cuando la <strong>determinación purificadora</strong> alcance el límite máximo, si Dánica se encuentra en tu equipo pero no en uso, al cambiar a Dánica, esta usará una Habilidad Elemental especial.",
+      "1": "Dicha habilidad infligirá <electro>Daño Electro en el AdE</electro> considerado como daño de Superconductor Estelar, reiniciará la duración del <strong>ancla truenopreciso</strong> y creará un escudo de guardia imperial. La absorción del escudo aumentará en función del ATQ de Dánica, y tendrá un 250% de efectividad de absorción de <electro>Daño Electro</electro>. El escudo durará hasta que Dánica salga del estado de <strong>sirvienta: guardia imperial</strong>."
+    }
+  },
+  "11470003": {
+    "name": "Voluntad aniquiladora",
+    "description": {
+      "0": "Cuando la <strong>determinación purificadora</strong> alcance el límite máximo, si Dánica se encuentra en uso, podrá usar una Habilidad Elemental especial.",
+      "1": "Esta infligirá <electro>Daño Electro en el AdE</electro> considerado como daño de Superconductor Estelar."
+    }
+  },
+  "11470004": {
+    "name": "Estado de sirvienta",
+    "description": {
+      "0": "Cuando la <strong>determinación purificadora</strong> alcance el límite máximo y Dánica haya usado la correspondiente Habilidad Elemental especial, entrará en el estado especial correspondiente.",
+      "1": "Al usar la Habilidad Elemental especial <strong>Voluntad protectora</strong> tras cambiar a Dánica cuando no esté en uso, entrará en el estado de <strong>sirvienta: guardia imperial</strong>.",
+      "2": "Al usar la Habilidad Elemental especial <strong>Voluntad aniquiladora</strong> mientras esté en uso, entrará en el estado de <strong>sirvienta: purgadora</strong>.",
+      "3": "Mientras el <strong>ancla truenopreciso</strong> esté actualmente activa, si Dánica está en un <strong>estado de sirvienta</strong>, no podrá entrar en otro.",
+      "4": "<br/>",
+      "5": "<strong>·Sirvienta: guardia imperial</strong>",
+      "6": "Al entrar en este estado, se reiniciará la duración del <strong>ancla truenopreciso</strong>.",
+      "7": "<strong>·Sirvienta: purgadora</strong>",
+      "8": "Al entrar en este estado, cada vez que use la Habilidad Elemental especial <strong>Voluntad aniquiladora</strong>, se omitirá un golpe de los Ataques Normales realizados con el <strong>ancla truenopreciso</strong>. Como máximo, se podrán omitir los tres primeros golpes. Tras haber usado 5 veces la Habilidad Elemental especial <strong>Voluntad aniquiladora</strong>, el <strong>ancla truenopreciso</strong> se destruirá y Dánica saldrá de este estado."
+    }
+  },
   "11480001": {
     "name": "Marca de caza",
     "description": {
@@ -601,6 +643,61 @@
     "name": "Tugarin",
     "description": {
       "0": "El compañero sabueso en quien más confía Aliosha. Se puede invocar mediante la Habilidad Definitiva, <strong>Avance depredador</strong>, y cada cierto tiempo se desplazará rápidamente hacia un enemigo cercano para morderle y activar las <strong>marcas de caza</strong> ya existentes."
+    }
+  },
+  "11490001": {
+    "name": "Bendición",
+    "description": {
+      "0": "Al usar la Habilidad Elemental, <strong>Juicio sagrado de la estrella polar</strong>, Anastasia liberará su autoridad de distintas formas y obtendrá diferentes bendiciones dependiendo de si se pulsa una vez o se mantiene pulsado.",
+      "1": [
+        "<strong>Pulsar una vez</strong>: obtiene la bendición del <strong>amor</strong>.",
+        "<strong>Mantener pulsado</strong>: obtiene la bendición de la <strong>gloria</strong>."
+      ],
+      "2": "<br/>",
+      "3": "Al estar bajo los efectos de estas dos bendiciones, Anastasia podrá usar la Habilidad Definitiva correspondiente y aprovechará de distinta manera la autoridad de <strong>sellado</strong>.",
+      "4": "Mientras no esté bajo la bendición de la <strong>gloria</strong>, Anastasia siempre poseerá la bendición del <strong>amor</strong>."
+    }
+  },
+  "11490002": {
+    "name": "Sellado",
+    "description": {
+      "0": "Un estado especial que Anastasia otorga a los personajes al usar su Habilidad Definitiva. Mientras un personaje esté sellado, no podrás cambiar a él para que entre en el campo de batalla.",
+      "1": "La duración inicial del sello será la misma que la duración de la Habilidad Definitiva correspondiente, y su duración restante se puede reducir a través de ciertos métodos.",
+      "2": "<br/>",
+      "3": "Dependiendo de la <strong>bendición</strong> que posea Anastasia, usará la Habilidad Definitiva correspondiente y empleará la autoridad de sellado de distintas maneras. Si la bendición que posee Anastasia es:",
+      "4": [
+        "<strong>Amor</strong>: cuando salga del campo de batalla, se sellará a sí misma. Cuando cualquier personaje cercano del equipo inflija daño de Destello Estelar, la duración restante del sello se reducirá. Durante un tiempo después de que el sello haya terminado, cuando cambies a Anastasia para que entre en el campo de batalla, usará la Habilidad Elemental especial de desellado <strong>Edicto Estrellalbina: Triunfo</strong>.",
+        "<strong>Gloria</strong>: Anastasia sellará a los demás personajes del equipo, hasta un máximo de 3 personajes. Cuando realice Ataques Normales, la duración restante del sello se reducirá. Durante un tiempo después de que el sello haya terminado, al seleccionar por primera vez al personaje correspondiente, este no entrará en el campo de batalla, sino que, en su lugar, Anastasia usará la Habilidad Elemental especial de desellado <strong>Edicto Estrellalbina: Condena</strong>."
+      ]
+    }
+  },
+  "11490003": {
+    "name": "Edicto Estrellalbina: Triunfo",
+    "description": {
+      "0": "La Habilidad Elemental especial que usa Anastasia al entrar en el campo de batalla una vez terminado el sello. Inflige a los enemigos cercanos <cryo>Daño Cryo en el AdE</cryo> considerado como daño de Superconductor Estelar.",
+      "1": "<strong>Esplendor: Destello Estelar</strong>",
+      "2": "Dicho daño pasa a ser <cryo>Daño Cryo en el AdE</cryo> considerado como daño de la reacción de Destello Estelar correspondiente."
+    }
+  },
+  "11490004": {
+    "name": "Edicto Estrellalbina: Condena",
+    "description": {
+      "0": "Durante un tiempo después de que el sello de los demás personajes del equipo haya terminado, al seleccionar por primera vez al personaje correspondiente, este no entrará en el campo de batalla, sino que, en su lugar, Anastasia usará esta Habilidad Elemental especial.",
+      "1": "<strong>Edicto Estrellalbina: Condena</strong> se divide en tres fases y, al seleccionar por primera vez al personaje correspondiente o al pulsar una vez la Habilidad Elemental, se liberará una fase según este orden:",
+      "2": [
+        "Fase 1: realiza tajos consecutivos con la <strong>Lanza Bendita: Dolgomernoye</strong>, los cuales infligen varias veces <cryo>Daño Cryo en el AdE</cryo> que no puede sustituirse imbuyéndose de otro elemento y que se considera daño de Habilidad Elemental. Además, al final también infligirá una vez <cryo>Daño Cryo en el AdE</cryo> considerado como daño de Superconductor Estelar.",
+        "Fase 2: realiza un tajo que inflige <cryo>Daño Cryo en el AdE</cryo> considerado como daño de Superconductor Estelar.",
+        "Fase 3: dispara la <strong>Lanza Bendita</strong> como si fuera una flecha e inflige un mayor <cryo>Daño Cryo en el AdE</cryo> considerado como daño de Superconductor Estelar, además de reanudar la duración de la bendición."
+      ],
+      "3": "<br/>",
+      "4": "<strong>Esplendor: Destello Estelar</strong>",
+      "5": "El daño de Superconductor Estelar mencionado anteriormente pasa a ser <cryo>Daño Cryo en el AdE</cryo> considerado como daño de la reacción de Destello Estelar correspondiente."
+    }
+  },
+  "11490005": {
+    "name": "Congelación",
+    "description": {
+      "0": "Una mecánica especial. La duración de un efecto congelado se quedará en pausa hasta que termine el efecto que haya activado dicha congelación."
     }
   },
   "11500001": {
