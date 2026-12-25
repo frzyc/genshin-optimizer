@@ -67,10 +67,13 @@ export const characterIdMap = {
   '1571': 'Norma',
   '1581': 'Remielle',
   '1591': 'Sigrid',
+  '1601': 'Sunbringer',
   '1611': 'Claret',
   '1621': 'Roxy',
   '1631': 'Severian',
   '1641': 'Phoenix',
+  '1651': 'Kafka',
+  '1661': 'Robin',
 } as const
 
 export const attributeMap: Record<number, AttributeKey> = {
@@ -109,6 +112,7 @@ export const factionMap: Record<number, FactionKey> = {
   15: 'Phaethon',
   16: 'RoscaeliferExternalStrategyDepartment',
   17: 'CovenantOfDayat',
+  18: 'UnknownRealm',
 }
 
 export const characterRarityMap: Record<number, CharacterRarityKey> = {

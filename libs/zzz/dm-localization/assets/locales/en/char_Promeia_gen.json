@@ -346,7 +346,7 @@
     },
     "6": {
       "name": "To Be Continued",
-      "desc": "When Promeia consumes <ct color=#FFFFFF>Trial by Cold</ct> to trigger <ct color=#FFFFFF>Abloom</ct>, it triggers an additional special <ct color=#FFFFFF>Abloom</ct> effect, dealing Attribute Anomaly DMG of the corresponding attribute at a fixed 200% multiplier. 5 <ct color=#FFFFFF>Corrosive Chill</ct> and 100 Decibels are also restored. This effect can trigger at most once every 15s. In addition, Attribute Anomaly DMG and <ct color=#FFFFFF>Disorder</ct> DMG dealt by Promeia ignore 15% of enemies' All-Attribute RES.",
+      "desc": "When Promeia consumes <ct color=#FFFFFF>Trial by Cold</ct> to trigger <ct color=#FFFFFF>Abloom</ct>, it triggers an additional special <ct color=#FFFFFF>Abloom</ct> effect, dealing Attribute Anomaly DMG of the corresponding attribute at a fixed 200% multiplier. 5 <ct color=#FFFFFF>Corrosive Chill</ct> and 100 Decibels are also restored. This effect can trigger at most once every 15s. In addition, Attribute Anomaly DMG and <ct color=#FFFFFF>Disorder</ct> DMG dealt by Promeia ignore 15% of enemies' All-Attribute DMG RES.",
       "flavor": {
         "0": "The end didn't arrive as expected, and the night wasn't as dark as imagined.",
         "1": "Colleagues, old acquaintances, late-night lights, and new friends...",

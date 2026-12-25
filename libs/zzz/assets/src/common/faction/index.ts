@@ -14,6 +14,7 @@ import SonsOfCalydon from './IconCampSonsOfCalydon.png'
 import SpookShack from './IconCampSpookShack.png'
 import StarsOfLyra from './IconCampStarsOfLyra.png'
 import YunkuiSummit from './IconCampSuibian.png'
+import UnknownRealm from './IconCampUnknownRealm.png'
 import VictoriaHousekeepingCo from './IconCampVictoriaHousekeepingCo.png'
 
 const data = {
@@ -32,6 +33,7 @@ const data = {
   SonsOfCalydon,
   SpookShack,
   StarsOfLyra,
+  UnknownRealm,
   VictoriaHousekeepingCo,
   YunkuiSummit,
 } as const

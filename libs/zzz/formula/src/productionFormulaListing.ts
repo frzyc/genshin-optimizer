@@ -4,6 +4,7 @@ import { allAttributeAnomalyKeys } from '@genshin-optimizer/zzz/consts'
 export const productionFormulaNames = [
   'standardDmgInst',
   'sheerDmgInst',
+  'sharpDmgInst',
   'anomalyDmgInst',
   'abloomDmgInst',
   'anomalyBuildupInst',

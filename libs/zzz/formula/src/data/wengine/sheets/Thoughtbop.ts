@@ -42,7 +42,8 @@ const sheet = registerWengine(
   ),
   registerBuff(
     'team_common_dmg_',
-    teamBuff.combat.common_dmg_.add(
+    teamBuff.combat.common_dmg_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         prod(physExSpecialUsed, percent(subscript(phase, dm.common_dmg_)))
@@ -52,7 +53,8 @@ const sheet = registerWengine(
   ),
   registerBuff(
     'team_atk_',
-    teamBuff.combat.atk_.add(
+    teamBuff.combat.atk_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         cmpGE(physExSpecialUsed, dm.stackThreshold, subscript(phase, dm.atk_))

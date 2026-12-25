@@ -288,7 +288,7 @@
         "0": "When Severian uses a <ct color=#FFFFFF>Chain Attack</ct>, the accumulated <ct color=#FFFFFF>Flow</ct> increases to 50.",
         "1": "When Severian switches in through <ct color=#FFFFFF>Entry Skill: Clear Out</ct>, the skill is replaced with a <ct color=#FFFFFF>Chain Attack</ct>. The entry type is not changed, and it is treated as a non-heavy attack. This effect can trigger once every 60s.",
         "2": "Each time Severian uses <ct color=#FFFFFF>Basic Attack: Azure Wind's Shadowhunt</ct>, he gains 1 stack of <ct color=#FFFFFF>Windborne</ct>.",
-        "3": "When Severian's attacks hit a target, they ignore 15% of the target's Wind RES."
+        "3": "When Severian's attacks hit a target, they ignore 15% of the target's Wind DMG RES."
       },
       "flavor": {
         "0": "Bitterness, perhaps, is the necessary cost of always staying alert.",

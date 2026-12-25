@@ -27,6 +27,10 @@ const dm = {
       data_gen.skillParams['dodge'][
         'DashAttackTigerSevenFormsMountainKingsGameMomentum'
       ],
+    DashAttackTigerSevenFormsMountainKingsGameHuWei:
+      data_gen.skillParams['dodge'][
+        'DashAttackTigerSevenFormsMountainKingsGameHuWei'
+      ],
   },
   special: {
     SpecialAttackTigerSevenFormsMountainDescendingTiger:
@@ -57,20 +61,31 @@ const dm = {
       data_gen.skillParams['assist']['AssistFollowUpFeralBlazingMaw'],
   },
   core: {
-    might: data_gen.coreParams[0][0],
-    crit_dmg_: data_gen.coreParams[1],
-    atk_threshold: data_gen.coreParams[2][0],
-    atk_step: data_gen.coreParams[3][0],
-    additional_crit_dmg_: data_gen.coreParams[4][0],
-    max_crit_dmg_: data_gen.coreParams[5][0],
-    chain_dmg_: data_gen.coreParams[6],
-    ult_dmg_: data_gen.coreParams[7],
-    duration: data_gen.coreParams[8][0],
-    impact: data_gen.coreParams[9],
+    atk_threshold1: data_gen.coreParams[0][0],
+    atk_step1: data_gen.coreParams[1][0],
+    impactStep: data_gen.coreParams[2][0],
+    maxImpact: data_gen.coreParams[3][0],
+    might: data_gen.coreParams[4][0],
+    crit_dmg_: data_gen.coreParams[5],
+    atk_threshold2: data_gen.coreParams[6][0],
+    atk_step2: data_gen.coreParams[7][0],
+    additional_crit_dmg_: data_gen.coreParams[8][0],
+    max_crit_dmg_: data_gen.coreParams[9][0],
+    chain_dmg_: data_gen.coreParams[10],
+    ult_dmg_: data_gen.coreParams[11],
+    duration: data_gen.coreParams[12][0],
+    impact: data_gen.coreParams[13],
   },
   ability: {
     max_decibels: data_gen.abilityParams[0],
     decibel_regen: data_gen.abilityParams[1],
+    stun_: data_gen.abilityParams[2],
+  },
+  potential: {
+    chain_final_dmg_: data_gen.potentialParams[0],
+    ult_final_dmg_: data_gen.potentialParams[1],
+    basic_dazeInc_: data_gen.potentialParams[2],
+    dash_dazeInc_: data_gen.potentialParams[3],
   },
   m1: {
     crit_: data_gen.mindscapeParams[0][0],

@@ -279,7 +279,7 @@
   "mindscapes": {
     "1": {
       "name": "Boundless Hospitality",
-      "desc": "The amount of <ct color=#FFFFFF>Positive Reviews</ct> accumulated each second and gained when <ct color=#FFFFFF>EX Special Attack: Rock</ct>, <ct color=#FFFFFF>EX Special Attack: Scissors</ct>, or <ct color=#FFFFFF>EX Special Attack: Paper!</ct> hits an enemy increase by 16%. While the <ct color=#FFFFFF>Overwhelmingly Positive</ct> effect is active, characters ignore 15% of enemy All-Attribute RES.",
+      "desc": "The amount of <ct color=#FFFFFF>Positive Reviews</ct> accumulated each second and gained when <ct color=#FFFFFF>EX Special Attack: Rock</ct>, <ct color=#FFFFFF>EX Special Attack: Scissors</ct>, or <ct color=#FFFFFF>EX Special Attack: Paper!</ct> hits an enemy increase by 16%. While the <ct color=#FFFFFF>Overwhelmingly Positive</ct> effect is active, characters ignore 15% of enemy All-Attribute DMG RES.",
       "flavor": {
         "0": "Welcome to the Cross-Department Customer Service Center!",
         "1": "Our motto is simple: always wear a smile, always greet every customer with passion~!",

@@ -1,0 +1,351 @@
+{
+  "id": "1651",
+  "rarity": "S",
+  "attribute": "electric",
+  "specialty": "anomaly",
+  "faction": "UnknownRealm",
+  "stats": {
+    "atk_base": 126,
+    "atk_growth": 7.586,
+    "def_base": 49,
+    "def_growth": 6.6882,
+    "hp_base": 626,
+    "hp_growth": 84.9779,
+    "anomMas": 112,
+    "anomProf": 114,
+    "impact": 86,
+    "enerRegen": 1.2
+  },
+  "promotionStats": [
+    { "hp": 0, "atk": 0, "def": 0 },
+    { "hp": 430, "atk": 45, "def": 34 },
+    { "hp": 859, "atk": 90, "def": 68 },
+    { "hp": 1289, "atk": 134, "def": 101 },
+    { "hp": 1719, "atk": 179, "def": 135 },
+    { "hp": 2149, "atk": 224, "def": 169 }
+  ],
+  "coreStats": [
+    { "atk": 0, "anomProf": 18 },
+    { "atk": 25, "anomProf": 18 },
+    { "atk": 25, "anomProf": 36 },
+    { "atk": 50, "anomProf": 36 },
+    { "atk": 50, "anomProf": 54 },
+    { "atk": 75, "anomProf": 54 }
+  ],
+  "skillParams": {
+    "basic": {
+      "BasicAttackTorture": [
+        {
+          "DamagePercentage": 0.701,
+          "DamagePercentageGrowth": 0.064,
+          "StunRatio": 0.386,
+          "StunRatioGrowth": 0.018,
+          "SpRecovery": 180.1,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 1171.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 39.46
+        },
+        {
+          "DamagePercentage": 0.868,
+          "DamagePercentageGrowth": 0.079,
+          "StunRatio": 0.539,
+          "StunRatioGrowth": 0.025,
+          "SpRecovery": 155.9,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 1270.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 52.83
+        },
+        {
+          "DamagePercentage": 1.569,
+          "DamagePercentageGrowth": 0.143,
+          "StunRatio": 0.925,
+          "StunRatioGrowth": 0.043,
+          "SpRecovery": 336.2,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 2439.25,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 92.36
+        },
+        {
+          "DamagePercentage": 4.083,
+          "DamagePercentageGrowth": 0.372,
+          "StunRatio": 2.515,
+          "StunRatioGrowth": 0.115,
+          "SpRecovery": 755.9,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 6030.75,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 247.38
+        }
+      ],
+      "BasicAttackDiscordantEcho": [
+        {
+          "DamagePercentage": 10.734,
+          "DamagePercentageGrowth": 0.976,
+          "StunRatio": 2.934,
+          "StunRatioGrowth": 0.134,
+          "SpRecovery": 960.2,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 7337,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 392.7
+        }
+      ]
+    },
+    "dodge": {
+      "DodgeShadowPursuit": [],
+      "DashAttackPlunder": [
+        {
+          "DamagePercentage": 1.004,
+          "DamagePercentageGrowth": 0.092,
+          "StunRatio": 0.395,
+          "StunRatioGrowth": 0.018,
+          "SpRecovery": 129.1,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 987.25,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 35.84
+        }
+      ],
+      "DodgeCounterEphemeral": [
+        {
+          "DamagePercentage": 3.251,
+          "DamagePercentageGrowth": 0.296,
+          "StunRatio": 2.219,
+          "StunRatioGrowth": 0.101,
+          "SpRecovery": 366.2,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 2799.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 101.7
+        }
+      ]
+    },
+    "special": {
+      "SpecialAttackNocturneHunt": [
+        {
+          "DamagePercentage": 0.327,
+          "DamagePercentageGrowth": 0.03,
+          "StunRatio": 0.257,
+          "StunRatioGrowth": 0.012,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 643.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 23.33
+        }
+      ],
+      "SpecialAttackNocturneHuntDelirium": [
+        {
+          "DamagePercentage": 1.027,
+          "DamagePercentageGrowth": 0.094,
+          "StunRatio": 0.565,
+          "StunRatioGrowth": 0.026,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 1716,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 51.33
+        }
+      ],
+      "EXSpecialAttackNocturneHuntRecitative": [
+        {
+          "DamagePercentage": 4.19,
+          "DamagePercentageGrowth": 0.381,
+          "StunRatio": 1.799,
+          "StunRatioGrowth": 0.082,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 6363.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 97.13
+        },
+        {
+          "DamagePercentage": 1.429,
+          "DamagePercentageGrowth": 0.13,
+          "StunRatio": 0.858,
+          "StunRatioGrowth": 0.039,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 2477.75,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 54.06
+        }
+      ],
+      "EXSpecialAttackNocturneHuntAria": [
+        {
+          "DamagePercentage": 2.381,
+          "DamagePercentageGrowth": 0.217,
+          "StunRatio": 1.871,
+          "StunRatioGrowth": 0.086,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 6572.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 179.2
+        },
+        {
+          "DamagePercentage": 1.394,
+          "DamagePercentageGrowth": 0.127,
+          "StunRatio": 1.095,
+          "StunRatioGrowth": 0.05,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 3159.75,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 86.17
+        }
+      ]
+    },
+    "chain": {
+      "ChainAttackMoonlightConcerto": [
+        {
+          "DamagePercentage": 10.695,
+          "DamagePercentageGrowth": 0.973,
+          "StunRatio": 3.283,
+          "StunRatioGrowth": 0.15,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 26493.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 763.86
+        }
+      ],
+      "UltimateRequiemForYesterday": [
+        {
+          "DamagePercentage": 19.951,
+          "DamagePercentageGrowth": 1.814,
+          "StunRatio": 1.541,
+          "StunRatioGrowth": 0.071,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 0,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 936
+        }
+      ]
+    },
+    "assist": {
+      "QuickAssistCaress": [
+        {
+          "DamagePercentage": 0.712,
+          "DamagePercentageGrowth": 0.065,
+          "StunRatio": 0.56,
+          "StunRatioGrowth": 0.026,
+          "SpRecovery": 183.1,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 1399.75,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 50.85
+        }
+      ],
+      "DefensiveAssistDominance": [
+        {
+          "DamagePercentage": 0,
+          "DamagePercentageGrowth": 0,
+          "StunRatio": 2.476,
+          "StunRatioGrowth": 0.113,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 0,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 0
+        },
+        {
+          "DamagePercentage": 0,
+          "DamagePercentageGrowth": 0,
+          "StunRatio": 2.952,
+          "StunRatioGrowth": 0.135,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 0,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 0
+        },
+        {
+          "DamagePercentage": 0,
+          "DamagePercentageGrowth": 0,
+          "StunRatio": 1.192,
+          "StunRatioGrowth": 0.055,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 0,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 0
+        }
+      ],
+      "AssistFollowUpMonologue": [
+        {
+          "DamagePercentage": 4.332,
+          "DamagePercentageGrowth": 0.394,
+          "StunRatio": 2.943,
+          "StunRatioGrowth": 0.134,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 9663.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 288.42
+        }
+      ]
+    }
+  },
+  "calcedParams": {
+    "basic": {
+      "BasicAttackTorture": [{ "formula": "{CAL:110+basicLevel*10,1,2}%" }],
+      "BasicAttackDiscordantEcho": [
+        { "formula": "{CAL:14.2+basicLevel*1.15,100,2}%" }
+      ]
+    },
+    "dodge": {
+      "DodgeShadowPursuit": [],
+      "DashAttackPlunder": [],
+      "DodgeCounterEphemeral": []
+    },
+    "special": {
+      "SpecialAttackNocturneHunt": [],
+      "SpecialAttackNocturneHuntDelirium": [],
+      "EXSpecialAttackNocturneHuntRecitative": [
+        { "formula": "{CAL:1040+specialLevel*80,1,2}%" }
+      ],
+      "EXSpecialAttackNocturneHuntAria": []
+    },
+    "chain": {
+      "ChainAttackMoonlightConcerto": [],
+      "UltimateRequiemForYesterday": [
+        { "formula": "{CAL:14.2+chainLevel*1.15,100,2}%" }
+      ]
+    },
+    "assist": {
+      "QuickAssistCaress": [],
+      "DefensiveAssistDominance": [],
+      "AssistFollowUpMonologue": []
+    }
+  },
+  "coreParams": [
+    [45, 53, 60, 68, 75, 83, 90],
+    [15, 15, 15, 15, 15, 15, 15],
+    [120, 120, 120, 120, 120, 120, 120],
+    [0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03],
+    [2.32, 2.7, 3.08, 3.46, 3.84, 4.22, 4.6],
+    [10, 10, 10, 10, 10, 10, 10],
+    [3, 3, 3, 3, 3, 3, 3],
+    [0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5],
+    [0.18, 0.2, 0.23, 0.26, 0.29, 0.32, 0.35],
+    [0.18, 0.2, 0.23, 0.26, 0.29, 0.32, 0.35],
+    [11002, 11002, 11002, 11002, 11002, 11002, 11002],
+    [0.18, 0.2, 0.23, 0.26, 0.29, 0.32, 0.35],
+    [11002, 11002, 11002, 11002, 11002, 11002, 11002]
+  ],
+  "abilityParams": [3, 13, 1.2, 10, 0.12, 140, 30],
+  "mindscapeParams": [
+    [0.25, 0.15, 10],
+    [35, 0.25, 20],
+    [2],
+    [0.6],
+    [2],
+    [6, 0.3, 6, 0.5, 0.45]
+  ],
+  "potentialParams": []
+}

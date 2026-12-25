@@ -267,7 +267,7 @@
     },
     "4": {
       "name": "Dramatic Theory",
-      "desc": "After a Charged Shot hits an enemy, Hugo's attacks against that target will ignore 12% of that target's <ct color=#98EFF0>Ice RES</ct> for 15s, repeated triggers reset the duration.",
+      "desc": "After a Charged Shot hits an enemy, Hugo's attacks against that target will ignore 12% of that target's <ct color=#98EFF0>Ice DMG RES</ct> for 15s, repeated triggers reset the duration.",
       "flavor": {
         "0": "Justice, evil, madness, reason, charm, stubbornness.",
         "1": "He's composed of countless faces.",

@@ -242,7 +242,7 @@
       "name": "Scorching Flow",
       "desc": {
         "0": "When Soldier 11 uses her <ct color=#FFFFFF>EX Special Attack</ct>, <ct color=#FFFFFF>Chain Attack</ct>, or <ct color=#FFFFFF>Ultimate</ct>, she gains 8 stacks of Charge (max 8 stacks).",
-        "1": "When <ct color=#FFFFFF>Fire Suppression</ct> is triggered, 1 stack of Charge is consumed, causing the current move to ignore 25% of the target's <ct color=#FF5521>Fire RES</ct>."
+        "1": "When <ct color=#FFFFFF>Fire Suppression</ct> is triggered, 1 stack of Charge is consumed, causing the current move to ignore 25% of the target's <ct color=#FF5521>Fire DMG RES</ct>."
       },
       "flavor": "The flames of the sword distorted the air with their heat. Her movements grew ever more impassioned, as if that heat seeped into her spirit with every breath, igniting her thoughts."
     }

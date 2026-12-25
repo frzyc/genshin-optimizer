@@ -21,6 +21,7 @@ export const allCharacterKeys = [
   'Hugo',
   'Jane',
   'JuFufu',
+  'Kafka',
   'Koleda',
   'Lighter',
   'Lucia',
@@ -42,6 +43,7 @@ export const allCharacterKeys = [
   'Qingyi',
   'Remielle',
   'Rina',
+  'Robin',
   'Roxy',
   'Seed',
   'Seth',
@@ -51,6 +53,7 @@ export const allCharacterKeys = [
   'Soldier11',
   'Soukaku',
   'StarlightBilly',
+  'Sunbringer',
   'Sunna',
   'Trigger',
   'Velina',
@@ -97,6 +100,7 @@ export const allFactionKeys = [
   'RoscaeliferExternalStrategyDepartment',
   'Phaethon',
   'CovenantOfDayat',
+  'UnknownRealm',
 ] as const
 export type FactionKey = (typeof allFactionKeys)[number]
 

@@ -1,0 +1,15 @@
+{
+  "rarity": "S",
+  "type": "anomaly",
+  "base_statkey": "atk",
+  "base_statvalue": 48,
+  "second_statkey": "enerRegen_",
+  "second_statvalue": 0.24,
+  "phase": [
+    { "params": [30, 30, 3, 3, 0.35, 0.15] },
+    { "params": [35, 30, 3, 3, 0.403, 0.17] },
+    { "params": [39, 30, 3, 3, 0.455, 0.2] },
+    { "params": [44, 30, 3, 3, 0.508, 0.22] },
+    { "params": [48, 30, 3, 3, 0.56, 0.24] }
+  ]
+}

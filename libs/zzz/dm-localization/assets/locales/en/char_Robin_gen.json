@@ -1,0 +1,356 @@
+{
+  "name": "Robin",
+  "fullName": "Robin",
+  "basic": {
+    "BasicAttackGentleNotes": {
+      "name": "Basic Attack: Gentle Notes",
+      "desc": {
+        "0": "Press <IconNormal /> to activate:",
+        "1": "Performs up to three attacks forward, dealing <ct color=#FE437E>Ether DMG</ct>."
+      },
+      "params": [
+        "1st-Hit ",
+        "2nd-Hit ",
+        "3rd-Hit "
+      ]
+    }
+  },
+  "dodge": {
+    "DodgeSwayToTheMusic": {
+      "name": "Dodge: Sway to the Music",
+      "desc": {
+        "0": "Press <IconEvade /> to activate:",
+        "1": "A quick dash dodge.",
+        "2": "Character is invulnerable while using this skill."
+      },
+      "params": []
+    },
+    "DashAttackMusicalFeatherstep": {
+      "name": "Dash Attack: Musical Featherstep",
+      "desc": {
+        "0": "Press <IconNormal /> during a dodge to activate:",
+        "1": "Attacks ahead, dealing <ct color=#FE437E>Ether DMG</ct>."
+      },
+      "params": [
+        " "
+      ]
+    },
+    "DodgeCounterTwinklingRhythm": {
+      "name": "Dodge Counter: Twinkling Rhythm",
+      "desc": {
+        "0": "Press <IconNormal /> during a <ct color=#FFFFFF>Perfect Dodge</ct> to activate:",
+        "1": "Attacks enemies ahead, dealing <ct color=#FE437E>Ether DMG</ct>.",
+        "2": "Character is invulnerable while using this skill."
+      },
+      "params": [
+        " "
+      ]
+    }
+  },
+  "special": {
+    "SpecialAttackAllVoicesSingWithMe": {
+      "name": "Special Attack: All Voices Sing With Me",
+      "desc": {
+        "0": "Press <IconSpecial /> to activate, or automatically activates while remaining on the field when Robin is switched out and is no longer the active Agent after using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid:",
+        "1": "Leaps high into the air before unleashing an energy blast around herself, dealing <ct color=#FE437E>Ether DMG</ct>.",
+        "2": "Manually activating this skill triggers the next character's <ct color=#FFFFFF>Quick Assist</ct>.",
+        "3": "If Robin is switched out and is no longer the active Agent after using this skill, or if the skill activates automatically, Robin enters the <tooltip ns=tooltips_gen baseKey18=1000051>Backstage Concerto</tooltip> state for 80s. Repeated triggers reset the duration. All squad members also gain <tooltip ns=tooltips_gen baseKey18=1000056>Harmonic Shield</tooltip> equal to 2% of Robin's Max initial HP for 15s.",
+        "4": "While Robin is in the Backstage Concerto state, she can only be actively switched in through Entry Skill: Moment of Starglow, Chain Attack: Booming Beat, Counter Assist: Neverending Harmony, or a Chain Parry. She exits the Backstage Concerto state upon switching in.",
+        "5": "While Backstage Concerto is active, all squad members gain the <tooltip ns=tooltips_gen baseKey18=1000054>Guardian Aria</tooltip> effect, increasing their DEF. When Robin's initial Max HP exceeds 16,000, every additional 1,000 HP increases DEF by <ct color=#2BAD00>{CAL:44+AvatarSkillLevel(1)*3,1,3}</ct>, up to a maximum of <ct color=#2BAD00>{CAL:440+AvatarSkillLevel(1)*30,1,2}</ct>. This effect persists for 15s after Robin exits the Backstage Concerto state. The DEF bonus reaches its maximum when Robin's Max initial HP reaches 26,000.",
+        "6": "Anti-Interrupt Level is increased, and DMG taken is reduced by 40% when this skill is activated manually.",
+        "7": "Character is invulnerable when this skill activates automatically."
+      },
+      "params": [
+        " ",
+        "Additional DEF ",
+        "Maximum Additional DEF "
+      ]
+    },
+    "SpecialAttackSongsInHarmony": {
+      "name": "Special Attack: Songs in Harmony",
+      "desc": {
+        "0": "While Robin is in the <tooltip ns=tooltips_gen baseKey18=1000051>Backstage Concerto</tooltip> state, this skill activates when an attack from another active character in the squad hits an enemy:",
+        "1": "Launches an attack forward, dealing <ct color=#FE437E>Ether DMG</ct>.",
+        "2": "Upon activation, gains 20 <tooltip ns=tooltips_gen baseKey18=1000052>Starglow</tooltip> and grants all squad members <tooltip ns=tooltips_gen baseKey18=1000056>Harmonic Shield</tooltip> equal to 4% of Robin's Max initial HP for 15s.",
+        "3": "Special Attack: Songs in Harmony is an Aftershock and can be triggered once every 10s.",
+        "4": "Character is invulnerable while using this skill."
+      },
+      "params": [
+        " "
+      ]
+    },
+    "EXSpecialAttackSeismicChorus": {
+      "name": "EX Special Attack: Seismic Chorus",
+      "desc": {
+        "0": "When using Special Attack: Songs in Harmony with at least 40 Energy, the skill is upgraded to <ct color=#FFFFFF>EX Special Attack: Seismic Chorus</ct>:",
+        "1": "Continuously consumes a total of 40 Energy to unleash a powerful sound wave forward, dealing massive <ct color=#FE437E>Ether DMG</ct>.",
+        "2": "Robin's heavy attack DMG is additionally increased based on <ct color=#2BAD00>{CAL:0.44+AvatarSkillLevel(1)*0.08,100,2}%</ct> of her Max HP.",
+        "3": "Upon activation, gains 20 <tooltip ns=tooltips_gen baseKey18=1000052>Starglow</tooltip> and grants all squad members <tooltip ns=tooltips_gen baseKey18=1000056>Harmonic Shield</tooltip> equal to 8% of Robin's Max initial HP for 15s.",
+        "4": "EX Special Attack: Seismic Chorus is an Aftershock.",
+        "5": "Character is invulnerable while using this skill."
+      },
+      "params": [
+        " ",
+        "Additional "
+      ]
+    }
+  },
+  "chain": {
+    "ChainAttackBoomingBeat": {
+      "name": "Chain Attack: Booming Beat",
+      "desc": {
+        "0": "When a <ct color=#FFFFFF>Chain Attack</ct> is triggered, select the character to activate:",
+        "1": "Fires a powerful sound wave forward, dealing massive <ct color=#FE437E>Ether DMG</ct>.",
+        "2": "After using this skill, the next character's <ct color=#FFFFFF>Quick Assist</ct> is triggered.",
+        "3": "After using this skill, if Robin is switched out and is no longer the active Agent, she automatically uses <ct color=#FFFFFF>Special Attack: All Voices Sing With Me</ct> and is invulnerable for the duration.",
+        "4": "Character is invulnerable while using this skill."
+      },
+      "params": [
+        " "
+      ]
+    },
+    "UltimateStellarConcerto": {
+      "name": "Ultimate: Stellar Concerto",
+      "desc": {
+        "0": "When Decibel Rating is at <ct color=#FFFFFF>Maximum</ct>, press <IconUltimateReady /> to activate:",
+        "1": "Unleashes a powerful energy blast, dealing massive <ct color=#FE437E>Ether DMG</ct>.",
+        "2": "Upon activation, gains 1 <tooltip ns=tooltips_gen baseKey18=1000053>Accent Beat</tooltip>, and all Armorer characters in the squad recover a fixed 20 Sharpness.",
+        "3": "After using this skill, the next character's <ct color=#FFFFFF>Quick Assist</ct> is triggered.",
+        "4": "After using this skill, if Robin is switched out and is no longer the active Agent, she automatically uses <ct color=#FFFFFF>Special Attack: All Voices Sing With Me</ct> and is invulnerable for the duration.",
+        "5": "Character is invulnerable while using this skill."
+      },
+      "params": [
+        " "
+      ]
+    }
+  },
+  "assist": {
+    "EntrySkillMomentOfStarglow": {
+      "name": "Entry Skill: Moment of Starglow",
+      "desc": {
+        "0": "When Robin has at least 120 <tooltip ns=tooltips_gen baseKey18=1000052>Starglow</tooltip>, hold <IconNormal /> or switch her onto the field during combat to consume 120 Starglow and activate:",
+        "1": "Unleashes a powerful energy blast against enemies ahead, dealing massive <ct color=#FE437E>Ether DMG</ct>.",
+        "2": "Activating this skill counts as using a Quick Assist.",
+        "3": "Upon activation, Robin exits the Backstage Concerto state and grants all squad members <ct color=#FFFFFF><tooltip ns=tooltips_gen baseKey18=1000056>Harmonic Shield</tooltip></ct> equal to 4% of her Max initial HP for 15s.",
+        "4": "After using this skill, the next character's <ct color=#FFFFFF>Quick Assist</ct> is triggered.",
+        "5": "After using this skill, if Robin is switched out and is no longer the active Agent, she automatically uses <ct color=#FFFFFF>Special Attack: All Voices Sing With Me</ct>.",
+        "6": "Character is invulnerable while using this skill."
+      },
+      "params": [
+        " "
+      ]
+    },
+    "QuickAssistLastMinuteEntrance": {
+      "name": "Quick Assist: Last-Minute Entrance",
+      "desc": {
+        "0": "When the active character is launched, press <IconSwitch /> to activate:",
+        "1": "Attack enemies in front, dealing <ct color=#FE437E>Ether DMG</ct>.",
+        "2": "Character is invulnerable while using this skill."
+      },
+      "params": [
+        " "
+      ]
+    },
+    "DefensiveAssistSoundwaveReverb": {
+      "name": "Defensive Assist: Soundwave Reverb",
+      "desc": {
+        "0": "When the on-field character is about to be attacked, press <IconSwitch /> to activate:",
+        "1": "Parries the enemy's attack, dealing massive Daze.",
+        "2": "This skill excels at parrying enemy attacks and reduces the consumption of <ct color=#FFFFFF>Assist Points</ct> when the character is under intense attacks.",
+        "3": "Character is invulnerable while using this skill."
+      },
+      "params": [
+        "Light Defensive ",
+        "Heavy Defensive ",
+        "Chain Defensive "
+      ]
+    },
+    "AssistFollowUpShiningAid": {
+      "name": "Assist Follow-Up: Shining Aid",
+      "desc": {
+        "0": "Press <IconNormal /> after a <ct color=#FFFFFF>Defensive Assist</ct> to activate:",
+        "1": "Attacks enemies ahead, dealing <ct color=#FE437E>Ether DMG</ct>.",
+        "2": "Triggers the next character's <ct color=#FFFFFF>Quick Assist</ct> upon activation.",
+        "3": "After using this skill, if Robin is switched out and is no longer the active Agent, she automatically uses <ct color=#FFFFFF>Special Attack: All Voices Sing With Me</ct> and is invulnerable for the duration.",
+        "4": "Character is invulnerable while using this skill."
+      },
+      "params": [
+        " "
+      ]
+    },
+    "CounterAssistNeverendingHarmony": {
+      "name": "Counter Assist: Neverending Harmony",
+      "desc": {
+        "0": "When Robin or the on-field character is about to be hit by certain enemies' Control Skills, press <IconSwitch /> to activate:",
+        "1": "Engages the enemy in a power struggle. Win the struggle to neutralize the enemy's Control Skill and deal <ct color=#FE437E>Ether DMG</ct>.",
+        "2": "When pressing <IconSwitch /> to switch to the next character, Robin has a lower priority for triggering a Counter Assist.",
+        "3": "Grants 1 <tooltip ns=tooltips_gen baseKey18=1000053>Accent Beat</tooltip> upon activation.",
+        "4": "Character is invulnerable while using this skill."
+      },
+      "params": [
+        " "
+      ]
+    },
+    "AssistFollowUpPerfectRhythm": {
+      "name": "Assist Follow-Up: Perfect Rhythm",
+      "desc": {
+        "0": "Activates when another squad member uses a <ct color=#FFFFFF>Counter Assist</ct> and successfully counters an enemy's Control Skill:",
+        "1": "Fires a powerful sound wave forward, dealing <ct color=#FE437E>Ether DMG</ct>.",
+        "2": "Character is invulnerable while using this skill.",
+        "3": "Assist Follow-Up: Perfect Rhythm is an Aftershock."
+      },
+      "params": [
+        " "
+      ]
+    }
+  },
+  "core": {
+    "name": "Core Passive: Polyphonic Resonance",
+    "desc": [
+      {
+        "0": "When Robin uses certain skills, she grants all squad members varying amounts of <tooltip ns=tooltips_gen baseKey18=1000056>Harmonic Shield</tooltip> based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.",
+        "1": "Whenever a squad member gains Harmonic Shield, they enter the <tooltip ns=tooltips_gen baseKey18=1000055>Rousing Aria</tooltip> state, increasing their DMG by <ct color=#2BAD00>10%</ct> for 20s. Repeated triggers reset the duration.",
+        "2": "Using Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the <tooltip ns=tooltips_gen baseKey18=1000051>Backstage Concerto</tooltip> state for 80s, during which she cannot be actively switched in through normal character switching.",
+        "3": "While in Backstage Concerto, all squad members gain the <tooltip ns=tooltips_gen baseKey18=1000054>Guardian Aria</tooltip> effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains <tooltip ns=tooltips_gen baseKey18=1000052>Starglow</tooltip>. Up to 160 points of Starglow can be held.",
+        "4": "When Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.",
+        "5": "Using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 <tooltip ns=tooltips_gen baseKey18=1000053>Accent Beat</tooltip>. A maximum of 1 Accent Beat can be held.",
+        "6": "When entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.",
+        "7": "After using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.",
+        "8": "After using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.",
+        "9": "When this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing <IconSwitch /> to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a <ct color=#FFFFFF>Counter Assist</ct> and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.",
+        "10": "Each time any squad member triggers Maim, Robin restores a fixed 15 Energy."
+      },
+      {
+        "0": "When Robin uses certain skills, she grants all squad members varying amounts of <tooltip ns=tooltips_gen baseKey18=1000056>Harmonic Shield</tooltip> based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.",
+        "1": "Whenever a squad member gains Harmonic Shield, they enter the <tooltip ns=tooltips_gen baseKey18=1000055>Rousing Aria</tooltip> state, increasing their DMG by <ct color=#2BAD00>11.7%</ct> for 20s. Repeated triggers reset the duration.",
+        "2": "Using Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the <tooltip ns=tooltips_gen baseKey18=1000051>Backstage Concerto</tooltip> state for 80s, during which she cannot be actively switched in through normal character switching.",
+        "3": "While in Backstage Concerto, all squad members gain the <tooltip ns=tooltips_gen baseKey18=1000054>Guardian Aria</tooltip> effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains <tooltip ns=tooltips_gen baseKey18=1000052>Starglow</tooltip>. Up to 160 points of Starglow can be held.",
+        "4": "When Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.",
+        "5": "Using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 <tooltip ns=tooltips_gen baseKey18=1000053>Accent Beat</tooltip>. A maximum of 1 Accent Beat can be held.",
+        "6": "When entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.",
+        "7": "After using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.",
+        "8": "After using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.",
+        "9": "When this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing <IconSwitch /> to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a <ct color=#FFFFFF>Counter Assist</ct> and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.",
+        "10": "Each time any squad member triggers Maim, Robin restores a fixed 15 Energy."
+      },
+      {
+        "0": "When Robin uses certain skills, she grants all squad members varying amounts of <tooltip ns=tooltips_gen baseKey18=1000056>Harmonic Shield</tooltip> based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.",
+        "1": "Whenever a squad member gains Harmonic Shield, they enter the <tooltip ns=tooltips_gen baseKey18=1000055>Rousing Aria</tooltip> state, increasing their DMG by <ct color=#2BAD00>13.3%</ct> for 20s. Repeated triggers reset the duration.",
+        "2": "Using Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the <tooltip ns=tooltips_gen baseKey18=1000051>Backstage Concerto</tooltip> state for 80s, during which she cannot be actively switched in through normal character switching.",
+        "3": "While in Backstage Concerto, all squad members gain the <tooltip ns=tooltips_gen baseKey18=1000054>Guardian Aria</tooltip> effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains <tooltip ns=tooltips_gen baseKey18=1000052>Starglow</tooltip>. Up to 160 points of Starglow can be held.",
+        "4": "When Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.",
+        "5": "Using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 <tooltip ns=tooltips_gen baseKey18=1000053>Accent Beat</tooltip>. A maximum of 1 Accent Beat can be held.",
+        "6": "When entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.",
+        "7": "After using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.",
+        "8": "After using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.",
+        "9": "When this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing <IconSwitch /> to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a <ct color=#FFFFFF>Counter Assist</ct> and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.",
+        "10": "Each time any squad member triggers Maim, Robin restores a fixed 15 Energy."
+      },
+      {
+        "0": "When Robin uses certain skills, she grants all squad members varying amounts of <tooltip ns=tooltips_gen baseKey18=1000056>Harmonic Shield</tooltip> based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.",
+        "1": "Whenever a squad member gains Harmonic Shield, they enter the <tooltip ns=tooltips_gen baseKey18=1000055>Rousing Aria</tooltip> state, increasing their DMG by <ct color=#2BAD00>15%</ct> for 20s. Repeated triggers reset the duration.",
+        "2": "Using Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the <tooltip ns=tooltips_gen baseKey18=1000051>Backstage Concerto</tooltip> state for 80s, during which she cannot be actively switched in through normal character switching.",
+        "3": "While in Backstage Concerto, all squad members gain the <tooltip ns=tooltips_gen baseKey18=1000054>Guardian Aria</tooltip> effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains <tooltip ns=tooltips_gen baseKey18=1000052>Starglow</tooltip>. Up to 160 points of Starglow can be held.",
+        "4": "When Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.",
+        "5": "Using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 <tooltip ns=tooltips_gen baseKey18=1000053>Accent Beat</tooltip>. A maximum of 1 Accent Beat can be held.",
+        "6": "When entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.",
+        "7": "After using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.",
+        "8": "After using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.",
+        "9": "When this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing <IconSwitch /> to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a <ct color=#FFFFFF>Counter Assist</ct> and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.",
+        "10": "Each time any squad member triggers Maim, Robin restores a fixed 15 Energy."
+      },
+      {
+        "0": "When Robin uses certain skills, she grants all squad members varying amounts of <tooltip ns=tooltips_gen baseKey18=1000056>Harmonic Shield</tooltip> based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.",
+        "1": "Whenever a squad member gains Harmonic Shield, they enter the <tooltip ns=tooltips_gen baseKey18=1000055>Rousing Aria</tooltip> state, increasing their DMG by <ct color=#2BAD00>16.7%</ct> for 20s. Repeated triggers reset the duration.",
+        "2": "Using Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the <tooltip ns=tooltips_gen baseKey18=1000051>Backstage Concerto</tooltip> state for 80s, during which she cannot be actively switched in through normal character switching.",
+        "3": "While in Backstage Concerto, all squad members gain the <tooltip ns=tooltips_gen baseKey18=1000054>Guardian Aria</tooltip> effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains <tooltip ns=tooltips_gen baseKey18=1000052>Starglow</tooltip>. Up to 160 points of Starglow can be held.",
+        "4": "When Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.",
+        "5": "Using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 <tooltip ns=tooltips_gen baseKey18=1000053>Accent Beat</tooltip>. A maximum of 1 Accent Beat can be held.",
+        "6": "When entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.",
+        "7": "After using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.",
+        "8": "After using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.",
+        "9": "When this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing <IconSwitch /> to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a <ct color=#FFFFFF>Counter Assist</ct> and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.",
+        "10": "Each time any squad member triggers Maim, Robin restores a fixed 15 Energy."
+      },
+      {
+        "0": "When Robin uses certain skills, she grants all squad members varying amounts of <tooltip ns=tooltips_gen baseKey18=1000056>Harmonic Shield</tooltip> based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.",
+        "1": "Whenever a squad member gains Harmonic Shield, they enter the <tooltip ns=tooltips_gen baseKey18=1000055>Rousing Aria</tooltip> state, increasing their DMG by <ct color=#2BAD00>18.3%</ct> for 20s. Repeated triggers reset the duration.",
+        "2": "Using Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the <tooltip ns=tooltips_gen baseKey18=1000051>Backstage Concerto</tooltip> state for 80s, during which she cannot be actively switched in through normal character switching.",
+        "3": "While in Backstage Concerto, all squad members gain the <tooltip ns=tooltips_gen baseKey18=1000054>Guardian Aria</tooltip> effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains <tooltip ns=tooltips_gen baseKey18=1000052>Starglow</tooltip>. Up to 160 points of Starglow can be held.",
+        "4": "When Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.",
+        "5": "Using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 <tooltip ns=tooltips_gen baseKey18=1000053>Accent Beat</tooltip>. A maximum of 1 Accent Beat can be held.",
+        "6": "When entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.",
+        "7": "After using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.",
+        "8": "After using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.",
+        "9": "When this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing <IconSwitch /> to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a <ct color=#FFFFFF>Counter Assist</ct> and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.",
+        "10": "Each time any squad member triggers Maim, Robin restores a fixed 15 Energy."
+      },
+      {
+        "0": "When Robin uses certain skills, she grants all squad members varying amounts of <tooltip ns=tooltips_gen baseKey18=1000056>Harmonic Shield</tooltip> based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.",
+        "1": "Whenever a squad member gains Harmonic Shield, they enter the <tooltip ns=tooltips_gen baseKey18=1000055>Rousing Aria</tooltip> state, increasing their DMG by <ct color=#2BAD00>20%</ct> for 20s. Repeated triggers reset the duration.",
+        "2": "Using Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the <tooltip ns=tooltips_gen baseKey18=1000051>Backstage Concerto</tooltip> state for 80s, during which she cannot be actively switched in through normal character switching.",
+        "3": "While in Backstage Concerto, all squad members gain the <tooltip ns=tooltips_gen baseKey18=1000054>Guardian Aria</tooltip> effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains <tooltip ns=tooltips_gen baseKey18=1000052>Starglow</tooltip>. Up to 160 points of Starglow can be held.",
+        "4": "When Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.",
+        "5": "Using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 <tooltip ns=tooltips_gen baseKey18=1000053>Accent Beat</tooltip>. A maximum of 1 Accent Beat can be held.",
+        "6": "When entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.",
+        "7": "After using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.",
+        "8": "After using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.",
+        "9": "When this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing <IconSwitch /> to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a <ct color=#FFFFFF>Counter Assist</ct> and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.",
+        "10": "Each time any squad member triggers Maim, Robin restores a fixed 15 Energy."
+      }
+    ]
+  },
+  "ability": {
+    "name": "Additional Ability: Rhythmic Resonance",
+    "desc": {
+      "0": "When another character in your squad is an Armorer or Stun character:",
+      "1": "Upon entering the battlefield, gain 3,000 Decibels. In Investigation Zone Mode, this effect can trigger once every 600s.",
+      "2": "All Stun characters in the squad gain 80 ATK. This bonus increases by 12 for each of Robin's levels, up to a maximum increase of 800 ATK."
+    }
+  },
+  "mindscapes": {
+    "1": {
+      "name": "Life Is Like a Song",
+      "desc": "When Robin uses <ct color=#FFFFFF>Entry Skill: Moment of Starglow</ct>, she gains 2 stacks of <ct color=#FFFFFF>Harmonic Protection</ct>, stacking up to 2 times. When granting <ct color=#FFFFFF><tooltip ns=tooltips_gen baseKey18=1000056>Harmonic Shield</tooltip></ct>, if Robin has <ct color=#FFFFFF>Harmonic Protection</ct>, she consumes 1 stack of <ct color=#FFFFFF>Harmonic Protection</ct> to grant all squad members a special <ct color=#FFFFFF>Harmonic Shield</ct>. The special <ct color=#FFFFFF>Harmonic Shield</ct> blocks one instance of DMG exceeding the current Shield amount before being removed. Upon entering the battlefield, Robin gains 2 stacks of <ct color=#FFFFFF>Harmonic Protection</ct>. In Investigation Zone Mode, this effect can trigger once every 180s. Whenever <ct color=#FFFFFF><tooltip ns=tooltips_gen baseKey18=1000053>Accent Beat</tooltip></ct> is consumed, DMG dealt by all squad members ignores 20% of the target's DEF for 80s. Repeated triggers reset the duration.",
+      "flavor": {
+        "0": "Her life is like a beautiful ballad, filled with twists and turns.",
+        "1": "It begins with a somewhat somber prelude tinged with bitterness, followed by a graceful, lively melody, and an interlude rich with hidden undercurrents and unspoken meaning. And after every rise and fall, every moment of reflection and quiet anticipation, a glorious finale awaits."
+      }
+    },
+    "2": {
+      "name": "Talent and Dedication",
+      "desc": "When Robin uses an <ct color=#FFFFFF>Aftershock</ct>, DMG dealt by all squad members ignores 15% of the enemy's All-Attribute DMG RES for 20s. Repeated triggers reset the duration.",
+      "flavor": {
+        "0": "Talent is a gift we're born with, but it isn't everything we need to succeed. When an interest grows into a passion, and that passion becomes a career that carries real responsibility, dedication is no longer a choice. It's the only way forward.",
+        "1": "Proper vocal training, learning instruments, writing lyrics and composing music, refining one's poise and stage presence... Every skill demands an immense investment of time and effort. Behind the scenes, the dedication she quietly pours into her craft and the hardships she endures far exceed anything the public could imagine."
+      }
+    },
+    "3": {
+      "name": "Why Do We Sing?",
+      "desc": "<ct color=#FFFFFF>Basic Attack</ct>, <ct color=#FFFFFF>Dodge</ct>, <ct color=#FFFFFF>Assist</ct>, <ct color=#FFFFFF>Special Attack</ct>, and <ct color=#FFFFFF>Chain Attack</ct> Lv. +2",
+      "flavor": "Reaching the pinnacle of her career seemed like the perfect reward for all her years of hard work. Yet with success came a brief period of uncertainty. Through continued reflection and soul-searching, she rediscovered why she had started singing in the first place: not just to express her own feelings, but to share hope and warmth through her music, touching and inspiring even more hearts."
+    },
+    "4": {
+      "name": "Onstage and Backstage",
+      "desc": "Robin's DMG increases by 10%. When using <ct color=#FFFFFF>Special Attack: Songs in Harmony</ct>, if the skill upgrade is not triggered, it is instead upgraded to <ct color=#FFFFFF>EX Special Attack: Seismic Chorus</ct> at no Energy cost. This effect can trigger once every 60s.",
+      "flavor": {
+        "0": "Over time, her understanding of her own role has quietly begun to evolve.",
+        "1": "In the past, she expressed her feelings through her performances and music, becoming a dazzling star in the spotlight. But now, she's no longer content with simply touching hearts from the stage. She's begun stepping behind the scenes, turning the passion and responsibility she feels into meaningful action."
+      }
+    },
+    "5": {
+      "name": "The Song Ends, but We Remain",
+      "desc": "<ct color=#FFFFFF>Basic Attack</ct>, <ct color=#FFFFFF>Dodge</ct>, <ct color=#FFFFFF>Assist</ct>, <ct color=#FFFFFF>Special Attack</ct>, and <ct color=#FFFFFF>Chain Attack</ct> Lv. +2",
+      "flavor": {
+        "0": "Every song must eventually come to an end, but a truly moving melody never fades with its final note.",
+        "1": "The curtain may fall on the stage, but the story goes on. The songs once sung, the paths once traveled, and the cherished memories shared with countless others will all become echoes that never fade with time."
+      }
+    },
+    "6": {
+      "name": "The Sky Is Where Birds Belong",
+      "desc": "<ct color=#FFFFFF>EX Special Attack: Seismic Chorus</ct> is guaranteed to CRIT. The additional heavy attack DMG bonus based on Max HP for <ct color=#FFFFFF>EX Special Attack: Seismic Chorus</ct> increases to 200% of its original value. Sharp DMG dealt by all squad members with <ct color=#FFFFFF><tooltip ns=tooltips_gen baseKey18=1000054>Guardian Aria</tooltip></ct> increases by 15%.",
+      "flavor": "The sky is where birds belong, but that doesn't mean their journey ends there. May she always have the courage to look up at the sky and the freedom to soar toward distant horizons. She needn't confine herself to any single identity. All she has to do is follow the melody in her heart and explore the wider world."
+    }
+  },
+  "potential": {}
+}

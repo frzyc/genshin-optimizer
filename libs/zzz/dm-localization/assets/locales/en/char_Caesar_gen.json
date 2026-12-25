@@ -193,6 +193,18 @@
       "params": [
         " "
       ]
+    },
+    "CounterAssistBastionSuppression": {
+      "name": "Counter Assist: Bastion Suppression",
+      "desc": {
+        "0": "When Caesar or the on-field character is about to be hit by certain enemies' Control Skills, press <IconSwitch /> to activate:",
+        "1": "Engages the enemy in a power struggle. Win the struggle to neutralize the enemy's Control Skill and deal <ct color=#F0D12B>Physical DMG</ct>.",
+        "2": "Character is invulnerable while using this skill.",
+        "3": "After using this skill, press <IconNormal /> to immediately launch <ct color=#FFFFFF>Assist Follow-Up: Aiding Blade</ct>."
+      },
+      "params": [
+        " "
+      ]
     }
   },
   "core": {
@@ -245,7 +257,7 @@
   "mindscapes": {
     "1": {
       "name": "Spearhead Advance",
-      "desc": "When Caesar becomes the active character in combat, she instantly buffs all squad members with a <ct color=#FFFFFF>Radiant Aegis</ct> shield. This effect can trigger once every 300s. While <ct color=#FFFFFF>Radiant Aegis</ct> is active, enemies within a 5m radius of the shield bearer suffer a 15% All-Attribute RES reduction.",
+      "desc": "When Caesar becomes the active character in combat, she instantly buffs all squad members with a <ct color=#FFFFFF>Radiant Aegis</ct> shield. This effect can trigger once every 300s. While <ct color=#FFFFFF>Radiant Aegis</ct> is active, enemies within a 5m radius of the shield bearer suffer a 15% All-Attribute DMG RES reduction.",
       "flavor": {
         "0": "\"Big Daddy taught me that this is when you form a spearheaded formation with overwhelming force and strike at the enemy's weakest point—\"",
         "1": "\"And I'll be leading the charge, of course!\""

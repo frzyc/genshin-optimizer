@@ -24,7 +24,8 @@ const sheet = registerDisc(
   // Conditional buffs
   registerBuff(
     'set4_cond_chain_or_ult',
-    teamBuff.combat.common_dmg_.add(
+    teamBuff.combat.common_dmg_.addOnce(
+      key,
       cmpGE(discCount, 4, chain_or_ult.ifOn(percent(0.15)))
     ),
     showCond4Set

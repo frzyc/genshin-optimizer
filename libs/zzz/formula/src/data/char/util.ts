@@ -477,13 +477,22 @@ export function entriesForChar(data_gen: CharacterDatum): TagMapNodeEntries {
           },
           prod(percent(1.5), own.final.sheerForce)
         )
-      : customDmg(
-          'standardDmgInst',
-          {
-            attribute: data_gen.attribute,
-          },
-          prod(percent(1.5), own.final.atk)
-        )),
+      : data_gen.specialty === 'armorer'
+        ? customSharpDmg(
+            'sharpDmgInst',
+            {
+              attribute: data_gen.attribute,
+              damageType1: 'sharp',
+            },
+            prod(percent(1.5), own.final.def)
+          )
+        : customDmg(
+            'standardDmgInst',
+            {
+              attribute: data_gen.attribute,
+            },
+            prod(percent(1.5), own.final.atk)
+          )),
     // Anomaly DMG
     ...(data_gen.attribute !== 'lumiflux'
       ? customAnomalyDmg(

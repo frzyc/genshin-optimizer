@@ -23,7 +23,8 @@ const sheet = registerWengine(
   // Conditional buffs
   registerBuff(
     'atk_',
-    teamBuff.combat.atk_.add(
+    teamBuff.combat.atk_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         prod(allyHitsEnemy, subscript(phase, dm.atk_))

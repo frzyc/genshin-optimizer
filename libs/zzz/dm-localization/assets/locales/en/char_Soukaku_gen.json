@@ -232,7 +232,7 @@
     },
     "4": {
       "name": "Hypothermia",
-      "desc": "If an enemy is hit by <ct color=#FFFFFF>Fly the Flag</ct>, the target's <ct color=#98EFF0>Ice RES</ct> is reduced by 10% for 8s.",
+      "desc": "If an enemy is hit by <ct color=#FFFFFF>Fly the Flag</ct>, the target's <ct color=#98EFF0>Ice DMG RES</ct> is reduced by 10% for 8s.",
       "flavor": "The custom-made weapon Oni Banner features a powerful built-in cooling system. Its Ether-infused catalyst generates cold air, dealing significant DMG to enemies it hits."
     },
     "5": {

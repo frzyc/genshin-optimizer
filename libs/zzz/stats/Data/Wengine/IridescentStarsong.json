@@ -1,0 +1,15 @@
+{
+  "rarity": "S",
+  "type": "defense",
+  "base_statkey": "atk",
+  "base_statvalue": 48,
+  "second_statkey": "hp_",
+  "second_statvalue": 0.12,
+  "phase": [
+    { "params": [0.15, 0.15, 20, 30, 0.085, 20, 2] },
+    { "params": [0.173, 0.173, 20, 30, 0.098, 20, 2] },
+    { "params": [0.195, 0.195, 20, 30, 0.11, 20, 2] },
+    { "params": [0.218, 0.218, 20, 30, 0.123, 20, 2] },
+    { "params": [0.24, 0.24, 20, 30, 0.136, 20, 2] }
+  ]
+}

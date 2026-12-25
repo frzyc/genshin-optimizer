@@ -28,6 +28,10 @@ const dm = {
       data_gen.skillParams['special']['SpecialAttackSongOfSilverWings'],
     EXSpecialAttackVioletRequiem:
       data_gen.skillParams['special']['EXSpecialAttackVioletRequiem'],
+    EXSpecialAttackFlutteringFrockPlunge:
+      data_gen.skillParams['special']['EXSpecialAttackFlutteringFrockPlunge'],
+    EXSpecialAttackNoblewomanTwirl:
+      data_gen.skillParams['special']['EXSpecialAttackNoblewomanTwirl'],
   },
   chain: {
     ChainAttackChorusOfCelestialWings:
@@ -59,6 +63,15 @@ const dm = {
     guard_feathers_consumed: data_gen.abilityParams[0],
     cooldown: data_gen.abilityParams[1],
     ether_anom_dmg_: data_gen.abilityParams[2],
+  },
+  potential: {
+    basic_anomBuildup_: data_gen.potentialParams[0],
+    common_dmg_: data_gen.potentialParams[1][2],
+    anomMas: data_gen.potentialParams[2],
+    maxStacks: data_gen.potentialParams[3][2],
+    duration: data_gen.potentialParams[4][2],
+    abloom_anom_mv_mult_: data_gen.potentialParams[5],
+    disorder_buff_: data_gen.potentialParams[6][2],
   },
   m1: {
     guard_feathers_consumed: data_gen.mindscapeParams[0][0],

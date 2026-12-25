@@ -6,6 +6,7 @@ export type DiscSlotKey = (typeof allDiscSlotKeys)[number]
 // Copied from libs\zzz\dm\src\dm\disc\discKeys.json
 export const allDiscSetKeys = [
   'AstralVoice',
+  'BloodwingNocturne',
   'BranchBladeSong',
   'BunnyInWonderland',
   'ChaosJazz',
@@ -17,6 +18,7 @@ export const allDiscSetKeys = [
   'HormonePunk',
   'InfernoMetal',
   'KingOfTheSummit',
+  'MonumentOfTheStar',
   'MoonlightLullaby',
   'NotesFromTheChained',
   'PhaethonsMelody',
@@ -184,6 +186,7 @@ export const disc2pEffect: Record<
   Partial<Record<PandoStatKey, number>>
 > = {
   AstralVoice: { atk_: 0.1 },
+  BloodwingNocturne: { enerRegen_: 0.2 },
   BranchBladeSong: { crit_dmg_: 0.16 },
   BunnyInWonderland: { hp_: 0.1 },
   ChaosJazz: { anomProf: 30 },
@@ -194,6 +197,7 @@ export const disc2pEffect: Record<
   HormonePunk: { atk_: 0.1 },
   InfernoMetal: { fire_dmg_: 0.1 },
   KingOfTheSummit: { dazeInc_: 0.06 },
+  MonumentOfTheStar: { def_: 0.16 },
   MoonlightLullaby: { enerRegen_: 0.2 },
   NotesFromTheChained: { ice_dmg_: 0.1 },
   PhaethonsMelody: { anomMas_: 0.08 },
@@ -247,4 +251,6 @@ export const discSetNames: Record<DiscSetKey, string> = {
   TheSkyAblaze: 'The Sky Ablaze',
   FeatheredFate: 'Feathered Fate',
   ThornedRose: 'Thorned Rose',
+  BloodwingNocturne: 'Bloodwing Nocturne',
+  MonumentOfTheStar: 'Monument of the Star',
 }

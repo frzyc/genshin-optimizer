@@ -320,7 +320,7 @@
     },
     "2": {
       "name": "Crown of Inherited Flame",
-      "desc": "The maximum duration of Crimson Inscription is extended by 2s. While Claret is in the Crimson Inscription state, or while using a Chain Attack, Ultimate, Counter Assist, or Assist Follow-Up, attacks ignore 18% of the target's <ct color=#2EB6FF>Electric RES</ct>.",
+      "desc": "The maximum duration of Crimson Inscription is extended by 2s. While Claret is in the Crimson Inscription state, or while using a Chain Attack, Ultimate, Counter Assist, or Assist Follow-Up, attacks ignore 18% of the target's <ct color=#2EB6FF>Electric DMG RES</ct>.",
       "flavor": {
         "0": "The prodigy chosen by her bloodline steps into the great hall, radiant light spilling across her face.",
         "1": "Without a word, she accepts the crown and scepter, then turns and heads for the next forging ground."

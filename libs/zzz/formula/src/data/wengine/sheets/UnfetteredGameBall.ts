@@ -1,7 +1,7 @@
 import { subscript } from '@genshin-optimizer/pando/engine'
 import type { WengineKey } from '@genshin-optimizer/zzz/consts'
 import { mappedStats } from '@genshin-optimizer/zzz/stats'
-import { allBoolConditionals, own, ownBuff, registerBuff } from '../../util'
+import { allBoolConditionals, own, registerBuff, teamBuff } from '../../util'
 import {
   cmpSpecialtyAndEquipped,
   entriesForWengine,
@@ -23,7 +23,8 @@ const sheet = registerWengine(
   // Conditional buffs
   registerBuff(
     'cond_crit_',
-    ownBuff.combat.crit_.add(
+    teamBuff.combat.crit_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         anomaly_counter.ifOn(subscript(phase, dm.crit_))

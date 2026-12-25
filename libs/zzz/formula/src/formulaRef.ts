@@ -28,7 +28,11 @@ export function isFormulaSheet(
   return !!sheet && formulaSheetSet.has(sheet)
 }
 
-export const genericDmgInstNames = ['standardDmgInst', 'sheerDmgInst'] as const
+export const genericDmgInstNames = [
+  'standardDmgInst',
+  'sheerDmgInst',
+  'sharpDmgInst',
+] as const
 export type GenericDmgInstName = (typeof genericDmgInstNames)[number]
 
 export function isGenericDmgInstName(

@@ -1,0 +1,603 @@
+{
+  "id": "1601",
+  "rarity": "S",
+  "attribute": "fire",
+  "specialty": "armorer",
+  "faction": "RoscaeliferExternalStrategyDepartment",
+  "stats": {
+    "atk_base": 101,
+    "atk_growth": 5.8479,
+    "def_base": 35,
+    "def_growth": 4.8155,
+    "hp_base": 461,
+    "hp_growth": 62.5913,
+    "anomMas": 78,
+    "anomProf": 77,
+    "impact": 93,
+    "enerRegen": 0
+  },
+  "promotionStats": [
+    { "hp": 0, "atk": 0, "def": 0 },
+    { "hp": 317, "atk": 36, "def": 24 },
+    { "hp": 633, "atk": 72, "def": 49 },
+    { "hp": 950, "atk": 108, "def": 73 },
+    { "hp": 1266, "atk": 144, "def": 97 },
+    { "hp": 1583, "atk": 180, "def": 122 }
+  ],
+  "coreStats": [
+    { "crit_": 0.048 },
+    { "crit_": 0.096 },
+    { "crit_": 0.144 },
+    { "crit_": 0.192 },
+    { "crit_": 0.24 },
+    { "crit_": 0.288 }
+  ],
+  "skillParams": {
+    "basic": {
+      "BasicAttackThornbreak": [
+        {
+          "DamagePercentage": 0.831,
+          "DamagePercentageGrowth": 0.076,
+          "StunRatio": 0.564,
+          "StunRatioGrowth": 0.026,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 2024,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 70
+        },
+        {
+          "DamagePercentage": 0.95,
+          "DamagePercentageGrowth": 0.087,
+          "StunRatio": 0.645,
+          "StunRatioGrowth": 0.03,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 2310,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 79.99
+        },
+        {
+          "DamagePercentage": 1.702,
+          "DamagePercentageGrowth": 0.155,
+          "StunRatio": 1.155,
+          "StunRatioGrowth": 0.053,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 4141.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 143.36
+        },
+        {
+          "DamagePercentage": 3.106,
+          "DamagePercentageGrowth": 0.283,
+          "StunRatio": 2.108,
+          "StunRatioGrowth": 0.096,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 7557,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 261.63
+        },
+        {
+          "DamagePercentage": 0.805,
+          "DamagePercentageGrowth": 0.074,
+          "StunRatio": 0,
+          "StunRatioGrowth": 0,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 0,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 0
+        }
+      ],
+      "BasicAttackFlagbearer": [
+        {
+          "DamagePercentage": 0.535,
+          "DamagePercentageGrowth": 0.049,
+          "StunRatio": 0.363,
+          "StunRatioGrowth": 0.017,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 1300.75,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 45.03
+        },
+        {
+          "DamagePercentage": 0.97,
+          "DamagePercentageGrowth": 0.089,
+          "StunRatio": 0.658,
+          "StunRatioGrowth": 0.03,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 2359.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 81.69
+        },
+        {
+          "DamagePercentage": 1.247,
+          "DamagePercentageGrowth": 0.114,
+          "StunRatio": 0.846,
+          "StunRatioGrowth": 0.039,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 3033.25,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 105
+        },
+        {
+          "DamagePercentage": 1.623,
+          "DamagePercentageGrowth": 0.148,
+          "StunRatio": 1.101,
+          "StunRatioGrowth": 0.051,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 3946.25,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 136.66
+        },
+        {
+          "DamagePercentage": 0.805,
+          "DamagePercentageGrowth": 0.074,
+          "StunRatio": 0,
+          "StunRatioGrowth": 0,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 0,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 0
+        }
+      ],
+      "BasicAttackFlagbearerGatheringBlades": [
+        {
+          "DamagePercentage": 9.806,
+          "DamagePercentageGrowth": 0.892,
+          "StunRatio": 3.814,
+          "StunRatioGrowth": 0.174,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 3946.25,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 136.66
+        }
+      ],
+      "BasicAttackHurledLight": [
+        {
+          "DamagePercentage": 0.825,
+          "DamagePercentageGrowth": 0.075,
+          "StunRatio": 0.789,
+          "StunRatioGrowth": 0.036,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 2070.75,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 71.66
+        }
+      ]
+    },
+    "dodge": {
+      "DodgePhaseCollapse": [],
+      "DashAttackVoidCleave": [
+        {
+          "DamagePercentage": 0.345,
+          "DamagePercentageGrowth": 0.032,
+          "StunRatio": 0.33,
+          "StunRatioGrowth": 0.015,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 866.25,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 29.98
+        }
+      ],
+      "DodgeCounterRisingEmbers": [
+        {
+          "DamagePercentage": 3.717,
+          "DamagePercentageGrowth": 0.338,
+          "StunRatio": 2.989,
+          "StunRatioGrowth": 0.136,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 4958.25,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 171.7
+        }
+      ],
+      "DodgeSpatialReconstruction": [],
+      "DashAttackRealityReversal": [
+        {
+          "DamagePercentage": 0.365,
+          "DamagePercentageGrowth": 0.034,
+          "StunRatio": 0.349,
+          "StunRatioGrowth": 0.016,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 915.75,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 31.68
+        }
+      ],
+      "DodgeExpedition": [],
+      "DashAttackExpeditionShadowrealmAssault": [
+        {
+          "DamagePercentage": 1.303,
+          "DamagePercentageGrowth": 0.119,
+          "StunRatio": 1.247,
+          "StunRatioGrowth": 0.057,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 3272.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 113.3
+        }
+      ],
+      "DodgeCounterFrostflameEdge": [
+        {
+          "DamagePercentage": 3.393,
+          "DamagePercentageGrowth": 0.309,
+          "StunRatio": 2.75,
+          "StunRatioGrowth": 0.125,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 4331.25,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 150
+        }
+      ],
+      "SwitchControlUnitedAsOne": []
+    },
+    "special": {
+      "SpecialAttackNightburn": [
+        {
+          "DamagePercentage": 0.547,
+          "DamagePercentageGrowth": 0.05,
+          "StunRatio": 0.523,
+          "StunRatioGrowth": 0.024,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 1372.25,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 47.5
+        }
+      ],
+      "EXSpecialAttackNightburnDawnrise": [
+        {
+          "DamagePercentage": 7.019,
+          "DamagePercentageGrowth": 0.639,
+          "StunRatio": 4.311,
+          "StunRatioGrowth": 0.196,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 15763,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 449.62
+        }
+      ],
+      "EXSpecialAttackNightburnDawnriseModified": [
+        {
+          "DamagePercentage": 7.623,
+          "DamagePercentageGrowth": 0.693,
+          "StunRatio": 4.553,
+          "StunRatioGrowth": 0.207,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 16412,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 469.83
+        }
+      ],
+      "EXSpecialAttackNightburnEternalDarknesssDemise": [
+        {
+          "DamagePercentage": 9.615,
+          "DamagePercentageGrowth": 0.875,
+          "StunRatio": 6.381,
+          "StunRatioGrowth": 0.291,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 10686.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 370.03
+        }
+      ],
+      "SpecialAttackKindledLight": [
+        {
+          "DamagePercentage": 0.556,
+          "DamagePercentageGrowth": 0.051,
+          "StunRatio": 0.532,
+          "StunRatioGrowth": 0.025,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 1397,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 48.31
+        }
+      ],
+      "EXSpecialAttackKindledLightFadingDarkness": [
+        {
+          "DamagePercentage": 6.911,
+          "DamagePercentageGrowth": 0.629,
+          "StunRatio": 4.026,
+          "StunRatioGrowth": 0.183,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 14737.25,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 440.58
+        }
+      ],
+      "EXSpecialAttackKindledLightFadingDarknessModified": [
+        {
+          "DamagePercentage": 7.116,
+          "DamagePercentageGrowth": 0.647,
+          "StunRatio": 4.102,
+          "StunRatioGrowth": 0.187,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 15111.25,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 450.8
+        }
+      ],
+      "EXSpecialAttackKindledLightTorchOfEternalDay": [
+        {
+          "DamagePercentage": 8.415,
+          "DamagePercentageGrowth": 0.765,
+          "StunRatio": 6.179,
+          "StunRatioGrowth": 0.281,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 10590.25,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 366.7
+        }
+      ]
+    },
+    "chain": {
+      "ChainAttackADreamForAll": [
+        {
+          "DamagePercentage": 8.955,
+          "DamagePercentageGrowth": 0.815,
+          "StunRatio": 2.713,
+          "StunRatioGrowth": 0.124,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 26325.75,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 446.13
+        }
+      ],
+      "UltimateFaceTheRoadAheadTogether": [
+        {
+          "DamagePercentage": 14.174,
+          "DamagePercentageGrowth": 1.289,
+          "StunRatio": 3.172,
+          "StunRatioGrowth": 0.145,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 0,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 288.33
+        }
+      ],
+      "ChainAttackInTheNameOfSunbringer": [
+        {
+          "DamagePercentage": 8.955,
+          "DamagePercentageGrowth": 0.815,
+          "StunRatio": 2.713,
+          "StunRatioGrowth": 0.124,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 26325.75,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 446.13
+        }
+      ],
+      "UltimateThisWishShallReshapeTheWorld": [
+        {
+          "DamagePercentage": 11.537,
+          "DamagePercentageGrowth": 1.049,
+          "StunRatio": 6.637,
+          "StunRatioGrowth": 0.302,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 0,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 408.3
+        }
+      ]
+    },
+    "assist": {
+      "QuickAssistFearlessAid": [
+        {
+          "DamagePercentage": 0.988,
+          "DamagePercentageGrowth": 0.09,
+          "StunRatio": 0.945,
+          "StunRatioGrowth": 0.043,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 2480.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 85.85
+        }
+      ],
+      "AssistFollowUpUnfalteringZeal": [
+        {
+          "DamagePercentage": 5.276,
+          "DamagePercentageGrowth": 0.48,
+          "StunRatio": 4.468,
+          "StunRatioGrowth": 0.204,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 14767.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 432.42
+        }
+      ],
+      "QuickAssistBladesPath": [
+        {
+          "DamagePercentage": 0.863,
+          "DamagePercentageGrowth": 0.079,
+          "StunRatio": 0.825,
+          "StunRatioGrowth": 0.038,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 2167,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 75
+        }
+      ],
+      "AssistFollowUpUnwaveringDevotion": [
+        {
+          "DamagePercentage": 4.82,
+          "DamagePercentageGrowth": 0.439,
+          "StunRatio": 4.063,
+          "StunRatioGrowth": 0.185,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 13538.25,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 394.17
+        }
+      ],
+      "DefensiveAssistVowOfProtection": [
+        {
+          "DamagePercentage": 0,
+          "DamagePercentageGrowth": 0,
+          "StunRatio": 2.713,
+          "StunRatioGrowth": 0.124,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 0,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 0
+        },
+        {
+          "DamagePercentage": 0,
+          "DamagePercentageGrowth": 0,
+          "StunRatio": 3.428,
+          "StunRatioGrowth": 0.156,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 0,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 0
+        },
+        {
+          "DamagePercentage": 0,
+          "DamagePercentageGrowth": 0,
+          "StunRatio": 1.668,
+          "StunRatioGrowth": 0.076,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 0,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 0
+        }
+      ],
+      "CounterAssistBastionOfHope": [
+        {
+          "DamagePercentage": 8.421,
+          "DamagePercentageGrowth": 0.766,
+          "StunRatio": 6.124,
+          "StunRatioGrowth": 0.279,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 21015.5,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 599.44
+        }
+      ],
+      "AssistFollowUpLighthouseInTheSky": [
+        {
+          "DamagePercentage": 1.69,
+          "DamagePercentageGrowth": 0.154,
+          "StunRatio": 1.243,
+          "StunRatioGrowth": 0.057,
+          "SpRecovery": 0,
+          "SpRecoveryGrowth": 0,
+          "FeverRecovery": 3264.25,
+          "FeverRecoveryGrowth": 0,
+          "AttributeInfliction": 113
+        }
+      ]
+    }
+  },
+  "calcedParams": {
+    "basic": {
+      "BasicAttackThornbreak": [],
+      "BasicAttackFlagbearer": [],
+      "BasicAttackFlagbearerGatheringBlades": [],
+      "BasicAttackHurledLight": []
+    },
+    "dodge": {
+      "DodgePhaseCollapse": [],
+      "DashAttackVoidCleave": [],
+      "DodgeCounterRisingEmbers": [],
+      "DodgeSpatialReconstruction": [],
+      "DashAttackRealityReversal": [],
+      "DodgeExpedition": [],
+      "DashAttackExpeditionShadowrealmAssault": [],
+      "DodgeCounterFrostflameEdge": [],
+      "SwitchControlUnitedAsOne": []
+    },
+    "special": {
+      "SpecialAttackNightburn": [],
+      "EXSpecialAttackNightburnDawnrise": [],
+      "EXSpecialAttackNightburnDawnriseModified": [],
+      "EXSpecialAttackNightburnEternalDarknesssDemise": [],
+      "SpecialAttackKindledLight": [],
+      "EXSpecialAttackKindledLightFadingDarkness": [],
+      "EXSpecialAttackKindledLightFadingDarknessModified": [],
+      "EXSpecialAttackKindledLightTorchOfEternalDay": []
+    },
+    "chain": {
+      "ChainAttackADreamForAll": [],
+      "UltimateFaceTheRoadAheadTogether": [],
+      "ChainAttackInTheNameOfSunbringer": [],
+      "UltimateThisWishShallReshapeTheWorld": []
+    },
+    "assist": {
+      "QuickAssistFearlessAid": [],
+      "AssistFollowUpUnfalteringZeal": [],
+      "QuickAssistBladesPath": [],
+      "AssistFollowUpUnwaveringDevotion": [],
+      "DefensiveAssistVowOfProtection": [],
+      "CounterAssistBastionOfHope": [],
+      "AssistFollowUpLighthouseInTheSky": []
+    }
+  },
+  "coreParams": [
+    [3, 3, 3, 3, 3, 3, 3],
+    [1, 1, 1, 1, 1, 1, 1],
+    [1, 1, 1, 1, 1, 1, 1],
+    [0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01],
+    [0.0035, 0.0035, 0.0035, 0.0035, 0.0035, 0.0035, 0.0035],
+    [60, 60, 60, 60, 60, 60, 60],
+    [180, 180, 180, 180, 180, 180, 180],
+    [0.22, 0.25, 0.28, 0.31, 0.34, 0.37, 0.4],
+    [0.11, 0.125, 0.14, 0.155, 0.17, 0.185, 0.2],
+    [20, 20, 20, 20, 20, 20, 20],
+    [0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5],
+    [0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15],
+    [0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2],
+    [40, 40, 40, 40, 40, 40, 40],
+    [160, 160, 160, 160, 160, 160, 160],
+    [120, 120, 120, 120, 120, 120, 120],
+    [120, 120, 120, 120, 120, 120, 120],
+    [120, 120, 120, 120, 120, 120, 120],
+    [3, 3, 3, 3, 3, 3, 3],
+    [0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6],
+    [0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4],
+    [1, 1, 1, 1, 1, 1, 1]
+  ],
+  "abilityParams": [0.25, 45],
+  "mindscapeParams": [
+    [120, 180, 80, 60, 0.1, 0.15],
+    [0.3, 0.35, 200, 1000],
+    [2],
+    [0.1, 1000, 180, 0.65, 180],
+    [2],
+    [0.15, 1, 180, 0.8]
+  ],
+  "potentialParams": []
+}

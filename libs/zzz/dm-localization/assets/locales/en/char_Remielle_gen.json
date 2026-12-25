@@ -282,7 +282,7 @@
   "mindscapes": {
     "1": {
       "name": "Naive Oath",
-      "desc": "Upon entering the battlefield, Remielle gains 3 special <tooltip ns=tooltips_gen baseKey18=1000033>Voidflare</tooltip>s. In Investigation Zone mode, this effect can trigger once every 180s. When Remielle triggers <tooltip ns=tooltips_gen baseKey18=1000034>Luminize</tooltip> to deal DMG, she ignores 50% of the target's All-Attribute RES. When using <ct color=#FFFFFF>Assist: Flower & Feather Dance</ct>, she gains 200 Decibels. This effect can trigger once every 18s. While Remielle is in the <tooltip ns=tooltips_gen baseKey18=1000035>Phase Flow</tooltip> state, other squad members' Attribute Anomaly DMG increases by 10%.",
+      "desc": "Upon entering the battlefield, Remielle gains 3 special <tooltip ns=tooltips_gen baseKey18=1000033>Voidflare</tooltip>s. In Investigation Zone mode, this effect can trigger once every 180s. When Remielle triggers <tooltip ns=tooltips_gen baseKey18=1000034>Luminize</tooltip> to deal DMG, she ignores 50% of the target's All-Attribute DMG RES. When using <ct color=#FFFFFF>Assist: Flower & Feather Dance</ct>, she gains 200 Decibels. This effect can trigger once every 18s. While Remielle is in the <tooltip ns=tooltips_gen baseKey18=1000035>Phase Flow</tooltip> state, other squad members' Attribute Anomaly DMG increases by 10%.",
       "flavor": {
         "0": "\"We can put an end to evil and split the heavens. We can walk out of the fog and step closer to the truth...\"",
         "1": "\"This is our nation, forever standing tall, and with the power to accomplish miracles.\"",

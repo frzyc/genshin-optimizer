@@ -1,0 +1,9 @@
+{
+  "name": "Monument of the Star",
+  "desc2": "DEF +16%",
+  "desc4": "The equipper's CRIT Rate increases by 12%. When the equipper deals <ct color=#FF5521>Fire Sharp DMG</ct>, they ignore 20% of the enemy's DEF.",
+  "story": {
+    "0": "A lullaby sung to the children of Roscaelifer. Like all ancient nursery rhymes, its author has long since been lost to history. According to a renowned collector, he once heard the original recording of the song, which featured a chorus of Bangboo. Another rumor claims that the composer wrote it in memory of their mother.",
+    "1": "The people of Roscaelifer, however, seldom seek the truth behind these stories. To them, the song simply celebrates the birth of a star."
+  }
+}

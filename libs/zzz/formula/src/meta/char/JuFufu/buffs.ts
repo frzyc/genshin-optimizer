@@ -1,5 +1,16 @@
 // WARNING: Generated file, do not modify
 export const buffs = {
+  core_impact1: {
+    sheet: 'JuFufu',
+    name: 'core_impact1',
+    tag: {
+      et: 'display',
+      qt: 'combat',
+      q: 'impact',
+      sheet: 'JuFufu',
+      name: 'core_impact1',
+    },
+  },
   core_crit_dmg_: {
     sheet: 'JuFufu',
     name: 'core_crit_dmg_',
@@ -35,15 +46,74 @@ export const buffs = {
       name: 'core_ult_dmg_',
     },
   },
-  core_impact: {
+  core_impact2: {
     sheet: 'JuFufu',
-    name: 'core_impact',
+    name: 'core_impact2',
     tag: {
       et: 'display',
       qt: 'combat',
       q: 'impact',
       sheet: 'JuFufu',
-      name: 'core_impact',
+      name: 'core_impact2',
+    },
+  },
+  ability_stun_: {
+    sheet: 'JuFufu',
+    name: 'ability_stun_',
+    tag: {
+      et: 'display',
+      qt: 'common',
+      q: 'stun_',
+      sheet: 'JuFufu',
+      name: 'ability_stun_',
+    },
+  },
+  potential_chain_final_dmg_: {
+    sheet: 'JuFufu',
+    name: 'potential_chain_final_dmg_',
+    tag: {
+      et: 'display',
+      qt: 'combat',
+      q: 'final_dmg_',
+      sheet: 'JuFufu',
+      damageType1: 'chain',
+      name: 'potential_chain_final_dmg_',
+    },
+  },
+  potential_ult_final_dmg_: {
+    sheet: 'JuFufu',
+    name: 'potential_ult_final_dmg_',
+    tag: {
+      et: 'display',
+      qt: 'combat',
+      q: 'final_dmg_',
+      sheet: 'JuFufu',
+      damageType1: 'ult',
+      name: 'potential_ult_final_dmg_',
+    },
+  },
+  potential_basic_dazeInc_: {
+    sheet: 'JuFufu',
+    name: 'potential_basic_dazeInc_',
+    tag: {
+      et: 'display',
+      qt: 'combat',
+      q: 'dazeInc_',
+      sheet: 'JuFufu',
+      damageType1: 'basic',
+      name: 'potential_basic_dazeInc_',
+    },
+  },
+  potential_dash_dazeInc_: {
+    sheet: 'JuFufu',
+    name: 'potential_dash_dazeInc_',
+    tag: {
+      et: 'display',
+      qt: 'combat',
+      q: 'dazeInc_',
+      sheet: 'JuFufu',
+      damageType1: 'dash',
+      name: 'potential_dash_dazeInc_',
     },
   },
   m1_crit_: {

@@ -21,6 +21,7 @@ import CrimsonMoonCasket from './sheets/CrimsonMoonCasket'
 import CrimsonThirst from './sheets/CrimsonThirst'
 import DeepSeaVisitor from './sheets/DeepSeaVisitor'
 import DemaraBatteryMarkII from './sheets/DemaraBatteryMarkII'
+import DragonfireMirage from './sheets/DragonfireMirage'
 import DreamlitHearth from './sheets/DreamlitHearth'
 import DrillRigRedAxis from './sheets/DrillRigRedAxis'
 import ElectroLipGloss from './sheets/ElectroLipGloss'
@@ -40,6 +41,7 @@ import IceJadeTeapot from './sheets/IceJadeTeapot'
 import IdentityBase from './sheets/IdentityBase'
 import IdentityInflection from './sheets/IdentityInflection'
 import IncarceratingGrip from './sheets/IncarceratingGrip'
+import IridescentStarsong from './sheets/IridescentStarsong'
 import JoyauDore from './sheets/JoyauDore'
 import KaboomTheCannon from './sheets/KaboomTheCannon'
 import KnightsExtolment from './sheets/KnightsExtolment'
@@ -66,6 +68,7 @@ import QingmingBirdcage from './sheets/QingmingBirdcage'
 import RadiowaveJourney from './sheets/RadiowaveJourney'
 import RainforestGourmet from './sheets/RainforestGourmet'
 import ReelProjector from './sheets/ReelProjector'
+import RequiemAraneae from './sheets/RequiemAraneae'
 import ReverbMarkI from './sheets/ReverbMarkI'
 import ReverbMarkII from './sheets/ReverbMarkII'
 import ReverbMarkIII from './sheets/ReverbMarkIII'
@@ -126,6 +129,7 @@ const data: TagMapNodeEntries[] = [
   CrimsonThirst,
   DeepSeaVisitor,
   DemaraBatteryMarkII,
+  DragonfireMirage,
   DreamlitHearth,
   DrillRigRedAxis,
   ElectroLipGloss,
@@ -145,6 +149,7 @@ const data: TagMapNodeEntries[] = [
   IdentityBase,
   IdentityInflection,
   IncarceratingGrip,
+  IridescentStarsong,
   JoyauDore,
   KaboomTheCannon,
   KnightsExtolment,
@@ -171,6 +176,7 @@ const data: TagMapNodeEntries[] = [
   RadiowaveJourney,
   RainforestGourmet,
   ReelProjector,
+  RequiemAraneae,
   ReverbMarkI,
   ReverbMarkII,
   ReverbMarkIII,

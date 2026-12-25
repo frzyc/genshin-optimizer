@@ -39,7 +39,8 @@ const sheet = registerWengine(
   // Conditional buffs
   registerBuff(
     'common_dmg_',
-    teamBuff.combat.common_dmg_.add(
+    teamBuff.combat.common_dmg_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         etherVeilActive.ifOn(percent(subscript(phase, dm.common_dmg_)))
@@ -49,7 +50,8 @@ const sheet = registerWengine(
   ),
   registerBuff(
     'hp_',
-    teamBuff.combat.hp_.add(
+    teamBuff.combat.hp_.addOnce(
+      key,
       cmpSpecialtyAndEquipped(
         key,
         etherVeilActive.ifOn(percent(subscript(phase, dm.hp_)))

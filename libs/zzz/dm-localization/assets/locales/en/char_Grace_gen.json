@@ -189,7 +189,7 @@
     },
     "2": {
       "name": "Lightning Piercer",
-      "desc": "When Grace's thrown grenade hits an enemy during a <ct color=#FFFFFF>Basic Attack</ct>, <ct color=#FFFFFF>Special Attack</ct>, or <ct color=#FFFFFF>EX Special Attack</ct>, the target's <ct color=#2EB6FF>Electric RES</ct> is reduced by 8.5%, and <ct color=#2EB6FF>Electric Anomaly Buildup RES</ct> is reduced by 8.5%, lasting for 8s.",
+      "desc": "When Grace's thrown grenade hits an enemy during a <ct color=#FFFFFF>Basic Attack</ct>, <ct color=#FFFFFF>Special Attack</ct>, or <ct color=#FFFFFF>EX Special Attack</ct>, the target's <ct color=#2EB6FF>Electric DMG RES</ct> is reduced by 8.5%, and <ct color=#2EB6FF>Electric Anomaly Buildup RES</ct> is reduced by 8.5%, lasting for 8s.",
       "flavor": {
         "0": "\"Dissecting\" complex mechanical structures is Grace's greatest hobby, even in the midst of battle.",
         "1": "How does it feel to get taken apart, with every vulnerability laid bare?"

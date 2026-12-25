@@ -35,7 +35,7 @@
       "desc": {
         "0": "Press <IconNormal /> while in the <ct color=#FFFFFF>Fluttering Frock</ct> state to activate:",
         "1": "Attack an area ahead, dealing <ct color=#FE437E>Ether DMG</ct>.",
-        "2": "After activation, this skill consumes all <ct color=#FFFFFF>Flight Feathers</ct>, and each one consumed grants 1 <ct color=#FFFFFF>Guard Feather</ct>.",
+        "2": "After activation, this skill consumes all <ct color=#FFFFFF>Flight Feathers</ct> to restore <ct color=#FFFFFF>Guard Feathers</ct>, until <ct color=#FFFFFF>Guard Feathers</ct> reach its maximum, with each one consumed granting 1 <ct color=#FFFFFF>Guard Feather</ct>.",
         "3": "Character is invulnerable while using this skill.",
         "4": "When switching characters during the <ct color=#FFFFFF>Fluttering Frock</ct> state, Vivian will automatically perform <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct>.",
         "5": "While in the <ct color=#FFFFFF>Fluttering Frock</ct> state, press <IconEvade /> to exit the state."
@@ -121,6 +121,35 @@
         " ",
         "Energy Cost "
       ]
+    },
+    "EXSpecialAttackFlutteringFrockPlunge": {
+      "name": "EX Special Attack: Fluttering Frock - Plunge",
+      "desc": {
+        "0": "Shortly after using <ct color=#FFFFFF>EX Special Attack: Violet Requiem</ct> or <ct color=#FFFFFF>EX Special Attack: Noblewoman - Twirl</ct>, with enough Energy, press <IconSpecialReady /> to activate:",
+        "1": "Launch an area attack forward, dealing <ct color=#FE437E>Ether DMG</ct>.",
+        "2": "Upon activating this skill, recover 1 <ct color=#FFFFFF>Flight Feather</ct>.",
+        "3": "After using this skill, consume <ct color=#FFFFFF>Flight Feathers</ct> to replenish <ct color=#FFFFFF>Guard Feathers</ct> until <ct color=#FFFFFF>Guard Feathers</ct> reaches its maximum. Each <ct color=#FFFFFF>Flight Feather</ct> consumed grants 1 <ct color=#FFFFFF>Guard Feather</ct>.",
+        "4": "Character is invulnerable while using this skill."
+      },
+      "params": [
+        " ",
+        "Energy Cost "
+      ]
+    },
+    "EXSpecialAttackNoblewomanTwirl": {
+      "name": "EX Special Attack: Noblewoman - Twirl",
+      "desc": {
+        "0": "Shortly after using <ct color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</ct>, and with enough Energy, press <IconSpecialReady /> to activate:",
+        "1": "Launch a rush attack forward, dealing <ct color=#FE437E>Ether DMG</ct>.",
+        "2": "Gain 1 <ct color=#FFFFFF>Flight Feather</ct> upon activating this skill.",
+        "3": "Character is invulnerable while using this skill.",
+        "4": "If a Perfect Dodge is triggered during the rush, gain 1 additional <ct color=#FFFFFF>Flight Feather</ct>.",
+        "5": "Enter the <ct color=#FFFFFF>Fluttering Frock</ct> state after using this skill."
+      },
+      "params": [
+        " ",
+        "Energy Cost "
+      ]
     }
   },
   "chain": {
@@ -194,38 +223,59 @@
     "desc": [
       {
         "0": "When <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering <ct color=#FE437E>Ether</ct>, <ct color=#2EB6FF>Electric</ct>, <ct color=#FF5521>Fire</ct>, <ct color=#F0D12B>Physical</ct>, <ct color=#98EFF0>Ice</ct>, or <ct color=#A6C5FD>Wind</ct> Anomaly, it triggers <ct color=#FFFFFF>Abloom</ct>: deals an additional instance of DMG equal to <ct color=#FE437E>3.07%</ct>/<ct color=#2EB6FF>1.6%</ct>/<ct color=#FF5521>4%</ct>/<ct color=#F0D12B>0.37%</ct>/<ct color=#98EFF0>0.54%</ct>/<ct color=#A6C5FD>0.16%</ct> per 10 points of Anomaly Proficiency of the original Anomaly's DMG.",
-        "1": "When <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct> or <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering any Attribute Anomaly, apply <ct color=#FFFFFF>Vivian's Prophecy</ct> to the target, causing the target to take <ct color=#FE437E>Ether DMG</ct> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger the additional DMG of Attribute Anomalies. When the enemy is no longer suffering an Attribute Anomaly, <ct color=#FFFFFF>Vivian's Prophecy</ct> expires.",
-        "2": "Upon entering the battlefield, Vivian gains 2 <ct color=#FFFFFF>Flight Feathers</ct>."
+        "1": "When <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct>, <ct color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</ct>, or <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering any Attribute Anomaly, it will inflict <ct color=#FFFFFF>Vivian's Prophecy</ct>, causing the target to take <ct color=#FE437E>Ether DMG</ct> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger additional DMG from Attribute Anomalies. <ct color=#FFFFFF>Vivian's Prophecy</ct> ends when the target is no longer suffering an Attribute Anomaly.",
+        "2": "Upon entering the battlefield, Vivian gains 2 <ct color=#FFFFFF>Flight Feathers</ct>.",
+        "3": "When obtaining <ct color=#FFFFFF>Flight Feather</ct> through any method, for every 1 excess <ct color=#FFFFFF>Flight Feather</ct>, gain 1 stack of <ct color=#FFFFFF>Flight Feather - Overflow</ct>, stacking up to 3 times. With less than 5 <ct color=#FFFFFF>Flight Feathers</ct>, consume up to 3 stacks of <ct color=#FFFFFF>Flight Feather - Overflow</ct> to gain 1 <ct color=#FFFFFF>Flight Feather</ct> per stack consumed.",
+        "4": "When other squad members use <ct color=#FFFFFF>EX Special Attack</ct>, if there is an enemy on the field suffering an Attribute Anomaly and Vivian has at least 1 <ct color=#FFFFFF>Flight Feather</ct> and fewer than 5 <ct color=#FFFFFF>Guard Feathers</ct>, consume 1 <ct color=#FFFFFF>Flight Feather</ct> to gain 1<ct color=#FFFFFF>Guard Feather</ct>. This effect can be triggered once every 1.5s.",
+        "5": "When other squad members use <ct color=#FFFFFF>Perfect Assist</ct>, obtain 1 <ct color=#FFFFFF>Flight Feathers</ct>. This effect can trigger once every 10s."
       },
       {
         "0": "When <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering <ct color=#FE437E>Ether</ct>, <ct color=#2EB6FF>Electric</ct>, <ct color=#FF5521>Fire</ct>, <ct color=#F0D12B>Physical</ct>, <ct color=#98EFF0>Ice</ct>, or <ct color=#A6C5FD>Wind</ct> Anomaly, it triggers <ct color=#FFFFFF>Abloom</ct>: deals an additional instance of DMG equal to <ct color=#FE437E>3.59%</ct>/<ct color=#2EB6FF>1.86%</ct>/<ct color=#FF5521>4.66%</ct>/<ct color=#F0D12B>0.44%</ct>/<ct color=#98EFF0>0.63%</ct>/<ct color=#A6C5FD>0.18%</ct> per 10 points of Anomaly Proficiency of the original Anomaly's DMG.",
-        "1": "When <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct> or <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering any Attribute Anomaly, apply <ct color=#FFFFFF>Vivian's Prophecy</ct> to the target, causing the target to take <ct color=#FE437E>Ether DMG</ct> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger the additional DMG of Attribute Anomalies. When the enemy is no longer suffering an Attribute Anomaly, <ct color=#FFFFFF>Vivian's Prophecy</ct> expires.",
-        "2": "Upon entering the battlefield, Vivian gains 2 <ct color=#FFFFFF>Flight Feathers</ct>."
+        "1": "When <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct>, <ct color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</ct>, or <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering any Attribute Anomaly, it will inflict <ct color=#FFFFFF>Vivian's Prophecy</ct>, causing the target to take <ct color=#FE437E>Ether DMG</ct> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger additional DMG from Attribute Anomalies. <ct color=#FFFFFF>Vivian's Prophecy</ct> ends when the target is no longer suffering an Attribute Anomaly.",
+        "2": "Upon entering the battlefield, Vivian gains 2 <ct color=#FFFFFF>Flight Feathers</ct>.",
+        "3": "When obtaining <ct color=#FFFFFF>Flight Feather</ct> through any method, for every 1 excess <ct color=#FFFFFF>Flight Feather</ct>, gain 1 stack of <ct color=#FFFFFF>Flight Feather - Overflow</ct>, stacking up to 3 times. With less than 5 <ct color=#FFFFFF>Flight Feathers</ct>, consume up to 3 stacks of <ct color=#FFFFFF>Flight Feather - Overflow</ct> to gain 1 <ct color=#FFFFFF>Flight Feather</ct> per stack consumed.",
+        "4": "When other squad members use <ct color=#FFFFFF>EX Special Attack</ct>, if there is an enemy on the field suffering an Attribute Anomaly and Vivian has at least 1 <ct color=#FFFFFF>Flight Feather</ct> and fewer than 5 <ct color=#FFFFFF>Guard Feathers</ct>, consume 1 <ct color=#FFFFFF>Flight Feather</ct> to gain 1<ct color=#FFFFFF>Guard Feather</ct>. This effect can be triggered once every 1.5s.",
+        "5": "When other squad members use <ct color=#FFFFFF>Perfect Assist</ct>, obtain 1 <ct color=#FFFFFF>Flight Feathers</ct>. This effect can trigger once every 10s."
       },
       {
         "0": "When <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering <ct color=#FE437E>Ether</ct>, <ct color=#2EB6FF>Electric</ct>, <ct color=#FF5521>Fire</ct>, <ct color=#F0D12B>Physical</ct>, <ct color=#98EFF0>Ice</ct>, or <ct color=#A6C5FD>Wind</ct> Anomaly, it triggers <ct color=#FFFFFF>Abloom</ct>: deals an additional instance of DMG equal to <ct color=#FE437E>4.11%</ct>/<ct color=#2EB6FF>2.12%</ct>/<ct color=#FF5521>5.32%</ct>/<ct color=#F0D12B>0.51%</ct>/<ct color=#98EFF0>0.72%</ct>/<ct color=#A6C5FD>0.21%</ct> per 10 points of Anomaly Proficiency of the original Anomaly's DMG.",
-        "1": "When <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct> or <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering any Attribute Anomaly, apply <ct color=#FFFFFF>Vivian's Prophecy</ct> to the target, causing the target to take <ct color=#FE437E>Ether DMG</ct> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger the additional DMG of Attribute Anomalies. When the enemy is no longer suffering an Attribute Anomaly, <ct color=#FFFFFF>Vivian's Prophecy</ct> expires.",
-        "2": "Upon entering the battlefield, Vivian gains 2 <ct color=#FFFFFF>Flight Feathers</ct>."
+        "1": "When <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct>, <ct color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</ct>, or <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering any Attribute Anomaly, it will inflict <ct color=#FFFFFF>Vivian's Prophecy</ct>, causing the target to take <ct color=#FE437E>Ether DMG</ct> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger additional DMG from Attribute Anomalies. <ct color=#FFFFFF>Vivian's Prophecy</ct> ends when the target is no longer suffering an Attribute Anomaly.",
+        "2": "Upon entering the battlefield, Vivian gains 2 <ct color=#FFFFFF>Flight Feathers</ct>.",
+        "3": "When obtaining <ct color=#FFFFFF>Flight Feather</ct> through any method, for every 1 excess <ct color=#FFFFFF>Flight Feather</ct>, gain 1 stack of <ct color=#FFFFFF>Flight Feather - Overflow</ct>, stacking up to 3 times. With less than 5 <ct color=#FFFFFF>Flight Feathers</ct>, consume up to 3 stacks of <ct color=#FFFFFF>Flight Feather - Overflow</ct> to gain 1 <ct color=#FFFFFF>Flight Feather</ct> per stack consumed.",
+        "4": "When other squad members use <ct color=#FFFFFF>EX Special Attack</ct>, if there is an enemy on the field suffering an Attribute Anomaly and Vivian has at least 1 <ct color=#FFFFFF>Flight Feather</ct> and fewer than 5 <ct color=#FFFFFF>Guard Feathers</ct>, consume 1 <ct color=#FFFFFF>Flight Feather</ct> to gain 1<ct color=#FFFFFF>Guard Feather</ct>. This effect can be triggered once every 1.5s.",
+        "5": "When other squad members use <ct color=#FFFFFF>Perfect Assist</ct>, obtain 1 <ct color=#FFFFFF>Flight Feathers</ct>. This effect can trigger once every 10s."
       },
       {
         "0": "When <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering <ct color=#FE437E>Ether</ct>, <ct color=#2EB6FF>Electric</ct>, <ct color=#FF5521>Fire</ct>, <ct color=#F0D12B>Physical</ct>, <ct color=#98EFF0>Ice</ct>, or <ct color=#A6C5FD>Wind</ct> Anomaly, it triggers <ct color=#FFFFFF>Abloom</ct>: deals an additional instance of DMG equal to <ct color=#FE437E>4.63%</ct>/<ct color=#2EB6FF>2.38%</ct>/<ct color=#FF5521>5.98%</ct>/<ct color=#F0D12B>0.58%</ct>/<ct color=#98EFF0>0.81%</ct>/<ct color=#A6C5FD>0.24%</ct> per 10 points of Anomaly Proficiency of the original Anomaly's DMG.",
-        "1": "When <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct> or <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering any Attribute Anomaly, apply <ct color=#FFFFFF>Vivian's Prophecy</ct> to the target, causing the target to take <ct color=#FE437E>Ether DMG</ct> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger the additional DMG of Attribute Anomalies. When the enemy is no longer suffering an Attribute Anomaly, <ct color=#FFFFFF>Vivian's Prophecy</ct> expires.",
-        "2": "Upon entering the battlefield, Vivian gains 2 <ct color=#FFFFFF>Flight Feathers</ct>."
+        "1": "When <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct>, <ct color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</ct>, or <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering any Attribute Anomaly, it will inflict <ct color=#FFFFFF>Vivian's Prophecy</ct>, causing the target to take <ct color=#FE437E>Ether DMG</ct> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger additional DMG from Attribute Anomalies. <ct color=#FFFFFF>Vivian's Prophecy</ct> ends when the target is no longer suffering an Attribute Anomaly.",
+        "2": "Upon entering the battlefield, Vivian gains 2 <ct color=#FFFFFF>Flight Feathers</ct>.",
+        "3": "When obtaining <ct color=#FFFFFF>Flight Feather</ct> through any method, for every 1 excess <ct color=#FFFFFF>Flight Feather</ct>, gain 1 stack of <ct color=#FFFFFF>Flight Feather - Overflow</ct>, stacking up to 3 times. With less than 5 <ct color=#FFFFFF>Flight Feathers</ct>, consume up to 3 stacks of <ct color=#FFFFFF>Flight Feather - Overflow</ct> to gain 1 <ct color=#FFFFFF>Flight Feather</ct> per stack consumed.",
+        "4": "When other squad members use <ct color=#FFFFFF>EX Special Attack</ct>, if there is an enemy on the field suffering an Attribute Anomaly and Vivian has at least 1 <ct color=#FFFFFF>Flight Feather</ct> and fewer than 5 <ct color=#FFFFFF>Guard Feathers</ct>, consume 1 <ct color=#FFFFFF>Flight Feather</ct> to gain 1<ct color=#FFFFFF>Guard Feather</ct>. This effect can be triggered once every 1.5s.",
+        "5": "When other squad members use <ct color=#FFFFFF>Perfect Assist</ct>, obtain 1 <ct color=#FFFFFF>Flight Feathers</ct>. This effect can trigger once every 10s."
       },
       {
         "0": "When <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering <ct color=#FE437E>Ether</ct>, <ct color=#2EB6FF>Electric</ct>, <ct color=#FF5521>Fire</ct>, <ct color=#F0D12B>Physical</ct>, <ct color=#98EFF0>Ice</ct>, or <ct color=#A6C5FD>Wind</ct> Anomaly, it triggers <ct color=#FFFFFF>Abloom</ct>: deals an additional instance of DMG equal to <ct color=#FE437E>5.15%</ct>/<ct color=#2EB6FF>2.64%</ct>/<ct color=#FF5521>6.64%</ct>/<ct color=#F0D12B>0.65%</ct>/<ct color=#98EFF0>0.9%</ct>/<ct color=#A6C5FD>0.26%</ct> per 10 points of Anomaly Proficiency of the original Anomaly's DMG.",
-        "1": "When <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct> or <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering any Attribute Anomaly, apply <ct color=#FFFFFF>Vivian's Prophecy</ct> to the target, causing the target to take <ct color=#FE437E>Ether DMG</ct> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger the additional DMG of Attribute Anomalies. When the enemy is no longer suffering an Attribute Anomaly, <ct color=#FFFFFF>Vivian's Prophecy</ct> expires.",
-        "2": "Upon entering the battlefield, Vivian gains 2 <ct color=#FFFFFF>Flight Feathers</ct>."
+        "1": "When <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct>, <ct color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</ct>, or <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering any Attribute Anomaly, it will inflict <ct color=#FFFFFF>Vivian's Prophecy</ct>, causing the target to take <ct color=#FE437E>Ether DMG</ct> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger additional DMG from Attribute Anomalies. <ct color=#FFFFFF>Vivian's Prophecy</ct> ends when the target is no longer suffering an Attribute Anomaly.",
+        "2": "Upon entering the battlefield, Vivian gains 2 <ct color=#FFFFFF>Flight Feathers</ct>.",
+        "3": "When obtaining <ct color=#FFFFFF>Flight Feather</ct> through any method, for every 1 excess <ct color=#FFFFFF>Flight Feather</ct>, gain 1 stack of <ct color=#FFFFFF>Flight Feather - Overflow</ct>, stacking up to 3 times. With less than 5 <ct color=#FFFFFF>Flight Feathers</ct>, consume up to 3 stacks of <ct color=#FFFFFF>Flight Feather - Overflow</ct> to gain 1 <ct color=#FFFFFF>Flight Feather</ct> per stack consumed.",
+        "4": "When other squad members use <ct color=#FFFFFF>EX Special Attack</ct>, if there is an enemy on the field suffering an Attribute Anomaly and Vivian has at least 1 <ct color=#FFFFFF>Flight Feather</ct> and fewer than 5 <ct color=#FFFFFF>Guard Feathers</ct>, consume 1 <ct color=#FFFFFF>Flight Feather</ct> to gain 1<ct color=#FFFFFF>Guard Feather</ct>. This effect can be triggered once every 1.5s.",
+        "5": "When other squad members use <ct color=#FFFFFF>Perfect Assist</ct>, obtain 1 <ct color=#FFFFFF>Flight Feathers</ct>. This effect can trigger once every 10s."
       },
       {
         "0": "When <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering <ct color=#FE437E>Ether</ct>, <ct color=#2EB6FF>Electric</ct>, <ct color=#FF5521>Fire</ct>, <ct color=#F0D12B>Physical</ct>, <ct color=#98EFF0>Ice</ct>, or <ct color=#A6C5FD>Wind</ct> Anomaly, it triggers <ct color=#FFFFFF>Abloom</ct>: deals an additional instance of DMG equal to <ct color=#FE437E>5.65%</ct>/<ct color=#2EB6FF>2.9%</ct>/<ct color=#FF5521>7.3%</ct>/<ct color=#F0D12B>0.7%</ct>/<ct color=#98EFF0>0.99%</ct>/<ct color=#A6C5FD>0.29%</ct> per 10 points of Anomaly Proficiency of the original Anomaly's DMG.",
-        "1": "When <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct> or <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering any Attribute Anomaly, apply <ct color=#FFFFFF>Vivian's Prophecy</ct> to the target, causing the target to take <ct color=#FE437E>Ether DMG</ct> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger the additional DMG of Attribute Anomalies. When the enemy is no longer suffering an Attribute Anomaly, <ct color=#FFFFFF>Vivian's Prophecy</ct> expires.",
-        "2": "Upon entering the battlefield, Vivian gains 2 <ct color=#FFFFFF>Flight Feathers</ct>."
+        "1": "When <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct>, <ct color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</ct>, or <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering any Attribute Anomaly, it will inflict <ct color=#FFFFFF>Vivian's Prophecy</ct>, causing the target to take <ct color=#FE437E>Ether DMG</ct> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger additional DMG from Attribute Anomalies. <ct color=#FFFFFF>Vivian's Prophecy</ct> ends when the target is no longer suffering an Attribute Anomaly.",
+        "2": "Upon entering the battlefield, Vivian gains 2 <ct color=#FFFFFF>Flight Feathers</ct>.",
+        "3": "When obtaining <ct color=#FFFFFF>Flight Feather</ct> through any method, for every 1 excess <ct color=#FFFFFF>Flight Feather</ct>, gain 1 stack of <ct color=#FFFFFF>Flight Feather - Overflow</ct>, stacking up to 3 times. With less than 5 <ct color=#FFFFFF>Flight Feathers</ct>, consume up to 3 stacks of <ct color=#FFFFFF>Flight Feather - Overflow</ct> to gain 1 <ct color=#FFFFFF>Flight Feather</ct> per stack consumed.",
+        "4": "When other squad members use <ct color=#FFFFFF>EX Special Attack</ct>, if there is an enemy on the field suffering an Attribute Anomaly and Vivian has at least 1 <ct color=#FFFFFF>Flight Feather</ct> and fewer than 5 <ct color=#FFFFFF>Guard Feathers</ct>, consume 1 <ct color=#FFFFFF>Flight Feather</ct> to gain 1<ct color=#FFFFFF>Guard Feather</ct>. This effect can be triggered once every 1.5s.",
+        "5": "When other squad members use <ct color=#FFFFFF>Perfect Assist</ct>, obtain 1 <ct color=#FFFFFF>Flight Feathers</ct>. This effect can trigger once every 10s."
       },
       {
         "0": "When <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering <ct color=#FE437E>Ether</ct>, <ct color=#2EB6FF>Electric</ct>, <ct color=#FF5521>Fire</ct>, <ct color=#F0D12B>Physical</ct>, <ct color=#98EFF0>Ice</ct>, or <ct color=#A6C5FD>Wind</ct> Anomaly, it triggers <ct color=#FFFFFF>Abloom</ct>: deals an additional instance of DMG equal to <ct color=#FE437E>6.15%</ct>/<ct color=#2EB6FF>3.2%</ct>/<ct color=#FF5521>8%</ct>/<ct color=#F0D12B>0.75%</ct>/<ct color=#98EFF0>1.08%</ct>/<ct color=#A6C5FD>0.32%</ct> per 10 points of Anomaly Proficiency of the original Anomaly's DMG.",
-        "1": "When <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct> or <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering any Attribute Anomaly, apply <ct color=#FFFFFF>Vivian's Prophecy</ct> to the target, causing the target to take <ct color=#FE437E>Ether DMG</ct> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger the additional DMG of Attribute Anomalies. When the enemy is no longer suffering an Attribute Anomaly, <ct color=#FFFFFF>Vivian's Prophecy</ct> expires.",
-        "2": "Upon entering the battlefield, Vivian gains 2 <ct color=#FFFFFF>Flight Feathers</ct>."
+        "1": "When <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct>, <ct color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</ct>, or <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> hits a target suffering any Attribute Anomaly, it will inflict <ct color=#FFFFFF>Vivian's Prophecy</ct>, causing the target to take <ct color=#FE437E>Ether DMG</ct> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger additional DMG from Attribute Anomalies. <ct color=#FFFFFF>Vivian's Prophecy</ct> ends when the target is no longer suffering an Attribute Anomaly.",
+        "2": "Upon entering the battlefield, Vivian gains 2 <ct color=#FFFFFF>Flight Feathers</ct>.",
+        "3": "When obtaining <ct color=#FFFFFF>Flight Feather</ct> through any method, for every 1 excess <ct color=#FFFFFF>Flight Feather</ct>, gain 1 stack of <ct color=#FFFFFF>Flight Feather - Overflow</ct>, stacking up to 3 times. With less than 5 <ct color=#FFFFFF>Flight Feathers</ct>, consume up to 3 stacks of <ct color=#FFFFFF>Flight Feather - Overflow</ct> to gain 1 <ct color=#FFFFFF>Flight Feather</ct> per stack consumed.",
+        "4": "When other squad members use <ct color=#FFFFFF>EX Special Attack</ct>, if there is an enemy on the field suffering an Attribute Anomaly and Vivian has at least 1 <ct color=#FFFFFF>Flight Feather</ct> and fewer than 5 <ct color=#FFFFFF>Guard Feathers</ct>, consume 1 <ct color=#FFFFFF>Flight Feather</ct> to gain 1<ct color=#FFFFFF>Guard Feather</ct>. This effect can be triggered once every 1.5s.",
+        "5": "When other squad members use <ct color=#FFFFFF>Perfect Assist</ct>, obtain 1 <ct color=#FFFFFF>Flight Feathers</ct>. This effect can trigger once every 10s."
       }
     ]
   },
@@ -250,7 +300,7 @@
     },
     "2": {
       "name": "\"Stormy Night, Stormy Night\"",
-      "desc": "Vivian's <ct color=#FE437E>Ether Anomaly Buildup Rate</ct> increases by 25%. The benefits of <ct color=#FFFFFF>Abloom</ct> from Anomaly Proficiency are raised to 130% of the original value, and 15% of the target's All-Attribute RES is ignored.",
+      "desc": "Vivian's <ct color=#FE437E>Ether Anomaly Buildup Rate</ct> increases by 25%. The benefits of <ct color=#FFFFFF>Abloom</ct> from Anomaly Proficiency are raised to 130% of the original value, and 15% of the target's All-Attribute DMG RES is ignored.",
       "flavor": {
         "0": "\"If I had never seen the sun, I could have endured the darkness.\"",
         "1": "The word \"savior\" feels too heavy, and \"good person\" seems too light.",
@@ -272,10 +322,7 @@
     },
     "4": {
       "name": "\"The Wind Between the Reeds\"",
-      "desc": {
-        "0": "<ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct> and <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> will always CRIT on hit, and they will also increase Vivian's ATK by 12% for 12s. Repeated triggers reset the duration.",
-        "1": "When entering the battlefield, Vivian immediately gains 5 <ct color=#FFFFFF>Guard Feathers</ct>."
-      },
+      "desc": "<ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct>, <ct color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</ct>, and <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> will always trigger a critical hit on hit, and they will also increase Vivian's ATK by 12% for 12s. Repeated triggers reset the duration. When entering the battlefield, Vivian immediately gains 5 <ct color=#FFFFFF>Guard Feathers</ct>.",
       "flavor": {
         "0": "\"I will lay my true heart, like moonlight, to cover the path beneath your feet.\"",
         "1": "In chasing after you, she has already formed her own sky.",
@@ -295,7 +342,7 @@
     },
     "6": {
       "name": "\"Vivian\"",
-      "desc": "Vivian's <ct color=#FE437E>Ether DMG</ct> increases by 40%. When triggering a Perfect Dodge during <ct color=#FFFFFF>Basic Attack: Noblewoman - Waltz</ct>'s dash, or using <ct color=#FFFFFF>EX Special Attack: Violet Requiem</ct>, gain 1 additional <ct color=#FFFFFF>Flight Feather</ct>. Launching <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct> consumes all <ct color=#FFFFFF>Guard Feathers</ct>, the downward attack's area of effect increases, and upon hit, triggers a special instance of <ct color=#FFFFFF>Abloom</ct>. Each additional <ct color=#FFFFFF>Guard Feather</ct> consumed will increase the proportion of additional Anomaly DMG dealt by that instance of <ct color=#FFFFFF>Abloom</ct>, consuming a maximum of 5 <ct color=#FFFFFF>Guard Feathers</ct> to increase the DMG up to a maximum of 5 times the original.",
+      "desc": "Vivian's <ct color=#FE437E>Ether DMG</ct> increases by 40%. When triggering a Perfect Dodge during <ct color=#FFFFFF>Basic Attack: Noblewoman - Waltz</ct> or <ct color=#FFFFFF>EX Special Attack: Noblewoman - Twirl</ct>'s dash, or using <ct color=#FFFFFF>EX Special Attack: Violet Requiem</ct>, gain 1 additional <ct color=#FFFFFF>Flight Feather</ct>. Launching <ct color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</ct> or <ct color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</ct> consumes all <ct color=#FFFFFF>Guard Feathers</ct> to increase the downward attack's area of effect, and upon hit, triggers a special instance of <ct color=#FFFFFF>Abloom</ct>. Each additional <ct color=#FFFFFF>Guard Feather</ct> consumed will increase the proportion of additional Anomaly DMG dealt by that instance of <ct color=#FFFFFF>Abloom</ct>, consuming a maximum of 5 <ct color=#FFFFFF>Guard Feathers</ct> to increase the DMG up to a maximum of 5 times the original.",
       "flavor": {
         "0": "\"Vivian is a love poem written only for you.\"",
         "1": "\"We have all the time in the world.\"",
@@ -303,5 +350,31 @@
       }
     }
   },
-  "potential": {}
+  "potential": {
+    "name": "Potential Awakening: Ballad of Stars and Moonlight",
+    "desc": [
+      "",
+      "",
+      {
+        "0": "<ct color=#FFFFFF>Basic Attack: Featherbloom</ct>'s Anomaly Buildup Rate increases by <ct color=#2BAD00>11%</ct>. Each time <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> is used, damage dealt by the whole squad increases by 7%, and Vivian's Anomaly Mastery increases by <ct color=#2BAD00>2</ct>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.",
+        "1": "Vivian's <ct color=#FFFFFF>Abloom</ct> DMG ratio increases by <ct color=#2BAD00>20%</ct>. The whole squad's <ct color=#FFFFFF>Disorder</ct> DMG increases by 15%."
+      },
+      {
+        "0": "<ct color=#FFFFFF>Basic Attack: Featherbloom</ct>'s Anomaly Buildup Rate increases by <ct color=#2BAD00>17%</ct>. Each time <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> is used, damage dealt by the whole squad increases by 7%, and Vivian's Anomaly Mastery increases by <ct color=#2BAD00>3</ct>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.",
+        "1": "Vivian's <ct color=#FFFFFF>Abloom</ct> DMG ratio increases by <ct color=#2BAD00>31%</ct>. The whole squad's <ct color=#FFFFFF>Disorder</ct> DMG increases by 15%."
+      },
+      {
+        "0": "<ct color=#FFFFFF>Basic Attack: Featherbloom</ct>'s Anomaly Buildup Rate increases by <ct color=#2BAD00>23%</ct>. Each time <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> is used, damage dealt by the whole squad increases by 7%, and Vivian's Anomaly Mastery increases by <ct color=#2BAD00>4</ct>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.",
+        "1": "Vivian's <ct color=#FFFFFF>Abloom</ct> DMG ratio increases by <ct color=#2BAD00>42%</ct>. The whole squad's <ct color=#FFFFFF>Disorder</ct> DMG increases by 15%."
+      },
+      {
+        "0": "<ct color=#FFFFFF>Basic Attack: Featherbloom</ct>'s Anomaly Buildup Rate increases by <ct color=#2BAD00>29%</ct>. Each time <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> is used, damage dealt by the whole squad increases by 7%, and Vivian's Anomaly Mastery increases by <ct color=#2BAD00>5</ct>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.",
+        "1": "Vivian's <ct color=#FFFFFF>Abloom</ct> DMG ratio increases by <ct color=#2BAD00>53%</ct>. The whole squad's <ct color=#FFFFFF>Disorder</ct> DMG increases by 15%."
+      },
+      {
+        "0": "<ct color=#FFFFFF>Basic Attack: Featherbloom</ct>'s Anomaly Buildup Rate increases by <ct color=#2BAD00>35%</ct>. Each time <ct color=#FFFFFF>Basic Attack: Featherbloom</ct> is used, damage dealt by the whole squad increases by 7%, and Vivian's Anomaly Mastery increases by <ct color=#2BAD00>6</ct>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.",
+        "1": "Vivian's <ct color=#FFFFFF>Abloom</ct> DMG ratio increases by <ct color=#2BAD00>65%</ct>. The whole squad's <ct color=#FFFFFF>Disorder</ct> DMG increases by 15%."
+      }
+    ]
+  }
 }

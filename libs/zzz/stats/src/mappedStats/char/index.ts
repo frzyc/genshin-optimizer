@@ -20,6 +20,7 @@ import Harumasa from './maps/Harumasa'
 import Hugo from './maps/Hugo'
 import Jane from './maps/Jane'
 import JuFufu from './maps/JuFufu'
+import Kafka from './maps/Kafka'
 import Koleda from './maps/Koleda'
 import Lighter from './maps/Lighter'
 import Lucia from './maps/Lucia'
@@ -41,6 +42,7 @@ import Pyrois from './maps/Pyrois'
 import Qingyi from './maps/Qingyi'
 import Remielle from './maps/Remielle'
 import Rina from './maps/Rina'
+import Robin from './maps/Robin'
 import Roxy from './maps/Roxy'
 import Seed from './maps/Seed'
 import Seth from './maps/Seth'
@@ -50,6 +52,7 @@ import Soldier0Anby from './maps/Soldier0Anby'
 import Soldier11 from './maps/Soldier11'
 import Soukaku from './maps/Soukaku'
 import StarlightBilly from './maps/StarlightBilly'
+import Sunbringer from './maps/Sunbringer'
 import Sunna from './maps/Sunna'
 import Trigger from './maps/Trigger'
 import Velina from './maps/Velina'
@@ -84,6 +87,7 @@ const maps = {
   Hugo,
   Jane,
   JuFufu,
+  Kafka,
   Koleda,
   Lighter,
   Lucia,
@@ -105,6 +109,7 @@ const maps = {
   Qingyi,
   Remielle,
   Rina,
+  Robin,
   Roxy,
   Seed,
   Seth,
@@ -114,6 +119,7 @@ const maps = {
   Soldier11,
   Soukaku,
   StarlightBilly,
+  Sunbringer,
   Sunna,
   Trigger,
   Velina,

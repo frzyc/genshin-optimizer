@@ -289,7 +289,7 @@
   "mindscapes": {
     "1": {
       "name": "Heroic Entrance",
-      "desc": "<ct color=#FFFFFF>Core Passive: Knight's Resolve</ct> restores an additional 60 Adrenaline upon entering the battlefield. Hitting an enemy with an <ct color=#FFFFFF>EX Special Attack</ct> causes Starlight - Billy's DMG to ignore 18% <ct color=#F0D12B>Physical RES</ct> for 45s. Repeated triggers refresh the duration.",
+      "desc": "<ct color=#FFFFFF>Core Passive: Knight's Resolve</ct> restores an additional 60 Adrenaline upon entering the battlefield. Hitting an enemy with an <ct color=#FFFFFF>EX Special Attack</ct> causes Starlight - Billy's DMG to ignore 18% <ct color=#F0D12B>Physical DMG RES</ct> for 45s. Repeated triggers refresh the duration.",
       "flavor": {
         "0": "There are just as many bad guys in New Eridu as in a visual FX show, but there aren't many real heroes.",
         "1": "\"I might be good at shouting heroic lines, but I can't really call myself a hero yet...\"",
