@@ -341,6 +341,9 @@
   "CelebrationChronalNexus": {
     "name": "クロニクルの核・宴"
   },
+  "OdeOfAspiration": {
+    "name": "星願の想い"
+  },
   "PyroSigil": {
     "name": "炎の印"
   },
@@ -1220,8 +1223,14 @@
   "Vesna": {
     "name": "ヴェスナ"
   },
+  "Danica": {
+    "name": "ダニカ"
+  },
   "Alyosha": {
     "name": "アリョーシャ"
+  },
+  "Anastasya": {
+    "name": "アナスターシャ"
   },
   "Odette": {
     "name": "オデット"
@@ -1334,8 +1343,14 @@
   "VesnasStellaFortuna": {
     "name": "ヴェスナの星屑"
   },
+  "DanicasStellaFortuna": {
+    "name": "ダニカの星屑"
+  },
   "AlyoshasStellaFortuna": {
     "name": "アリョーシャの星屑"
+  },
+  "AnastasyasStellaFortuna": {
+    "name": "アナスターシャの星屑"
   },
   "OdettesStellaFortuna": {
     "name": "オデットの星屑"
@@ -9485,6 +9500,12 @@
   "RecipeSnowyNocturne": {
     "name": "レシピ：雪色ノクターン"
   },
+  "RecipeBerryCrumbleRoll": {
+    "name": "レシピ：ベリーシュトゥルーデル"
+  },
+  "RecipeTeaPartyPreludeLuckyLatte": {
+    "name": "レシピ：お茶会のプレリュード・ラッキーラテ"
+  },
   "CraftedItems": {
     "name": "合成産物"
   },
@@ -10356,7 +10377,7 @@
     "name": "賢医の仮面"
   },
   "MadmansRestraint": {
-    "name": "狂人の誓約"
+    "name": "狂人の束縛"
   },
   "ElixirOfTheHeretic": {
     "name": "異端の薬瓶"
@@ -10390,6 +10411,18 @@
   },
   "ShatteredStabilityAnchor": {
     "name": "砕けたアンカー"
+  },
+  "EffulgentIllusionsArmor": {
+    "name": "光溢れる幻影の鎧"
+  },
+  "EffulgentIllusionsCrown": {
+    "name": "光溢れる幻影の冠"
+  },
+  "EffulgentIllusionsEssence": {
+    "name": "光溢れる幻影の根源"
+  },
+  "DamagedFlint": {
+    "name": "欠けた燧石"
   },
   "TileOfDecarabiansTower": {
     "name": "高塔の王の瓦"
@@ -14669,6 +14702,18 @@
   "SplendidGiftBox": {
     "name": "素敵なギフトボックス"
   },
+  "PortablePalaceMaidSpecialTrainingProgramCalendar": {
+    "name": "携帯版『宮廷メイド特訓計画』スケジュール"
+  },
+  "PalaceMaidSpecialTrainingProgram": {
+    "name": "『宮廷メイド特訓計画』"
+  },
+  "MorozovasNotes": {
+    "name": "モロゾワのメモ"
+  },
+  "PostelnitskayaCourtHousekeepingManual": {
+    "name": "ベジェニツカヤ宮廷家政管理マニュアル"
+  },
   "LetterCopy": {
     "name": "手紙の写し"
   },
@@ -14705,6 +14750,9 @@
   "CaseRecordIV": {
     "name": "事件ファイル・4"
   },
+  "ALetterFromTheFatui": {
+    "name": "ファデュイの手紙"
+  },
   "TearsAmongTheStars": {
     "name": "星間の涙"
   },
@@ -14713,6 +14761,12 @@
   },
   "MoonPrayerBlossomFromColumbina": {
     "name": "コロンビーナから贈られた祈月の花"
+  },
+  "MemoriesBeforeDawn": {
+    "name": "「黎明」前の記憶"
+  },
+  "OrbOfFulfilledWishes": {
+    "name": "成願の宝珠"
   },
   "SilkFlowerSeed": {
     "name": "「霓裳花」の種"
@@ -15223,6 +15277,36 @@
   },
   "RoyalCaviarBlini": {
     "name": "皇室御用達・キャビアのブリニ"
+  },
+  "GraceOfEverwinter": {
+    "name": "「永冬の恩寵」"
+  },
+  "OrderOfTheMorning": {
+    "name": "「朝の秩序」"
+  },
+  "SuspiciousBerryCrumbleRoll": {
+    "name": "微妙なベリーシュトゥルーデル"
+  },
+  "BerryCrumbleRoll": {
+    "name": "ベリーシュトゥルーデル"
+  },
+  "DeliciousBerryCrumbleRoll": {
+    "name": "美味しそうなベリーシュトゥルーデル"
+  },
+  "AnastasyaThemedIceCream": {
+    "name": "アイスクリーム・アナスターシャ"
+  },
+  "DanicaThemedIceCream": {
+    "name": "アイスクリーム・ダニカ"
+  },
+  "SuspiciousTeaPartyPreludeLuckyLatte": {
+    "name": "微妙なお茶会のプレリュード・ラッキーラテ"
+  },
+  "TeaPartyPreludeLuckyLatte": {
+    "name": "お茶会のプレリュード・ラッキーラテ"
+  },
+  "DeliciousTeaPartyPreludeLuckyLatte": {
+    "name": "美味しそうなお茶会のプレリュード・ラッキーラテ"
   },
   "WingsOfFirstFlight": {
     "name": "始まりの翼"
@@ -16081,6 +16165,9 @@
   },
   "TeaScentedTassel": {
     "name": "青の房飾り"
+  },
+  "CondensedCrystallum": {
+    "name": "沈積の結晶"
   },
   "FalconsDance": {
     "name": "鷹の舞"
@@ -17132,6 +17219,15 @@
   "TravelNotesSacredSpirit": {
     "name": "紀行・聖霊"
   },
+  "AnastasyaMiracle": {
+    "name": "アナスターシャ・奇跡"
+  },
+  "DanicaHaven": {
+    "name": "ダニカ・停泊"
+  },
+  "TravelNotesBequeathedBounty": {
+    "name": "紀行・恵贈"
+  },
   "EchoDandelionKnight": {
     "name": "軌跡·蒲公英騎士"
   },
@@ -17603,6 +17699,9 @@
   "MityasAccessoryBox": {
     "name": "ミティヤのアクセサリーボックス"
   },
+  "ASmallGiftForDanica": {
+    "name": "ダニカへの贈り物"
+  },
   "InstructionsAnemoculusResonanceStone": {
     "name": "説明：風神の瞳の共鳴石"
   },
@@ -17809,6 +17908,9 @@
   },
   "SphereOfFleetingShadow": {
     "name": "「朧な影の球体装置」"
+  },
+  "WinterlightFrostpane": {
+    "name": "「極映の霜窓」"
   },
   "TheMountainCloudsLetDownGoldenRain": {
     "name": "花雨に重なる雲山"
@@ -18385,6 +18487,18 @@
   },
   "ComfortingTheClerk": {
     "name": "店員をなだめる"
+  },
+  "DignifiedPoise": {
+    "name": "端正な姿勢"
+  },
+  "CasualStretches": {
+    "name": "気軽なトレーニング"
+  },
+  "FeathermoonRingDance": {
+    "name": "翦月輪舞"
+  },
+  "AdeptalCountenance": {
+    "name": "仙家の威儀"
   },
   "FantasticalMarvel": {
     "name": "素晴らしきトリック"
@@ -19058,6 +19172,9 @@
   "DawnsReturn": {
     "name": "朝を迎える光"
   },
+  "MasterAdventurer": {
+    "name": "超ベテラン冒険者"
+  },
   "MagicGuide": {
     "name": "魔導緒論"
   },
@@ -19661,6 +19778,12 @@
   "ElementalTransfigurationBurningBlessing": {
     "name": "元素変幻・燃焼の祝福"
   },
+  "TheEyeOfIbniBelum": {
+    "name": "イビニベルンの目"
+  },
+  "ElementalTransfigurationFrozenBlessing": {
+    "name": "元素変幻・凍結の祝福"
+  },
   "ElementalResonanceWovenIce": {
     "name": "元素共鳴：交錯の氷"
   },
@@ -19937,6 +20060,9 @@
   "StreamingSong": {
     "name": "プシュパの歌"
   },
+  "ToTheMoon": {
+    "name": "月へ"
+  },
   "Origin": {
     "name": "原初"
   },
@@ -20201,8 +20327,11 @@
   "UnbreakableDurandarte": {
     "name": "無毀・デュランガルド"
   },
-  "ExaiphanesBlade": {
-    "name": "星鋒の剣"
+  "ExaiphanesBladeFirstLight": {
+    "name": "星鋒の剣・黎明"
+  },
+  "ExaiphanesBladeBrilliance": {
+    "name": "星鋒の剣・光輝"
   },
   "AdventurerCamp": {
     "name": "冒険者の臨時拠点"
@@ -20531,6 +20660,33 @@
   "CrescentMoonSerenity": {
     "name": "新月の静寂"
   },
+  "AStayBeforeTheCurtainsRise": {
+    "name": "開幕前のひととき"
+  },
+  "HospitalityInEveryDetail": {
+    "name": "礼節を尽くしたもてなし"
+  },
+  "AMomentOfQuietContemplation": {
+    "name": "静かなる思索"
+  },
+  "CozyHomeByTheHearth": {
+    "name": "炉火が照らす安らぎ"
+  },
+  "ACornerOfTheFrostboundCity": {
+    "name": "霜降る市街の片隅"
+  },
+  "SnowCoveredPond": {
+    "name": "雪に覆われた池"
+  },
+  "AFineVintageBrewedFromMemories": {
+    "name": "記憶が醸し出す一杯"
+  },
+  "StrongholdOfIronDiscipline": {
+    "name": "鉄の号令が響く拠点"
+  },
+  "HomeInTheGlowOfLanterns": {
+    "name": "灯火が照らす帰る処"
+  },
   "TimberWallWithJadeEaves": {
     "name": "木製軒先付き白壁"
   },
@@ -20551,6 +20707,9 @@
   },
   "BasesCoolingSecret": {
     "name": "「拠点の涼しさの秘訣」"
+  },
+  "FrostPatternedWallOfTheGrandHall": {
+    "name": "「高殿の霜紋飾り壁」"
   },
   "TraditionalCedarFlooring": {
     "name": "垂香の伝統床"
@@ -20573,6 +20732,9 @@
   "BaseAlloyFlooring": {
     "name": "「拠点の合金床」"
   },
+  "GrandHallsUnadornedStone": {
+    "name": "「高殿の整然たる素石」"
+  },
   "CheckeredCedarCeiling": {
     "name": "垂香の格子柄天井"
   },
@@ -20593,6 +20755,9 @@
   },
   "BasePaneledCeiling": {
     "name": "「拠点の頑丈な天井」"
+  },
+  "GrandHallsOrderlyDome": {
+    "name": "「高殿の整然たる丸屋根」"
   },
   "TwoTierCandleChandelier": {
     "name": "二段式キャンドルシャンデリア"
@@ -20836,6 +21001,9 @@
   },
   "BasesSoftTranquility": {
     "name": "「拠点の静かな光」"
+  },
+  "CrystallineSplendorOfTheGrandHall": {
+    "name": "「高殿のきらめく光彩」"
   },
   "NorthernBirchFoldingCounter": {
     "name": "極北樺のコーナーカウンター"
@@ -21116,6 +21284,18 @@
   "CandlePerchTallSquareTable": {
     "name": "「燭台置き」脚長スクエアテーブル"
   },
+  "TheaterMirrorGleamOfPassingShadows": {
+    "name": "劇場の鏡-「瞬影のきらめき」"
+  },
+  "DiningRoundTableMirthfulFeast": {
+    "name": "レストランのテーブル-「笑顔あふれる宴」"
+  },
+  "CourtLongTableQuietudeOfTheLongNight": {
+    "name": "宮廷の長机-「長夜の静寂」"
+  },
+  "CourtRoundTableMomentOfRepose": {
+    "name": "宮廷の円卓-「静かな憩い」"
+  },
   "BreezeBlessedBed": {
     "name": "そよ風に守られたベッド"
   },
@@ -21295,6 +21475,9 @@
   },
   "IndoorSeatClashingColors": {
     "name": "室内椅子-「コントラストの芸術」"
+  },
+  "CourtChairDignifiedBearing": {
+    "name": "宮廷の椅子-「端正な佇まい」"
   },
   "NorthernStoneHearth": {
     "name": "北地の石造暖炉"
@@ -21577,6 +21760,9 @@
   },
   "TracesAlongTheEdges": {
     "name": "「輪郭に残る跡」"
+  },
+  "CourtCarpetWreathOfWhitePlumes": {
+    "name": "宮廷の絨毯-「白羽の環紋」"
   },
   "VibrantPotBornInFlames": {
     "name": "絢爛の陶磁器-「烈焔より生まれしもの」"
@@ -21890,6 +22076,21 @@
   "SteadyCompanionThroughDreams": {
     "name": "「夢路のお供」"
   },
+  "TheaterOrnamentPrismaticFrostlight": {
+    "name": "劇場装飾品-「霜色のプリズム」"
+  },
+  "DiningBeverageDispenserBrimmingFragrance": {
+    "name": "レストランのドリンク樽-「あふれる芳香」"
+  },
+  "DiningBeverageDispenserBouquetAwaitingTheTap": {
+    "name": "レストランのドリンク樽-「芳醇なる誘い」"
+  },
+  "DiningTeapotFlavorSealedInCeladon": {
+    "name": "レストランのティーポット-「青磁に宿る味わい」"
+  },
+  "DiningDrinkwareLinesTracedInGold": {
+    "name": "レストランのカップ-「金彩の白磁」"
+  },
   "RealizationsFromTheLandOfWisdom": {
     "name": "「卓識の地の明察」"
   },
@@ -22057,6 +22258,15 @@
   },
   "PureIntention": {
     "name": "「純粋な意志」"
+  },
+  "TheaterPaintingSwirlingFrostFeathers": {
+    "name": "劇場の壁掛け画-「舞い巡る霜羽」"
+  },
+  "TheaterFireplaceSnowmeltWarmth": {
+    "name": "劇場の暖炉-「雪解けの温もり」"
+  },
+  "CourtPaintingBranchedLightning": {
+    "name": "宮廷の壁掛け画-「枝成す雷」"
   },
   "StrawHut": {
     "name": "干し草の家屋"
@@ -22882,6 +23092,12 @@
   },
   "BasePillarUniversalBeacon": {
     "name": "拠点の柱-「万能ビーコン」"
+  },
+  "TownFlooringSupport": {
+    "name": "町の床板-「支え」"
+  },
+  "MetalFloorIronRailsInFormation": {
+    "name": "金属製のフローリング-「鉄の道」"
   },
   "LargeWinchandAxleCrane": {
     "name": "大型輪軸起重装置"
@@ -24020,6 +24236,9 @@
   "TavernCabinetTheArtOfDisplay": {
     "name": "酒場の飾り棚-「陳列の哲学」"
   },
+  "MetalBookshelfVolumesInOrder": {
+    "name": "金属製の本棚-「書巻の整列」"
+  },
   "PoolOfSapphireGrace": {
     "name": "「霊沼雲池」"
   },
@@ -24254,6 +24473,9 @@
   "FactoryRailingClearDemarcation": {
     "name": "工場のフェンス-「明確な境界」"
   },
+  "TownRailingProtectiveBorder": {
+    "name": "町の柵-「守護」"
+  },
   "SmoothWoodenBench": {
     "name": "平らな木製ベンチ"
   },
@@ -24331,6 +24553,9 @@
   },
   "StableSupport": {
     "name": "「強固な支え」"
+  },
+  "MetalSquareStoolOrderlyCaseFiles": {
+    "name": "金属製の腰掛け-「整然たる事件簿」"
   },
   "TwoStoryHilichurlSentryTower": {
     "name": "ヒルチャールの二階建て監視塔"
@@ -24430,6 +24655,9 @@
   },
   "DrapedSatin": {
     "name": "「ドレープ・サテン」"
+  },
+  "MetalLongTableASteadfastSurface": {
+    "name": "金属製の長机-「難事解決」"
   },
   "WineShopDisplayCounterToYourHeartsContent": {
     "name": "酒屋の商品棚-「百杯飲み」"
@@ -24685,5 +24913,8 @@
   },
   "WhereFishSwimAndWatersSing": {
     "name": "「お魚と水中の歌」"
+  },
+  "AGiftForLiftingTheVeil": {
+    "name": "「解明の贈り物」"
   }
 }

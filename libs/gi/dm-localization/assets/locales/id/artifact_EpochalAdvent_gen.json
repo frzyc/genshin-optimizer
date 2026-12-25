@@ -1,0 +1,29 @@
+{
+  "setName": "Epochal Advent",
+  "setEffects": {
+    "2": "ATK +18%.",
+    "4": "Saat Karakter yang mengenakan melancarkan Elemental Skill, Elemental Burst, atau melancarkan Normal Attack, ia akan memperoleh satu Starspark (hingga maksimum dua). Saat memiliki Starspark, Karakter yang mengenakan akan memperoleh efek Undying Radiance: CRIT Rate Cryo DMG yang diakibatkan +20%. Jika DMG ini adalah DMG reaksi Stellar Glimmer, maka CRIT Rate +20% lagi. Saat Karakter yang mengenakan berada di medan pertempuran, satu Starspark akan hilang setiap 3 detik. Efek Undying Radiance akan berakhir setelah semua Starspark hilang."
+  },
+  "pieces": {
+    "flower": {
+      "name": "Blossom of Grace",
+      "desc": "Bunga yang tak pernah layu melambangkan kemakmuran yang terjamin, sekaligus membuktikan bahwa langit mengasihi bumi dengan sepenuh hati."
+    },
+    "plume": {
+      "name": "Pinion of Ordained Duty",
+      "desc": "Bulu yang warnanya tak pernah pudar melambangkan kesetiaan kepada langit. Balasan terbaik untuk kesetiaan adalah kesetiaan itu sendiri."
+    },
+    "sands": {
+      "name": "Sundial of the Everfaithful",
+      "desc": "Jam matahari yang tak pernah berhenti melambangkan iman yang teguh. Demi menjaga keabadian, tidak ada harga yang terlalu mahal."
+    },
+    "goblet": {
+      "name": "Chalice of Steadfastness",
+      "desc": "Piala yang dipenuhi air mata sebagai bukti ketabahan melambangkan kesetiaan yang tak tergoyahkan. Kasihmu kepada semua orang harus lebih besar daripada kasihmu kepada siapa pun secara pribadi."
+    },
+    "circlet": {
+      "name": "Crown of Righteousness",
+      "desc": "Mahkota yang tak pernah rusak melambangkan keadilan abadi. Di hadapan keadilan, yang dituntut adalah kepatuhan, bukan pemahaman."
+    }
+  }
+}

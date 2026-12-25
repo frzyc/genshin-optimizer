@@ -1,0 +1,24 @@
+{
+  "name": "Thủy Triều Mùa Xuân",
+  "description": {
+    "0": "Thanh đại kiếm nặng tựa mỏ neo, truyền thuyết kể rằng từ thuở xa xưa, nó từng thuộc về người sáng lập Cảng Belovodye."
+  },
+  "passiveName": "Tiếng Sấm Phá Sóng",
+  "passiveDescription": {
+    "0": {
+      "0": "Người trang bị tăng <cryo>16%</cryo> Tấn Công. Khi đòn đánh Nguyên Tố Lôi của người trang bị đánh trúng kẻ địch, sẽ nhận \"Chuẩn Mực Của Hầu Cận\" trong 15s: Nhân vật ra trận hiện tại trong đội tăng <cryo>20%</cryo> sát thương phản ứng Tinh-Siêu Dẫn. Trong thời gian duy trì hiệu quả, khi người trang bị kích hoạt phản ứng Tinh-Siêu Dẫn, hoặc đòn tấn công được xem là gây sát thương phản ứng Tinh-Siêu Dẫn đánh trúng kẻ địch, hiệu quả trên sẽ được cường hóa: Tấn Công của người trang bị tăng thêm <cryo>16%</cryo>, đồng thời nhân vật ra trận hiện tại trong đội tăng thêm <cryo>20%</cryo> sát thương phản ứng Tinh-Siêu Dẫn. Người trang bị không ra trận cũng có thể kích hoạt hiệu quả nêu trên."
+    },
+    "1": {
+      "0": "Người trang bị tăng <cryo>20%</cryo> Tấn Công. Khi đòn đánh Nguyên Tố Lôi của người trang bị đánh trúng kẻ địch, sẽ nhận \"Chuẩn Mực Của Hầu Cận\" trong 15s: Nhân vật ra trận hiện tại trong đội tăng <cryo>25%</cryo> sát thương phản ứng Tinh-Siêu Dẫn. Trong thời gian duy trì hiệu quả, khi người trang bị kích hoạt phản ứng Tinh-Siêu Dẫn, hoặc đòn tấn công được xem là gây sát thương phản ứng Tinh-Siêu Dẫn đánh trúng kẻ địch, hiệu quả trên sẽ được cường hóa: Tấn Công của người trang bị tăng thêm <cryo>20%</cryo>, đồng thời nhân vật ra trận hiện tại trong đội tăng thêm <cryo>25%</cryo> sát thương phản ứng Tinh-Siêu Dẫn. Người trang bị không ra trận cũng có thể kích hoạt hiệu quả nêu trên."
+    },
+    "2": {
+      "0": "Người trang bị tăng <cryo>24%</cryo> Tấn Công. Khi đòn đánh Nguyên Tố Lôi của người trang bị đánh trúng kẻ địch, sẽ nhận \"Chuẩn Mực Của Hầu Cận\" trong 15s: Nhân vật ra trận hiện tại trong đội tăng <cryo>30%</cryo> sát thương phản ứng Tinh-Siêu Dẫn. Trong thời gian duy trì hiệu quả, khi người trang bị kích hoạt phản ứng Tinh-Siêu Dẫn, hoặc đòn tấn công được xem là gây sát thương phản ứng Tinh-Siêu Dẫn đánh trúng kẻ địch, hiệu quả trên sẽ được cường hóa: Tấn Công của người trang bị tăng thêm <cryo>24%</cryo>, đồng thời nhân vật ra trận hiện tại trong đội tăng thêm <cryo>30%</cryo> sát thương phản ứng Tinh-Siêu Dẫn. Người trang bị không ra trận cũng có thể kích hoạt hiệu quả nêu trên."
+    },
+    "3": {
+      "0": "Người trang bị tăng <cryo>28%</cryo> Tấn Công. Khi đòn đánh Nguyên Tố Lôi của người trang bị đánh trúng kẻ địch, sẽ nhận \"Chuẩn Mực Của Hầu Cận\" trong 15s: Nhân vật ra trận hiện tại trong đội tăng <cryo>35%</cryo> sát thương phản ứng Tinh-Siêu Dẫn. Trong thời gian duy trì hiệu quả, khi người trang bị kích hoạt phản ứng Tinh-Siêu Dẫn, hoặc đòn tấn công được xem là gây sát thương phản ứng Tinh-Siêu Dẫn đánh trúng kẻ địch, hiệu quả trên sẽ được cường hóa: Tấn Công của người trang bị tăng thêm <cryo>28%</cryo>, đồng thời nhân vật ra trận hiện tại trong đội tăng thêm <cryo>35%</cryo> sát thương phản ứng Tinh-Siêu Dẫn. Người trang bị không ra trận cũng có thể kích hoạt hiệu quả nêu trên."
+    },
+    "4": {
+      "0": "Người trang bị tăng <cryo>32%</cryo> Tấn Công. Khi đòn đánh Nguyên Tố Lôi của người trang bị đánh trúng kẻ địch, sẽ nhận \"Chuẩn Mực Của Hầu Cận\" trong 15s: Nhân vật ra trận hiện tại trong đội tăng <cryo>40%</cryo> sát thương phản ứng Tinh-Siêu Dẫn. Trong thời gian duy trì hiệu quả, khi người trang bị kích hoạt phản ứng Tinh-Siêu Dẫn, hoặc đòn tấn công được xem là gây sát thương phản ứng Tinh-Siêu Dẫn đánh trúng kẻ địch, hiệu quả trên sẽ được cường hóa: Tấn Công của người trang bị tăng thêm <cryo>32%</cryo>, đồng thời nhân vật ra trận hiện tại trong đội tăng thêm <cryo>40%</cryo> sát thương phản ứng Tinh-Siêu Dẫn. Người trang bị không ra trận cũng có thể kích hoạt hiệu quả nêu trên."
+    }
+  }
+}

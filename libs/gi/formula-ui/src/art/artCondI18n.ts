@@ -37,6 +37,7 @@ const bySet: Partial<Record<ArtifactSetKey, Record<string, CondSrc>>> = {
     state: { sheet: 'enemyAffected.superconductOrStellarconduct' },
   },
   EchoesOfAnOffering: { mode: { art: 'mode' } },
+  EpochalAdvent: { undyingRadiance: { art: 'condName' } },
   FinaleOfTheDeepGalleries: {
     '0EnergyNoBurst': { art: 'noBurst' },
     '0EnergyNoNormal': { art: 'noNormal' },

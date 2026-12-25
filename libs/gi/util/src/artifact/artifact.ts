@@ -55,6 +55,66 @@ export function getSubstatRolls(
   )
 }
 
+// The roll table contains only one representative per roll count, which may
+// not include a known initial roll. Enumerate complete sequences using the
+// same float32 arithmetic as the table generator, retaining one representative
+// for each initial tier and roll count.
+export function getSubstatRollsByInitial(
+  substatKey: SubstatKey,
+  substatValue: number,
+  rarity: ArtifactRarity,
+  initialValue?: number
+): number[][] {
+  const tableRolls = getSubstatRolls(substatKey, substatValue, rarity)
+  if (!tableRolls.length) return []
+
+  const unit = getUnitStr(substatKey)
+  const rawTiers = allStats.art.sub[rarity][substatKey]
+  const tiers = rawTiers.map((roll) =>
+    unit === '%' ? Math.fround(Math.fround(roll) * 100) : roll
+  )
+  const rollValues = getSubstatValuesPercent(substatKey, rarity)
+  const display = (value: number) =>
+    unit === '%'
+      ? (Math.round(Math.fround(value * 10)) / 10).toFixed(1)
+      : Math.round(value).toFixed(0)
+  const target = artDisplayValue(substatValue, unit)
+  const initialTarget =
+    initialValue === undefined ? undefined : artDisplayValue(initialValue, unit)
+  const lengths = new Set(tableRolls.map((roll) => roll.length))
+  const maxRolls = Math.max(...lengths)
+  const representatives = new Map<
+    string,
+    { rolls: number[]; fastMatch: boolean }
+  >()
+  const sequence: number[] = []
+
+  const visit = (sum: number, fastSum: number, initialIndex: number) => {
+    if (lengths.has(sequence.length) && display(sum) === target) {
+      const id = `${initialIndex},${sequence.length}`
+      const fastMatch = artDisplayValue(fastSum, unit) === target
+      const previous = representatives.get(id)
+      if (!previous || (fastMatch && !previous.fastMatch))
+        representatives.set(id, { rolls: [...sequence], fastMatch })
+    }
+    if (sequence.length === maxRolls) return
+    tiers.forEach((tier, i) => {
+      sequence.push(rollValues[i])
+      visit(Math.fround(sum + tier), fastSum + rollValues[i], initialIndex)
+      sequence.pop()
+    })
+  }
+
+  tiers.forEach((tier, i) => {
+    const sum = Math.fround(tier)
+    if (initialTarget !== undefined && display(sum) !== initialTarget) return
+    sequence.push(rollValues[i])
+    visit(sum, rollValues[i], i)
+    sequence.pop()
+  })
+  return [...representatives.values()].map(({ rolls }) => rolls)
+}
+
 // Sorts substat rolls for display; keeps initial value first if it exists.
 export function sortedSubstatRolls(
   rolls: readonly number[],

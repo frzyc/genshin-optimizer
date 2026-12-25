@@ -1,0 +1,24 @@
+{
+  "name": "Croc-de-lion flamboyant",
+  "description": {
+    "0": "Une épée à deux mains forgée il y a mille ans, gravée du récit d'une lutte acharnée. Sa lame fend l'air avec la rapidité du vent, et la violence des flammes."
+  },
+  "passiveName": "Chant de notre pacte",
+  "passiveDescription": {
+    "0": {
+      "0": "Lorsque le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé pendant au moins 5 s, il obtient une étincelle revitalisante : augmente l'ATQ de <cryo>20 %</cryo>. Le déployer pendant un combat permet d'infliger des DGT de zone d'une valeur équivalant à <cryo>280 %</cryo> de son ATQ aux ennemis proches, cet effet pouvant être déclenché une fois toutes les 14 s. L'étincelle revitalisante disparaît si le personnage est déployé pendant plus de 10 s."
+    },
+    "1": {
+      "0": "Lorsque le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé pendant au moins 5 s, il obtient une étincelle revitalisante : augmente l'ATQ de <cryo>25 %</cryo>. Le déployer pendant un combat permet d'infliger des DGT de zone d'une valeur équivalant à <cryo>350 %</cryo> de son ATQ aux ennemis proches, cet effet pouvant être déclenché une fois toutes les 14 s. L'étincelle revitalisante disparaît si le personnage est déployé pendant plus de 10 s."
+    },
+    "2": {
+      "0": "Lorsque le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé pendant au moins 5 s, il obtient une étincelle revitalisante : augmente l'ATQ de <cryo>30 %</cryo>. Le déployer pendant un combat permet d'infliger des DGT de zone d'une valeur équivalant à <cryo>420 %</cryo> de son ATQ aux ennemis proches, cet effet pouvant être déclenché une fois toutes les 14 s. L'étincelle revitalisante disparaît si le personnage est déployé pendant plus de 10 s."
+    },
+    "3": {
+      "0": "Lorsque le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé pendant au moins 5 s, il obtient une étincelle revitalisante : augmente l'ATQ de <cryo>35 %</cryo>. Le déployer pendant un combat permet d'infliger des DGT de zone d'une valeur équivalant à <cryo>490 %</cryo> de son ATQ aux ennemis proches, cet effet pouvant être déclenché une fois toutes les 14 s. L'étincelle revitalisante disparaît si le personnage est déployé pendant plus de 10 s."
+    },
+    "4": {
+      "0": "Lorsque le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé pendant au moins 5 s, il obtient une étincelle revitalisante : augmente l'ATQ de <cryo>40 %</cryo>. Le déployer pendant un combat permet d'infliger des DGT de zone d'une valeur équivalant à <cryo>560 %</cryo> de son ATQ aux ennemis proches, cet effet pouvant être déclenché une fois toutes les 14 s. L'étincelle revitalisante disparaît si le personnage est déployé pendant plus de 10 s."
+    }
+  }
+}

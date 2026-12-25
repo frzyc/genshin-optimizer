@@ -1,0 +1,204 @@
+{
+  "name": "Danica",
+  "title": "Hầu Cận Băng Cung",
+  "description": "Hầu gái trưởng của Cung Điện Zapolyarny, hành sự cẩn thận, chiến lực mạnh mẽ.",
+  "constellationName": "Cung Nghịch Kích Kình",
+  "auto": {
+    "name": "Điển Luật Thuần Khiết",
+    "fields": {
+      "normal": {
+        "0": "<strong>Tấn Công Thường</strong>",
+        "1": "Thực hiện tối đa 4 lần chém liên tiếp."
+      },
+      "charged": {
+        "0": "<strong>Trọng Kích</strong>",
+        "1": "Tiêu hao thể lực liên tục để chém nhanh liên tiếp.",
+        "2": "Sau khi Trọng Kích kết thúc, sẽ bổ một nhát cực mạnh."
+      },
+      "plunging": {
+        "0": "<strong>Tấn Công Khi Đáp</strong>",
+        "1": "Đáp xuống đất từ trên không, tấn công kẻ địch trên đường và gây sát thương phạm vi khi chạm đất."
+      }
+    },
+    "skillParams": {
+      "0": "Sát thương lần 1",
+      "1": "Sát thương lần 2",
+      "2": "Sát thương lần 3",
+      "3": "Sát thương lần 4",
+      "4": "Sát thương Trọng Kích tuần hoàn",
+      "5": "Sát thương Trọng Kích cuối",
+      "6": "Thể lực Trọng Kích tiêu hao",
+      "7": "Thời gian duy trì tối đa",
+      "8": "Sát thương khi đáp",
+      "9": "Sát thương khi đáp từ độ cao thấp/cao",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "skill": {
+    "name": "Mỏ Neo Càn Quét",
+    "description": {
+      "0": "Vung xích và mỏ neo, gây <electro>Sát Thương Phạm Vi Nguyên Tố Lôi</electro> cho kẻ địch xung quanh, đồng thời triệu hồi vật dụng không thể thiếu của hầu gái là <strong>Mỏ Neo Sấm Sét</strong>.",
+      "1": "<strong>Mỏ Neo Sấm Sét</strong> sẽ đi theo nhân vật trong đội bản thân và hỗ trợ chiến đấu theo những cách khác nhau tùy vào việc Danica có đang trong trận hay không. Nếu Danica đang:",
+      "2": [
+        "<strong>Dự bị</strong>: Khi đòn tấn công Nguyên Tố <electro>Lôi</electro> hoặc <cryo>Băng</cryo> của nhân vật ra trận hiện tại trong đội đánh trúng kẻ địch, <strong>Mỏ Neo Sấm Sét</strong> sẽ tiến hành hỗ trợ tấn công, gây <electro>Sát Thương Phạm Vi Nguyên Tố Lôi</electro>. Hiệu quả này mỗi 1.5s tối đa kích hoạt một lần.",
+        "<strong>Trong trận</strong>: Khi Danica thực hiện Tấn Công Thường sẽ chuyển sang vung <strong>Mỏ Neo Sấm Sét</strong>, gây <electro>Sát Thương Nguyên Tố Lôi</electro> không thể bị thay thế, không thể thực hiện Trọng Kích và Tấn Công Khi Đáp."
+      ],
+      "3": "<br/>",
+      "4": "Ngoài ra, trong thời gian <strong>Mỏ Neo Sấm Sét</strong> tồn tại, khi đòn tấn công Nguyên Tố <electro>Lôi</electro> hoặc <cryo>Băng</cryo> của nhân vật khác ra trận hiện tại trong đội đánh trúng kẻ địch, hoặc khi đòn Tấn Công Thường vung <strong>Mỏ Neo Sấm Sét</strong> của Danica đánh trúng kẻ địch, sẽ còn tích lũy <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Quyết Tâm Dọn Dẹp</strong></tooltip> đặc biệt cho Danica.",
+      "5": "Khi <strong>Quyết Tâm Dọn Dẹp</strong> tích lũy đến giới hạn, căn cứ vào việc Danica có đang trong trận hay không, có thể tiêu hao toàn bộ <strong>Quyết Tâm Dọn Dẹp</strong> để thi triển Kỹ Năng Nguyên Tố đặc biệt tương ứng. Nếu Danica đang:",
+      "6": [
+        "<strong>Dự bị</strong>: Khi đổi Danica ra trận sẽ thi triển Kỹ Năng Nguyên Tố đặc biệt <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Ý Chí Bảo Vệ</strong></tooltip>, triển khai Khiên Hoàng Gia và khiến Danica vào hình thái <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hầu Gái - Cận Vệ Hoàng Gia</strong></tooltip>.",
+        "<strong>Trong trận</strong>: Danica có thể thi triển Kỹ Năng Nguyên Tố đặc biệt <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Ý Chí Quét Sạch</strong></tooltip> và vào hình thái <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hầu Gái - Người Dọn Dẹp</strong></tooltip>."
+      ],
+      "7": "<br/>",
+      "8": "Trong thời gian <strong>Mỏ Neo Sấm Sét</strong> tồn tại, khi thi triển lại Kỹ Năng Nguyên Tố, sẽ không làm mới thời gian duy trì của <strong>Mỏ Neo Sấm Sét</strong> đã có."
+    },
+    "skillParams": {
+      "0": "Sát thương kỹ năng",
+      "1": "Sát thương Tinh-Siêu Dẫn Ý Chí Bảo Vệ",
+      "2": "Sát thương Tinh-Siêu Dẫn Ý Chí Quét Sạch",
+      "3": "Sát thương Mỏ Neo Sấm Sét hỗ trợ tấn công",
+      "4": "Khiên hấp thụ",
+      "5": "Sát Thương Nguyên Tố Lôi Mỏ Neo Sấm Sét Tấn Công Thường đòn 1",
+      "6": "Sát Thương Nguyên Tố Lôi Mỏ Neo Sấm Sét Tấn Công Thường đòn 2",
+      "7": "Sát Thương Nguyên Tố Lôi Mỏ Neo Sấm Sét Tấn Công Thường đòn 3",
+      "8": "Sát Thương Nguyên Tố Lôi Mỏ Neo Sấm Sét Tấn Công Thường đòn 4",
+      "9": "Mỏ Neo Sấm Sét duy trì",
+      "10": "CD Ý Chí Bảo Vệ",
+      "11": "CD kỹ năng",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "burst": {
+    "name": "Lễ Nghi Tẩy Trần",
+    "description": {
+      "0": "Dùng phong thái của cận thần bên cạnh Nữ Hoàng để kiểm soát chiến trường, liên tục thực hiện năm đòn tấn công, lần lượt gây <electro>Sát Thương Phạm Vi Nguyên Tố Lôi</electro>.",
+      "1": "<br/>",
+      "2": "<strong>Tỏa Sáng: Tinh-Siêu Dẫn</strong>:",
+      "3": [
+        "Đòn 1 và đòn 5 còn gây thêm <electro>Sát Thương Phạm Vi Nguyên Tố Lôi</electro> được xem là sát thương phản ứng Tinh-Siêu Dẫn.",
+        "Trong 20s sau khi thi triển Kỹ Năng Nộ, nếu Danica đang ở <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hình Thái Hầu Cận</strong></tooltip>, sẽ còn nhận được hiệu quả cường hóa tương ứng. Nếu Danica đang ở:"
+      ],
+      "4": "Hình thái <strong>Hầu Gái - Cận Vệ Hoàng Gia</strong>: Tăng Tấn Công của tất cả nhân vật trong đội dựa trên Tấn Công của Danica.",
+      "5": "Hình thái <strong>Hầu Gái - Người Dọn Dẹp</strong>: Khiến <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Quyết Tâm Dọn Dẹp</strong></tooltip> của Danica tích lũy đến giới hạn, đồng thời khiến Kỹ Năng Nguyên Tố đặc biệt <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Ý Chí Quét Sạch</strong></tooltip> gây ra sát thương cao hơn.",
+      "6": "Khi thoát khỏi <strong>Hình Thái Hầu Cận</strong>, sẽ xóa hiệu quả cường hóa tương ứng."
+    },
+    "skillParams": {
+      "0": "Sát thương Nguyên Tố Lôi/Sát thương Tinh-Siêu Dẫn đòn 1",
+      "1": "Sát thương Nguyên Tố Lôi đòn 2/3/4",
+      "2": "Sát thương Nguyên Tố Lôi/Sát thương Tinh-Siêu Dẫn đòn 5",
+      "3": "Tỷ lệ tăng Tấn Công",
+      "4": "Giới hạn tăng Tấn Công",
+      "5": "Tăng sát thương Ý Chí Quét Sạch",
+      "6": "Hiệu quả cường hóa duy trì",
+      "7": "CD",
+      "8": "Năng Lượng Nguyên Tố",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "passive1": {
+    "name": "Khúc Ca Sóng Biển Xưa",
+    "description": {
+      "0": "<strong>Mỏ Neo Sấm Sét</strong> sẽ còn khiến kẻ địch ở gần giảm 15% <electro>Kháng Nguyên Tố Lôi</electro>.",
+      "1": "<strong>Tỏa Sáng: Tinh-Siêu Dẫn</strong>: Kẻ địch ở gần <strong>Mỏ Neo Sấm Sét</strong> giảm thêm 15% <electro>Kháng Nguyên Tố Lôi</electro>, giảm 30% <cryo>Kháng Nguyên Tố Băng</cryo>."
+    }
+  },
+  "passive2": {
+    "name": "Đã Đến Ngày Dọn Dẹp",
+    "description": {
+      "0": "Sau khi thi triển <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Ý Chí Quét Sạch</strong></tooltip>, Tốc Độ Tấn Công của Danica tăng 20%, đồng thời khi vung <strong>Mỏ Neo Sấm Sét</strong> thực hiện Tấn Công Thường đánh trúng kẻ địch, sẽ nhận thêm 25 điểm <tooltip ns=tooltips_gen baseKey18=11470001 values=[\"50\",\"25\",\"100\"]><strong>Quyết Tâm Dọn Dẹp</strong></tooltip>. Hiệu quả trên tối đa cộng dồn 3 tầng.",
+      "1": "Sau khi thi triển <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Ý Chí Bảo Vệ</strong></tooltip>, Tấn Công của Danica tăng 20%.",
+      "2": "Mỗi loại hiệu quả trên lần lượt duy trì đến khi <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hình Thái Hầu Cận</strong></tooltip> tương ứng kết thúc."
+    }
+  },
+  "passive3": {
+    "name": "Chúc Phúc Tinh Tú - Không Bỏ Sót Điều Gì",
+    "description": {
+      "0": "Khi nhân vật trong đội kích hoạt phản ứng Siêu Dẫn, sẽ chuyển thành phản ứng Tinh-Siêu Dẫn, đồng thời tăng sát thương cơ bản của phản ứng Tinh-Siêu Dẫn nhân vật trong đội gây ra dựa trên Tấn Công của Danica: Mỗi 100 điểm Tấn Công sẽ tăng 0.7% sát thương cơ bản của phản ứng Tinh-Siêu Dẫn, tối đa tăng 14% sát thương theo cách này.",
+      "1": "Ngoài ra, khi ở trong <tooltip ns=tooltips_gen baseKey18=11330003 values=[]><strong>Vùng Trục Sao</strong></tooltip>, Danica sẽ vào trạng thái <strong>Tỏa Sáng: Tinh-Siêu Dẫn</strong>."
+    }
+  },
+  "passive": {
+    "name": "Không Ngại Sương Tuyết",
+    "description": {
+      "0": "Trong môi trường giá rét, nhân vật trong đội bản thân nhận hiệu ứng Tốc Hành: Tốc độ di chuyển tăng 10%. Đồng thời, tiêu hao thể lực giảm 10%. Hiệu quả này vô hiệu trong Bí Cảnh, Vùng Đất Thảo Phạt, La Hoàn Thâm Cảnh. Hiệu quả Tốc Hành không thể cộng dồn."
+    }
+  },
+  "constellation1": {
+    "name": "Hầu Cận Cung Điện Băng",
+    "description": {
+      "0": "Khi thi triển Kỹ Năng Nguyên Tố đặc biệt <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Ý Chí Quét Sạch</strong></tooltip> hoặc <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Ý Chí Bảo Vệ</strong></tooltip>, sẽ còn hồi phục 20 điểm Năng Lượng Nguyên Tố cho Danica. Hiệu quả này mỗi 14s tối đa kích hoạt một lần.",
+      "1": "Ngoài ra, sau khi thi triển Kỹ Năng Nộ <tooltip ns=char_Danica_gen baseKey18=burst><strong>Lễ Nghi Tẩy Trần</strong></tooltip>, hiệu quả cường hóa tương ứng cho hình thái <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hầu Gái - Người Dọn Dẹp</strong></tooltip> tăng 120%, hiệu quả cường hóa tương ứng cho hình thái <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hầu Gái - Cận Vệ Hoàng Gia</strong></tooltip> tăng 100%."
+    }
+  },
+  "constellation2": {
+    "name": "Tĩnh Tâm Giữa Cát Nóng",
+    "description": {
+      "0": "Mỗi khi vào chiến đấu, Danica có thể lập tức thi triển Kỹ Năng Nguyên Tố đặc biệt <tooltip ns=tooltips_gen baseKey18=11470002 values=[]><strong>Ý Chí Bảo Vệ</strong></tooltip>.",
+      "1": "Trong vòng 6s sau khi thi triển Kỹ Năng Nguyên Tố đặc biệt theo cách này, Danica sẽ nhận được \"Mệnh Lệnh Càn Quét\": Trong thời gian duy trì, Danica có thể nhấn giữ Tấn Công Thường để thi triển Kỹ Năng Nguyên Tố đặc biệt <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Ý Chí Quét Sạch</strong></tooltip>, gây sát thương bằng 150% mức gốc và chuyển sang hình thái <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hầu Gái - Người Dọn Dẹp</strong></tooltip>. Khi Danica rời trận sẽ xóa bỏ Mệnh Lệnh Càn Quét.",
+      "2": "Hiệu quả trên sẽ không kích hoạt lại trong thời gian duy trì <strong>Mỏ Neo Sấm Sét</strong>.",
+      "3": "<br/>",
+      "4": "Khi triệu hồi <strong>Mỏ Neo Sấm Sét</strong>, Danica còn ban 10 tầng <strong>Khúc Ca Chúc Phúc</strong> cho tất cả nhân vật trong đội ở gần.",
+      "5": "Khi nhân vật sở hữu hiệu quả này gây sát thương phản ứng Tinh-Siêu Dẫn, sẽ tiêu hao 1 tầng <strong>Khúc Ca Chúc Phúc</strong> để tăng sát thương gây ra tương đương 80% Tấn Công của Danica.",
+      "6": "Ngoài ra, khi Danica ở hình thái <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hầu Gái - Người Dọn Dẹp</strong></tooltip> gây sát thương phản ứng Tinh-Siêu Dẫn, có thể tiêu hao tối đa 2 tầng <strong>Khúc Ca Chúc Phúc</strong> để tăng sát thương gây ra tương đương 500% Tấn Công của Danica.",
+      "7": "Khi đặt lại thời gian duy trì của <strong>Mỏ Neo Sấm Sét</strong> hoặc thông qua nhấn giữ Tấn Công Thường để thi triển Kỹ Năng Nguyên Tố đặc biệt <strong>Ý Chí Quét Sạch</strong>, sẽ đặt lại số tầng <strong>Khúc Ca Chúc Phúc</strong> mà tất cả nhân vật trong đội ở gần đang sở hữu."
+    }
+  },
+  "constellation3": {
+    "name": "Bóng Lướt Dưới Rừng Gươm",
+    "description": {
+      "0": "Cấp kỹ năng <tooltip ns=char_Danica_gen baseKey18=burst><strong>Lễ Nghi Tẩy Trần</strong></tooltip> +3.",
+      "1": "Tăng tối đa đến cấp 15."
+    }
+  },
+  "constellation4": {
+    "name": "Bảo Vệ Miền Băng Giá",
+    "description": {
+      "0": "Nhân vật trong trận hiện tại được Khiên Hoàng Gia bảo vệ khi gây sát thương phản ứng Tinh-Siêu Dẫn lên kẻ địch, sẽ còn hồi phục 3 điểm Năng Lượng Nguyên Tố cho nhân vật khác trong đội ở gần. Hiệu quả này mỗi 3.5s tối đa kích hoạt một lần.",
+      "1": "Ngoài ra, khi Danica vào hình thái <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hầu Gái - Người Dọn Dẹp</strong></tooltip>, cũng sẽ triển khai Khiên Hoàng Gia, duy trì đến khi Danica thoát khỏi hình thái này hoặc rời trận."
+    }
+  },
+  "constellation5": {
+    "name": "Dàn Xếp Cơn Rối Ren",
+    "description": {
+      "0": "Cấp kỹ năng <tooltip ns=char_Danica_gen baseKey18=skill><strong>Mỏ Neo Càn Quét</strong></tooltip> +3.",
+      "1": "Tăng tối đa đến cấp 15."
+    }
+  },
+  "constellation6": {
+    "name": "Tỉnh Giấc Trước Sao Mai",
+    "description": {
+      "0": "Trong thời gian <strong>Mỏ Neo Sấm Sét</strong> tồn tại, sát thương phản ứng Tinh-Siêu Dẫn do nhân vật trong đội ở gần gây ra sẽ <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>Thăng Tiến</strong></tooltip> 15%.",
+      "1": "Ngoài ra, <tooltip ns=tooltips_gen baseKey18=11470004 values=[]><strong>Hình Thái Hầu Cận</strong></tooltip> của Danica sẽ được cường hóa:",
+      "2": "Hình thái <strong>Hầu Gái - Cận Vệ Hoàng Gia</strong>: Dựa trên Tấn Công của Danica, mỗi 1000 điểm Tấn Công sẽ khiến sát thương phản ứng Tinh-Siêu Dẫn do nhân vật ra trận hiện tại trong đội gây ra tăng 10%, tối đa tăng 40%.",
+      "3": "Hình thái <strong>Hầu Gái - Người Dọn Dẹp</strong>: Dựa trên Tấn Công của Danica, mỗi 500 điểm Tấn Công sẽ khiến Kỹ Năng Nguyên Tố đặc biệt <tooltip ns=tooltips_gen baseKey18=11470003 values=[]><strong>Ý Chí Quét Sạch</strong></tooltip> của Danica tăng 2.5% Tỷ Lệ Bạo Kích, 25% Sát Thương Bạo Kích, tối đa tăng 10% Tỷ Lệ Bạo Kích, 100% Sát Thương Bạo Kích theo cách này.",
+      "4": "Hiệu quả cường hóa trên duy trì đến khi Danica thoát khỏi <strong>Hình Thái Hầu Cận</strong> tương ứng."
+    }
+  }
+}

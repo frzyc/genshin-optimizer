@@ -14,7 +14,7 @@ const key: WeaponKey = 'StarsealedEdict'
 // Base critDMG_ is refinementBonus, already applied by entriesForWeapon.
 const eleMasArr = [-1, 48, 60, 72, 84, 96]
 const eleMasStackArr = [-1, 24, 30, 36, 42, 48]
-const critDMGRadiance_arr = [-1, 0.12, 0.15, 0.18, 0.21, 0.24]
+const stellarconduct_critDMGRadiance_arr = [-1, 0.12, 0.15, 0.18, 0.21, 0.24]
 
 const {
   weapon: { refinement },
@@ -27,13 +27,13 @@ const skillOn = skill.ifOn(1)
 const eleMas = prod(skillOn, subscript(refinement, eleMasArr))
 const eleMasStack = prod(skillOn, stacks, subscript(refinement, eleMasStackArr))
 // WR equal(input.flags.radiance, 'sc'). Characters write own.common.radianceSc.
-const critDMGStack_ = prod(
+const stellarconduct_critDMGStack_ = prod(
   skillOn,
   stacks,
   cmpGE(
     own.common.radianceSc,
     1,
-    percent(subscript(refinement, critDMGRadiance_arr))
+    percent(subscript(refinement, stellarconduct_critDMGRadiance_arr))
   )
 )
 
@@ -42,5 +42,5 @@ export default register(
   entriesForWeapon(key),
   ownBuff.premod.eleMas.add(eleMas),
   ownBuff.premod.eleMas.add(eleMasStack),
-  ownBuff.premod.critDMG_.add(critDMGStack_)
+  ownBuff.premod.critDMG_.stellarconduct.add(stellarconduct_critDMGStack_)
 )

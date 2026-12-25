@@ -17,6 +17,7 @@ import { allStats } from '@genshin-optimizer/gi/stats'
 import { StatIcon } from '@genshin-optimizer/gi/svgicons'
 import {
   artDisplayValue,
+  getSubstatRollsByInitial,
   getSubstatSummedRolls,
   getSubstatValuesPercent,
   sortedSubstatRolls,
@@ -121,7 +122,7 @@ export function SubstatInput({
     [key, rarity]
   )
 
-  const showInitialValue = level === 20 && !!key
+  const showInitialValue = !!key
 
   // With exactly one total roll, the substat's value is unambiguously its
   // initial roll, so keep it recorded automatically (and don't offer the
@@ -139,38 +140,36 @@ export function SubstatInput({
     setInitialSubstatValue,
   ])
 
-  const initialRollValues = useMemo(() => {
-    if (!(showInitialValue && rollNum > 1) || !rollData.length) return []
-    const minRoll = Math.min(...rollData),
-      maxRoll = Math.max(...rollData)
-    return rollData
-      .filter((v) => {
-        const remaining = accurateValue - v
-        return (
-          remaining >= (rollNum - 1) * minRoll - 1e-6 &&
-          remaining <= (rollNum - 1) * maxRoll + 1e-6
+  const possibleInitialRolls = useMemo(() => {
+    if (!key) return undefined
+    const decompositions = getSubstatRollsByInitial(key, value, rarity)
+    if (!decompositions.length) return undefined
+    return [
+      ...new Set(
+        decompositions.map((roll) =>
+          Number.parseFloat(artDisplayValue(roll[0], unit))
         )
-      })
-      .map((v) => Number.parseFloat(artDisplayValue(v, unit)))
-  }, [showInitialValue, rollNum, rollData, accurateValue, unit])
+      ),
+    ].sort((a, b) => a - b)
+  }, [key, value, rarity, unit])
 
-  // If a change to the roll value makes the currently selected initial roll no
-  // longer a possible first roll, reset it.
+  const initialRollValues = rollNum > 1 ? (possibleInitialRolls ?? []) : []
+
   useEffect(() => {
     if (
-      showInitialValue &&
       rollNum > 1 &&
       initialValue !== undefined &&
-      !initialRollValues.some(
-        (v) => artDisplayValue(v, unit) === artDisplayValue(initialValue, unit)
+      possibleInitialRolls?.length &&
+      !possibleInitialRolls.some(
+        (roll) =>
+          artDisplayValue(roll, unit) === artDisplayValue(initialValue, unit)
       )
     )
       setInitialSubstatValue(index, undefined)
   }, [
-    showInitialValue,
     rollNum,
     initialValue,
-    initialRollValues,
+    possibleInitialRolls,
     unit,
     index,
     setInitialSubstatValue,
@@ -327,22 +326,25 @@ export function SubstatInput({
             </Grid>
             <Grid>
               {!!rolls.length &&
-                sortedSubstatRolls(rolls, initialValue !== undefined).map(
-                  (val, i) => (
-                    <Typography
-                      component="span"
-                      key={`${i}.${val}`}
-                      color={`roll${clamp(
-                        rollOffset + rollData.indexOf(val),
-                        1,
-                        6
-                      )}`}
-                      sx={{ ml: 1 }}
-                    >
-                      {artDisplayValue(val, unit)}
-                    </Typography>
-                  )
-                )}
+                sortedSubstatRolls(
+                  rolls,
+                  initialValue !== undefined &&
+                    artDisplayValue(rolls[0], unit) ===
+                      artDisplayValue(initialValue, unit)
+                ).map((val, i) => (
+                  <Typography
+                    component="span"
+                    key={`${i}.${val}`}
+                    color={`roll${clamp(
+                      rollOffset + rollData.indexOf(val),
+                      1,
+                      6
+                    )}`}
+                    sx={{ ml: 1 }}
+                  >
+                    {artDisplayValue(val, unit)}
+                  </Typography>
+                ))}
             </Grid>
             <Grid
               sx={{
@@ -363,7 +365,7 @@ export function SubstatInput({
                         )
                       }
                       sx={{ padding: 0 }}
-                      disabled={!artifact || level > 0}
+                      disabled={!artifact || level >= 4}
                     />
                   }
                   sx={{ ml: 1 }}

@@ -518,7 +518,7 @@
     "name": "Energia de Choque",
     "description": {
       "0": "Energia especial usada para fortalecer Valeriy em batalha. Máximo inicial de 100. Ao possuir pelo menos 40 de <strong>Energia de Choque</strong>, pode fazer o Ataque Carregado especial <strong>Disparo de Morteiro: Bombardeio de Curta Distância</strong>.",
-      "1": "Valery pode obter <strong>Energia de Choque</strong> das seguintes maneiras:",
+      "1": "Valeriy pode obter <strong>Energia de Choque</strong> das seguintes maneiras:",
       "2": [
         " Ao lançar a Habilidade Elemental <strong>Defesa de Ofensiva: Ataque Relâmpago da Fortaleza</strong>.",
         " Quando os ataques do personagem ativo de Tipo Elemental <electro>Electro</electro> da equipe atingirem o inimigo após desbloquear o Talento Passivo \"Na Companhia de Balas\" e na duração do Supremo <strong>Ponto de Fogo: Invasão Relâmpago</strong>."
@@ -529,7 +529,7 @@
     "name": "Primeira Cantora",
     "description": {
       "0": "Quando o Ataque Normal, Carregado, Imersivo, a Habilidade Elemental ou o Supremo do personagem ativo causam <hydro>Dano Hydro</hydro> ou <cryo>Dano Cryo</cryo>, consome 1 acúmulo de Primeira Cantora para elevar o Dano causado. Se houver um Vórtice Flutuante ativo, ou se ocorrer nos 5s após a explosão do Vórtice Flutuante, muda para que, ao personagem causar Dano de Redemoinho Estelar, desencadeie os efeitos acima.",
-      "1": "Com base na parte da Vida Máxima de Vodyanitsa que exceder 40000, cada 1.000 de Vida Máxima aumentam o Dano de Redemoinho Estelar dos efeitos acima em 260, aumentam o <hydro>Dano Hydro</hydro> e <cryo>Dano Cryo</cryo> em 140. É possível aumentar o Dano de Redemoinho Estelar em até {PARAM#P1402201|6S1:I}, e o <hydro>Dano Hydro</hydro> e <cryo>Dano Cryo</cryo> em {PARAM#P1402201|7S1:I} dessa forma."
+      "1": "Com base na parte da Vida Máxima de Vodyanitsa que exceder {PARAM#P1402201|3S1:I}, cada 1.000 de Vida Máxima aumentam o Dano de Redemoinho Estelar dos efeitos acima em 260, aumentam o <hydro>Dano Hydro</hydro> e <cryo>Dano Cryo</cryo> em 140. É possível aumentar o Dano de Redemoinho Estelar em até {PARAM#P1402201|6S1:I}, e o <hydro>Dano Hydro</hydro> e <cryo>Dano Cryo</cryo> em {PARAM#P1402201|7S1:I} dessa forma."
     }
   },
   "11400002": {
@@ -584,6 +584,46 @@
       "4": "<strong>Brilho Reluzente: Redemoinho Estelar</strong>: a <strong>Espada Espiritual</strong> é convertida para causar <anemo>Dano Anemo</anemo> que é considerado Dano de Redemoinho Estelar."
     }
   },
+  "11470001": {
+    "name": "Intenção Faxineira",
+    "description": {
+      "0": "Na duração de <strong>Âncora Trovejante</strong>, Danica acumulará <strong>Intenção Faxineira</strong>. Intenção Faxineira pode ser obtida das seguintes formas:",
+      "1": [
+        " Quando Danica não estiver em campo e o personagem ativo <electro>Electro</electro> ou <cryo>Cryo</cryo> atingir um ataque no inimigo, obtém 50 pontos. Pode ser desencadeado uma vez a cada 0.1s.",
+        " Quando Danica estiver em campo, atingir um inimigo com a <strong>Âncora Trovejante</strong> em um Ataque Normal obtém 25 pontos. Cada Ataque Normal pode obter Intenção Faxineira uma vez."
+      ],
+      "2": "<br/>",
+      "3": "Além disso, quando Danica estiver no estado <strong>Empregada: Proteção Real</strong>, ela só pode acumular Intenção Faxineira através dos ataques que atingirem o inimigo dos outros personagens ativos <electro>Electro</electro> ou <cryo>Cryo</cryo>. Quando estiver no estado <strong>Empregada: Faxineira</strong>, ela só poderá acumular Intenção Faxineira com os Ataques Normais que usam a <strong>Âncora Trovejante</strong> e que atingirem os inimigos.",
+      "4": "<br/>",
+      "5": "Quando Intenção Faxineira chegar a o limite máximo de 100, Danica consumirá tudo de Intenção Faxineira e entrará na <strong>Forma Servente</strong> correspondente de acordo com a Habilidade Elemental especial lançada se estiver em campo ou não."
+    }
+  },
+  "11470002": {
+    "name": "Determinação Protetora",
+    "description": {
+      "0": "Habilidade Elemental especial lançada quando <strong>Intenção Faxineira</strong> acumular ao máximo e trocar para Danica como personagem ativa.",
+      "1": "Causa <electro>Dano Electro em AdE</electro> que é considerado Dano de Supercondutor Estelar, redefine a duração de <strong>Âncora Trovejante</strong> e crie o Escudo Real. A absorção de Dano do Escudo Real é baseada no ATQ de Danica e possui 250% de eficácia contra <electro>Dano Electro</electro>. Dura até Danica sair do estado <strong>Empregada: Proteção Real</strong>."
+    }
+  },
+  "11470003": {
+    "name": "Determinação Purificadora",
+    "description": {
+      "0": "Quando <strong>Intenção Faxineira</strong> acumular ao máximo, se Danica for a personagem ativa, pode lançar essa Habilidade Elemental especial.",
+      "1": "Causa <electro>Dano Electro em AdE</electro> que é considerado Dano de Supercondutor Estelar."
+    }
+  },
+  "11470004": {
+    "name": "Forma Servente",
+    "description": {
+      "0": "Quando <strong>Intenção Faxineira</strong> acumular ao máximo, Danica entrará nos estados respectivos depois de lançar sua Habilidade Elemental especial correspondente.",
+      "1": "Depois de lançar a Habilidade Elemental especial <strong>Determinação Protetora</strong> fora de campo ao entrar em campo, entrará no estado <strong>Empregada: Proteção Real</strong>.",
+      "2": "Depois de lançar a Habilidade Elemental especial <strong>Determinação Purificadora</strong> quando estiver em campo, entrará no estado <strong>Empregada: Faxineira</strong>.",
+      "3": "Quando estiver em <strong>Forma Servente</strong>, não será possível entrar no outro tipo de <strong>Forma Servente</strong> nessa duração de <strong>Âncora Trovejante</strong>.",
+      "4": "<br/>",
+      "5": "<strong>Empregada: Proteção Real</strong>: ao entrar nesse estado, redefine a duração de <strong>Âncora Trovejante</strong>.",
+      "6": "<strong>Empregada: Faxineira</strong>: quando estiver nesse estado, cada vez que lançar a Habilidade Elemental especial <strong>Determinação Purificadora</strong>, brandirá sua <strong>Âncora Trovejante</strong> para realizar um Ataque Normal em que pula 1 golpe na sequência. Pode pular até 3 golpes. Depois de lançar a Habilidade Elemental especial <strong>Determinação Purificadora</strong> 5 vezes, a <strong>Âncora Trovejante</strong> será destruída e Danica sairá desse estado."
+    }
+  },
   "11480001": {
     "name": "Selo da Caçada",
     "description": {
@@ -595,6 +635,58 @@
     "name": "Tugarin",
     "description": {
       "0": "O companheiro cão de caça confiável de Alyosha. Pode ser invocado para o campo de batalha através do Supremo <strong>Perseguição Caçadora</strong>, e periodicamente ataca até um inimigo próximo, mordendo-o e ativando o <strong>Selo da Caçada</strong> que já possui."
+    }
+  },
+  "11490001": {
+    "name": "Bênção",
+    "description": {
+      "0": "Ao lançar a Habilidade Elemental <strong>Julgamento Sagrado da Estrela Polar</strong>, Anastasya lança autoridades diferentes se pressionar ou manter pressionado, e obtém Bênçãos diferentes.",
+      "1": [
+        " <strong>Pressionar</strong>: concede a Bênção do <strong>Amor</strong>.",
+        " <strong>Manter Pressionado</strong>: concede a Bênção da <strong>Honra</strong>."
+      ],
+      "2": "Quando estiver sob efeitos das duas Bênçãos, Anastasya pode lançar seus Supremos correspondentes, e sua autoridade sobre <strong>Selos</strong> possui usos diferentes.",
+      "3": "Quando não estiver sob efeito da Bênção da <strong>Honra</strong>, Anastasya sempre possuirá a Bênção do <strong>Amor</strong>."
+    }
+  },
+  "11490002": {
+    "name": "Selo",
+    "description": {
+      "0": "Estado especial que Anastasya concede para os personagens ao lançar seu Supremo. Quando os personagens estiverem Selados, não poderão entrar em campo manualmente.",
+      "1": "A duração inicial do Selo é igual à duração do Supremo correspondente. É possível diminuir a duração restante do Selo de uma certa forma.",
+      "2": "<br/>",
+      "3": "Anastasya usará sua autoridade sobre Selos de formas diferentes de acordo com as <strong>Bênçãos</strong> possuídas e o Supremo correspondente lançado. Se a Bênção que Anastasya possuir for:",
+      "4": [
+        " <strong>Amor</strong>: quando Anastasya sair de campo, selará a si mesma. Quando todos os membros próximos da equipe causarem Dano de Brilho Estelar, reduzirão a duração restante do Selamento. Retornar Anastasya ao campo manualmente um certo tempo após a duração do Selamento acabar fará ela lançar sua Habilidade Elemental especial removedora de selos <strong>Édito das Estrelas Azuis: Retorno Triunfal</strong>.",
+        " <strong>Honra</strong>: Anastasya selará até três personagens. Quando Anastasya realizar um Ataque Normal, reduzirá a duração restante do Selamento. Um certo tempo após o Selo acabar, ao pressionar para trocar para um personagem, ele não ficará ativo. Ao invés disso, lançará a Habilidade Elemental especial removedora de selos <strong>Édito das Estrelas Azuis: Julgamento Exterminador</strong>."
+      ]
+    }
+  },
+  "11490003": {
+    "name": "Édito das Estrelas Azuis: Retorno Triunfal",
+    "description": {
+      "0": "Uma Habilidade Elemental especial ativada ao colocar Anastasya em campo após o Selo que aplicou em si mesma acabar. Causa <cryo>Dano Cryo em AdE</cryo> contra os inimigos próximos que é considerado Dano de Supercondutor Estelar.",
+      "1": "<strong>Brilho Reluzente: Brilho Estelar</strong>: o Dano acima causa <cryo>Dano Cryo em AdE</cryo> que é considerado Dano de Reação de Brilho Estelar."
+    }
+  },
+  "11490004": {
+    "name": "Édito das Estrelas Azuis: Julgamento Exterminador",
+    "description": {
+      "0": "Dentro de um certo tempo após o Selamento dos outros personagens da equipe acabar, ao pressionar o personagem correspondente, ele não se tornará o ativo. Ao invés disso, lançará essa Habilidade Elemental especial.",
+      "1": "<strong>Édito das Estrelas Azuis: Julgamento Exterminador</strong> possui 3 estágios. Ao pressionar o personagem correspondente, ou ao pressionar a Habilidade Elemental, lançará esses ataques com 3 estágios.",
+      "2": [
+        " Primeiro Estágio: faz um corte contínuo com <strong>Armamento Abençoado: Dekhomenon</strong>, causando <cryo>Dano Cryo em AdE</cryo> várias vezes que é considerado Dano de Habilidade Elemental e não pode ser substituído, para no final causar uma instância de <cryo>Dano Cryo em AdE</cryo> que é considerado Dano de Supercondutor Estelar.",
+        " Segundo Estágio: faz um corte que causa<cryo>Dano Cryo em AdE</cryo> e é considerado Dano de Supercondutor Estelar.",
+        " Terceiro Estágio: dispara o <strong>Armamento Abençoado</strong> como uma flecha, causando mais <cryo>Dano Cryo em AdE</cryo> que é considerado Dano de Supercondutor Estelar, e termina o efeito de suspensão da duração da Bênção."
+      ],
+      "3": "<br/>",
+      "4": "<strong>Brilho Reluzente: Brilho Estelar</strong>: o Dano de Supercondutor Estelar acima é alterado para <cryo>Dano Cryo em AdE</cryo> que é considerado Dano da Reação de Brilho Estelar correspondente."
+    }
+  },
+  "11490005": {
+    "name": "Congelado",
+    "description": {
+      "0": "Uma mecânica especial. Pausa a duração de um efeito, impedindo que continue a contagem regressiva até que o efeito que ativou o congelamento acabe."
     }
   },
   "11500001": {
