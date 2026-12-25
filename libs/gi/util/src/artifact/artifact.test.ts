@@ -58,6 +58,13 @@ describe('Substat Rolls/efficiency', () => {
   })
 
   describe('getSubstatRolls()', () => {
+    test('recognizes both displays of 9.65% CRIT Rate on 4-star artifacts', () => {
+      for (const value of [9.6, 9.7]) {
+        const [rolls] = getSubstatRolls('critRate_', value, 4)
+        expect(rolls).toHaveLength(4)
+        expect(rolls.reduce((a, b) => a + b, 0)).toBeCloseTo(9.65)
+      }
+    })
     test('should get simple rolls', () => {
       expect(getSubstatRolls('def_', 5.8, 4)).toEqual([
         expect.arrayContaining([5.83]),
