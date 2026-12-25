@@ -1,4 +1,5 @@
 import { clamp } from '@genshin-optimizer/common/util'
+import type { ArtCharDatabase } from '@genshin-optimizer/gi/db'
 import { validateArtifact } from '@genshin-optimizer/gi/db'
 import type { IArtifact, ISubstat } from '@genshin-optimizer/gi/good'
 
@@ -23,6 +24,40 @@ export type ArtifactReducerMessage =
   | UpdateMessage
   | UnactivatedSubstatMessage
   | InitialValueMessage
+
+export function mergeScannedInitialValues(
+  scanned: IArtifact,
+  artifacts: Pick<ArtCharDatabase['arts'], 'findDups'>,
+  artifactIdToEdit?: string
+): IArtifact {
+  const editingId =
+    artifactIdToEdit && artifactIdToEdit !== 'new'
+      ? artifactIdToEdit
+      : undefined
+  const { duplicated, upgraded } = artifacts.findDups(
+    scanned,
+    editingId ? [editingId] : undefined
+  )
+  const match = duplicated[0] ?? upgraded[0]
+  if (!match) return scanned
+
+  const previousSubstats = [
+    ...match.substats,
+    ...(match.unactivatedSubstats ?? []),
+  ]
+  const mergeSubstat = (substat: ISubstat): ISubstat => {
+    if (!substat.key || substat.initialValue !== undefined) return substat
+    const initialValue = previousSubstats.find(
+      (previous) => previous.key === substat.key
+    )?.initialValue
+    return initialValue === undefined ? substat : { ...substat, initialValue }
+  }
+  return {
+    ...scanned,
+    substats: scanned.substats.map(mergeSubstat),
+    unactivatedSubstats: scanned.unactivatedSubstats?.map(mergeSubstat),
+  }
+}
 
 function activeSubstatCount(artifact: IArtifact): number {
   return artifact.substats.filter(({ key }) => key).length
@@ -49,123 +84,94 @@ export function artifactReducer(
         return undefined
       case 'substat': {
         const { index, substat } = action
-        const substatWithInitialValue =
+        const substats = [...state!.substats]
+        const unactivated = state!.unactivatedSubstats?.[0]
+        const previous =
+          index === 3 && unactivated ? unactivated : substats[index]
+        const edited =
           substat.key &&
+          substat.key === previous.key &&
           substat.initialValue === undefined &&
-          state!.substats[index].key === substat.key &&
-          state!.substats[index].initialValue !== undefined
-            ? { ...substat, initialValue: state!.substats[index].initialValue }
+          previous.initialValue !== undefined
+            ? { ...substat, initialValue: previous.initialValue }
             : substat
         const oldIndex = substat.key
-          ? state!.substats.findIndex((current) => current.key === substat.key)
+          ? substats.findIndex((current) => current.key === substat.key)
           : -1
+        let unactivatedSubstats = state!.unactivatedSubstats
 
-        if (oldIndex === -1 || oldIndex === index)
-          state!.substats[index] = substatWithInitialValue
-        // Already in used, swap the items instead
-        else
-          [state!.substats[index], state!.substats[oldIndex]] = [
-            state!.substats[oldIndex],
-            state!.substats[index],
+        if (index === 3 && unactivated) {
+          // Unchecking transfers the fourth line back to the active array.
+          substats[index] = edited
+          unactivatedSubstats = undefined
+        } else if (oldIndex !== -1 && oldIndex !== index) {
+          ;[substats[index], substats[oldIndex]] = [
+            substats[oldIndex],
+            substats[index],
           ]
-
-        // Reset unactivated substat data if it exists
-        if (
-          state!.unactivatedSubstats?.length &&
-          state!.unactivatedSubstats[0].key
-        ) {
-          state!.unactivatedSubstats = []
+        } else if (substat.key && unactivated?.key === substat.key) {
+          unactivatedSubstats = [substats[index]]
+          substats[index] = unactivated
+        } else {
+          substats[index] = edited
         }
-        return { ...state! }
+        return { ...state!, substats, unactivatedSubstats }
       }
       case 'unactivatedSubstat': {
-        if (!state?.unactivatedSubstats) {
-          return { ...state! }
-        }
+        if (!state || action.index !== 3) return state
 
-        const { index, substat } = action
-        const findSubstatIndex = (
-          substats: typeof state.substats,
-          key: string
-        ) => substats.findIndex((current) => current.key === key)
-        const oldActivatedIndex = substat.key
-          ? findSubstatIndex(state.substats, substat.key)
+        const { substat } = action
+        const substats = [...state.substats]
+        const previous = state.unactivatedSubstats?.[0] ?? substats[3]
+        const oldIndex = substat.key
+          ? substats.findIndex((current) => current.key === substat.key)
           : -1
-        const unactivatedIndex = substat.key
-          ? findSubstatIndex(state.unactivatedSubstats, substat.key)
-          : -1
-        const oldUnactivatedIndex =
-          unactivatedIndex !== -1 ? unactivatedIndex + 3 : -1
-        const newUnactivatedSubstat =
-          substat.key &&
-          substat.initialValue === undefined &&
-          state.unactivatedSubstats[0].key === substat.key &&
-          state.unactivatedSubstats[0].initialValue !== undefined
-            ? {
-                ...substat,
-                initialValue: state.unactivatedSubstats[0].initialValue,
-              }
-            : substat
-        const activeSubstat = state.substats[3].key
-          ? state.substats[3]
-          : newUnactivatedSubstat
-
-        // Allow swapping of substats between unactivated and activated
-        if (index === 3) {
-          // check if unactivated stat needs to swap with activated stat
-          if (oldUnactivatedIndex === -1 || oldUnactivatedIndex === index) {
-            if (
-              oldActivatedIndex !== -1 &&
-              oldUnactivatedIndex !== oldActivatedIndex
-            ) {
-              const tempStat = state!.unactivatedSubstats[0]
-              state!.unactivatedSubstats[0] = state!.substats[oldActivatedIndex]
-              state!.substats[oldActivatedIndex] = tempStat
-            } else {
-              state!.unactivatedSubstats[0] = activeSubstat
-            }
-          }
+        let unactivated: ISubstat
+        if (oldIndex !== -1 && oldIndex !== 3) {
+          unactivated = substats[oldIndex]
+          substats[oldIndex] = previous
         } else {
-          // check if activated stat needs to swap with unactivated stat
-          if (oldActivatedIndex === -1 || oldActivatedIndex === index) {
-            if (
-              oldUnactivatedIndex !== -1 &&
-              oldUnactivatedIndex !== oldActivatedIndex
-            ) {
-              const tempStat = state!.substats[index]
-              state!.substats[index] = state!.unactivatedSubstats[0]
-              state!.unactivatedSubstats[0] = tempStat
-            } else {
-              state!.substats[index] = activeSubstat
-            }
-          } else {
-            // swap between activated stats
-            const tempStat = state!.substats[index]
-            state!.substats[index] = state!.substats[oldActivatedIndex]
-            state!.substats[oldActivatedIndex] = tempStat
-          }
+          unactivated =
+            substat.key &&
+            substat.key === previous.key &&
+            substat.initialValue === undefined &&
+            previous.initialValue !== undefined
+              ? { ...substat, initialValue: previous.initialValue }
+              : substat
         }
-
-        // Reset activated substat
-        if (state.substats[3].key) {
-          state.substats[3] = { key: '', value: 0 }
-        }
-
-        return { ...state! }
+        substats[3] = { key: '', value: 0 }
+        return { ...state, substats, unactivatedSubstats: [unactivated] }
       }
       case 'initialValue': {
         const { index, value } = action
-        const substat = state!.substats[index]
-        state!.substats[index] =
+        const unactivated = index === 3 && state!.unactivatedSubstats?.length
+        const substats = unactivated
+          ? [...state!.unactivatedSubstats!]
+          : [...state!.substats]
+        const targetIndex = unactivated ? 0 : index
+        const substat = substats[targetIndex]
+        substats[targetIndex] =
           value === undefined
             ? { key: substat.key, value: substat.value }
             : { ...substat, initialValue: value }
-        return { ...state! }
+        return unactivated
+          ? { ...state!, unactivatedSubstats: substats }
+          : { ...state!, substats }
       }
       case 'overwrite':
         return action.artifact
-      case 'update':
-        return { ...state!, ...action.artifact }
+      case 'update': {
+        const updated = { ...state!, ...action.artifact }
+        if (action.artifact.mainStatKey && updated.unactivatedSubstats) {
+          updated.unactivatedSubstats = updated.unactivatedSubstats.map(
+            (substat) =>
+              substat.key === action.artifact.mainStatKey
+                ? { key: '', value: 0 }
+                : substat
+          )
+        }
+        return updated
+      }
     }
   }
   const art = handle()
@@ -173,7 +179,9 @@ export function artifactReducer(
   // If totalRolls is known and the artifact is updated, update totalRolls
   if (prev && prev.startingRolls !== undefined && action.type !== 'overwrite') {
     const activeDelta =
-      action.type === 'substat' || action.type === 'update'
+      action.type === 'substat' ||
+      action.type === 'unactivatedSubstat' ||
+      action.type === 'update'
         ? activeSubstatCount(art) - prev.activeSubstatCount
         : 0
     art.totalRolls = clamp(

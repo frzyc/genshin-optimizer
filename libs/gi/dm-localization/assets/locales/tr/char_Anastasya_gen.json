@@ -1,0 +1,204 @@
+{
+  "name": "Anastasya",
+  "title": "Donuk Tacın Uyanışı",
+  "description": "Fatui'nin hizmet ettiği Buz Hükümdarı ve tüm Snezhnaya'nın hakimi Çariçe. Semavi İlkeler'e karşı gelmeye ant içmiştir.",
+  "constellationName": "Dirilişin İmparatoriçesi",
+  "auto": {
+    "name": "Sonsuz Kışın Ötesindeki Şafak",
+    "fields": {
+      "normal": {
+        "0": "<strong>Normal Saldırı</strong>",
+        "1": "Arka arkaya en fazla 5 ok atar."
+      },
+      "charged": {
+        "0": "<strong>Yüklü Saldırı</strong>",
+        "1": "Daha isabetli ve daha yüksek Hasar veren bir <strong>Hedefli Atış</strong> yapar.",
+        "2": "Nişan alırken okun ucunda Buz gücü toplanır. Tam yüklü bu Buz oku, <cryo>Buz Hasarı</cryo> verir."
+      },
+      "plunging": {
+        "0": "<strong>Havadan Saldırı</strong>",
+        "1": "Havadayken yaylım ok atışı yapar ve dalışa geçerek yere vurur. Yoluna çıkan düşmanlara saldırır ve yere vurduğunda Alan Hasarı verir."
+      }
+    },
+    "skillParams": {
+      "0": "1 Vuruş Hasarı",
+      "1": "2 Vuruş Hasarı",
+      "2": "3 Vuruş Hasarı",
+      "3": "4 Vuruş Hasarı",
+      "4": "5 Vuruş Hasarı",
+      "5": "Hedefli Atış",
+      "6": "Tam Yüklü Hedefli Atış",
+      "7": "Havadan Saldırı Hasarı",
+      "8": "Havadan Saldırı Hasarı (Alçaktan/Yüksekten)",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "skill": {
+    "name": "Kutup Yıldızının İlahi Yargısı",
+    "description": {
+      "0": "Aşkınlığın gerçek doğasını ortaya çıkararak <cryo>Buz Alan Hasarı</cryo> verir. Beceriye dokunulmasına veya basılı tutulmasına bağlı olarak gücünü farklı biçimlerde açığa çıkarıp farklı <tooltip ns=tooltips_gen baseKey18=11490001 values=[]><strong>Lütuflar</strong></tooltip> kazanır.",
+      "1": "<br/>",
+      "2": "<strong>Dokun</strong>",
+      "3": "<strong>Sevgi</strong> Lütfu kazanır ve imparatorluk sarayının yadigarı olan <strong>Soluk Yıldız Tacını</strong> çağırır.",
+      "4": "<strong>Soluk Yıldız Tacı</strong> aktif karakteri takip ederek her 2 saniyede bir yakındaki düşmanlara 2 defa <cryo>Buz Alan Hasarı</cryo> verir.",
+      "5": "<tooltip ns=tooltips_gen baseKey18=11500004 values=[]><strong>Işıltı: Yıldız Parıltısı</strong></tooltip>: Her <strong>Soluk Yıldız Tacı</strong> saldırısının verdiği ikinci hasar, ilgili Yıldız Parıltısı tepkimesinin hasarı sayılan <cryo>Buz Alan Hasarına</cryo> dönüşür.",
+      "6": "<br/>",
+      "7": "<strong>Basılı Tut</strong>",
+      "8": "<strong>Onur</strong> Lütfu kazanır ve imparatorluk sarayından miras kalan kusursuz silah becerilerini sergiler.",
+      "9": "Bu modda Anastasya'nın Normal Saldırıları, <strong>Kutsanmış Mızrak: Dolgomernoye</strong> ile art arda en fazla 5 vuruş yapılabilen bir saldırı zincirine dönüşür. Bu saldırılar, başka Element Tesirleriyle değiştirilemeyen <cryo>Buz Alan Hasarı</cryo> verir. Anastasya bu modda Yüklü Saldırı yapamaz, ancak müdahaleye karşı direnci artar ve suyun üzerinde hareket etme yeteneği kazanır.",
+      "10": "<strong>Işıltı: Yıldız Parıltısı</strong>: <strong>Kutsanmış Mızrak</strong> ile yapılan her Normal Saldırının verdiği son Hasar, ilgili Yıldız Parıltısı tepkimesinin Hasarı sayılan <cryo>Buz Alan Hasarına</cryo> dönüşür."
+    },
+    "skillParams": {
+      "0": "Beceri Dokunma Hasarı",
+      "1": "Beceri Basılı Tutma Hasarı",
+      "2": "Soluk Yıldız Tacı Buz Hasarı",
+      "3": "Soluk Yıldız Tacı Yıldız İletimi/Yıldız Girdabı Hasarı",
+      "4": "1 Vuruş Buz Hasarı",
+      "5": "2 Vuruş Buz Hasarı",
+      "6": "3 Vuruş Buz Hasarı",
+      "7": "4 Vuruş Buz Hasarı",
+      "8": "5 Vuruş Buz Hasarı",
+      "9": "1 Vuruş Yıldız İletimi/Yıldız Girdabı Hasarı",
+      "10": "2 Vuruş Yıldız İletimi/Yıldız Girdabı Hasarı",
+      "11": "3 Vuruş Yıldız İletimi/Yıldız Girdabı Hasarı",
+      "12": "4 Vuruş Yıldız İletimi/Yıldız Girdabı Hasarı",
+      "13": "5 Vuruş Yıldız İletimi/Yıldız Girdabı Hasarı",
+      "14": "Soluk Yıldız Tacı Süresi",
+      "15": "Onur Lütfu Süresi",
+      "16": "BS",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "burst": {
+    "name": "Yeni Dünyaya Doğru",
+    "description": {
+      "0": "Anastasya'nın mevcut <tooltip ns=tooltips_gen baseKey18=11490001 values=[]><strong>Lütuf</strong></tooltip> durumu, hangi Element Patlamasını kullanabileceğini ve <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Mühürleme</strong></tooltip> gücünü nasıl kontrol edeceğini belirler.",
+      "1": "<br/>",
+      "2": "<strong>Yeni Dünyaya Doğru</strong>",
+      "3": "Anastasya <strong>Sevgi</strong> Lütfuna sahipken kullanılabilir. <cryo>Buz Alan Hasarı</cryo> verir ve Soluk Yıldız Tacının süresini duraklatır.",
+      "4": "Bu süre boyunca, yakındaki tüm grup üyelerinin verdiği Yıldız Parıltısı Tepkimesi Hasarı artar ve Soluk Yıldız Tacı her saldırıda Yıldız İletimi Tepkimesi Hasarı sayılan fazladan 1 <cryo>Buz Alan Hasarı</cryo> daha verir. Ayrıca Anastasya, bu süre içinde savaş alanından ayrıldığında kendisini <strong>Mühürler</strong>. <strong>Mühürlü</strong> durumu sona erdiğinde, <tooltip ns=tooltips_gen baseKey18=11490003 values=[]><strong>Soluk Yıldız Fermanı: Zafer</strong></tooltip> özel Mühür Açma Element Becerisini kullanabilir.",
+      "5": "<br/>",
+      "6": "<strong>Ebedi Gece Yerini Şafağa Bırakır</strong>",
+      "7": "Anastasya <strong>Onur</strong> Lütfuna sahipken kullanılabilir. <strong>Kutsanmış Mızrağın</strong> gücünü açığa çıkararak Yıldız İletimi Tepkimesi Hasarı sayılan <cryo>Buz Alan Hasarı</cryo> verir ve Lütfun süresini duraklatır.",
+      "8": "Anastasya ayrıca diğer grup üyelerinden en fazla üçünü <strong>Mühürler</strong>. <strong>Mühürlü</strong> durumu sona erdiğinde, Anastasya <tooltip ns=tooltips_gen baseKey18=11490004 values=[]><strong>Soluk Yıldız Fermanı: Kıyamet</strong></tooltip> özel Mühür Açma Element Becerisini kullanabilir.",
+      "9": "<br/>",
+      "10": "<strong>Işıltı: Yıldız Parıltısı</strong>: Yukarıda belirtilen tüm Yıldız İletimi Tepkimesi Hasarı türleri yerine, ilgili Yıldız Parıltısı tepkimesinin hasarı sayılan <cryo>Buz Alan Hasarı</cryo> verilir."
+    },
+    "skillParams": {
+      "0": "Yeni Dünyaya Doğru Beceri Hasarı",
+      "1": "Yeni Dünyaya Doğru Yıldız Parıltısı Tepkimesi Hasar Artışı",
+      "2": "Soluk Yıldız Tacı Ek Yıldız İletimi/Yıldız Girdabı Hasarı",
+      "3": "Zafer Yıldız İletimi/Yıldız Girdabı Hasarı",
+      "4": "Ebedi Gece Yerini Şafağa Bırakır Yıldız İletimi/Yıldız Girdabı Hasarı",
+      "5": "Kıyamet 1 Vuruş Buz Hasarı",
+      "6": "Kıyamet 1 Vuruş Yıldız İletimi/Yıldız Girdabı Hasarı",
+      "7": "Kıyamet 2 Vuruş Yıldız İletimi/Yıldız Girdabı Hasarı",
+      "8": "Kıyamet 3 Vuruş Yıldız İletimi/Yıldız Girdabı Hasarı",
+      "9": "Yeni Dünyaya Doğru Süresi",
+      "10": "Ebedi Gece Yerini Şafağa Bırakır Süresi",
+      "11": "BS",
+      "12": "Enerji Maliyeti",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "passive1": {
+    "name": "Gecenin Görkemli Saltanatı",
+    "description": {
+      "0": "Anastasya, <strong>Kutup Yıldızının İlahi Yargısı</strong> Element Becerisini kullandıktan sonra 20 saniyeliğine tüm grup üyeleri <strong>Övgü</strong> etkisi kazanır ve Kritik Hasarları %12 artar.",
+      "1": "Bir grup üyesi <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Mühürlendiğinde</strong></tooltip> sahip olduğu <strong>Övgü</strong>, o karakterin Mühürlü durumu sona erdikten 8 saniye sonrasına kadar <strong>Mühürlü</strong> olmayan diğer grup üyeleri arasında geçici olarak eşit şekilde paylaştırılır."
+    }
+  },
+  "passive2": {
+    "name": "Kayıplara Yakılan Ağıt",
+    "description": {
+      "0": "Anastasya gruptayken, herhangi bir grup üyesinin tetiklediği Yıldız Parıltısı tepkimeleri aşağıdaki etkileri kazanır:",
+      "1": [
+        "<strong>Yıldız İletimi</strong>: Kutup Yıldızı Alanı, her güçlendirme sağladığında daha da gelişir ve bir Yıldız Işığı Prizması oluşturulduğunda anında bir güçlendirme tetiklenir.",
+        "<strong>Yıldız Girdabı</strong>: Yeni oluşturulan Yıldız Burgaçları ve Başıboş Burgaçlar anında 2. Seviyeye yükselir. Bu seviye artışı her 1 saniyede bir tetiklenebilir. Yıldız Girdabı tepkimesinin temel tepkime çarpanı %10 artar."
+      ]
+    }
+  },
+  "passive3": {
+    "name": "Yıldız Takdisi: Kusursuz Dönüş",
+    "description": {
+      "0": "Anastasya, bir <tooltip ns=tooltips_gen baseKey18=11330003 values=[]><strong>Kutup Yıldızı Alanı</strong></tooltip> içindeyken <strong>Işıltı: Yıldız İletimi</strong> durumunda olur ve yakınındaki bir grup üyesi Yıldız Girdabı Tepkimesi tetiklediğinde 8 saniyeliğine <strong>Işıltı: Yıldız Girdabı</strong> durumuna geçer.",
+      "1": "Grup üyeleri, sırasıyla Süper İletim/Buz Girdabı tepkimeleri yerine Yıldız İletimi/Yıldız Girdabı tepkimelerini tetikler. Anastasya ayrıca sahip olduğu her 100 Saldırı için grup üyelerinin Yıldız İletimi ve Yıldız Girdabı Temel Hasarını %0,7 oranında artırır. Bu artış en fazla %14 olabilir."
+    }
+  },
+  "passive": {
+    "name": "Düşen Karların Lütfu",
+    "description": {
+      "0": "Grup Üyeleri, Snezhnaya'da (Nod-Krai hariç) savaş dışındayken kademeli olarak Can yeniler. Bu etki Zindanlarda, Ezici Zindanlarda veya Hiçlik Sarmalında tetiklenemez.",
+      "1": "Ayrıca Anastasya gruptayken Graeae'in Gözü enerji kaybetmez ve enerjisi %30'un altındaysa anında %30'a yükselir."
+    }
+  },
+  "constellation1": {
+    "name": "Geride Kalan Yıllara, Sönmeyen Yüreklere",
+    "description": {
+      "0": "<tooltip ns=char_Anastasya_gen baseKey18=passive1><strong>Gecenin Görkemli Saltanatı</strong></tooltip> Yükseltme Pasif Yeteneği gelişir: <strong>Övgüler</strong>; <cryo>Buz</cryo> karakterlerinin Saldırısını %15, diğer Element Türlerindeki karakterlerin Element Ustalığını ise 60 artırır.",
+      "1": "Ayrıca bir karakter <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Mühürlü</strong></tooltip> durumdayken <strong>Övgülerin</strong> eşit olarak paylaştırılması, paylaşan karakterlerin <strong>Övgülerini</strong> ortadan kaldırmaz. Anastasya <strong>Mühürlü</strong> olduğunda ise diğer karakterlere eşit olarak paylaştırılan <strong>Övgülerin</strong> sağladığı bonuslar, orijinal değerlerinin %300'üne yükselir."
+    }
+  },
+  "constellation2": {
+    "name": "Kışa ve Soğuğunu Tadan Herkese",
+    "description": {
+      "0": "Anastasya, <strong>Kutup Yıldızının İlahi Yargısı</strong> Element Becerisini kullandığında, mevcut Lütuf durumuna bağlı olarak aşağıdaki etkiler devreye girer:",
+      "1": [
+        "<strong>Sevgi</strong>: 30 saniyeliğine yakındaki tüm grup üyelerinin verdiği Yıldız Parıltısı Tepkimesi Hasarının Kritik Hasarı %50 artar.",
+        "<strong>Onur</strong>: Anastasya'nın Normal Saldırıları, <strong>Ebedi Gece Yerini Şafağa Bırakır</strong> Element Patlaması ve <tooltip ns=tooltips_gen baseKey18=11490004 values=[]><strong>Soluk Yıldız Fermanı: Kıyamet</strong></tooltip> özel Mühür Açma Element Becerisi ile verilen hasarlar, 15 saniyeliğine asıl Hasarlarının %130'u kadar Hasar verir."
+      ],
+      "2": "<br/>",
+      "3": "Ayrıca, yakındaki tüm grup üyelerinin verdiği Yıldız Parıltısı Tepkimesi Hasarı %5 <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>yükselir</strong></tooltip>."
+    }
+  },
+  "constellation3": {
+    "name": "Beyaz Geceler Uğruna, Yansın Kederimiz",
+    "description": {
+      "0": "<strong><tooltip ns=char_Anastasya_gen baseKey18=burst>Yeni Dünyaya Doğru</tooltip></strong> Element Patlamasının seviyesini 3 artırır.",
+      "1": "Maksimum yükseltme seviyesi 15'tir."
+    }
+  },
+  "constellation4": {
+    "name": "Tiranlara Haykır Asinin Şarkısını",
+    "description": {
+      "0": "<strong><tooltip ns=char_Anastasya_gen baseKey18=passive1>Övgüleri</tooltip><tooltip ns=char_Anastasya_gen baseKey18=constellation1></tooltip></strong> geliştirerek Kritik Hasar, Saldırı ve Element Ustalığı bonuslarını asıl değerlerinin %130'una yükseltir."
+    }
+  },
+  "constellation5": {
+    "name": "İlerle, Çürüyen Her Şey Kül Olana Dek",
+    "description": {
+      "0": "<strong><tooltip ns=char_Anastasya_gen baseKey18=skill>Kutup Yıldızının İlahi Yargısı</tooltip></strong> seviyesini 3 artırır.",
+      "1": "Maksimum yükseltme seviyesi 15'tir."
+    }
+  },
+  "constellation6": {
+    "name": "Kaldır Başını, Lekesiz Bir Şafak Sökecek",
+    "description": {
+      "0": "Anastasya <strong>Kutup Yıldızının İlahi Yargısı</strong> Element Becerisini kullandıktan sonra, mevcut Lütuf durumuna göre aşağıdaki etkiler devreye girer:",
+      "1": [
+        "<strong>Sevgi</strong>: Alanda başka bir karaktere geçildiği ilk seferde, <tooltip ns=tooltips_gen baseKey18=11490003 values=[]><strong>Soluk Yıldız Fermanı: Zafer</strong></tooltip> Becerisine eşdeğer bir etki tetiklenir ve asıl Hasarının %200'ü kadar Hasar verir. Ayrıca yakındaki tüm grup üyelerinin verdiği Yıldız Parıltısı Tepkimesi Hasarı %10 <strong>yükselir</strong>.",
+        "<strong>Onur</strong>: Element Becerisine dokunulan bir sonraki seferde, <tooltip ns=tooltips_gen baseKey18=11490004 values=[]><strong>Soluk Yıldız Fermanı: Kıyamet</strong></tooltip> Becerisinin üçüncü saldırısına eşdeğer bir etki tetiklenir ve asıl Hasarının %250'si kadar Hasar verir. Eğer diğer grup üyeleri <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Mühürlü</strong></tooltip> değilse, Anastasya bu saldırı esnasında tüm grup üyelerinin <tooltip ns=char_Anastasya_gen baseKey18=passive1><strong>Övgüsünü</strong></tooltip> almış sayılır. Diğer grup üyelerinin <strong>Mühürlü</strong> durumu sona erdiğinde yukarıdaki etkiler kaybolur. Ayrıca Anastasya'nın verdiği Yıldız Parıltısı Tepkimesi Hasarı %20 <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>yükselir</strong></tooltip>."
+      ],
+      "2": "<br/>",
+      "3": "Yukarıdaki etkiler 30sn sürer ve her 15 saniyede bir tetiklenebilir."
+    }
+  }
+}

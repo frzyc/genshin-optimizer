@@ -7,8 +7,8 @@ import {
   useMemo,
   useState,
 } from 'react'
-import { SectionNavContext, SectionNavProvider } from '../nav/SectionNavContext'
 import type { OptimizeSectionId } from '../nav/optimizeSections'
+import { SectionNavContext, SectionNavProvider } from '../nav/SectionNavContext'
 
 export type OptimizeActions = {
   disabled: boolean

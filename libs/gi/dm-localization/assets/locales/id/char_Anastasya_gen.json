@@ -1,0 +1,204 @@
+{
+  "name": "Anastasya",
+  "title": "Frostcrown Revival",
+  "description": "Tsaritsa yang memerintah seluruh Snezhnaya, sosok tempat Fatui mengabdikan diri, dan Archon Cryo yang bersumpah menentang Prinsip Langit.",
+  "constellationName": "Autocratrix Anastasis",
+  "auto": {
+    "name": "The Dawn Beyond the Everwinter",
+    "fields": {
+      "normal": {
+        "0": "<strong>Normal Attack</strong>",
+        "1": "Melancarkan hingga 5 tembakan panah berturut-turut menggunakan busur."
+      },
+      "charged": {
+        "0": "<strong>Charged Attack</strong>",
+        "1": "Melancarkan sebuah <strong>Serangan Membidik</strong> yang lebih akurat untuk mengakibatkan DMG yang lebih besar.",
+        "2": "Saat membidik, Cryo akan berkumpul di ujung anak panah. Panah dengan Cryo yang terkumpul penuh akan mengakibatkan <cryo>Cryo DMG</cryo>."
+      },
+      "plunging": {
+        "0": "<strong>Plunging Attack</strong>",
+        "1": "Melancarkan hujan panah dari udara, menerjang tanah dengan kecepatan tinggi, menyerang musuh di jalur terjangan, dan mengakibatkan DMG Area saat mendarat."
+      }
+    },
+    "skillParams": {
+      "0": "DMG Tahap 1",
+      "1": "DMG Tahap 2",
+      "2": "DMG Tahap 3",
+      "3": "DMG Tahap 4",
+      "4": "DMG Tahap 5",
+      "5": "DMG Membidik",
+      "6": "DMG Membidik Penuh",
+      "7": "DMG Selama Plunging",
+      "8": "DMG Plunging Attack Rendah/Tinggi",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "skill": {
+    "name": "Polestar's Divine Judgment",
+    "description": {
+      "0": "Mengungkap hakikat sejati dari kata \"Melampaui\" dan mengakibatkan <cryo>Cryo DMG Area</cryo>, lalu melepaskan otoritas yang berbeda dan mendapatkan berbagai <tooltip ns=tooltips_gen baseKey18=11490001 values=[]><strong>Blessing</strong></tooltip> yang berbeda sesuai penggunaan Mode Tekan atau Mode Tahan. ",
+      "1": "<br/>",
+      "2": "<strong>Mode Tekan</strong>",
+      "3": "Memberikan Blessing of <strong>Love</strong> dan melemparkan <strong>Palestar Crown</strong> warisan istana kerajaan.",
+      "4": "<strong>Palestar Crown</strong> akan mengikuti Karakter aktif dan mengakibatkan <cryo>Cryo DMG Area</cryo> dua kali setiap 2 detik terhadap musuh di sekitar.",
+      "5": "<tooltip ns=tooltips_gen baseKey18=11500004 values=[]><strong>Radiance: Stellar Glimmer</strong></tooltip>: Serangan kedua dari <strong>Palestar Crown</strong> akan berubah menjadi <cryo>Cryo DMG Area</cryo> yang dianggap sebagai DMG reaksi Stellar Glimmer terkait.",
+      "6": "<br/>",
+      "7": "<strong>Mode Tahan</strong>",
+      "8": "Memberikan Blessing of <strong>Honor</strong> dan menunjukkan teknik senjata warisan istana kerajaan yang luar biasa.",
+      "9": "Saat berada dalam mode ini, Normal Attack Anastasya akan berubah menjadi serangan beruntun hingga lima tahap menggunakan <strong>Blessed Spear: Dolgomernoye</strong>, mengakibatkan <cryo>Cryo DMG Area</cryo> yang tidak bisa ditimpa Elemental Infusion lainnya. Anastasya tidak dapat melancarkan Charged Attack dalam mode ini. Selain itu, ketahanan Anastasya terhadap interupsi meningkat dan dapat bergerak di permukaan air.",
+      "10": "<strong>Radiance: Stellar Glimmer</strong>: Saat menggunakan <strong>Blessed Spear</strong> untuk melancarkan Normal Attack, DMG terakhir dari setiap tahap serangan akan berubah menjadi <cryo>Cryo DMG Area</cryo> yang dianggap sebagai DMG reaksi Stellar Glimmer terkait."
+    },
+    "skillParams": {
+      "0": "DMG Skill (Mode Tekan)",
+      "1": "DMG Skill (Mode Tahan)",
+      "2": "Cryo DMG Palestar Crown",
+      "3": "DMG Stellar-Conduct/Stellar Swirl dari Palestar Crown",
+      "4": "Cryo DMG Tahap 1",
+      "5": "Cryo DMG Tahap 2",
+      "6": "Cryo DMG Tahap 3",
+      "7": "Cryo DMG Tahap 4",
+      "8": "Cryo DMG Tahap 5",
+      "9": "DMG Stellar-Conduct/Stellar Swirl Tahap 1",
+      "10": "DMG Stellar-Conduct/Stellar Swirl Tahap 2",
+      "11": "DMG Stellar-Conduct/Stellar Swirl Tahap 3",
+      "12": "DMG Stellar-Conduct/Stellar Swirl Tahap 4",
+      "13": "DMG Stellar-Conduct/Stellar Swirl Tahap 5",
+      "14": "Durasi Palestar Crown",
+      "15": "Durasi Blessing of Honor",
+      "16": "Cooldown",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "burst": {
+    "name": "To the New World",
+    "description": {
+      "0": "Anastasya dapat melancarkan Elemental Burst yang sesuai berdasarkan <tooltip ns=tooltips_gen baseKey18=11490001 values=[]><strong>Blessing</strong></tooltip> yang dimilikinya dan ia bisa menggunakan kekuatan <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Sealing</strong></tooltip> dengan berbagai cara.",
+      "1": "<br/>",
+      "2": "<strong>To the New World</strong>",
+      "3": "Dapat dilancarkan saat memiliki Blessing of <strong>Love</strong>. Mengakibatkan <cryo>Cryo DMG Area</cryo> dan menghentikan perhitungan durasi Palestar Crown untuk sementara.",
+      "4": "Selama durasi ini, DMG reaksi Stellar Glimmer yang diakibatkan seluruh Karakter sekitar dalam party meningkat. Dan saat menyerang, Palestar Crown akan mengakibatkan satu kali <cryo>Cryo DMG Area</cryo> tambahan yang dianggap sebagai DMG reaksi Stellar-Conduct. Saat Anastasya berpindah ke barisan belakang dan tidak berada di medan pertempuran, dia juga akan melakukan <strong>Sealing</strong> pada dirinya sendiri. Saat status <strong>Sealed</strong>-nya berakhir, dia dapat melancarkan Unsealing Elemental Skill khusus, yaitu <tooltip ns=tooltips_gen baseKey18=11490003 values=[]><strong>Palestar Edict: Triumph</strong></tooltip>.",
+      "5": "<br/>",
+      "6": "<strong>The Evernight Yields to Dawn</strong>",
+      "7": "Dapat dilancarkan saat memiliki Blessing of <strong>Honor</strong>. Melepaskan kekuatan <strong>Blessed Spear</strong> dan mengakibatkan <cryo>Cryo DMG Area</cryo> yang dianggap sebagai DMG reaksi Stellar-Conduct, dan menghentikan perhitungan durasi Blessing-nya untuk sementara.",
+      "8": "Selain itu, Anastasya juga akan melakukan <strong>Sealing</strong> pada maksimum tiga Karakter lain dalam party. Saat status <strong>Sealed</strong>-nya berakhir, dia dapat melancarkan Unsealing Elemental Skill khusus <tooltip ns=tooltips_gen baseKey18=11490004 values=[]><strong>Palestar Edict: Doom</strong></tooltip>.",
+      "9": "<br/>",
+      "10": "<strong>Radiance: Stellar Glimmer</strong>: Seluruh DMG reaksi Stellar-Conduct yang disebutkan di atas diubah menjadi <cryo>Cryo DMG Area</cryo> yang dianggap sebagai DMG reaksi Stellar Glimmer terkait."
+    },
+    "skillParams": {
+      "0": "DMG Skill To the New World",
+      "1": "Peningkatan DMG Reaksi Stellar Glimmer dari To the New World",
+      "2": "DMG Stellar-Conduct/Stellar Swirl Tambahan Palestar Crown",
+      "3": "Stellar-Conduct/Stellar Swirl DMG dari Triumph",
+      "4": "DMG Stellar-Conduct/Stellar Swirl dari The Evernight Yields to Dawn",
+      "5": "Cryo DMG Tahap 1 dari Doom",
+      "6": "DMG Stellar-Conduct/Stellar Swirl DMG Tahap 1 dari Doom",
+      "7": "DMG Stellar-Conduct/Stellar Swirl DMG Tahap 2 dari Doom",
+      "8": "DMG Stellar-Conduct/Stellar Swirl DMG Tahap 3 dari Doom",
+      "9": "Durasi To the New World",
+      "10": "Durasi The Evernight Yields to Dawn",
+      "11": "Cooldown",
+      "12": "Konsumsi Energy",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "passive1": {
+    "name": "The Radiant Reign of Night",
+    "description": {
+      "0": "Setelah melancarkan Elemental Skill <strong>Polestar's Divine Judgment</strong>, seluruh anggota party mendapatkan efek <strong>Accolades</strong> selama 20 detik: CRIT DMG meningkat 12%.",
+      "1": "Saat Karakter dalam party berada dalam status <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Sealed</strong></tooltip>, maka <strong>Accolades</strong> yang dimilikinya akan dibagikan secara merata kepada Karakter yang belum memasuki status <strong>Sealed</strong> hingga 8 detik setelah status Sealed milik Karakter tersebut berakhir."
+    }
+  },
+  "passive2": {
+    "name": "Lament for the Lost",
+    "description": {
+      "0": "Saat Anastasya berada dalam party, reaksi Stellar Glimmer yang dipicu oleh seluruh anggota party akan memperoleh efek-efek berikut:",
+      "1": [
+        "<strong>Reaksi Stellar-Conduct</strong>: Setiap kali memberikan efek buff, Polestar Field akan diperkuat lebih lanjut. Selain itu, saat menciptakan Starlight Prism, Polestar Field juga akan langsung memberikan efek buff satu kali.",
+        "<strong>Reaksi Stellar Swirl</strong>: Stellar Vortex dan Wandering Vortex akan langsung meningkat ke level 2 saat diciptakan. Efek ini hanya dapat terpicu sekali setiap 1 detik. Selain itu, koefisien reaksi dasar Stellar Swirl meningkat sebesar 10%."
+      ]
+    }
+  },
+  "passive3": {
+    "name": "Stellar Jubilee: Immaculate Return",
+    "description": {
+      "0": "Anastasya akan memasuki status <strong>Radiance: Stellar-Conduct</strong> saat berada di dalam <tooltip ns=tooltips_gen baseKey18=11330003 values=[]><strong>Polestar Field</strong></tooltip>, atau status <strong>Radiance: Stellar Swirl</strong> selama 8 detik setelah Karakter dalam party di sekitar memicu reaksi Stellar Swirl.",
+      "1": "Ketika Karakter dalam party memicu reaksi Superconduct/Cryo Swirl, reaksi ini akan berubah menjadi reaksi Stellar-Conduct/Stellar Swirl dan DMG dasar dari reaksi yang disebutkan di atas akan meningkat berdasarkan ATK Anastasya: Setiap 100 poin ATK akan meningkatkan DMG dasar reaksi sebesar 0,7%. Peningkatan DMG maksimum yang bisa didapatkan dengan cara ini adalah 14%."
+    }
+  },
+  "passive": {
+    "name": "The Falling Snow's Favor",
+    "description": {
+      "0": "Di wilayah Snezhnaya (kecuali Nod-Krai), Karakter dalam party akan memulihkan HP secara perlahan saat tidak berada dalam kondisi bertempur. Efek ini tidak aktif dalam Domain, Domain Trounce, atau Spiral Abyss.",
+      "1": "Selain itu, saat Anastasya berada dalam party, energi Eye of Graeae tidak akan berkurang. Energinya juga lakan langsung dipulihkan ke 30% jika berada di bawah 30%."
+    }
+  },
+  "constellation1": {
+    "name": "To Years Past, To Hearts Still Alight",
+    "description": {
+      "0": "Talenta Ascension <tooltip ns=char_Anastasya_gen baseKey18=passive1><strong>The Radiant Reign of Night</strong></tooltip> diperkuat: Efek <strong>Accolades</strong> juga meningkatkan ATK Karakter berelemen <cryo>Cryo</cryo> sebesar 15%, serta Elemental Mastery Karakter berelemen lain sebesar 60 poin.",
+      "1": "Selain itu, saat Karakter berada dalam status <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Sealed</strong></tooltip>, maka membagi rata efek <strong>Accolades</strong> tidak akan menghapus <strong>Accolades</strong> milik Karakter yang membaginya lagi. Saat Anastasya sendiri memasuki status Sealed dengan melancarkan Elemental Burst <strong>To the New World</strong>, maka lapisan <strong>Accolades</strong> yang dibagi rata kepada setiap Karakter lain menjadi 300% dari jumlah aslinya."
+    }
+  },
+  "constellation2": {
+    "name": "To Winter, All Who Taste Its Bite",
+    "description": {
+      "0": "Setelah melancarkan Elemental Skill <strong>Polestar's Divine Judgment</strong>, Anastasya akan mendapatkan efek berikut berdasarkan Blessing yang dimilikinya:",
+      "1": [
+        "<strong>Love</strong>: CRIT DMG Reaksi Stellar Glimmer yang diakibatkan seluruh Karakter dalam party di sekitar meningkat 50% selama 30 detik.",
+        "<strong>Honor</strong>: Normal Attack, Elemental Burst <strong>The Evernight Yields to Dawn</strong>, dan Unsealing Elemental Skill <tooltip ns=tooltips_gen baseKey18=11490004 values=[]><strong>Palestar Edict: Doom</strong></tooltip> milik Anastasya mengakibatkan 130% dari DMG aslinya. Efek ini berlangsung selama 15 detik."
+      ],
+      "2": "<br/>",
+      "3": "Selain itu, DMG Reaksi Stellar Glimmer yang diakibatkan seluruh Karakter di sekitar dalam party <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>bertumbuh</strong></tooltip> 5%."
+    }
+  },
+  "constellation3": {
+    "name": "To White Nights, Set Our Grief Afire",
+    "description": {
+      "0": "Meningkatkan 3 level Elemental Burst <strong><tooltip ns=char_Anastasya_gen baseKey18=burst>To the New World</tooltip></strong>.",
+      "1": "Maksimum: Lv. 15."
+    }
+  },
+  "constellation4": {
+    "name": "To Tyrants, Sing The Rebel's Choir",
+    "description": {
+      "0": "Efek peningkatan CRIT DMG, ATK, dan Elemental Mastery dari <strong><tooltip ns=char_Anastasya_gen baseKey18=passive1>Accolades</tooltip><tooltip ns=char_Anastasya_gen baseKey18=constellation1></tooltip></strong> diperkuat menjadi 130% dari nilai aslinya."
+    }
+  },
+  "constellation5": {
+    "name": "March On, Till Rot's Last Ember Dies",
+    "description": {
+      "0": "Meningkatkan 3 level Elemental Skill <strong><tooltip ns=char_Anastasya_gen baseKey18=skill>Polestar's Divine Judgment</tooltip></strong>.",
+      "1": "Maksimum: Lv. 15."
+    }
+  },
+  "constellation6": {
+    "name": "Look Up, a Dawn Unstained Shall Rise",
+    "description": {
+      "0": "Setelah melancarkan Elemental Skill <strong>Polestar's Divine Judgment</strong>, Anastasya akan mendapatkan efek berikut berdasarkan Blessing yang dimilikinya:",
+      "1": [
+        "<strong>Love</strong>: Saat berganti Karakter aktif kali berikutnya, akan memicu efek yang setara dengan <tooltip ns=tooltips_gen baseKey18=11490003 values=[]><strong>Palestar Edict: Triumph</strong></tooltip> satu kali dan mengakibatkan 200% dari DMG aslinya. Selain itu, DMG Reaksi Stellar Glimmer yang diakibatkan seluruh Karakter di sekitar dalam party <strong>bertumbuh</strong> 10%.",
+        "<strong>Honor</strong>: Saat melancarkan Elemental Skill (Mode Tekan) kali berikutnya, akan memicu efek yang setara dengan serangan <tooltip ns=tooltips_gen baseKey18=11490004 values=[]><strong>Palestar Edict: Doom</strong></tooltip> tahap ketiga satu kali dan mengakibatkan 250% dari DMG aslinya. Jika tidak ada Karakter lain yang memasuki status <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Sealed</strong></tooltip>, maka serangan Anastasya kali ini dianggap memiliki <tooltip ns=char_Anastasya_gen baseKey18=passive1><strong>Accolades</strong></tooltip> dari seluruh Karakter dalam party. Efek di atas akan dihapus saat status <strong>Sealed</strong> milik Karakter lain dalam party berakhir. Selain itu, DMG Reaksi Stellar Glimmer yang diakibatkan Anastasya <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>bertumbuh</strong></tooltip> 20%."
+      ],
+      "2": "<br/>",
+      "3": "Efek di atas berlangsung selama 30 detik dan hanya dapat terpicu sekali setiap 15 detik."
+    }
+  }
+}

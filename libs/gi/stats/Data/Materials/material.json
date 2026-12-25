@@ -137,6 +137,7 @@
   },
   "PrismaticCrystal": {},
   "CelebrationChronalNexus": {},
+  "OdeOfAspiration": {},
   "PyroSigil": {
     "type": "MATERIAL_CONSUME"
   },
@@ -959,7 +960,7 @@
     "type": "MATERIAL_AVATAR"
   },
   "Linnea": {
-    "type": "MATERIAL_AVATAR"
+    "type": "MATERIAL_GCG_CARD_FACE"
   },
   "Nicole": {
     "type": "MATERIAL_AVATAR"
@@ -982,7 +983,13 @@
   "Vesna": {
     "type": "MATERIAL_AVATAR"
   },
+  "Danica": {
+    "type": "MATERIAL_AVATAR"
+  },
   "Alyosha": {
+    "type": "MATERIAL_AVATAR"
+  },
+  "Anastasya": {
     "type": "MATERIAL_AVATAR"
   },
   "Odette": {
@@ -1096,7 +1103,13 @@
   "VesnasStellaFortuna": {
     "type": "MATERIAL_AVATAR_TALENT_MATERIAL"
   },
+  "DanicasStellaFortuna": {
+    "type": "MATERIAL_AVATAR_TALENT_MATERIAL"
+  },
   "AlyoshasStellaFortuna": {
+    "type": "MATERIAL_AVATAR_TALENT_MATERIAL"
+  },
+  "AnastasyasStellaFortuna": {
     "type": "MATERIAL_AVATAR_TALENT_MATERIAL"
   },
   "OdettesStellaFortuna": {
@@ -9237,6 +9250,12 @@
   "RecipeSnowyNocturne": {
     "type": "MATERIAL_CONSUME"
   },
+  "RecipeBerryCrumbleRoll": {
+    "type": "MATERIAL_CONSUME"
+  },
+  "RecipeTeaPartyPreludeLuckyLatte": {
+    "type": "MATERIAL_CONSUME"
+  },
   "CraftedItems": {
     "type": "MATERIAL_EXCHANGE"
   },
@@ -10141,6 +10160,18 @@
     "type": "MATERIAL_AVATAR_MATERIAL"
   },
   "ShatteredStabilityAnchor": {
+    "type": "MATERIAL_AVATAR_MATERIAL"
+  },
+  "EffulgentIllusionsArmor": {
+    "type": "MATERIAL_AVATAR_MATERIAL"
+  },
+  "EffulgentIllusionsCrown": {
+    "type": "MATERIAL_AVATAR_MATERIAL"
+  },
+  "EffulgentIllusionsEssence": {
+    "type": "MATERIAL_AVATAR_MATERIAL"
+  },
+  "DamagedFlint": {
     "type": "MATERIAL_AVATAR_MATERIAL"
   },
   "TileOfDecarabiansTower": {
@@ -14419,6 +14450,18 @@
   "SplendidGiftBox": {
     "type": "MATERIAL_CHEST"
   },
+  "PortablePalaceMaidSpecialTrainingProgramCalendar": {
+    "type": "MATERIAL_QUEST"
+  },
+  "PalaceMaidSpecialTrainingProgram": {
+    "type": "MATERIAL_QUEST"
+  },
+  "MorozovasNotes": {
+    "type": "MATERIAL_QUEST"
+  },
+  "PostelnitskayaCourtHousekeepingManual": {
+    "type": "MATERIAL_QUEST"
+  },
   "LetterCopy": {
     "type": "MATERIAL_QUEST"
   },
@@ -14455,6 +14498,9 @@
   "CaseRecordIV": {
     "type": "MATERIAL_QUEST"
   },
+  "ALetterFromTheFatui": {
+    "type": "MATERIAL_QUEST"
+  },
   "TearsAmongTheStars": {
     "type": "MATERIAL_QUEST"
   },
@@ -14462,6 +14508,12 @@
     "type": "MATERIAL_QUEST"
   },
   "MoonPrayerBlossomFromColumbina": {
+    "type": "MATERIAL_QUEST"
+  },
+  "MemoriesBeforeDawn": {
+    "type": "MATERIAL_QUEST"
+  },
+  "OrbOfFulfilledWishes": {
     "type": "MATERIAL_QUEST"
   },
   "SilkFlowerSeed": {
@@ -14973,6 +15025,36 @@
   },
   "RoyalCaviarBlini": {
     "type": "MATERIAL_FOOD"
+  },
+  "GraceOfEverwinter": {
+    "type": "MATERIAL_FOOD"
+  },
+  "OrderOfTheMorning": {
+    "type": "MATERIAL_FOOD"
+  },
+  "SuspiciousBerryCrumbleRoll": {
+    "type": "MATERIAL_FOOD"
+  },
+  "BerryCrumbleRoll": {
+    "type": "MATERIAL_FOOD"
+  },
+  "DeliciousBerryCrumbleRoll": {
+    "type": "MATERIAL_FOOD"
+  },
+  "AnastasyaThemedIceCream": {
+    "type": "MATERIAL_NOTICE_ADD_HP"
+  },
+  "DanicaThemedIceCream": {
+    "type": "MATERIAL_NOTICE_ADD_HP"
+  },
+  "SuspiciousTeaPartyPreludeLuckyLatte": {
+    "type": "MATERIAL_NOTICE_ADD_HP"
+  },
+  "TeaPartyPreludeLuckyLatte": {
+    "type": "MATERIAL_NOTICE_ADD_HP"
+  },
+  "DeliciousTeaPartyPreludeLuckyLatte": {
+    "type": "MATERIAL_NOTICE_ADD_HP"
   },
   "WingsOfFirstFlight": {
     "type": "MATERIAL_FLYCLOAK"
@@ -15830,6 +15912,9 @@
     "type": "MATERIAL_AVATAR_MATERIAL"
   },
   "TeaScentedTassel": {
+    "type": "MATERIAL_AVATAR_MATERIAL"
+  },
+  "CondensedCrystallum": {
     "type": "MATERIAL_AVATAR_MATERIAL"
   },
   "FalconsDance": {
@@ -16882,6 +16967,15 @@
   "TravelNotesSacredSpirit": {
     "type": "MATERIAL_NAMECARD"
   },
+  "AnastasyaMiracle": {
+    "type": "MATERIAL_NAMECARD"
+  },
+  "DanicaHaven": {
+    "type": "MATERIAL_NAMECARD"
+  },
+  "TravelNotesBequeathedBounty": {
+    "type": "MATERIAL_NAMECARD"
+  },
   "EchoDandelionKnight": {
     "type": "MATERIAL_AVATAR_TRACE"
   },
@@ -17353,6 +17447,9 @@
   "MityasAccessoryBox": {
     "type": "MATERIAL_CHANGE_ORNAMENT"
   },
+  "ASmallGiftForDanica": {
+    "type": "MATERIAL_CHANGE_ORNAMENT"
+  },
   "InstructionsAnemoculusResonanceStone": {
     "type": "MATERIAL_CONSUME"
   },
@@ -17558,6 +17655,9 @@
     "type": "MATERIAL_CONSUME"
   },
   "SphereOfFleetingShadow": {
+    "type": "MATERIAL_CONSUME"
+  },
+  "WinterlightFrostpane": {
     "type": "MATERIAL_CONSUME"
   },
   "TheMountainCloudsLetDownGoldenRain": {
@@ -18120,6 +18220,18 @@
     "type": "MATERIAL_PHOTOGRAPH_POSE"
   },
   "ComfortingTheClerk": {
+    "type": "MATERIAL_PHOTOGRAPH_POSE"
+  },
+  "DignifiedPoise": {
+    "type": "MATERIAL_PHOTOGRAPH_POSE"
+  },
+  "CasualStretches": {
+    "type": "MATERIAL_PHOTOGRAPH_POSE"
+  },
+  "FeathermoonRingDance": {
+    "type": "MATERIAL_PHOTOGRAPH_POSE"
+  },
+  "AdeptalCountenance": {
     "type": "MATERIAL_PHOTOGRAPH_POSE"
   },
   "FantasticalMarvel": {
@@ -18794,6 +18906,9 @@
   "DawnsReturn": {
     "type": "MATERIAL_GCG_CARD_FACE"
   },
+  "MasterAdventurer": {
+    "type": "MATERIAL_GCG_CARD_FACE"
+  },
   "MagicGuide": {
     "type": "MATERIAL_GCG_CARD_FACE"
   },
@@ -19397,6 +19512,12 @@
   "ElementalTransfigurationBurningBlessing": {
     "type": "MATERIAL_GCG_CARD_FACE"
   },
+  "TheEyeOfIbniBelum": {
+    "type": "MATERIAL_GCG_CARD_FACE"
+  },
+  "ElementalTransfigurationFrozenBlessing": {
+    "type": "MATERIAL_GCG_CARD_FACE"
+  },
   "ElementalResonanceWovenIce": {
     "type": "MATERIAL_GCG_CARD_FACE"
   },
@@ -19673,6 +19794,9 @@
   "StreamingSong": {
     "type": "MATERIAL_GCG_CARD_FACE"
   },
+  "ToTheMoon": {
+    "type": "MATERIAL_GCG_CARD_FACE"
+  },
   "Origin": {
     "type": "MATERIAL_GCG_CARD_BACK"
   },
@@ -19937,7 +20061,10 @@
   "UnbreakableDurandarte": {
     "type": "MATERIAL_WEAPON_SKIN"
   },
-  "ExaiphanesBlade": {
+  "ExaiphanesBladeFirstLight": {
+    "type": "MATERIAL_WEAPON_SKIN"
+  },
+  "ExaiphanesBladeBrilliance": {
     "type": "MATERIAL_WEAPON_SKIN"
   },
   "AdventurerCamp": {
@@ -20267,6 +20394,33 @@
   "CrescentMoonSerenity": {
     "type": "MATERIAL_FURNITURE_SUITE_FORMULA"
   },
+  "AStayBeforeTheCurtainsRise": {
+    "type": "MATERIAL_FURNITURE_SUITE_FORMULA"
+  },
+  "HospitalityInEveryDetail": {
+    "type": "MATERIAL_FURNITURE_SUITE_FORMULA"
+  },
+  "AMomentOfQuietContemplation": {
+    "type": "MATERIAL_FURNITURE_SUITE_FORMULA"
+  },
+  "CozyHomeByTheHearth": {
+    "type": "MATERIAL_FURNITURE_SUITE_FORMULA"
+  },
+  "ACornerOfTheFrostboundCity": {
+    "type": "MATERIAL_FURNITURE_SUITE_FORMULA"
+  },
+  "SnowCoveredPond": {
+    "type": "MATERIAL_FURNITURE_SUITE_FORMULA"
+  },
+  "AFineVintageBrewedFromMemories": {
+    "type": "MATERIAL_FURNITURE_SUITE_FORMULA"
+  },
+  "StrongholdOfIronDiscipline": {
+    "type": "MATERIAL_FURNITURE_SUITE_FORMULA"
+  },
+  "HomeInTheGlowOfLanterns": {
+    "type": "MATERIAL_FURNITURE_SUITE_FORMULA"
+  },
   "TimberWallWithJadeEaves": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
@@ -20286,6 +20440,9 @@
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "BasesCoolingSecret": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "FrostPatternedWallOfTheGrandHall": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "TraditionalCedarFlooring": {
@@ -20309,6 +20466,9 @@
   "BaseAlloyFlooring": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
+  "GrandHallsUnadornedStone": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
   "CheckeredCedarCeiling": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
@@ -20328,6 +20488,9 @@
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "BasePaneledCeiling": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "GrandHallsOrderlyDome": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "TwoTierCandleChandelier": {
@@ -20571,6 +20734,9 @@
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "BasesSoftTranquility": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "CrystallineSplendorOfTheGrandHall": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "NorthernBirchFoldingCounter": {
@@ -20852,6 +21018,18 @@
   "CandlePerchTallSquareTable": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
+  "TheaterMirrorGleamOfPassingShadows": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "DiningRoundTableMirthfulFeast": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "CourtLongTableQuietudeOfTheLongNight": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "CourtRoundTableMomentOfRepose": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
   "BreezeBlessedBed": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
@@ -21030,6 +21208,9 @@
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "IndoorSeatClashingColors": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "CourtChairDignifiedBearing": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "NorthernStoneHearth": {
@@ -21312,6 +21493,9 @@
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "TracesAlongTheEdges": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "CourtCarpetWreathOfWhitePlumes": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "VibrantPotBornInFlames": {
@@ -21626,6 +21810,21 @@
   "SteadyCompanionThroughDreams": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
+  "TheaterOrnamentPrismaticFrostlight": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "DiningBeverageDispenserBrimmingFragrance": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "DiningBeverageDispenserBouquetAwaitingTheTap": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "DiningTeapotFlavorSealedInCeladon": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "DiningDrinkwareLinesTracedInGold": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
   "RealizationsFromTheLandOfWisdom": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
@@ -21792,6 +21991,15 @@
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "PureIntention": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "TheaterPaintingSwirlingFrostFeathers": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "TheaterFireplaceSnowmeltWarmth": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "CourtPaintingBranchedLightning": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "StrawHut": {
@@ -22617,6 +22825,12 @@
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "BasePillarUniversalBeacon": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "TownFlooringSupport": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "MetalFloorIronRailsInFormation": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "LargeWinchandAxleCrane": {
@@ -23756,6 +23970,9 @@
   "TavernCabinetTheArtOfDisplay": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
+  "MetalBookshelfVolumesInOrder": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
   "PoolOfSapphireGrace": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
@@ -23990,6 +24207,9 @@
   "FactoryRailingClearDemarcation": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
+  "TownRailingProtectiveBorder": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
   "SmoothWoodenBench": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
@@ -24066,6 +24286,9 @@
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "StableSupport": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "MetalSquareStoolOrderlyCaseFiles": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "TwoStoryHilichurlSentryTower": {
@@ -24165,6 +24388,9 @@
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "DrapedSatin": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "MetalLongTableASteadfastSurface": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "WineShopDisplayCounterToYourHeartsContent": {
@@ -24420,6 +24646,9 @@
     "type": "MATERIAL_FURNITURE_FORMULA"
   },
   "WhereFishSwimAndWatersSing": {
+    "type": "MATERIAL_FURNITURE_FORMULA"
+  },
+  "AGiftForLiftingTheVeil": {
     "type": "MATERIAL_FURNITURE_FORMULA"
   }
 }

@@ -1,0 +1,29 @@
+{
+  "setName": "Gök Kubbeye Ziyaret",
+  "setEffects": {
+    "2": "+%20 Enerji Yüklemesi.",
+    "4": "Kuşanan karakterin Element Becerisi ve Element Patlaması Hasarını %25 artırır.\\nXiao Fenerleri gökyüzüne tekrar yükseldiğinde yepyeni lütuflar kazanabilir..."
+  },
+  "pieces": {
+    "flower": {
+      "name": "Fani Şafağın Çiçeği",
+      "desc": "Bir zamanlar bir müzisyenin yakın bir dostuna hatıra olarak armağan ettiği, yeşimden oyulmuş zarif bir çiçek."
+    },
+    "plume": {
+      "name": "Kristal Dere Tüyü",
+      "desc": "Vaktiyle bir müzisyenin çalgısının akort burgularının arasında duran, yeşim işlemeli bir tüy."
+    },
+    "sands": {
+      "name": "Akmayan Zamanların Güneş Saati",
+      "desc": "Güneş ufkun ötesine geçtiğinde gölgesi zamanı gösteremeyen, yeşim bir güneş saati."
+    },
+    "goblet": {
+      "name": "Bahar İhtişamı Kadehi",
+      "desc": "Bir zamanlar bir müzisyenin çalgısının yanı başında duran yeşim bir kadeh."
+    },
+    "circlet": {
+      "name": "Güneşli Gök Kubbe Tacı",
+      "desc": "Bir zamanlar bir müzisyenin çok değer verdiği bir makyaj çantasında özenle sakladığı, ince işçilikli yeşim bir saç süsü."
+    }
+  }
+}

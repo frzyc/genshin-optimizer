@@ -1,0 +1,24 @@
+{
+  "name": "Frühlingsflut",
+  "description": {
+    "0": "Ein Großschwert, so schwer wie ein Schiffsanker, das der Legende nach in der fernen Vergangenheit dem Gründer von Hafen Belovodye gehörte."
+  },
+  "passiveName": "Donnerklang des Wellenspalters",
+  "passiveDescription": {
+    "0": {
+      "0": "Erhöht den ANG des Trägers um <cryo>16 %</cryo>. Verleiht, wenn ein Elektro-Angriff des Trägers einen Gegner trifft, 15 s lang „Gebot der Dienerin“: Erhöht den vom aktuellen Truppenmitglied mit der Reaktion Stellar-Supraleiter verursachten Schaden um <cryo>20 %</cryo>. Verstärkt, wenn während der Dauer dieses Effekts der Träger die Reaktion Stellar-Supraleiter auslöst oder ein Angriff des Trägers, der als Schaden der Reaktion Stellar-Supraleiter gewertet wird, einen Gegner trifft, den oben genannten Effekt: Erhöht den ANG des Trägers zusätzlich um <cryo>16 %</cryo> und den vom aktuellen Truppenmitglied mit der Reaktion Stellar-Supraleiter verursachten Schaden zusätzlich um <cryo>20 %</cryo>. Dieser Effekt kann auch ausgelöst werden, wenn der Träger inaktiv in der Truppe ist."
+    },
+    "1": {
+      "0": "Erhöht den ANG des Trägers um <cryo>20 %</cryo>. Verleiht, wenn ein Elektro-Angriff des Trägers einen Gegner trifft, 15 s lang „Gebot der Dienerin“: Erhöht den vom aktuellen Truppenmitglied mit der Reaktion Stellar-Supraleiter verursachten Schaden um <cryo>25 %</cryo>. Verstärkt, wenn während der Dauer dieses Effekts der Träger die Reaktion Stellar-Supraleiter auslöst oder ein Angriff des Trägers, der als Schaden der Reaktion Stellar-Supraleiter gewertet wird, einen Gegner trifft, den oben genannten Effekt: Erhöht den ANG des Trägers zusätzlich um <cryo>20 %</cryo> und den vom aktuellen Truppenmitglied mit der Reaktion Stellar-Supraleiter verursachten Schaden zusätzlich um <cryo>25 %</cryo>. Dieser Effekt kann auch ausgelöst werden, wenn der Träger inaktiv in der Truppe ist."
+    },
+    "2": {
+      "0": "Erhöht den ANG des Trägers um <cryo>24 %</cryo>. Verleiht, wenn ein Elektro-Angriff des Trägers einen Gegner trifft, 15 s lang „Gebot der Dienerin“: Erhöht den vom aktuellen Truppenmitglied mit der Reaktion Stellar-Supraleiter verursachten Schaden um <cryo>30 %</cryo>. Verstärkt, wenn während der Dauer dieses Effekts der Träger die Reaktion Stellar-Supraleiter auslöst oder ein Angriff des Trägers, der als Schaden der Reaktion Stellar-Supraleiter gewertet wird, einen Gegner trifft, den oben genannten Effekt: Erhöht den ANG des Trägers zusätzlich um <cryo>24 %</cryo> und den vom aktuellen Truppenmitglied mit der Reaktion Stellar-Supraleiter verursachten Schaden zusätzlich um <cryo>30 %</cryo>. Dieser Effekt kann auch ausgelöst werden, wenn der Träger inaktiv in der Truppe ist."
+    },
+    "3": {
+      "0": "Erhöht den ANG des Trägers um <cryo>28 %</cryo>. Verleiht, wenn ein Elektro-Angriff des Trägers einen Gegner trifft, 15 s lang „Gebot der Dienerin“: Erhöht den vom aktuellen Truppenmitglied mit der Reaktion Stellar-Supraleiter verursachten Schaden um <cryo>35 %</cryo>. Verstärkt, wenn während der Dauer dieses Effekts der Träger die Reaktion Stellar-Supraleiter auslöst oder ein Angriff des Trägers, der als Schaden der Reaktion Stellar-Supraleiter gewertet wird, einen Gegner trifft, den oben genannten Effekt: Erhöht den ANG des Trägers zusätzlich um <cryo>28 %</cryo> und den vom aktuellen Truppenmitglied mit der Reaktion Stellar-Supraleiter verursachten Schaden zusätzlich um <cryo>35 %</cryo>. Dieser Effekt kann auch ausgelöst werden, wenn der Träger inaktiv in der Truppe ist."
+    },
+    "4": {
+      "0": "Erhöht den ANG des Trägers um <cryo>32 %</cryo>. Verleiht, wenn ein Elektro-Angriff des Trägers einen Gegner trifft, 15 s lang „Gebot der Dienerin“: Erhöht den vom aktuellen Truppenmitglied mit der Reaktion Stellar-Supraleiter verursachten Schaden um <cryo>40 %</cryo>. Verstärkt, wenn während der Dauer dieses Effekts der Träger die Reaktion Stellar-Supraleiter auslöst oder ein Angriff des Trägers, der als Schaden der Reaktion Stellar-Supraleiter gewertet wird, einen Gegner trifft, den oben genannten Effekt: Erhöht den ANG des Trägers zusätzlich um <cryo>32 %</cryo> und den vom aktuellen Truppenmitglied mit der Reaktion Stellar-Supraleiter verursachten Schaden zusätzlich um <cryo>40 %</cryo>. Dieser Effekt kann auch ausgelöst werden, wenn der Träger inaktiv in der Truppe ist."
+    }
+  }
+}

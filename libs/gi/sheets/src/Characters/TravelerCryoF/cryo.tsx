@@ -536,6 +536,7 @@ export default function cryo(
         path: condBurstFrostglowPath,
         value: condBurstFrostglow,
         name: ch('burstCond'),
+        teamBuff: true,
         states: objKeyMap(frostglowArr, (stack) => ({
           name: st('stack', { count: stack }),
           fields: [
@@ -561,6 +562,7 @@ export default function cryo(
         })),
       }),
       ct.headerTem('constellation6', {
+        teamBuff: true,
         fields: [
           ...Object.values(c6Frostglow_stellar_dmg_dispObj).map((node) => ({
             node,

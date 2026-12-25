@@ -1,0 +1,29 @@
+{
+  "setName": "Séjour empyréen",
+  "setEffects": {
+    "2": "Augmente la recharge d'énergie de 20 %.",
+    "4": "Augmente les DGT infligés par les compétences et déchaînements élémentaires du personnage équipé de l'artéfact de 25 %.\\nCela pourrait apporter des bénédictions totalement inédites une fois que les lanternes célestes s'élèveront de nouveau haut dans le ciel..."
+  },
+  "pieces": {
+    "flower": {
+      "name": "Fleur de l'aube éphémère",
+      "desc": "Une fleur délicate sculptée dans du jade, autrefois offerte par une certaine musicienne à un être cher en guise de souvenir."
+    },
+    "plume": {
+      "name": "Plume du ruisseau de cristal",
+      "desc": "Une plume ornée de jade, autrefois conservée près des chevilles de l'instrument d'une certaine musicienne."
+    },
+    "sands": {
+      "name": "Cadran solaire des heures restantes",
+      "desc": "Un cadran solaire en jade, dont l'ombre ne peut plus indiquer l'heure une fois que le soleil a glissé au-delà de l'horizon."
+    },
+    "goblet": {
+      "name": "Coupe de la splendeur printanière",
+      "desc": "Une coupe en jade, autrefois déposée auprès de l'instrument d'une certaine musicienne."
+    },
+    "circlet": {
+      "name": "Cercle du firmament ensoleillé",
+      "desc": "Un ornement de cheveux en jade finement façonné, autrefois chéri par une certaine musicienne qui le conservait soigneusement, bien à l'abri dans sa trousse de toilette."
+    }
+  }
+}

@@ -218,6 +218,10 @@ describe('weapons WR ↔ Pando', () => {
       expect(
         (pRadCrit as number) -
           (pPlain.compute(own.final.critDMG_).val as number)
+      ).toBeCloseTo(0.0)
+      expect(
+        (pRad.compute(own.final.critDMG_.stellarconduct).val as number) -
+          (pPlain.compute(own.final.critDMG_.stellarconduct).val as number)
       ).toBeCloseTo(0.36)
     })
     test('TulaytullahsRemembrance atkSPD_ R1', () => {

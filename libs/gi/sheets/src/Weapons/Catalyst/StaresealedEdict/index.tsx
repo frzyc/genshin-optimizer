@@ -21,7 +21,7 @@ const key: WeaponKey = 'StarsealedEdict'
 const critDMG_arr = [-1, 0.24, 0.3, 0.36, 0.42, 0.48]
 const eleMasArr = [-1, 48, 60, 72, 84, 96]
 const eleMasStackArr = [-1, 24, 30, 36, 42, 48]
-const critDMGRadiance_arr = [-1, 0.12, 0.15, 0.18, 0.21, 0.24]
+const stellarconduct_critDMGRadiance_arr = [-1, 0.12, 0.15, 0.18, 0.21, 0.24]
 
 const critDMG_ = equal(
   input.weapon.key,
@@ -48,13 +48,18 @@ const eleMasStack = equal(
   'on',
   prod(stacks, subscript(input.weapon.refinement, eleMasStackArr))
 )
-const critDMG_stack = equal(
+const stellarconduct_critDMG_stack = equal(
   condSkill,
   'on',
   equal(
     input.flags.radiance,
     'sc',
-    prod(stacks, subscript(input.weapon.refinement, critDMGRadiance_arr))
+    prod(
+      stacks,
+      subscript(input.weapon.refinement, stellarconduct_critDMGRadiance_arr, {
+        unit: '%',
+      })
+    )
   )
 )
 
@@ -63,14 +68,14 @@ const data = dataObjForWeaponSheet(
   mergeData([
     inferInfoMut({
       premod: {
-        critDMG_,
+        critDMG_: critDMG_,
         eleMas,
       },
     }),
     inferInfoMut({
       premod: {
         eleMas: eleMasStack,
-        critDMG_: critDMG_stack,
+        stellarconduct_critDMG_: stellarconduct_critDMG_stack,
       },
     }),
   ])
@@ -118,7 +123,7 @@ const sheet: IWeaponSheet = {
             node: eleMasStack,
           },
           {
-            node: critDMG_stack,
+            node: stellarconduct_critDMG_stack,
           },
         ],
       })),

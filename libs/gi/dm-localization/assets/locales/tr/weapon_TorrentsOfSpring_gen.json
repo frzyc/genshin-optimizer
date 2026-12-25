@@ -1,0 +1,24 @@
+{
+  "name": "İlkbahar Selleri",
+  "description": {
+    "0": "Bir gemi çapası kadar ağır, devasa bir kılıç. Efsaneye göre bir zamanlar Belovodye Limanı'nın kurucusuna aitti."
+  },
+  "passiveName": "Dalga Delen Yıldırım",
+  "passiveDescription": {
+    "0": {
+      "0": "Kuşanan karakterin Saldırısı <cryo>%16</cryo> artar. Karakterin Elektrik saldırıları düşmanlara isabet ettiğinde karakter 15sn boyunca \"Hizmetkar Adabı\" etkisini kazanır: Aktif grup üyesinin verdiği Yıldız İletimi Tepkimesi Hasarı <cryo>%20</cryo> artar. Bu etki devredeyken, kuşanan karakterin Yıldız İletimi tetikleyen veya Yıldız İletimi Tepkimesi Hasarı sayılan saldırıları hedefe isabet ettiğinde bu etki gelişerek kuşanan karaktere fazladan <cryo>%16</cryo> Saldırı, aktif grup üyesine ise fazladan <cryo>%20</cryo> Yıldız İletimi Tepkimesi Hasar Bonusu kazandırır. Bu etkiler, kuşanan karakter savaş alanında olmasa bile tetiklenebilir."
+    },
+    "1": {
+      "0": "Kuşanan karakterin Saldırısı <cryo>%20</cryo> artar. Karakterin Elektrik saldırıları düşmanlara isabet ettiğinde karakter 15sn boyunca \"Hizmetkar Adabı\" etkisini kazanır: Aktif grup üyesinin verdiği Yıldız İletimi Tepkimesi Hasarı <cryo>%25</cryo> artar. Bu etki devredeyken, kuşanan karakterin Yıldız İletimi tetikleyen veya Yıldız İletimi Tepkimesi Hasarı sayılan saldırıları hedefe isabet ettiğinde bu etki gelişerek kuşanan karaktere fazladan <cryo>%20</cryo> Saldırı, aktif grup üyesine ise fazladan <cryo>%25</cryo> Yıldız İletimi Tepkimesi Hasar Bonusu kazandırır. Bu etkiler, kuşanan karakter savaş alanında olmasa bile tetiklenebilir."
+    },
+    "2": {
+      "0": "Kuşanan karakterin Saldırısı <cryo>%24</cryo> artar. Karakterin Elektrik saldırıları düşmanlara isabet ettiğinde karakter 15sn boyunca \"Hizmetkar Adabı\" etkisini kazanır: Aktif grup üyesinin verdiği Yıldız İletimi Tepkimesi Hasarı <cryo>%30</cryo> artar. Bu etki devredeyken, kuşanan karakterin Yıldız İletimi tetikleyen veya Yıldız İletimi Tepkimesi Hasarı sayılan saldırıları hedefe isabet ettiğinde bu etki gelişerek kuşanan karaktere fazladan <cryo>%24</cryo> Saldırı, aktif grup üyesine ise fazladan <cryo>%30</cryo> Yıldız İletimi Tepkimesi Hasar Bonusu kazandırır. Bu etkiler, kuşanan karakter savaş alanında olmasa bile tetiklenebilir."
+    },
+    "3": {
+      "0": "Kuşanan karakterin Saldırısı <cryo>%28</cryo> artar. Karakterin Elektrik saldırıları düşmanlara isabet ettiğinde karakter 15sn boyunca \"Hizmetkar Adabı\" etkisini kazanır: Aktif grup üyesinin verdiği Yıldız İletimi Tepkimesi Hasarı <cryo>%35</cryo> artar. Bu etki devredeyken, kuşanan karakterin Yıldız İletimi tetikleyen veya Yıldız İletimi Tepkimesi Hasarı sayılan saldırıları hedefe isabet ettiğinde bu etki gelişerek kuşanan karaktere fazladan <cryo>%28</cryo> Saldırı, aktif grup üyesine ise fazladan <cryo>%35</cryo> Yıldız İletimi Tepkimesi Hasar Bonusu kazandırır. Bu etkiler, kuşanan karakter savaş alanında olmasa bile tetiklenebilir."
+    },
+    "4": {
+      "0": "Kuşanan karakterin Saldırısı <cryo>%32</cryo> artar. Karakterin Elektrik saldırıları düşmanlara isabet ettiğinde karakter 15sn boyunca \"Hizmetkar Adabı\" etkisini kazanır: Aktif grup üyesinin verdiği Yıldız İletimi Tepkimesi Hasarı <cryo>%40</cryo> artar. Bu etki devredeyken, kuşanan karakterin Yıldız İletimi tetikleyen veya Yıldız İletimi Tepkimesi Hasarı sayılan saldırıları hedefe isabet ettiğinde bu etki gelişerek kuşanan karaktere fazladan <cryo>%32</cryo> Saldırı, aktif grup üyesine ise fazladan <cryo>%40</cryo> Yıldız İletimi Tepkimesi Hasar Bonusu kazandırır. Bu etkiler, kuşanan karakter savaş alanında olmasa bile tetiklenebilir."
+    }
+  }
+}

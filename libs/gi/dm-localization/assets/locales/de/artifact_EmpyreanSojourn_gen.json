@@ -1,0 +1,29 @@
+{
+  "setName": "Ferner Himmelsglanz",
+  "setEffects": {
+    "2": "Erhöht die Aufladerate um 20 %.",
+    "4": "Erhöht den durch die Elementarfähigkeit und Spezialfähigkeit des Trägers verursachten Schaden um 25 %.\\nWenn die Laterne erneut aufsteigt, erhältst du möglicherweise einen völlig neuen Schutz ..."
+  },
+  "pieces": {
+    "flower": {
+      "name": "Blüte der vergänglichen Morgendämmerung",
+      "desc": "Die aus Jade hergestellte Blume war einst ein Andenken, das eine Musikerin einem Freund geschenkt hatte."
+    },
+    "plume": {
+      "name": "Feder des Kristallbachs",
+      "desc": "Eine mit Jade verzierte Vogelfeder. Eine Musikerin hat sie einst am Saitenhalter ihrer Zither befestigt."
+    },
+    "sands": {
+      "name": "Sonnenuhr der verweilenden Stunden",
+      "desc": "Eine Sonnenuhr aus Jade – nachts kann sie die Zeit logischerweise nicht anzeigen."
+    },
+    "goblet": {
+      "name": "Kelch der Frühlingspracht",
+      "desc": "Der aus grüner Jade geschmiedete Kelch wurde einst von einer Musikerin neben ihre Zither gestellt."
+    },
+    "circlet": {
+      "name": "Diadem des sonnenbeschienenen Firmaments",
+      "desc": "Ein Haarschmuck, kunstvoll aus grüner Jade geschnitzt, den eine Musikerin einst voller Sorgfalt in ihrer Schmuckschatulle aufbewahrte."
+    }
+  }
+}

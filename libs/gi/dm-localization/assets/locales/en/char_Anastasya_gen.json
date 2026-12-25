@@ -1,0 +1,270 @@
+{
+  "name": "Anastasya",
+  "title": "Frostcrown Revival",
+  "description": "The Tsaritsa, sovereign of all Snezhnaya and the Cryo Archon whom the Fatui serve — she who has sworn to defy the Heavenly Principles.",
+  "constellationName": "Autocratrix Anastasis",
+  "auto": {
+    "name": "The Dawn Beyond the Everwinter",
+    "fields": {
+      "normal": {
+        "0": "<strong>Normal Attack</strong>",
+        "1": "Performs up to 5 consecutive shots with a bow."
+      },
+      "charged": {
+        "0": "<strong>Charged Attack</strong>",
+        "1": "Performs a more precise <strong>Aimed Shot</strong> with increased DMG.",
+        "2": "While aiming, Cryo will accumulate on the arrowhead. A fully charged Cryo arrow will deal <cryo>Cryo DMG</cryo>."
+      },
+      "plunging": {
+        "0": "<strong>Plunging Attack</strong>",
+        "1": "Fires off a shower of arrows in mid-air before falling and striking the ground, hitting opponents along the path and dealing AoE DMG upon impact."
+      }
+    },
+    "skillParams": {
+      "0": "1-Hit DMG",
+      "1": "2-Hit DMG",
+      "2": "3-Hit DMG",
+      "3": "4-Hit DMG",
+      "4": "5-Hit DMG",
+      "5": "Aimed Shot",
+      "6": "Fully-Charged Aimed Shot",
+      "7": "Plunge DMG",
+      "8": "Low/High Plunge DMG",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    },
+    "skillParamsEncoding": {
+      "0": "{{0, percent(fixed: 1)}}%",
+      "1": "{{1, percent(fixed: 1)}}%",
+      "2": "{{2, percent(fixed: 1)}}%×2",
+      "3": "{{3, percent(fixed: 1)}}%×3",
+      "4": "{{4, percent(fixed: 1)}}%",
+      "5": "{{5, percent(fixed: 1)}}%",
+      "6": "{{6, percent(fixed: 1)}}%",
+      "7": "{{7, percent(fixed: 1)}}%",
+      "8": "{{8, percent(fixed: 1)}}%/{{9, percent(fixed: 1)}}%",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "skill": {
+    "name": "Polestar's Divine Judgment",
+    "description": {
+      "0": "Reveals the true nature of Transcendence, dealing <cryo>AoE Cryo DMG</cryo> and unleashing her power in different ways and gaining different <tooltip ns=tooltips_gen baseKey18=11490001 values=[]><strong>Blessings</strong></tooltip> depending on whether the skill is tapped or held.",
+      "1": "<br/>",
+      "2": "<strong>Tap</strong>",
+      "3": "Gains the Blessing of <strong>Love</strong> and summons the <strong>Palestar Crown</strong>, an heirloom of the imperial court.",
+      "4": "The <strong>Palestar Crown</strong> follows the active character and deals 2 instances of <cryo>AoE Cryo DMG</cryo> to nearby opponents every 2s.",
+      "5": "<tooltip ns=tooltips_gen baseKey18=11500004 values=[]><strong>Radiance: Stellar Glimmer</strong></tooltip>: The second instance of DMG dealt by each <strong>Palestar Crown</strong> attack becomes <cryo>AoE Cryo DMG</cryo> that is considered DMG from the corresponding Stellar Glimmer reaction.",
+      "6": "<br/>",
+      "7": "<strong>Hold</strong>",
+      "8": "Gains the Blessing of <strong>Honor</strong> and demonstrates the consummate skill at arms passed down by the imperial court.",
+      "9": "In this mode, Anastasya's Normal Attacks are replaced by a sequence of up to 5 attacks with the <strong>Blessed Spear: Dolgomernoye</strong>, dealing <cryo>AoE Cryo DMG</cryo> that cannot be overridden by other Elemental Infusions. She cannot perform Charged Attacks in this mode, and gains increased interruption resistance along with the ability to move over water.",
+      "10": "<strong>Radiance: Stellar Glimmer</strong>: The final instance of DMG from each Normal Attack performed with the <strong>Blessed Spear</strong> becomes <cryo>AoE Cryo DMG</cryo> that is considered DMG from the corresponding Stellar Glimmer reaction."
+    },
+    "skillParams": {
+      "0": "Tap Skill DMG",
+      "1": "Hold Skill DMG",
+      "2": "Palestar Crown Cryo DMG",
+      "3": "Palestar Crown Stellar-Conduct/Stellar Swirl DMG",
+      "4": "1-Hit Cryo DMG",
+      "5": "2-Hit Cryo DMG",
+      "6": "3-Hit Cryo DMG",
+      "7": "4-Hit Cryo DMG",
+      "8": "5-Hit Cryo DMG",
+      "9": "1-Hit Stellar-Conduct/Stellar Swirl DMG",
+      "10": "2-Hit Stellar-Conduct/Stellar Swirl DMG",
+      "11": "3-Hit Stellar-Conduct/Stellar Swirl DMG",
+      "12": "4-Hit Stellar-Conduct/Stellar Swirl DMG",
+      "13": "5-Hit Stellar-Conduct/Stellar Swirl DMG",
+      "14": "Palestar Crown Duration",
+      "15": "Blessing of Honor Duration",
+      "16": "CD",
+      "17": "",
+      "18": "",
+      "19": ""
+    },
+    "skillParamsEncoding": {
+      "0": "{{0, percent(fixed: 1)}}%",
+      "1": "{{1, percent(fixed: 1)}}%",
+      "2": "{{2, percent(fixed: 1)}}%×2",
+      "3": "{{3, percent(fixed: 1)}}%/{{4, percent(fixed: 1)}}%",
+      "4": "{{5, percent(fixed: 1)}}%",
+      "5": "{{6, percent(fixed: 1)}}%×2",
+      "6": "{{7, percent(fixed: 1)}}%",
+      "7": "{{8, percent(fixed: 1)}}%×3",
+      "8": "{{9, percent(fixed: 1)}}%×3",
+      "9": "{{10, percent(fixed: 1)}}%/{{11, percent(fixed: 1)}}%",
+      "10": "{{12, percent(fixed: 1)}}%/{{13, percent(fixed: 1)}}%",
+      "11": "{{14, percent(fixed: 1)}}%/{{15, percent(fixed: 1)}}%",
+      "12": "{{16, percent(fixed: 1)}}%/{{17, percent(fixed: 1)}}%",
+      "13": "{{18, percent(fixed: 1)}}%/{{19, percent(fixed: 1)}}%",
+      "14": "{{20, fixed(fixed: 1)}}s",
+      "15": "{{21, fixed(fixed: 1)}}s",
+      "16": "{{22, fixed(fixed: 1)}}s",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "burst": {
+    "name": "To the New World",
+    "description": {
+      "0": "Anastasya's current <tooltip ns=tooltips_gen baseKey18=11490001 values=[]><strong>Blessing</strong></tooltip> determines which Elemental Burst she can use and how she wields the power of <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Sealing</strong></tooltip>.",
+      "1": "<br/>",
+      "2": "<strong>To the New World</strong>",
+      "3": "Can be used while Anastasya holds the Blessing of <strong>Love</strong>. Deals <cryo>AoE Cryo DMG</cryo> and pauses the Palestar Crown's duration timer.",
+      "4": "During this time, all nearby party members deal increased Stellar Glimmer reaction DMG, and the Palestar Crown deals 1 additional instance of <cryo>AoE Cryo DMG</cryo> that is considered Stellar-Conduct reaction DMG with each attack. Anastasya also <strong>Seals</strong> herself when she switches off-field during this time. When her <strong>Sealed</strong> state ends, she can use the special Unsealing Elemental Skill <tooltip ns=tooltips_gen baseKey18=11490003 values=[]><strong>Palestar Edict: Triumph</strong></tooltip>.",
+      "5": "<br/>",
+      "6": "<strong>The Evernight Yields to Dawn</strong>",
+      "7": "Can be used while Anastasya holds the Blessing of <strong>Honor</strong>. Unleashes the power of the <strong>Blessed Spear</strong>, dealing <cryo>AoE Cryo DMG</cryo> considered Stellar-Conduct reaction DMG, and pauses the Blessing's duration timer.",
+      "8": "Anastasya also <strong>Seals</strong> up to 3 other party members. When the <strong>Sealed</strong> state ends, Anastasya can use the special Unsealing Elemental Skill <tooltip ns=tooltips_gen baseKey18=11490004 values=[]><strong>Palestar Edict: Doom</strong></tooltip>.",
+      "9": "<br/>",
+      "10": "<strong>Radiance: Stellar Glimmer</strong>: All Stellar-Conduct reaction DMG described above is instead dealt as <cryo>AoE Cryo DMG</cryo> that is considered DMG from the corresponding Stellar Glimmer reaction."
+    },
+    "skillParams": {
+      "0": "To the New World Skill DMG",
+      "1": "To the New World Stellar Glimmer Reaction DMG Increase",
+      "2": "Palestar Crown Additional Stellar-Conduct/Stellar Swirl DMG",
+      "3": "Triumph Stellar-Conduct/Stellar Swirl DMG",
+      "4": "The Evernight Yields to Dawn Stellar-Conduct/Stellar Swirl DMG",
+      "5": "Doom 1-Hit Cryo DMG",
+      "6": "Doom 1-Hit Stellar-Conduct/Stellar Swirl DMG",
+      "7": "Doom 2-Hit Stellar-Conduct/Stellar Swirl DMG",
+      "8": "Doom 3-Hit Stellar-Conduct/Stellar Swirl DMG",
+      "9": "To the New World Duration",
+      "10": "The Evernight Yields to Dawn Duration",
+      "11": "CD",
+      "12": "Energy Cost",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    },
+    "skillParamsEncoding": {
+      "0": "{{0, percent(fixed: 1)}}%",
+      "1": "{{1, percent(fixed: 1)}}%",
+      "2": "{{2, percent(fixed: 1)}}%/{{3, percent(fixed: 1)}}%",
+      "3": "{{4, percent(fixed: 1)}}%/{{5, percent(fixed: 1)}}%",
+      "4": "{{6, percent(fixed: 1)}}%/{{7, percent(fixed: 1)}}%",
+      "5": "{{8, percent(fixed: 1)}}%×5",
+      "6": "{{9, percent(fixed: 1)}}%/{{10, percent(fixed: 1)}}%",
+      "7": "{{11, percent(fixed: 1)}}%/{{12, percent(fixed: 1)}}%",
+      "8": "{{13, percent(fixed: 1)}}%/{{14, percent(fixed: 1)}}%",
+      "9": "{{15, fixed(fixed: 1)}}s",
+      "10": "{{16, fixed(fixed: 1)}}s",
+      "11": "{{17, fixed(fixed: 1)}}s",
+      "12": "{{18}}",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": ""
+    }
+  },
+  "passive1": {
+    "name": "The Radiant Reign of Night",
+    "description": {
+      "0": "All party members gain <strong>Accolades</strong> for 20s after Anastasya uses her Elemental Skill <strong>Polestar's Divine Judgment</strong>, increasing their CRIT DMG by 12%.",
+      "1": "When a party member is <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Sealed</strong></tooltip>, their <strong>Accolades</strong> are temporarily divided equally among party members who are not <strong>Sealed</strong> until 8s after that character's Sealed state ends."
+    }
+  },
+  "passive2": {
+    "name": "Lament for the Lost",
+    "description": {
+      "0": "While Anastasya is in the party, Stellar Glimmer reactions triggered by any party member gain the following effects:",
+      "1": [
+        "<strong>Stellar-Conduct</strong>: The Polestar Field will be further enhanced each time it grants a buff, and creating a Starlight Prism will cause the Field to generate a buff instantly;",
+        "<strong>Stellar Swirl</strong>: Newly created Stellar Vortices and Wandering Vortices are also immediately raised to Level 2. This level increase can trigger once every 1s. Stellar Swirl's base reaction multiplier is increased by 10%."
+      ]
+    }
+  },
+  "passive3": {
+    "name": "Stellar Jubilee: Immaculate Return",
+    "description": {
+      "0": "Anastasya will be in the <strong>Radiance: Stellar-Conduct</strong> state while within a <tooltip ns=tooltips_gen baseKey18=11330003 values=[]><strong>Polestar Field</strong></tooltip>, and in the <strong>Radiance: Stellar Swirl</strong> state for 8s after a party member triggers a Stellar Swirl reaction nearby.",
+      "1": "Party members trigger Stellar-Conduct/Stellar Swirl reactions instead of Superconduct/Cryo Swirl reactions, respectively. Anastasya also increases party members' Stellar-Conduct and Stellar Swirl base DMG by 0.7% for every 100 ATK she has, up to a maximum increase of 14%."
+    }
+  },
+  "passive": {
+    "name": "The Falling Snow's Favor",
+    "description": {
+      "0": "Party members gradually restore HP while out of combat in Snezhnaya (excluding Nod-Krai). This does not take effect in Domains, Trounce Domains, or the Spiral Abyss.",
+      "1": "Additionally, while Anastasya is in the party, the Eye of Graeae does not lose energy, and its energy is immediately replenished to 30% if it is below 30%."
+    }
+  },
+  "constellation1": {
+    "name": "To Years Past, To Hearts Still Alight",
+    "description": {
+      "0": "The Ascension Passive <tooltip ns=char_Anastasya_gen baseKey18=passive1><strong>The Radiant Reign of Night</strong></tooltip> is enhanced: <strong>Accolades</strong> also increase the ATK of <cryo>Cryo</cryo> characters by 15% and the Elemental Mastery of characters of other Elemental Types by 60.",
+      "1": "Additionally, when a character is <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Sealed</strong></tooltip>, the equal division of <strong>Accolades</strong> will not cause the sharing characters' <strong>Accolades</strong> to be dispelled. When Anastasya is <strong>Sealed</strong>, the <strong>Accolades</strong> split equally between each of the other characters will provide 300% of their original bonuses."
+    }
+  },
+  "constellation2": {
+    "name": "To Winter, All Who Taste Its Bite",
+    "description": {
+      "0": "After Anastasya uses her Elemental Skill, <strong>Polestar's Divine Judgment</strong>, the following effects apply based on her current Blessing:",
+      "1": [
+        "<strong>Love</strong>: The CRIT DMG of Stellar Glimmer Reaction DMG dealt by all nearby party members is increased by 50% for 30s;",
+        "<strong>Honor</strong>: DMG dealt by Anastasya's Normal Attacks, Elemental Burst <strong>The Evernight Yields to Dawn</strong>, and special Unsealing Elemental Skill <tooltip ns=tooltips_gen baseKey18=11490004 values=[]><strong>Palestar Edict: Doom</strong></tooltip> is increased to 130% of the original for 15s."
+      ],
+      "2": "<br/>",
+      "3": "Additionally, Stellar Glimmer Reaction DMG dealt by all nearby party members is <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>Elevated</strong></tooltip> by 5%."
+    }
+  },
+  "constellation3": {
+    "name": "To White Nights, Set Our Grief Afire",
+    "description": {
+      "0": "Increases the Level of the Elemental Burst <strong><tooltip ns=char_Anastasya_gen baseKey18=burst>To the New World</tooltip></strong> by 3.",
+      "1": "Maximum upgrade level is 15."
+    }
+  },
+  "constellation4": {
+    "name": "To Tyrants, Sing The Rebel's Choir",
+    "description": {
+      "0": "Enhances <strong><tooltip ns=char_Anastasya_gen baseKey18=passive1>Accolades</tooltip><tooltip ns=char_Anastasya_gen baseKey18=constellation1></tooltip></strong>, increasing CRIT DMG, ATK, and Elemental Mastery bonuses to 130% of their original values."
+    }
+  },
+  "constellation5": {
+    "name": "March On, Till Rot's Last Ember Dies",
+    "description": {
+      "0": "Increases the Level of <strong><tooltip ns=char_Anastasya_gen baseKey18=skill>Polestar's Divine Judgment</tooltip></strong> by 3.",
+      "1": "Maximum upgrade level is 15."
+    }
+  },
+  "constellation6": {
+    "name": "Look Up, a Dawn Unstained Shall Rise",
+    "description": {
+      "0": "After Anastasya uses her Elemental Skill, <strong>Polestar's Divine Judgment</strong>, the following effects apply based on her current Blessing:",
+      "1": [
+        "<strong>Love</strong>: The next time another character is switched onto the field, an effect equivalent to <tooltip ns=tooltips_gen baseKey18=11490003 values=[]><strong>Palestar Edict: Triumph</strong></tooltip> will be triggered, dealing 200% of its original DMG. Additionally, Stellar Glimmer Reaction DMG dealt by all nearby party members is <strong>Elevated</strong> by 10%;",
+        "<strong>Honor</strong>: The next time the Elemental Skill is tapped, an effect equivalent to the third attack of <tooltip ns=tooltips_gen baseKey18=11490004 values=[]><strong>Palestar Edict: Doom</strong></tooltip> will be triggered, dealing 250% of its original DMG. If the other party members are not <tooltip ns=tooltips_gen baseKey18=11490002 values=[]><strong>Sealed</strong></tooltip>, Anastasya is considered to possess the <tooltip ns=char_Anastasya_gen baseKey18=passive1><strong>Accolades</strong></tooltip> of all party members for this attack. The above effects are removed when other party members' <strong>Sealed</strong> status ends. Additionally, Stellar Glimmer Reaction DMG dealt by Anastasya is <tooltip ns=tooltips_gen baseKey18=11190007 values=[]><strong>Elevated</strong></tooltip> by 20%."
+      ],
+      "2": "<br/>",
+      "3": "The above effects last for 30s and can be triggered once every 15s."
+    }
+  }
+}

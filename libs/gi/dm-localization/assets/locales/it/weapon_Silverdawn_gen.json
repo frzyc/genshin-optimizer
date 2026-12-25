@@ -1,0 +1,24 @@
+{
+  "name": "Alba argentea",
+  "description": {
+    "0": "Un arco lungo candido come l'alba d'inverno. Si dice sia stato forgiato dalla prima fiamma di cristallo mai accesa in una Fiaccola di Kresnik."
+  },
+  "passiveName": "Ouverture dell'Astro bianco",
+  "passiveDescription": {
+    "0": {
+      "0": "Dopo aver usato un'abilità elementale o un Tripudio elementale, il personaggio che equipaggia l'arma ottiene l'effetto Retaggio della Corona bianca per 6 s, che aumenta l'ATT e i DAN da CRIT delle reazioni di Barlume astrale di un <cryo>40%</cryo>. La durata si estende di 3 s quando il personaggio che equipaggia l'arma innesca una reazione di Barlume astrale o infligge DAN da tale reazione mentre l'effetto Retaggio della Corona bianca è attivo. Questa estensione può verificarsi una volta ogni 0,1 s, fino a 8 volte per ogni iterazione di Retaggio della Corona bianca. Inoltre, l'energia elementale del personaggio che equipaggia l'arma si ripristina di <cryo>10</cryo> quando innesca una reazione di Barlume astrale o infligge DAN da tale reazione, fino a una volta ogni 18 s. Questi effetti possono attivarsi anche quando il personaggio che equipaggia l'arma non è in campo."
+    },
+    "1": {
+      "0": "Dopo aver usato un'abilità elementale o un Tripudio elementale, il personaggio che equipaggia l'arma ottiene l'effetto Retaggio della Corona bianca per 6 s, che aumenta l'ATT e i DAN da CRIT delle reazioni di Barlume astrale di un <cryo>52%</cryo>. La durata si estende di 3 s quando il personaggio che equipaggia l'arma innesca una reazione di Barlume astrale o infligge DAN da tale reazione mentre l'effetto Retaggio della Corona bianca è attivo. Questa estensione può verificarsi una volta ogni 0,1 s, fino a 8 volte per ogni iterazione di Retaggio della Corona bianca. Inoltre, l'energia elementale del personaggio che equipaggia si ripristina di <cryo>10,5</cryo> quando innesca una reazione di Barlume astrale o infligge DAN da tale reazione, fino a una volta ogni 18 s. Questi effetti possono attivarsi anche quando il personaggio che equipaggia l'arma non è in campo."
+    },
+    "2": {
+      "0": "Dopo aver usato un'abilità elementale o un Tripudio elementale, il personaggio che equipaggia l'arma ottiene l'effetto Retaggio della Corona bianca per 6 s, che aumenta l'ATT e i DAN da CRIT delle reazioni di Barlume astrale di un <cryo>64%</cryo>. La durata si estende di 3 s quando il personaggio che equipaggia l'arma innesca una reazione di Barlume astrale o infligge DAN da tale reazione mentre l'effetto Retaggio della Corona bianca è attivo. Questa estensione può verificarsi una volta ogni 0,1 s, fino a 8 volte per ogni iterazione di Retaggio della Corona bianca. Inoltre, l'energia elementale del personaggio che equipaggia si ripristina di <cryo>11</cryo> quando innesca una reazione di Barlume astrale o infligge DAN da tale reazione, fino a una volta ogni 18 s. Questi effetti possono attivarsi anche quando il personaggio che equipaggia l'arma non è in campo."
+    },
+    "3": {
+      "0": "Dopo aver usato un'abilità elementale o un Tripudio elementale, il personaggio che equipaggia l'arma ottiene l'effetto Retaggio della Corona bianca per 6 s, che aumenta l'ATT e i DAN da CRIT delle reazioni di Barlume astrale di un <cryo>76%</cryo>. La durata si estende di 3 s quando il personaggio che equipaggia l'arma innesca una reazione di Barlume astrale o infligge DAN da tale reazione mentre l'effetto Retaggio della Corona bianca è attivo. Questa estensione può verificarsi una volta ogni 0,1 s, fino a 8 volte per ogni iterazione di Retaggio della Corona bianca. Inoltre, l'energia elementale del personaggio che equipaggia si ripristina di <cryo>11,5</cryo> quando innesca una reazione di Barlume astrale o infligge DAN da tale reazione, fino a una volta ogni 18 s. Questi effetti possono attivarsi anche quando il personaggio che equipaggia l'arma non è in campo."
+    },
+    "4": {
+      "0": "Dopo aver usato un'abilità elementale o un Tripudio elementale, il personaggio che equipaggia l'arma ottiene l'effetto Retaggio della Corona bianca per 6 s, che aumenta l'ATT e i DAN da CRIT delle reazioni di Barlume astrale di un <cryo>88%</cryo>. La durata si estende di 3 s quando il personaggio che equipaggia l'arma innesca una reazione di Barlume astrale o infligge DAN da tale reazione mentre l'effetto Retaggio della Corona bianca è attivo. Questa estensione può verificarsi una volta ogni 0,1 s, fino a 8 volte per ogni iterazione di Retaggio della Corona bianca. Inoltre, l'energia elementale del personaggio che equipaggia si ripristina di <cryo>12</cryo> quando innesca una reazione di Barlume astrale o infligge DAN da tale reazione, fino a una volta ogni 18 s. Questi effetti possono attivarsi anche quando il personaggio che equipaggia l'arma non è in campo."
+    }
+  }
+}

@@ -106,6 +106,67 @@ function probe(
 }
 
 describe('artifacts-selfB WR ↔ Pando', () => {
+  describe('EmpyreanSojourn', () => {
+    const set: ArtifactSetKey = 'EmpyreanSojourn'
+    test.each([0, 2, 4] as const)('%spc skill and burst 4pc', (n) => {
+      const { wr, pando } = probe(set, n)
+      assertBonus(
+        wr,
+        pando,
+        input.total.skill_dmg_,
+        own.final.dmg_.skill,
+        `skill n=${n}`
+      )
+      assertBonus(
+        wr,
+        pando,
+        input.total.burst_dmg_,
+        own.final.dmg_.burst,
+        `burst n=${n}`
+      )
+    })
+  })
+
+  describe('EpochalAdvent', () => {
+    const set: ArtifactSetKey = 'EpochalAdvent'
+    test.each([0, 2, 4] as const)('%spc counts + finals', (n) => {
+      probe(set, n)
+    })
+    test('4pc undyingRadiance Cryo and Cryo Stellar CRIT Rate', () => {
+      const off = probe(set, 4)
+      const on = probe(set, 4, {
+        wrConditionals: { [set]: { undyingRadiance: 'on' } },
+        pandoConditionals: [ownCond(set, 'undyingRadiance', 1)],
+      })
+      const wrDelta = (node: NumNode) =>
+        (on.wr.get(node).value as number) - (off.wr.get(node).value as number)
+      const pandoDelta = (read: (typeof own)['final']['critRate_']) =>
+        (on.pando.compute(read).val as number) -
+        (off.pando.compute(read).val as number)
+
+      expect(wrDelta(input.total.cryo_critRate_)).toBeCloseTo(0.2, 6)
+      expect(pandoDelta(own.final.critRate_.cryo)).toBeCloseTo(0.2, 6)
+      // Cryo Stellar Glimmer reaction DMG gets both bonuses
+      for (const [wrKey, read] of [
+        [
+          'stellarconduct_cryo_critRate_',
+          own.final.critRate_.stellarconduct.cryo,
+        ],
+        ['stellarswirl_cryo_critRate_', own.final.critRate_.stellarswirl.cryo],
+      ] as const) {
+        expect(wrDelta(input.total[wrKey])).toBeCloseTo(0.2, 6)
+        expect(pandoDelta(read)).toBeCloseTo(0.4, 6)
+      }
+      // No bonus outside Cryo DMG
+      expect(wrDelta(input.total.critRate_)).toBeCloseTo(0, 6)
+      expect(wrDelta(input.total.stellarconduct_critRate_)).toBeCloseTo(0, 6)
+      expect(pandoDelta(own.final.critRate_)).toBeCloseTo(0, 6)
+      expect(
+        pandoDelta(own.final.critRate_.stellarconduct.electro)
+      ).toBeCloseTo(0, 6)
+    })
+  })
+
   describe('FinaleOfTheDeepGalleries', () => {
     const set: ArtifactSetKey = 'FinaleOfTheDeepGalleries'
     test.each([0, 2, 4] as const)('%spc cryo 2pc', (n) => {
