@@ -167,7 +167,9 @@ export default register(
       talentSubscript(skill, dm.skill.healFlat)
     )
   ),
-  dmg('skill_blade', info, 'atk', dm.skill.bladeDmg, 'skill'),
+  dmg('skill_blade', info, 'atk', dm.skill.bladeDmg, 'skill', {
+    canReact: false,
+  }),
   dmg('burst_grenade', info, 'atk', dm.burst.grenadeDmg, 'burst'),
   dmg('burst_shell', info, 'atk', dm.burst.shellDmg, 'burst'),
   customDmg(

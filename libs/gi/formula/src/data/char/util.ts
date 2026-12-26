@@ -85,7 +85,11 @@ export function dmg(
   stat: Stat,
   levelScaling: number[],
   move: Exclude<MoveKey, 'elemental'>,
-  arg: { ele?: ElementWithPhyKey; baseMulti?: NumNode } & FormulaArg = {},
+  arg: {
+    ele?: ElementWithPhyKey
+    baseMulti?: NumNode
+    canReact?: boolean
+  } & FormulaArg = {},
   ...extra: TagMapNodeEntries
 ): TagMapNodeEntries {
   const ele = inferHitEle(info, move, arg.ele)
@@ -95,6 +99,7 @@ export function dmg(
     talentMulti,
     ...(arg.baseMulti ? [arg.baseMulti] : [])
   )
+  if (arg.canReact === false) extra.push(ownBuff.prep.noReaction.add(1))
   return customDmg(name, ele, move, base, arg, ...extra)
 }
 

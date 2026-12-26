@@ -161,7 +161,6 @@ export default register(
   Object.entries(dm.plunging).flatMap(([k, v]) =>
     dmg(`plunging_${k}`, info, 'atk', v, 'plunging')
   ),
-  // WR blood blossom sets hit.reaction to ''; Pando has no no-react overlay.
   dmg('skill', info, 'atk', dm.skill.dmg, 'skill'),
   customParam('skill_atk', skillAtkFromHp),
   dmg('burst', info, 'atk', dm.burst.dmg, 'burst'),

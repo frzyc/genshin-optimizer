@@ -162,6 +162,7 @@ export default register(
     ownBuff.formula.base.add(a1_hatDmgInc)
   ),
   dmg('charged_spiritbreath', info, 'atk', dm.charged.thornDmg, 'charged', {
+    canReact: false,
     ele: 'pyro',
   }),
   Object.entries(dm.plunging).flatMap(([k, v]) =>

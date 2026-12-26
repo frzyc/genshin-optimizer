@@ -223,6 +223,7 @@ export default register(
     )
   ),
   dmg('thornBladeDmg', info, 'atk', dm.normal.bladeThornDmg, 'normal', {
+    canReact: false,
     ele: 'hydro',
   }),
   dmg('charged', info, 'atk', dm.charged.dmg, 'charged'),

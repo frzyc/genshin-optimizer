@@ -228,8 +228,9 @@ export default register(
     undefined,
     ownBuff.formula.base.add(suffusion_dewdrop_dmgInc)
   ),
-  // WR thornDmg sets hit.reaction to '' (Arkhe); Pando has no no-react overlay.
-  dmg('skill_thorn', info, 'atk', dm.skill.thornDmg, 'skill'),
+  dmg('skill_thorn', info, 'atk', dm.skill.thornDmg, 'skill', {
+    canReact: false,
+  }),
   dmg('burst', info, 'atk', dm.burst.dmg, 'burst'),
   customHeal('a1_heal', prod(percent(dm.passive1.heal), final.hp), {
     cond: cmpGE(ascension, 1, 'infer', ''),

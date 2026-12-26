@@ -243,8 +243,9 @@ export default register(
     ownBuff.premod.heal_.add(skillTier_heal_)
   ),
   customHeal('skill_selfHeal', prod(percent(dm.skill.selfHealMult), final.hp)),
-  // WR bladeDmg sets hit.reaction to '' (Arkhe); Pando has no no-react overlay.
-  dmg('skill_bladeDmg', info, 'hp', dm.skill.bladeDmg, 'skill'),
+  dmg('skill_bladeDmg', info, 'hp', dm.skill.bladeDmg, 'skill', {
+    canReact: false,
+  }),
   dmg('burst', info, 'hp', dm.burst.spoutDmg, 'burst'),
   customShield('c2_shield', undefined, c2Shield, {
     cond: cmpGE(constellation, 2, 'infer', ''),

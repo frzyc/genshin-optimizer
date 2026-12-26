@@ -11,6 +11,9 @@ import { enemy, own, ownBuff, percent } from '../util'
 
 const { ele, amp, cata } = own.prep
 
+// 0U hits keep their damage element but cannot trigger reactions.
+const reactionEle = cmpEq(own.prep.noReaction, 0, ele, '')
+
 const data: TagMapNodeEntries = [
   // Formulas
   // If any `prep` nodes are available, put them in `dynTag` or note them here
@@ -63,7 +66,7 @@ const data: TagMapNodeEntries = [
   ownBuff.prep.trans.add(tagVal('trans')),
   ownBuff.prep.amp.add(
     lookup(
-      own.prep.ele,
+      reactionEle,
       {
         cryo: cmpEq(enemy.reaction.amp, 'melt', 'melt', ''),
         hydro: cmpEq(enemy.reaction.amp, 'vaporize', 'vaporize', ''),
@@ -78,7 +81,7 @@ const data: TagMapNodeEntries = [
   ),
   ownBuff.prep.cata.add(
     lookup(
-      own.prep.ele,
+      reactionEle,
       {
         dendro: cmpEq(enemy.reaction.cata, 'spread', 'spread', ''),
         electro: cmpEq(enemy.reaction.cata, 'aggravate', 'aggravate', ''),
