@@ -7,14 +7,7 @@ import type {
 } from '@genshin-optimizer/game-opt/solver'
 import { buildCount } from '@genshin-optimizer/game-opt/solver'
 import type { NumTagFree } from '@genshin-optimizer/pando/engine'
-import {
-  constant,
-  detach,
-  max,
-  prod,
-  read,
-  sum,
-} from '@genshin-optimizer/pando/engine'
+import { detach, prod, sum } from '@genshin-optimizer/pando/engine'
 import type {
   CharacterKey,
   DiscSetKey,
@@ -35,7 +28,7 @@ import {
   StatFilterTagToTag,
 } from '@genshin-optimizer/zzz/db'
 import { type Calculator, Read, type Tag } from '@genshin-optimizer/zzz/formula'
-import { rainbowFilter } from './filters'
+import { discSetFilters, rainbowFilter } from './filters'
 
 const EPSILON = 1e-7
 
@@ -135,17 +128,7 @@ function buildDetachedSolverBase({
 
     return undefined
   })
-  nodes.push(
-    // filter2: if not empty, at least one >= 2
-    setFilter2.length
-      ? max(...setFilter2.map((q) => read({ q }, 'sum')))
-      : constant(Number.POSITIVE_INFINITY),
-    // filter4: if not empty, at least one >= 4
-    setFilter4.length
-      ? max(...setFilter4.map((q) => read({ q }, 'sum')))
-      : constant(Number.POSITIVE_INFINITY)
-    // other calcs (graph, etc)
-  )
+  nodes.push(...discSetFilters(setFilter2, setFilter4))
 
   return {
     nodes,
