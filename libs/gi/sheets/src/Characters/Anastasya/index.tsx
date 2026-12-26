@@ -264,21 +264,24 @@ const sealedSelf_eleMas_disp = infoMut(
 )
 const sealedSelf_eleMas = unequal(target.charKey, key, sealedSelf_eleMas_disp)
 
-// Honor, the other members are Sealed: Anastasya gets all their Accolades
-const otherAccolades = sum(partySize, -1)
-const sealedTeam = accoladeBonuses(otherAccolades, (node) =>
+// Under Honor, each shared Accolade keeps its original holder's C1 bonus.
+// Anastasya's own Cryo Accolade is already applied by the team buff.
+function teammateAccolades(guard: (node: NumNode) => NumNode) {
+  const bonus = accoladeBonuses(one, guard)
+  return {
+    critDMG_: prod(sum(partySize, -1), bonus.critDMG_),
+    atk_: prod(sum(tally.cryo, -1), bonus.cryo_atk_),
+    eleMas: prod(sum(partySize, prod(-1, tally.cryo)), bonus.eleMas),
+  }
+}
+const sealedTeam = teammateAccolades((node) =>
   honorOnly(equal(condSealedTeam, 'on', node))
 )
-const sealedTeam_critDMG_ = sealedTeam.critDMG_
-const sealedTeam_atk_ = sealedTeam.cryo_atk_
 
 // C6 Honor: the extra Doom attack counts every member's Accolades, which
 // Anastasya already holds if the other members are Sealed
-const c6Doom = accoladeBonuses(otherAccolades, (node) =>
-  unequal(condSealedTeam, 'on', node)
-)
 const c6DoomAccolades: Data = {
-  premod: { critDMG_: c6Doom.critDMG_, atk_: c6Doom.cryo_atk_ },
+  premod: teammateAccolades((node) => unequal(condSealedTeam, 'on', node)),
 }
 
 // Ascension 4 passive: Stellar Swirl base reaction multiplier for the party
@@ -554,8 +557,7 @@ export const data = dataObjForCharacterSheet(
     premod: {
       burstBoost: burstC3,
       skillBoost: skillC5,
-      critDMG_: sealedTeam_critDMG_,
-      atk_: sealedTeam_atk_,
+      ...sealedTeam,
       ...c6Honor_stellar_specialDmg_obj,
     },
     teamBuff: {
@@ -899,10 +901,13 @@ const sheet: TalentSheet = {
         on: {
           fields: [
             {
-              node: sealedTeam_critDMG_,
+              node: sealedTeam.critDMG_,
             },
             {
-              node: sealedTeam_atk_,
+              node: sealedTeam.atk_,
+            },
+            {
+              node: sealedTeam.eleMas,
             },
           ],
         },
