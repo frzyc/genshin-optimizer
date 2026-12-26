@@ -1,0 +1,8 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../../dist/out-tsc",
+    "types": ["node", "object-overrides"]
+  },
+  "include": ["vitest.config.mts", "src/**/*.spec.ts"]
+}

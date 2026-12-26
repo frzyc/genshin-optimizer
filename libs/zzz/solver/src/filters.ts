@@ -1,7 +1,28 @@
 import type { SolverConfig } from '@genshin-optimizer/game-opt/solver'
+import { cmpGE, constant, max, read } from '@genshin-optimizer/pando/engine'
 import type { DiscSetKey, DiscSlotKey } from '@genshin-optimizer/zzz/consts'
 import { allDiscSetKeys, allDiscSlotKeys } from '@genshin-optimizer/zzz/consts'
 import type { CreateSolverConfigArgs } from '.'
+
+export function discSetFilters(
+  setFilter2: DiscSetKey[],
+  setFilter4: DiscSetKey[]
+) {
+  function count2(q: DiscSetKey) {
+    const count = read({ q }, 'sum')
+    // With six slots, only one set can reach 4p. It cannot also fill the 2p role.
+    return setFilter4.includes(q) ? cmpGE(count, 4, 0, count) : count
+  }
+
+  return [
+    setFilter2.length
+      ? max(...setFilter2.map(count2))
+      : constant(Number.POSITIVE_INFINITY),
+    setFilter4.length
+      ? max(...setFilter4.map((q) => read({ q }, 'sum')))
+      : constant(Number.POSITIVE_INFINITY),
+  ]
+}
 
 export function rainbowFilter({
   setFilter2,
