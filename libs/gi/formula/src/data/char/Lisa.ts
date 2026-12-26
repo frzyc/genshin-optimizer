@@ -92,7 +92,7 @@ export default register(
   Object.entries(dm.plunging).flatMap(([k, v]) =>
     dmg(`plunging_${k}`, info, 'atk', v, 'plunging')
   ),
-  dmg('skill_press', info, 'atk', dm.skill.press, 'skill'),
+  dmg('skill_press', info, 'atk', dm.skill.press, 'skill', { canReact: false }),
   (['stack0', 'stack1', 'stack2', 'stack3'] as const).flatMap((k) =>
     dmg(`skill_${k}`, info, 'atk', dm.skill[k], 'skill')
   ),

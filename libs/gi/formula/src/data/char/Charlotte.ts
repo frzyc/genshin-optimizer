@@ -154,7 +154,9 @@ export default register(
     dmg(`normal_${i}`, info, 'atk', arr, 'normal')
   ),
   dmg('charged', info, 'atk', dm.charged.dmg, 'charged'),
-  dmg('thornDmg', info, 'atk', dm.charged.thornDmg, 'normal'),
+  dmg('thornDmg', info, 'atk', dm.charged.thornDmg, 'normal', {
+    canReact: false,
+  }),
   Object.entries(dm.plunging).flatMap(([k, v]) =>
     dmg(`plunging_${k}`, info, 'atk', v, 'plunging')
   ),

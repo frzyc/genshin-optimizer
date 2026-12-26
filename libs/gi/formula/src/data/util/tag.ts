@@ -155,7 +155,14 @@ export const ownTag = {
     critMulti: fixed,
   },
   dmg: { out: fixed, inDmg: fixed, def_mult_: fixed, critMulti: fixed },
-  prep: { ele: prep, move: prep, amp: prep, cata: prep, trans: prep },
+  prep: {
+    ele: prep,
+    move: prep,
+    amp: prep,
+    cata: prep,
+    trans: prep,
+    noReaction: { ...prep, accu: 'sum' },
+  },
   formula: {
     base: agg,
     dmg: prep,

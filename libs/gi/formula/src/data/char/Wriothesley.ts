@@ -205,7 +205,9 @@ export default register(
   ),
   customParam('skill_hpCost', prod(percent(dm.skill.hpCost), final.hp)),
   dmg('burst', info, 'atk', dm.burst.skillDmg, 'burst'),
-  dmg('burst_blade', info, 'atk', dm.burst.bladeDmg, 'burst'),
+  dmg('burst_blade', info, 'atk', dm.burst.bladeDmg, 'burst', {
+    canReact: false,
+  }),
   customHeal('a1_heal', prod(percent(a1Heal_), final.hp), {
     cond: cmpGE(ascension, 1, 'infer', ''),
   }),

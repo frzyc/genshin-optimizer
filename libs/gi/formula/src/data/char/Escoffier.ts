@@ -156,8 +156,7 @@ export default register(
   ),
   dmg('skill', info, 'atk', dm.skill.skillDmg, 'skill'),
   dmg('parfaitDmg', info, 'atk', dm.skill.parfaitDmg, 'skill'),
-  // WR bladeDmg sets hit.reaction to '' (Arkhe); Pando has no no-react overlay.
-  dmg('bladeDmg', info, 'atk', dm.skill.bladeDmg, 'skill'),
+  dmg('bladeDmg', info, 'atk', dm.skill.bladeDmg, 'skill', { canReact: false }),
   dmg('burst', info, 'atk', dm.burst.skillDmg, 'burst'),
   customHeal(
     'burst_heal',

@@ -136,8 +136,9 @@ export default register(
     dmg(`plunging_${k}`, info, 'atk', v, 'plunging')
   ),
   dmg('skill', info, 'hp', dm.skill.skillDmg, 'skill'),
-  // WR thornDmg sets hit.reaction to '' (Arkhe); Pando has no no-react overlay.
-  dmg('skill_thorn', info, 'atk', dm.skill.thornDmg, 'skill'),
+  dmg('skill_thorn', info, 'atk', dm.skill.thornDmg, 'skill', {
+    canReact: false,
+  }),
   dmg('burst', info, 'hp', dm.burst.skillDmg, 'burst'),
   dmg('burst_waterfall', info, 'hp', dm.burst.waterfallDmg, 'burst'),
   customDmg(

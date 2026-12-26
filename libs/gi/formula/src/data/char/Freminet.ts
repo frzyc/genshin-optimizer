@@ -144,7 +144,7 @@ export default register(
     dmg(`plunging_${k}`, info, 'atk', v, 'plunging')
   ),
   dmg('thrustDmg', info, 'atk', dm.skill.thrustDmg, 'skill'),
-  dmg('thornDmg', info, 'atk', dm.skill.thornDmg, 'skill'),
+  dmg('thornDmg', info, 'atk', dm.skill.thornDmg, 'skill', { canReact: false }),
   dmg('frostDmg', info, 'atk', dm.skill.frostDmg, 'skill', {
     baseMulti: frost_baseMulti,
   }),
