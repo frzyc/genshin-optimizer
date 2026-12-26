@@ -161,7 +161,7 @@ export default register(
   Object.entries(dm.plunging).flatMap(([k, v]) =>
     dmg(`plunging_${k}`, info, 'atk', v, 'plunging')
   ),
-  dmg('skill', info, 'atk', dm.skill.dmg, 'skill', { canReact: false }),
+  dmg('skill', info, 'atk', dm.skill.dmg, 'skill'),
   customParam('skill_atk', skillAtkFromHp),
   dmg('burst', info, 'atk', dm.burst.dmg, 'burst'),
   dmg('burst_lowHp', info, 'atk', dm.burst.lowHpDmg, 'burst'),

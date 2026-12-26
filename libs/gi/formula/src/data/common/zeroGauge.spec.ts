@@ -32,9 +32,14 @@ describe('0U damage', () => {
       calc.compute(formulas.find((x) => x.tag.name === name)!).val as number
   }
 
+  test('Hu Tao Blood Blossom can trigger Melt', () => {
+    const base = damage('HuTao', '', '')
+    const reacting = damage('HuTao', 'melt', '')
+    expect(reacting('skill')).toBeGreaterThan(base('skill'))
+  })
+
   test.each([
     ['Furina', 'thornBladeDmg', 'skill_bubbleDmg', 'vaporize', ''],
-    ['HuTao', 'skill', 'burst', 'melt', ''],
     ['Neuvillette', 'skill_thorn', 'skill', 'vaporize', ''],
     ['Sigewinne', 'skill_bladeDmg', 'skill', 'vaporize', ''],
     ['TravelerHydro', 'skill_thorn', 'burst', 'vaporize', ''],
