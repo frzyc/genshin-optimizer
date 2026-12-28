@@ -178,10 +178,14 @@ export function artifactReducer(
   if (!art) return art
   // If totalRolls is known and the artifact is updated, update totalRolls
   if (prev && prev.startingRolls !== undefined && action.type !== 'overwrite') {
+    // Once level 4 unlocks the fourth line, its roll is already accounted for
+    // by the level. Entering that line must not add another starting roll.
     const activeDelta =
-      action.type === 'substat' ||
-      action.type === 'unactivatedSubstat' ||
-      action.type === 'update'
+      state!.level < 4 &&
+      art.level < 4 &&
+      (action.type === 'substat' ||
+        action.type === 'unactivatedSubstat' ||
+        action.type === 'update')
         ? activeSubstatCount(art) - prev.activeSubstatCount
         : 0
     art.totalRolls = clamp(

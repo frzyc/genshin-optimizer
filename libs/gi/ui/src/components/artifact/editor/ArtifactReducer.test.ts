@@ -235,6 +235,99 @@ describe('artifactReducer', () => {
     expect(artifact?.totalRolls).toBe(8)
   })
 
+  it('does not count the unlocked fourth line twice when upgrading a 3-liner', () => {
+    let artifact = artifactReducer(
+      { ...baseArtifact, totalRolls: 3 },
+      { type: 'update', artifact: { level: 4 } }
+    )!
+    expect(artifact.totalRolls).toBe(4)
+
+    artifact = artifactReducer(artifact, {
+      type: 'substat',
+      index: 3,
+      substat: { key: 'def_', value: 0 },
+    })!
+    expect(artifact.totalRolls).toBe(4)
+    artifact = artifactReducer(artifact, {
+      type: 'substat',
+      index: 3,
+      substat: { key: 'def_', value: 7.3 },
+    })!
+    expect(artifact.totalRolls).toBe(4)
+    expect(cachedArtifact(artifact, 'test').errors).toEqual([])
+
+    artifact = artifactReducer(artifact, {
+      type: 'update',
+      artifact: { level: 8 },
+    })!
+    expect(artifact.totalRolls).toBe(5)
+    artifact = artifactReducer(artifact, {
+      type: 'substat',
+      index: 3,
+      substat: { key: 'def_', value: 14.6 },
+    })!
+    expect(artifact.totalRolls).toBe(5)
+    expect(cachedArtifact(artifact, 'test').errors).toEqual([])
+  })
+
+  it('keeps the recorded 3-line track when entering a fourth line after multiple upgrades', () => {
+    let artifact = artifactReducer(
+      { ...baseArtifact, totalRolls: 3 },
+      { type: 'update', artifact: { level: 8 } }
+    )!
+    artifact = artifactReducer(artifact, {
+      type: 'substat',
+      index: 3,
+      substat: { key: 'def_', value: 14.6 },
+    })!
+    expect(artifact.totalRolls).toBe(5)
+    expect(cachedArtifact(artifact, 'test').errors).toEqual([])
+  })
+
+  it.each([
+    2, 3,
+  ])('tracks upgrades for a four-star %s-liner without unactivated substats', (startingLines) => {
+    const lines: IArtifact['substats'] = [
+      { key: 'critRate_', value: 3.1 },
+      { key: 'critDMG_', value: 6.2 },
+      { key: 'atk_', value: 4.7 },
+      { key: 'def_', value: 5.8 },
+    ]
+    let artifact: IArtifact = {
+      ...baseArtifact,
+      setKey: 'Instructor',
+      rarity: 4,
+      totalRolls: startingLines,
+      substats: lines.map((line, index) =>
+        index < startingLines ? line : { key: '', value: 0 }
+      ),
+    }
+    for (let index = startingLines; index < 4; index++) {
+      artifact = artifactReducer(artifact, {
+        type: 'update',
+        artifact: { level: (index - startingLines + 1) * 4 },
+      })!
+      artifact = artifactReducer(artifact, {
+        type: 'substat',
+        index,
+        substat: lines[index],
+      })!
+      expect(artifact.totalRolls).toBe(index + 1)
+      expect(cachedArtifact(artifact, 'test').errors).toEqual([])
+    }
+    artifact = artifactReducer(artifact, {
+      type: 'update',
+      artifact: { level: artifact.level + 4 },
+    })!
+    artifact = artifactReducer(artifact, {
+      type: 'substat',
+      index: 3,
+      substat: { key: 'def_', value: 11.7 },
+    })!
+    expect(artifact.totalRolls).toBe(5)
+    expect(cachedArtifact(artifact, 'test').errors).toEqual([])
+  })
+
   it('updates known totalRolls on the 4-line track', () => {
     const artifact = artifactReducer(
       {
