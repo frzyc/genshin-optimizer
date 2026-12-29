@@ -54,6 +54,54 @@ describe('read test', () => {
 
 describe('character test', () => {
   it.each([
+    [0.05, 0],
+    [0.4, 0],
+    [0.41, 0.015],
+    [0.5, 0.15],
+    [1, 0.75],
+  ])("applies Trigger's Aftershock Daze bonus at %f CRIT Rate", (rate, bonus) => {
+    const members = ['Trigger', 'Anby'] as const
+    const data: TagMapNodeEntries = [
+      ...teamData(members),
+      ...members.flatMap((key) =>
+        withMember(
+          key,
+          ...charTagMapNodeEntries({
+            key,
+            level: 1,
+            promotion: 0,
+            mindscape: 0,
+            basic: 1,
+            dodge: 0,
+            special: 0,
+            assist: 0,
+            chain: 0,
+            core: 0,
+            potential: 0,
+          })
+        )
+      ),
+      ...withMember('Trigger', ownBuff.initial.crit_.add(rate - 0.05)),
+    ]
+    const calc = new Calculator(
+      keys,
+      values,
+      compileTagMapValues(keys, data)
+    ).withTag({ src: 'Trigger', dst: 'Trigger' })
+    const trigger = convert(ownTag, { et: 'own', src: 'Trigger' })
+    expect(calc.compute(trigger.final.crit_).val).toBeCloseTo(rate)
+    const daze = (name: string) =>
+      calc.compute(
+        read(toTag({ sheet: 'Trigger', name, dim: 'dazeBuildup' })!, undefined)
+      ).val
+    // At level 1 the hits use 35.9% and 17.3% of Trigger's 113 Impact.
+    expect(daze('BasicAttackHarmonizingShot_0')).toBeCloseTo(
+      113 * 0.359 * (1 + bonus)
+    )
+    expect(daze('BasicAttackColdBoreShot_0')).toBeCloseTo(113 * 0.173)
+  })
+
+  it.each([
     [1, 0, 0, 95, 49, 603, 118, 94, 93],
     [10, 0, 0, 143.807, 109.1938, 1339.5834, 118, 94, 93],
     [10, 1, 0, 177.807, 143.1938, 1753.5834, 118, 94, 93],
