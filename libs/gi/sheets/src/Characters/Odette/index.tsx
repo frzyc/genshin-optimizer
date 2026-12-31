@@ -250,6 +250,22 @@ const c2SelfSplendor_atk_ = greaterEq(
   greaterEq(input.asc, 1, prod(a1SelfSplendor, percent(dm.constellation2.atk_)))
 )
 
+// Coda and its C1 hit land before Odette leaves the field. Add back only
+// the stacks marked as transferred; C6 already keeps them on Odette.
+const codaSplendor_dmg_ = threshold(
+  input.constellation,
+  6,
+  0,
+  a1TeamSplendor_stellar_dmg_disp
+)
+const codaSplendor = {
+  premod: {
+    stellarconduct_dmg_: codaSplendor_dmg_,
+    stellarswirl_dmg_: codaSplendor_dmg_,
+    atk_: threshold(input.constellation, 6, 0, c2TeamSplendor_atk_disp),
+  },
+}
+
 const [condC2NearOpponentPath, condC2NearOpponent] = cond(key, 'c2NearOpponent')
 const c2NearOpponent_cryo_enemyRes_ = greaterEq(
   input.constellation,
@@ -348,7 +364,7 @@ const dmgFormulas = {
         'skill',
         'stellarconduct',
         'cryo',
-        undefined,
+        codaSplendor,
         a4_stellar_mult_
       )
     ),
@@ -361,7 +377,7 @@ const dmgFormulas = {
         'skill',
         'stellarswirl',
         'cryo',
-        undefined,
+        codaSplendor,
         a4_stellar_mult_
       )
     ),
@@ -441,7 +457,7 @@ const dmgFormulas = {
           'atk',
           'stellarconduct',
           'cryo',
-          undefined,
+          codaSplendor,
           a4_stellar_mult_
         )
       )
@@ -457,7 +473,7 @@ const dmgFormulas = {
           'atk',
           'stellarswirl',
           'cryo',
-          undefined,
+          codaSplendor,
           a4_stellar_mult_
         )
       )
@@ -510,12 +526,23 @@ export const data = dataObjForCharacterSheet(
       burstBoost: burstC5,
       ...burst_stellar_dmg_obj,
       atk_: c2SelfSplendor_atk_,
+      // Use Coda's local C2 ATK when calculating Odette's own A0 bonus.
+      stellarconduct_baseDmg_: a0_stellarconduct_baseDmg_,
+      stellarswirl_baseDmg_: a0_stellarswirl_baseDmg_,
       ...c6Self_stellar_specialDmg_obj,
     },
     teamBuff: {
       premod: {
-        stellarconduct_baseDmg_: a0_stellarconduct_baseDmg_,
-        stellarswirl_baseDmg_: a0_stellarswirl_baseDmg_,
+        stellarconduct_baseDmg_: unequal(
+          target.charKey,
+          key,
+          a0_stellarconduct_baseDmg_
+        ),
+        stellarswirl_baseDmg_: unequal(
+          target.charKey,
+          key,
+          a0_stellarswirl_baseDmg_
+        ),
         ...a1TeamSplendor_stellar_dmg_obj,
         atk_: c2TeamSplendor_atk_,
         cryo_enemyRes_: c2NearOpponent_cryo_enemyRes_,
