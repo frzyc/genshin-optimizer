@@ -5,11 +5,11 @@ import { resolve } from 'node:path'
 import { nxViteTsPaths } from '@nx/vite/plugins/nx-tsconfig-paths.plugin'
 /// <reference types="vitest" />
 import react from '@vitejs/plugin-react'
-import { defineConfig, normalizePath } from 'vite'
+import { defineConfig, loadEnv, normalizePath } from 'vite'
 import { viteStaticCopy } from 'vite-plugin-static-copy'
 import pkg from '../../package.json' with { type: 'json' }
 
-export default defineConfig(() => ({
+export default defineConfig(({ mode }) => ({
   base: '',
   root: __dirname,
   cacheDir: '../../node_modules/.vite/apps/frontend',
@@ -70,6 +70,9 @@ export default defineConfig(() => ({
   define: {
     'process.env': process.env,
     __VERSION__: `"${pkg.version}"`,
+    __GOOGLE_DRIVE_CLIENT_ID__: JSON.stringify(
+      loadEnv(mode, __dirname)['VITE_GOOGLE_DRIVE_CLIENT_ID'] ?? ''
+    ),
   },
 
   // Uncomment this if you are using workers.

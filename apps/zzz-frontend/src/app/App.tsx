@@ -22,7 +22,7 @@ import type { ComponentType } from 'react'
 import { lazy, Suspense } from 'react'
 import { HashRouter, Route, Routes } from 'react-router-dom'
 import '../styles.scss'
-import { ZOAdWrapper } from '@genshin-optimizer/zzz/ui'
+import { ZenlessDriveProvider, ZOAdWrapper } from '@genshin-optimizer/zzz/ui'
 import Footer from './Footer'
 import Header from './Header'
 
@@ -69,7 +69,9 @@ export default function App() {
         <DatabaseProvider>
           <HashRouter basename="/">
             <AdBlockContextWrapper>
-              <Content />
+              <ZenlessDriveProvider>
+                <Content />
+              </ZenlessDriveProvider>
             </AdBlockContextWrapper>
             <ScrollTop />
           </HashRouter>

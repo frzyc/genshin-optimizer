@@ -1,4 +1,8 @@
-import { useDataManagerKeys } from '@genshin-optimizer/common/database-ui'
+import {
+  DriveReconnectButton,
+  DriveTokenIndicator,
+  useDataManagerKeys,
+} from '@genshin-optimizer/common/database-ui'
 import { AnvilIcon } from '@genshin-optimizer/common/svgicons'
 import { Tally } from '@genshin-optimizer/common/ui'
 import { shouldShowDevComponents } from '@genshin-optimizer/common/util'
@@ -72,7 +76,12 @@ const settings: ITab = {
   icon: <Settings />,
   to: '/settings',
   value: 'settings',
-  textSuffix: <SettingsChip />,
+  textSuffix: (
+    <>
+      <DriveTokenIndicator />
+      <SettingsChip />
+    </>
+  ),
 }
 
 function SettingsChip() {
@@ -133,13 +142,19 @@ function DesktopHeader({
   return (
     <AppBar
       position="static"
-      sx={{ bgcolor: 'neutral900.main' }}
+      sx={{
+        bgcolor: 'neutral900.main',
+        flexDirection: 'row',
+        alignItems: 'center',
+      }}
       elevation={0}
       id={anchor}
     >
       <Tabs
         value={currentTab}
         sx={(theme) => ({
+          flex: 1,
+          minWidth: 0,
           '& .MuiTab-root': {
             p: 1,
             minWidth: 'auto',
@@ -215,6 +230,7 @@ function DesktopHeader({
           )
         })}
       </Tabs>
+      <DriveReconnectButton iconOnly />
     </AppBar>
   )
 }
@@ -341,6 +357,8 @@ function MobileHeader({
               flexGrow: 1,
             }}
           />
+          <DriveTokenIndicator />
+          <DriveReconnectButton iconOnly />
           <IconButton
             color="inherit"
             aria-label="open drawer"

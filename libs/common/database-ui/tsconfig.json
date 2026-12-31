@@ -3,6 +3,7 @@
     "jsx": "react-jsx",
     "allowJs": false,
     "strict": true,
+    "exactOptionalPropertyTypes": false,
     "jsxImportSource": "@emotion/react"
   },
   "files": [],
