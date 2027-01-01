@@ -82,6 +82,7 @@
     "replaceAllWarning": "Restoring this backup will replace all four local database slots, including any slots that were empty in the backup. This cannot be undone.",
 
     "replaceAll": "Replace all 4 databases",
+    "downloadRecovery": "Download recovery data",
 
     "back": "Back to Drive backups",
     "close": "Close",
@@ -99,6 +100,7 @@
       "deleteSelected": "One or more backups could not be deleted. They remain selected so you can retry.",
       "read": "Could not download this Google Drive backup.",
       "restore": "Could not save the restored databases to this browser. Check your available local storage and try again.",
+      "rollback": "The restore failed, and some previous data could not be put back. Download the recovery data before leaving this page.",
       "invalid": "This backup is invalid or was created with a newer version of {{appName}}. Local data was not changed."
     }
   }

@@ -1,4 +1,6 @@
 import {
+  type DatabaseSnapshotRecovery,
+  DatabaseSnapshotRollbackError,
   type DriveBackup,
   type DriveBackupPage,
   DriveRequestError,
@@ -72,6 +74,7 @@ export function DriveBackupCard<T>(props: DriveBackupCardProps<T>) {
   const { t } = useTranslation('drive')
   const [open, setOpen] = useState(false)
   const [preferenceError, setPreferenceError] = useState(false)
+  const [recovery, setRecovery] = useState<DatabaseSnapshotRecovery>()
   const drive = useDriveSession()
   const backupTimestamp = useDriveBackupTimestamp(drive?.lastBackup)
   if (!drive) return null
@@ -91,6 +94,7 @@ export function DriveBackupCard<T>(props: DriveBackupCardProps<T>) {
       <CardContent>
         <Stack spacing={2} sx={{ alignItems: 'flex-start' }}>
           <Typography>{t('driveBackup.description')}</Typography>
+          {!open && recovery && <RestoreRecoveryAlert recovery={recovery} />}
           <Stack
             direction="row"
             useFlexGap
@@ -149,6 +153,10 @@ export function DriveBackupCard<T>(props: DriveBackupCardProps<T>) {
         <DriveBackupDialog
           {...drive}
           {...props}
+          recovery={recovery}
+          onRecovery={(data) =>
+            setRecovery((firstFailure) => firstFailure ?? data)
+          }
           onClose={() => setOpen(false)}
         />
       )}
@@ -205,6 +213,42 @@ function DriveModal({
   )
 }
 
+function RestoreRecoveryAlert({
+  recovery,
+}: {
+  recovery: DatabaseSnapshotRecovery
+}) {
+  const { t } = useTranslation('drive')
+  return (
+    <Alert severity="error">
+      <Stack spacing={1} sx={{ alignItems: 'flex-start' }}>
+        <Typography variant="body2">
+          {t('driveBackup.error.rollback')}
+        </Typography>
+        <Button
+          size="small"
+          color="inherit"
+          variant="outlined"
+          onClick={() => {
+            const url = URL.createObjectURL(
+              new Blob([JSON.stringify(recovery)], { type: 'application/json' })
+            )
+            const link = document.createElement('a')
+            link.href = url
+            link.download = `${recovery.storageType}-database-recovery.json`
+            document.body.append(link)
+            link.click()
+            link.remove()
+            window.setTimeout(() => URL.revokeObjectURL(url), 0)
+          }}
+        >
+          {t('driveBackup.downloadRecovery')}
+        </Button>
+      </Stack>
+    </Alert>
+  )
+}
+
 function DriveBackupDialog<T>({
   config: { api, appName },
   adapter,
@@ -219,8 +263,15 @@ function DriveBackupDialog<T>({
   forgetAccount: forgetDriveAccount,
   clearSession,
   recordBackupCompletion,
+  recovery,
+  onRecovery,
   onClose,
-}: DriveBackupCardProps<T> & DriveSessionState & { onClose: () => void }) {
+}: DriveBackupCardProps<T> &
+  DriveSessionState & {
+    recovery?: DatabaseSnapshotRecovery
+    onRecovery: (recovery: DatabaseSnapshotRecovery) => void
+    onClose: () => void
+  }) {
   const { t } = useTranslation('drive')
   const { applyDriveRestore, prepareDriveRestore, serializeDriveSnapshot } =
     adapter
@@ -649,6 +700,7 @@ function DriveBackupDialog<T>({
               adapter={adapter}
               replacements={replacements}
             />
+            {recovery && <RestoreRecoveryAlert recovery={recovery} />}
             {error && <Alert severity="error">{t(error, { appName })}</Alert>}
           </Stack>
         </CardContent>
@@ -663,8 +715,11 @@ function DriveBackupDialog<T>({
               try {
                 setDatabases(applyDriveRestore(databases, replacements))
                 onClose()
-              } catch {
-                setError('driveBackup.error.restore')
+              } catch (error) {
+                if (error instanceof DatabaseSnapshotRollbackError) {
+                  onRecovery(error.recovery)
+                  setError(undefined)
+                } else setError('driveBackup.error.restore')
               }
             }}
           >
@@ -755,6 +810,11 @@ function DriveBackupDialog<T>({
       onClose={onClose}
     >
       {(busy || (!session && identity === 'loading')) && <LinearProgress />}
+      {recovery && (
+        <CardContent sx={{ pb: 0 }}>
+          <RestoreRecoveryAlert recovery={recovery} />
+        </CardContent>
+      )}
       {error && (
         <CardContent sx={{ pb: 0 }}>
           <Alert severity="error">{t(error, { appName })}</Alert>

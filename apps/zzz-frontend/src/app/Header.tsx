@@ -76,12 +76,7 @@ const settings: ITab = {
   icon: <Settings />,
   to: '/settings',
   value: 'settings',
-  textSuffix: (
-    <>
-      <DriveTokenIndicator />
-      <SettingsChip />
-    </>
-  ),
+  textSuffix: <SettingsChip />,
 }
 
 function SettingsChip() {
@@ -230,7 +225,17 @@ function DesktopHeader({
           )
         })}
       </Tabs>
-      <DriveReconnectButton iconOnly />
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          gap: 1,
+          '&:not(:empty)': { px: 1 },
+        }}
+      >
+        <DriveTokenIndicator />
+        <DriveReconnectButton iconOnly />
+      </Box>
     </AppBar>
   )
 }

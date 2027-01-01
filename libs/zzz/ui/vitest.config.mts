@@ -6,6 +6,9 @@ export default defineConfig({
   plugins: [nxViteTsPaths()],
   test: {
     environment: 'jsdom',
-    include: ['driveSnapshot.test.ts', 'DriveBackup.test.tsx'],
+    include: [
+      'src/Settings/driveSnapshot.test.ts',
+      'src/Settings/DriveBackup.test.tsx',
+    ],
   },
 })

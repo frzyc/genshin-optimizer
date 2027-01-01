@@ -204,14 +204,20 @@ describe('Drive token indicators', () => {
     expectStatus(inactive)
   })
 
-  it('shows the latest successful backup in the header tooltip, including updates from another tab', async () => {
+  it.each([
+    'hover',
+    'focus',
+  ] as const)('shows the latest backup on %s, including updates from another tab', async (trigger) => {
     const completedAt = Date.UTC(2026, 0, 5, 12)
     driveBackupHistory.recordBackup(localStorage, clientId, {
       kind: 'manual',
       completedAt,
     })
     renderIndicators()
-    fireEvent.mouseOver(screen.getByRole('img', { name: inactive }))
+    const badge = screen.getByRole('img', { name: inactive })
+    expect(badge.tabIndex).toBe(0)
+    if (trigger === 'focus') act(() => badge.focus())
+    else fireEvent.mouseOver(badge)
     const tooltip = await screen.findByRole('tooltip')
     expect(tooltip.textContent).toContain(
       `driveBackup.lastManualBackup: ${new Date(completedAt).toLocaleString()}`

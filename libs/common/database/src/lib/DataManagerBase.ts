@@ -192,6 +192,11 @@ export class DataManagerBase<
   saveStorageEntry(key: CacheKey, cached: CacheValue) {
     this.database.storage.set(this.toStorageKey(key), this.deCache(cached))
   }
+  get storageKeys(): string[] {
+    return (Object.keys(this.data) as CacheKey[]).map((key) =>
+      this.toStorageKey(key)
+    )
+  }
   clearStorage() {
     for (const key in this.data) this.removeStorageEntry(key)
   }

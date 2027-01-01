@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
 import {
   DATABASE_SNAPSHOT_SLOTS,
+  DatabaseSnapshotRollbackError,
   SandboxStorage,
 } from '@genshin-optimizer/common/database'
 import { ArtCharDatabase, initialWeapon } from '@genshin-optimizer/gi/db'
@@ -384,6 +385,41 @@ describe('Drive backup management', () => {
     ).toBeTruthy()
     expect(button('driveBackup.restoreNamed: Before farming')).toBeTruthy()
     expect(listDriveBackups).toHaveBeenCalledTimes(1)
+  })
+
+  it('keeps recovery data available after leaving a failed restore', async () => {
+    vi.mocked(listDriveBackups).mockResolvedValue({ files: [backup] })
+    vi.mocked(readDriveBackup).mockResolvedValue('snapshot')
+    vi.mocked(prepareDriveRestore).mockResolvedValueOnce([])
+    vi.mocked(applyDriveRestore).mockImplementationOnce(() => {
+      throw new DatabaseSnapshotRollbackError(
+        new Error('Restore failed'),
+        [new Error('Rollback failed')],
+        {
+          format: 'Optimizer Database Restore Recovery',
+          version: 1,
+          storageType: 'go',
+          slots: [
+            {
+              slot: 1,
+              entries: { dbMeta: 'previous value' },
+              shadowKey: 'extraDatabase_1',
+              shadow: null,
+            },
+          ],
+        }
+      )
+    })
+    await openBackups()
+    fireEvent.click(button('driveBackup.restoreNamed: Before farming'))
+    fireEvent.click(
+      await screen.findByRole('button', { name: 'driveBackup.replaceAll' })
+    )
+    expect(screen.getByText('driveBackup.error.rollback')).toBeTruthy()
+    expect(button('driveBackup.downloadRecovery')).toBeTruthy()
+    fireEvent.click(button('driveBackup.back'))
+    fireEvent.click(button('driveBackup.close'))
+    expect(button('driveBackup.downloadRecovery')).toBeTruthy()
   })
 
   it('does not offer to replace local data if the worker rejects the backup', async () => {

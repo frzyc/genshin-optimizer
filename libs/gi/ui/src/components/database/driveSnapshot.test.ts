@@ -163,27 +163,44 @@ describe('Drive database snapshots', () => {
       await expect(prepareDriveRestore(invalid)).resolves.toBeUndefined()
   })
 
-  it('rolls back earlier writes if the browser runs out of storage', async () => {
+  it('restores persisted data for all four slots after a quota-failed edit and restore', async () => {
     const local = makeDatabases('Local', true)
     const restore = await prepare(
       await serializeDriveSnapshot(makeDatabases('Backup'))
     )
     const before = Object.fromEntries(Object.entries(localStorage))
+    const oversizedName = 'Too large'.repeat(100)
+    const editError = new DOMException(
+      'Edit exceeds quota',
+      'QuotaExceededError'
+    )
+    const restoreError = new DOMException(
+      'Restore exceeds quota',
+      'QuotaExceededError'
+    )
     const setItem = Storage.prototype.setItem
-    let failed = false
     vi.spyOn(Storage.prototype, 'setItem').mockImplementation(function (
       this: Storage,
       key,
       value
     ) {
-      if (!failed && key === 'extraDatabase_3') {
-        failed = true
-        throw new DOMException('Storage full', 'QuotaExceededError')
-      }
+      if (key === 'dbMeta' && value.includes(oversizedName)) throw editError
+      if (key === 'extraDatabase_3' && value === restore[2].shadow)
+        throw restoreError
       setItem.call(this, key, value)
     })
-    expect(() => applyDriveRestore(local, restore)).toThrow('Storage full')
+    expect(() => local[1].dbMeta.set({ name: oversizedName })).toThrow(
+      editError.message
+    )
+    expect(local[1].dbMeta.get().name).toBe(oversizedName)
+    expect(localStorage.getItem('dbMeta')).toBe(before.dbMeta)
+
+    expect(() => applyDriveRestore(local, restore)).toThrow(
+      restoreError.message
+    )
     expect(Object.fromEntries(Object.entries(localStorage))).toEqual(before)
-    expect(names(readLocalDatabases())).toEqual(names(local))
+    expect(names(readLocalDatabases())).toEqual(
+      slots.map((slot) => `Local ${slot}`)
+    )
   })
 })
