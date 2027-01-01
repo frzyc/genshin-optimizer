@@ -42,56 +42,52 @@ export function UploadCard({
   const { t } = useTranslation('settings')
   const [data, setdata] = useState('')
   const [filename, setfilename] = useState('')
-  const [errorMsg, setErrorMsg] = useState('') // TODO localize error msg
+
   const [keepWepArtiNotInImport, setKeepWepArtiNotInImport] = useState(false)
   const [keepCharNotInImport, setKeepCharNotInImport] = useState(true)
   const [ignoreDups, setIgnoreDups] = useState(false)
-  const { importResult, importedDatabase } =
-    useMemo(() => {
-      if (!data) return undefined
-      let parsed: any
-      try {
-        parsed = JSON.parse(data)
-        if (typeof parsed !== 'object') {
-          setErrorMsg('uploadCard.error.jsonParse')
-          return undefined
-        }
-      } catch (_e) {
-        setErrorMsg('uploadCard.error.jsonParse')
-        return undefined
-      }
-      // Figure out the file format
-      if (parsed.format === 'GOOD') {
-        // Parse as GOOD format
-        const copyStorage = new SandboxStorage()
-        copyStorage.copyFrom(database.storage)
-        const importedDatabase = new ArtCharDatabase(
-          (index + 1) as 1 | 2 | 3 | 4,
-          copyStorage
-        )
-        const importResult = importedDatabase.importGOOD(
-          parsed,
-          keepWepArtiNotInImport,
-          keepCharNotInImport,
-          ignoreDups
-        )
-        if (!importResult) {
-          setErrorMsg('uploadCard.error.goInvalid')
-          return undefined
-        }
 
-        return { importResult, importedDatabase }
-      }
-      setErrorMsg('uploadCard.error.unknown')
-      return undefined
-    }, [
-      data,
-      database,
-      keepWepArtiNotInImport,
-      keepCharNotInImport,
-      ignoreDups,
-      index,
-    ]) ?? {}
+  const { importResult, importedDatabase, errorMsg } = useMemo(() => {
+    if (!data) return {}
+    let parsed: unknown
+    try {
+      parsed = JSON.parse(data)
+    } catch {
+      return { errorMsg: 'uploadCard.error.jsonParse' }
+    }
+    if (!parsed || typeof parsed !== 'object')
+      return { errorMsg: 'uploadCard.error.jsonParse' }
+    if (!('format' in parsed) || parsed.format !== 'GOOD')
+      return { errorMsg: 'uploadCard.error.unknown' }
+
+    const good = parsed as Parameters<ArtCharDatabase['importGOOD']>[0]
+
+    try {
+      const copyStorage = new SandboxStorage()
+      copyStorage.copyFrom(database.storage)
+      const importedDatabase = new ArtCharDatabase(
+        (index + 1) as 1 | 2 | 3 | 4,
+        copyStorage
+      )
+      const importResult = importedDatabase.importGOOD(
+        good,
+        keepWepArtiNotInImport,
+        keepCharNotInImport,
+        ignoreDups
+      )
+      if (importResult) return { importResult, importedDatabase }
+    } catch {
+      // A malformed or newer backup must not reach the replace action.
+    }
+    return { errorMsg: 'uploadCard.error.goInvalid' }
+  }, [
+    data,
+    database,
+    keepWepArtiNotInImport,
+    keepCharNotInImport,
+    ignoreDups,
+    index,
+  ])
   const reset = () => {
     setdata('')
     setfilename('')
@@ -113,6 +109,7 @@ export function UploadCard({
     reader.onload = () => setdata(reader.result as string)
     reader.readAsText(file)
   }
+
   return (
     <CardThemed
       bgt="light"
@@ -266,7 +263,7 @@ export function UploadCard({
             importedDatabase={importedDatabase}
           />
         ) : (
-          t(errorMsg)
+          errorMsg && t(errorMsg)
         )}
       </CardContent>
       <GOUploadAction
@@ -514,7 +511,7 @@ function GOUploadAction({
           onClick={replaceDB}
           startIcon={<UploadFileIcon />}
         >
-          <Trans t={t} i18nKey="settings:uploadCard.replaceDatabase" />
+          {t('uploadCard.replaceDatabase')}
         </Button>
       </CardContent>
     </>

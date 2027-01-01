@@ -4,6 +4,8 @@ import { DatabaseContext } from '@genshin-optimizer/gi/db-ui'
 import '@genshin-optimizer/gi/i18n' // import to load translations
 import { theme } from '@genshin-optimizer/gi/theme'
 import {
+  DriveAutomaticBackup,
+  DriveSessionProvider,
   GOAdWrapper,
   SillyContext,
   SnowContext,
@@ -135,7 +137,10 @@ function App() {
               <ErrorBoundary>
                 <HashRouter basename="/">
                   <AdBlockContextWrapper>
-                    <Content />
+                    <DriveSessionProvider>
+                      <DriveAutomaticBackup />
+                      <Content />
+                    </DriveSessionProvider>
                   </AdBlockContextWrapper>
                   <ScrollTop />
                 </HashRouter>

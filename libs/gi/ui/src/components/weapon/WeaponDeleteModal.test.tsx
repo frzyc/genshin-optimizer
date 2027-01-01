@@ -37,6 +37,7 @@ describe('WeaponDeleteModal', () => {
   function renderModal(onDelete = () => {}) {
     const context: DatabaseContextObj = {
       databases: [database],
+      setDatabases: () => {},
       setDatabase: () => {},
       database,
     }

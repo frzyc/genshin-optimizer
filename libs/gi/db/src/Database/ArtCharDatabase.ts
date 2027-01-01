@@ -218,9 +218,14 @@ export class ArtCharDatabase extends Database {
 
     return result
   }
+  get storageKeys(): string[] {
+    return [
+      ...this.dataManagers.flatMap((manager) => manager.storageKeys),
+      ...this.dataEntries.map((entry) => entry.toStorageKey()),
+    ]
+  }
   clearStorage() {
-    this.dataManagers.map((dm) => dm.clearStorage())
-    this.dataEntries.map((de) => de.clearStorage())
+    for (const key of this.storageKeys) this.storage.remove(key)
   }
   saveStorage() {
     this.dataManagers.map((dm) => dm.saveStorage())
